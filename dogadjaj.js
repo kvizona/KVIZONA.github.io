@@ -107,7 +107,7 @@ $("newBtn").addEventListener("click", () => openEdit(null));
 
 // ---------- uređivanje ----------
 let Q = [];
-const TYPES = {abc: "A/B/C/D", istina: "Istina ili mit", upis: "Upiši odgovor", uljez: "Uljez (iz Kvizone)", tragovi: "Pet tragova (iz Kvizone)",
+const TYPES = {abc: "A/B/C/D", istina: "Točno ili netočno", upis: "Upiši odgovor", uljez: "Uljez (iz Kvizone)", tragovi: "Pet tragova (iz Kvizone)",
   slike: "Slikovno (iz Kvizone)", prebroji: "Prebroji (iz Kvizone)", sat: "Sat (iz Kvizone)", redom: "Poredaj (iz Kvizone)", spoji: "Spoji parove (iz Kvizone)", zastava: "Zastava (iz Kvizone)", karta: "Karta (iz Kvizone)"};
 const EDITABLE = ["abc", "istina", "upis"];
 const typeOf = q => q.type || "abc";
@@ -164,7 +164,7 @@ function drawQ(){
       c.append(g, el("p","hint","Označi kružić uz točan odgovor. C i D možeš ostaviti prazne."));
     } else if(t === "istina"){
       const s = el("select");
-      [["true","✅ Istina"],["false","❌ Mit (netočno)"]].forEach(([v, txt]) => { const o = el("option", null, txt); o.value = v; s.append(o); });
+      [["true","✅ Točno"],["false","❌ Netočno"]].forEach(([v, txt]) => { const o = el("option", null, txt); o.value = v; s.append(o); });
       s.value = String(q.correct); s.addEventListener("change", () => q.correct = s.value === "true");
       c.append(s);
     } else {

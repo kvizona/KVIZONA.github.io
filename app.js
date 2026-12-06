@@ -78,7 +78,8 @@ function validFlag(f){
 // Usporedba upisanog odgovora: zanemaruje velika/mala slova, kvačice, interpunkciju i jednu tipfelericu.
 function norm(s){
   return String(s).toLowerCase().replace(/đ/g,"d").normalize("NFD").replace(/[̀-ͯ]/g,"")
-    .replace(/[₀-₉]/g,c=>String(c.charCodeAt(0)-0x2080)).replace(/[^a-z0-9]+/g," ").trim();
+    .replace(/[₀-₉]/g,c=>String(c.charCodeAt(0)-0x2080)).replace(/[^a-z0-9]+/g," ").trim()
+    .replace(/\b(dr|doctor)\b/g,"doktor").replace(/\bsv\b/g,"sveti").replace(/\bst\b/g,"saint");
 }
 function dist(a,b){
   if(Math.abs(a.length-b.length)>1) return 2;
@@ -227,7 +228,7 @@ function start(key){
 
 const HINTS = {
   upis:"✍️ Upiši odgovor",
-  istina:"⚖️ Istina ili mit?",
+  istina:"⚖️ Točno ili netočno?",
   uljez:"🔍 Uljez: koji pojam ne pripada ostalima?",
   tragovi:"🧩 Pet tragova: što prije pogodiš, više bodova",
   slike:"👀 Pogledaj i odaberi",
@@ -403,9 +404,9 @@ function render(){
     renderSpoji(cur, box);
   } else if(cur.type==="istina"){
     box.className = "tf";
-    [["Istina",true],["Mit",false]].forEach(([t,v]) => {
+    [["Točno",true],["Netočno",false]].forEach(([t,v]) => {
       const b = el("button","opt tfbtn",t); b.type = "button";
-      b.addEventListener("click", () => choose(v===cur.truth, b, bb => bb.textContent===(cur.truth?"Istina":"Mit"), t));
+      b.addEventListener("click", () => choose(v===cur.truth, b, bb => bb.textContent===(cur.truth?"Točno":"Netočno"), t));
       box.append(b);
     });
   } else {
@@ -496,7 +497,7 @@ function lockButtons(isRight){
   [...$("options").querySelectorAll(".opt")].forEach((b,k)=>{ b.disabled = true; if(isRight && isRight(b,k)) b.classList.add("ok"); });
 }
 function rightText(cur){
-  if(cur.type==="istina") return cur.truth ? "Istina" : "Mit";
+  if(cur.type==="istina") return cur.truth ? "Točno" : "Netočno";
   if(cur.type==="redom") return cur.items.join(" → ");
   if(cur.type==="spoji") return cur.pairs.map(p => p[0] + " = " + p[1]).join(", ");
   if(cur.opts) return cur.opts.find(o=>o.ok).t;
@@ -541,7 +542,7 @@ function timeUp(cur){
   if(cur.type==="spoji") return settle(cur, false, 0, "—", "Vrijeme je isteklo. Točni parovi: " + cur.pairs.map(p => p[0] + " = " + p[1]).join(", ") + ". ");
   if(locked) return; locked = true; clearInterval(timer);
   cur.res = {ok:false, pts:0, your:"—"};
-  if(cur.type==="istina") lockButtons(bb => bb.textContent===(cur.truth?"Istina":"Mit"));
+  if(cur.type==="istina") lockButtons(bb => bb.textContent===(cur.truth?"Točno":"Netočno"));
   else lockButtons((bb,k)=>cur.opts[k].ok);
   finish("Vrijeme je isteklo. ", cur);
 }

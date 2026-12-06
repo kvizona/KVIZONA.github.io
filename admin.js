@@ -6,7 +6,7 @@ const ALL = Object.assign({}, window.KVIZONA_CATS, window.KVIZONA_SCHOOL, window
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const STATUSES = ["approved","draft","rejected"];
 const REASONS = {netocno:"Netočan odgovor", nejasno:"Nejasno pitanje", pravopis:"Pravopisna greška", drugo:"Nešto drugo"};
-const TYPES = {abc:"A/B/C", upis:"Upisivanje", istina:"Istina ili mit", uljez:"Uljez", tragovi:"Pet tragova",
+const TYPES = {abc:"A/B/C", upis:"Upisivanje", istina:"Točno ili netočno", uljez:"Uljez", tragovi:"Pet tragova",
   slike:"🖼️ Slikovno", prebroji:"🔢 Prebroji", sat:"🕒 Sat", redom:"👆 Poredaj", spoji:"🔗 Spoji parove", zastava:"🏳️ Zastava", karta:"📍 Karta"};
 const RICH = ["slike","prebroji","sat","redom","spoji","zastava","karta"];
 const $ = id => document.getElementById(id);
@@ -85,7 +85,7 @@ function summary(d){
   const box = el("div");
   if(d.label) box.append(el("small", null, d.label));
   if(d.type === "tragovi"){ const ol = el("ol"); (d.clues || []).forEach(c => ol.append(el("li", null, c))); box.append(ol); }
-  if(d.type === "istina"){ box.append(el("p", "rvsmall", "Točno: " + (d.correct ? "Istina" : "Mit"))); }
+  if(d.type === "istina"){ box.append(el("p", "rvsmall", "Odgovor: " + (d.correct ? "Točno" : "Netočno"))); }
   else if(d.type === "redom"){ box.append(el("p", "rvsmall", "Redoslijed: " + (d.items || []).join(" → "))); }
   else if(d.type === "spoji"){ box.append(el("p", "rvsmall", "Parovi: " + (d.pairs || []).map(p => p.join(" = ")).join(", "))); }
   else if(d.type === "upis" || d.type === "tragovi"){ box.append(el("p", "rvsmall", "Prihvaća se: " + (d.answers || []).join(", "))); }
@@ -186,7 +186,7 @@ function check(q, cat){
   const strs = (a, min, max) => Array.isArray(a) && a.length >= min && a.length <= max && a.every(x => typeof x === "string" && x.trim() && x.length <= 200);
   switch(q.type){
     case "upis": return strs(q.answers, 1, 10) ? null : "upiši 1–10 prihvatljivih odgovora, svaki u svom retku";
-    case "istina": return typeof q.correct === "boolean" ? null : "odaberi je li tvrdnja istina ili mit";
+    case "istina": return typeof q.correct === "boolean" ? null : "odaberi je li tvrdnja točna ili netočna";
     case "uljez":
       if(!strs(q.answers, 4, 4)) return "uljez treba točno 4 pojma, svaki u svom retku";
       if(new Set(q.answers.map(a => a.trim().toLowerCase())).size !== 4) return "pojmovi se ponavljaju";

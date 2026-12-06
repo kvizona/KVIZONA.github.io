@@ -1,6 +1,6 @@
 "use strict";
 (() => {
-const ALL = Object.assign({}, window.KVIZONA_CATS, window.KVIZONA_SCHOOL);
+const ALL = Object.assign({}, window.KVIZONA_CATS, window.KVIZONA_SCHOOL, window.KVIZONA_FAN, window.KVIZONA_THEME, window.KVIZONA_LOCAL);
 const $ = id => document.getElementById(id);
 function msg(el, text, ok){ el.textContent = text; el.className = ok ? "okmsg" : "err"; }
 
@@ -17,7 +17,7 @@ function check(q){
     case "upis":
       return strs(q.answers,1,10) ? null : "pitanje s upisivanjem treba 1–10 prihvatljivih odgovora";
     case "istina":
-      return typeof q.correct==="boolean" ? null : "kod „istina ili mit“ correct mora biti true ili false";
+      return typeof q.correct==="boolean" ? null : "kod „točno ili netočno“ correct mora biti true ili false";
     case "uljez":
       if(!strs(q.answers,4,4)) return "uljez treba točno 4 pojma";
       if(new Set(q.answers.map(a=>a.trim().toLowerCase())).size!==4) return "pojmovi se ponavljaju";
