@@ -318,8 +318,8 @@ $("impBtn").addEventListener("click", async () => {
   $("impBtn").disabled = true;
   try{
     msg(m, "Provjeravam što je već u bazi…", true);
-    const have = new Set((await fetchAll("data")).map(r => qkey(r.data)));
-    const todo = impData.filter(q => !have.has(qkey(q.data)));
+    const have = new Set((await fetchAll("category,data")).map(r => r.category + "#" + qkey(r.data)));
+    const todo = impData.filter(q => !have.has(q.category + "#" + qkey(q.data)));
     let done = 0;
     for(let i = 0; i < todo.length; i += 200){
       const batch = todo.slice(i, i + 200).map(q => ({category: q.category, status: "approved", data: q.data, source: "pitanja.json"}));
