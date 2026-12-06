@@ -7,8 +7,8 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const STATUSES = ["approved","draft","rejected"];
 const REASONS = {netocno:"Netočan odgovor", nejasno:"Nejasno pitanje", pravopis:"Pravopisna greška", drugo:"Nešto drugo"};
 const TYPES = {abc:"A/B/C", upis:"Upisivanje", istina:"Točno ili netočno", uljez:"Uljez", tragovi:"Pet tragova",
-  slike:"🖼️ Slikovno", prebroji:"🔢 Prebroji", sat:"🕒 Sat", redom:"👆 Poredaj", spoji:"🔗 Spoji parove", zastava:"🏳️ Zastava", karta:"📍 Karta"};
-const RICH = ["slike","prebroji","sat","redom","spoji","zastava","karta"];
+  slike:"🖼️ Slikovno", prebroji:"🔢 Prebroji", sat:"🕒 Sat", redom:"👆 Poredaj", spoji:"🔗 Spoji parove", zastava:"🏳️ Zastava", karta:"📍 Karta", asocijacija:"🧠 Asocijacija"};
+const RICH = ["slike","prebroji","sat","redom","spoji","zastava","karta","asocijacija"];
 const $ = id => document.getElementById(id);
 let token = null, editingId = null;
 
@@ -16,7 +16,7 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if(cls) 
 const msg = (node, text, ok) => { node.textContent = text; node.className = ok ? "okmsg" : "err"; };
 const qkey = q => {
   const base = q.question + "|" + (q.clues || q.answers || (q.type === "redom" ? q.items : (q.pairs || []).flat())).join("|");
-  const x = q.show || (q.type === "prebroji" ? JSON.stringify(q.items) : q.type === "sat" ? q.h + ":" + q.m : "");
+  const x = q.show || (q.type === "prebroji" ? JSON.stringify(q.items) : q.type === "sat" ? q.h + ":" + q.m : q.type === "asocijacija" ? JSON.stringify(q.cols) : "");
   return (x ? base + "|" + x : base).trim().toLowerCase();
 };
 
@@ -88,6 +88,7 @@ function summary(d){
   if(d.type === "istina"){ box.append(el("p", "rvsmall", "Odgovor: " + (d.correct ? "Točno" : "Netočno"))); }
   else if(d.type === "redom"){ box.append(el("p", "rvsmall", "Redoslijed: " + (d.items || []).join(" → "))); }
   else if(d.type === "spoji"){ box.append(el("p", "rvsmall", "Parovi: " + (d.pairs || []).map(p => p.join(" = ")).join(", "))); }
+  else if(d.type === "asocijacija"){ (d.cols || []).forEach((c, i) => box.append(el("p", "rvsmall", "ABCD"[i] + ": " + (c.clues || []).join(" · ") + " → " + (c.answers || [])[0]))); box.append(el("p", "rvsmall", "Konačno: " + (d.answers || []).join(", "))); }
   else if(d.type === "upis" || d.type === "tragovi"){ box.append(el("p", "rvsmall", "Prihvaća se: " + (d.answers || []).join(", "))); }
   else { const ol = el("ol"); ol.type = "A"; (d.answers || []).forEach((a,i) => ol.append(el("li", i === d.correct ? "right" : "", a))); box.append(ol); }
   if(d.show) box.append(el("p", "rvsmall", "Prikaz: " + d.show + (d.sjena ? " (sjena)" : "")));
@@ -206,6 +207,9 @@ function check(q, cat){
       if(q.type === "sat" && !(Number.isInteger(q.h) && q.h >= 1 && q.h <= 12 && Number.isInteger(q.m) && q.m >= 0 && q.m < 60)) return "sat treba h (1–12) i m (0–59)";
       if(q.type === "prebroji" && !(Array.isArray(q.items) && q.items.length >= 1 && q.items.length <= 4 && q.items.every(x => Array.isArray(x) && typeof x[0] === "string" && Number.isInteger(x[1]) && x[1] >= 1 && x[1] <= 15))) return "items mora biti npr. [[\"🍎\",5],[\"🍐\",3]]";
       return null;
+    case "asocijacija":
+      if(!strs(q.answers, 1, 10)) return "answers treba 1–10 oblika konačnog rješenja";
+      return Array.isArray(q.cols) && q.cols.length === 4 && q.cols.every(c => c && strs(c.clues, 4, 4) && strs(c.answers, 1, 10)) ? null : "cols treba 4 stupca, svaki s 4 traga (clues) i rješenjima (answers)";
     case "redom": return strs(q.items, 3, 5) ? null : "items treba 3–5 stavki u točnom redoslijedu";
     case "spoji": return Array.isArray(q.pairs) && q.pairs.length >= 2 && q.pairs.length <= 4 && q.pairs.every(p => strs(p, 2, 2)) ? null : "pairs treba 2–4 para, npr. [[\"🐶\",\"pas\"]]";
     default: return "nepoznata vrsta pitanja";

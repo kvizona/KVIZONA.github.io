@@ -320,3 +320,19 @@ a.hero{display:block;text-decoration:none;margin:12px 0 8px}
 @media (prefers-reduced-motion:reduce){.snow{display:none}}
 main{position:relative;z-index:2}
 .flagsprite{width:205px;height:154px;background-image:url("zastave.png");background-repeat:no-repeat;filter:drop-shadow(0 4px 10px rgba(0,0,0,.18))}
+.asoc .agrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.asoc .acol{display:flex;flex-direction:column;gap:6px;min-width:0}
+.asoc .acell{min-height:42px;padding:6px 4px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:.85rem;font-weight:600;color:var(--navy);line-height:1.2;overflow-wrap:anywhere;display:flex;align-items:center;justify-content:center;text-align:center}
+.asoc button.acell{cursor:pointer}
+.asoc button.acell:hover:not(:disabled){border-color:var(--navy)}
+.asoc .acell.open{background:color-mix(in srgb,var(--navy) 7%,var(--card));color:inherit;font-weight:500;cursor:default}
+.asoc .acell.sol{background:color-mix(in srgb,var(--ok) 16%,var(--card));border-color:var(--ok);text-transform:uppercase;font-weight:700;color:inherit}
+.asoc .acell.final{margin-top:12px;font-size:1.05rem;min-height:48px}
+.asoc .upis.small{margin-top:0;gap:4px}
+.asoc .upis.small input{min-width:0;font-size:.85rem;padding:9px 6px;border-width:1px}
+.asoc .upis.small button{padding:0 9px;border-radius:8px}
+.asoc .afinal{margin-top:14px}
+.asoc .afinal .upis.small input{font-size:1rem;padding:12px}
+.asoc .afinal .upis.small button{padding:0 16px}
+.asoc .acell{hyphens:auto}
+@media (max-width:420px){.asoc .agrid{gap:4px}.asoc .acell{font-size:.74rem;min-height:38px;padding:4px 2px}.asoc .acol .upis.small button{display:none}.asoc .acol .upis.small input{text-align:center;padding:9px 2px}}
