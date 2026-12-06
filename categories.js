@@ -11,14 +11,15 @@ window.KVIZONA_SCHOOL = {
 // Teže kategorije za ljubitelje serijala (ne ulaze u dnevni izazov ni miks).
 window.KVIZONA_FAN = {
   hp:{n:"Harry Potter",i:"⚡"}, tolkien:{n:"Tolkien · Gospodar prstenova",i:"💍"}, nogomet:{n:"Nogomet",i:"⚽"},
-  domace:{n:"Domaće serije i filmovi",i:"📺"}, marvel:{n:"Marvel",i:"🦸"}, starwars:{n:"Ratovi zvijezda",i:"🌌"}, pokemon:{n:"Pokémon",i:"🎮"}, ww2:{n:"Drugi svjetski rat",i:"🎖️"}, f1:{n:"Formula 1",i:"🏎️"}, kosarka:{n:"Košarka",i:"🏀"}, rukomet:{n:"Rukomet",i:"🤾"}, disney:{n:"Disney i Pixar",i:"🏰"}
+  domace:{n:"Domaće serije i filmovi",i:"📺"}, marvel:{n:"Marvel",i:"🦸"}, starwars:{n:"Ratovi zvijezda",i:"🌌"}, pokemon:{n:"Pokémon",i:"🎮"}, ww2:{n:"Drugi svjetski rat",i:"🎖️"}, f1:{n:"Formula 1",i:"🏎️"}, kosarka:{n:"Košarka",i:"🏀"}, rukomet:{n:"Rukomet",i:"🤾"}, disney:{n:"Disney i Pixar",i:"🏰"}, got:{n:"Igra prijestolja",i:"🐉"}
 };
 // Tematski kvizovi (blagdani, posebni datumi).
 window.KVIZONA_THEME = {
   bozic:{n:"Božić i Advent",i:"🎄"}, domovina:{n:"Domovina i državnost",i:"🛡️"}, uskrs:{n:"Uskrs",i:"🐣"}, majstori:{n:"Majstori",i:"🔧"},
   jezik:{n:"Hrvatski jezik",i:"🗣️"}, zivotinje:{n:"Životinje",i:"🐾"}, svemir:{n:"Svemir",i:"🚀"}, crtici:{n:"Crtići i djetinjstvo",i:"📺"},
   tech:{n:"Tehnologija i internet",i:"💻"}, dino:{n:"Dinosauri",i:"🦖"}, domglazba:{n:"Domaća glazba",i:"🎤"}, mozgalice:{n:"Mozgalice",i:"🧩"},
-  biljke:{n:"Biljke i priroda",i:"🌱"}, igre:{n:"Videoigre",i:"🎮"}, cinjenice:{n:"Neobične činjenice",i:"😲"}, zenski:{n:"Ženski kutak",i:"👗"}
+  biljke:{n:"Biljke i priroda",i:"🌱"}, igre:{n:"Videoigre",i:"🎮"}, cinjenice:{n:"Neobične činjenice",i:"😲"}, zenski:{n:"Ženski kutak",i:"👗"},
+  novac:{n:"Novac i ekonomija",i:"💶"}, zdravlje:{n:"Zdravlje i tijelo",i:"🩺"}, jezici:{n:"Strani jezici",i:"🌍"}, engleski:{n:"Engleski jezik",i:"🇬🇧"}, gastro:{n:"Hrvatska vina i gastronomija",i:"🍷"}
 };
 // Moj kraj: lokalne kategorije.
 window.KVIZONA_LOCAL = {
@@ -30,13 +31,14 @@ window.KVIZONA_LOCAL = {
 // Kategorija koja nije ni u jednoj skupini prikazuje se u skupini „Ostalo”.
 window.KVIZONA_GROUPS = [
   {id:"opce", n:"Opće znanje", i:"🧠", open:true, cats:["povijest","geografija","umjetnost","sport","znanost","hrvatska","film","glazba","mitologija","hrana","zastave"]},
-  {id:"znanost", n:"Znanost i priroda", i:"🔬", cats:["svemir","zivotinje","biljke","dino","tech"]},
+  {id:"znanost", n:"Znanost i priroda", i:"🔬", cats:["svemir","zivotinje","biljke","dino","tech","zdravlje"]},
   {id:"zabava", n:"Zabava", i:"🎭", cats:["crtici","igre","domglazba","cinjenice","mozgalice"]},
   {id:"sportfan", n:"Sport za fanove", i:"🏆", cats:["nogomet","kosarka","rukomet","f1"]},
-  {id:"fan", n:"Za prave fanove", i:"🔮", cats:["hp","tolkien","marvel","starwars","pokemon","disney","domace","ww2"]},
-  {id:"hr", n:"Hrvatska", i:"🇭🇷", cats:["jezik","domovina"]},
+  {id:"fan", n:"Za prave fanove", i:"🔮", cats:["hp","tolkien","got","marvel","starwars","pokemon","disney","domace","ww2"]},
+  {id:"hr", n:"Hrvatska", i:"🇭🇷", cats:["domovina","gastro"]},
+  {id:"jezici", n:"Jezici", i:"🗣️", cats:["jezik","engleski","jezici"]},
   {id:"kraj", n:"Moj kraj", i:"🗺️", cats:["zagreb","dalmacija","slavonija","istra","zagorje","lika"]},
   {id:"blagdani", n:"Blagdani", i:"🎄", cats:["bozic","uskrs"]},
-  {id:"zivot", n:"Život i hobiji", i:"💼", cats:["zenski","majstori"]},
+  {id:"zivot", n:"Život i hobiji", i:"💼", cats:["zenski","majstori","novac"]},
   {id:"skola", n:"Škola", i:"🎒", cats:["s12","s34","s56","s78","ss12","ss34"]}
 ];
