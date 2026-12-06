@@ -375,3 +375,21 @@ main{position:relative;z-index:2}
 .wkey{flex:1;max-width:42px;height:48px;border:0;border-radius:6px;background:color-mix(in srgb,var(--navy) 10%,var(--card));font-weight:700;font-size:1rem;text-transform:uppercase;color:var(--text);cursor:pointer;padding:0}
 .wkey.wide{max-width:66px;flex:1.6;font-size:.78rem}
 @media (max-width:400px){.wkrow{gap:3px}.wkey{height:44px;font-size:.9rem}}
+.catsearch{margin:14px 0 10px}
+.catsearch input{width:100%;box-sizing:border-box;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--card) 92%,transparent);font-size:1rem;color:var(--text)}
+.catsearch input:focus{outline:2px solid color-mix(in srgb,var(--navy) 40%,transparent);border-color:var(--navy)}
+.grp{margin-bottom:10px;border:1px solid var(--line);border-radius:14px;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);overflow:hidden}
+.grp>summary{display:flex;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;list-style:none;user-select:none}
+.grp>summary::-webkit-details-marker{display:none}
+.grp>summary .gi{font-size:1.5rem;line-height:1}
+.grp>summary b{flex:1;font-family:var(--serif);font-size:1.12rem;font-weight:600;color:var(--navy)}
+.grp>summary .gn{min-width:26px;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--navy) 10%,transparent);color:var(--navy);font-size:.82rem;font-weight:700;text-align:center}
+.grp>summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);margin:0 4px 4px 2px;transition:transform .2s}
+.grp[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
+.grp>.grid{padding:0 12px 14px}
+.grp .cat.hidden{display:none}
+.grp>.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.grp .cat{padding:12px 6px 10px;box-shadow:none}
+.grp .cat i{font-size:1.6rem}
+.grp .cat b{font-size:.9rem;margin-top:4px;line-height:1.2;overflow-wrap:break-word;hyphens:manual}
+@media (max-width:340px){.grp>.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

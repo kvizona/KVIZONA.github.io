@@ -39,16 +39,11 @@
         <button class="mode" id="wordBtn" type="button"><b>🔤 Riječ dana</b><span>Pogodi riječ od 5 slova</span></button>
       </div>
       <button class="hero" id="mixBtn" type="button"><b>🎲 Miks kategorija</b><span>10 nasumičnih pitanja iz svih područja</span></button>
-      <h2><span>Kategorije</span></h2>
-      <div class="grid" id="cats"></div>
-      <h2><span>🎒 Škola – odaberi razred</span></h2>
-      <div class="grid" id="school"></div>
-      <h2 id="fanH"><span>🔮 Za prave fanove · teža pitanja</span></h2>
-      <div class="grid" id="fan"></div>
-      <h2 id="themeH"><span>🎄 Tematski kvizovi</span></h2>
-      <div class="grid" id="theme"></div>
-      <h2 id="localH"><span>🗺️ Moj kraj</span></h2>
-      <div class="grid" id="local"></div>
+      <div class="catsearch">
+        <input id="catSearch" type="search" placeholder="🔎 Pronađi kategoriju…" autocomplete="off" aria-label="Pronađi kategoriju">
+      </div>
+      <p class="hint hidden" id="catNone">Nema kategorije s tim imenom.</p>
+      <div id="groups"></div>
       <a class="hero evtlink" href="dogadjaj.html"><b>🎉 Kviz za tvoj događaj</b><span>Složi vlastita pitanja za team building, rođendan ili razred. Igrači ulaze preko QR koda.</span></a>
       <h2><span>📱 Kvizona na mobitelu</span></h2>
       <div class="card install">

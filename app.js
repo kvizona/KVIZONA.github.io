@@ -3,7 +3,6 @@
 const CATS = window.KVIZONA_CATS, SCHOOL = window.KVIZONA_SCHOOL, FAN = window.KVIZONA_FAN || {};
 const THEME = window.KVIZONA_THEME || {}, LOCAL = window.KVIZONA_LOCAL || {};
 const ALLC = Object.assign({}, CATS, SCHOOL, FAN, THEME, LOCAL);
-const SECTIONS = [["cats",CATS],["school",SCHOOL],["fan",FAN],["theme",THEME],["local",LOCAL]];
 const CFG = window.KVIZONA || {};
 const REMOTE = /^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(String(CFG.url||"").replace(/\/$/,"")) && String(CFG.anonKey||"").length > 20;
 const API = REMOTE ? String(CFG.url).replace(/\/$/,"") : "";
@@ -146,12 +145,43 @@ function tile(box,key,c){
   b.append(el("i",null,c.i), el("b",null,c.n));
   b.addEventListener("click",()=>start(key)); box.appendChild(b);
 }
+// Početna stranica: kategorije su u sklopivim skupinama (window.KVIZONA_GROUPS u categories.js).
+function groupState(){ return Object.fromEntries([...$("groups").children].map(d => [d.dataset.id, d.open])); }
 function buildMenu(){
-  SECTIONS.forEach(([id, set]) => {
-    Object.keys(set).forEach(k => tile($(id), k, set[k]));
-    if(!$(id).children.length && $(id + "H")) $(id + "H").classList.add("hidden");
+  const wrap = $("groups"); wrap.replaceChildren();
+  const groups = (window.KVIZONA_GROUPS || []).map(g => Object.assign({}, g));
+  const placed = new Set(groups.flatMap(g => g.cats));
+  const rest = Object.keys(ALLC).filter(k => !placed.has(k));
+  if(rest.length) groups.push({id: "ostalo", n: "Ostalo", i: "✨", cats: rest});
+  const saved = store("kvizona_groups");
+  groups.forEach(g => {
+    const cats = g.cats.filter(k => ALLC[k] && (POOL[k] || []).length);
+    if(!cats.length) return;
+    const d = el("details", "grp"); d.dataset.id = g.id;
+    d.open = saved && g.id in saved ? !!saved[g.id] : !!g.open;
+    const sum = el("summary");
+    sum.append(el("span", "gi", g.i), el("b", null, g.n), el("span", "gn", String(cats.length)));
+    const grid = el("div", "grid");
+    cats.forEach(k => tile(grid, k, ALLC[k]));
+    d.append(sum, grid);
+    d.addEventListener("toggle", () => { if(!$("catSearch").value.trim()) store("kvizona_groups", groupState()); });
+    wrap.append(d);
   });
 }
+function filterCats(){
+  const q = norm($("catSearch").value), saved = store("kvizona_groups") || {};
+  let any = false;
+  [...$("groups").children].forEach(d => {
+    let hits = 0;
+    d.querySelectorAll(".cat").forEach(b => { const ok = !q || norm(b.textContent).includes(q); b.classList.toggle("hidden", !ok); if(ok) hits++; });
+    d.classList.toggle("hidden", !!q && !hits);
+    if(q) d.open = hits > 0;
+    else d.open = d.dataset.id in saved ? !!saved[d.dataset.id] : d.dataset.id === "opce";
+    if(hits) any = true;
+  });
+  $("catNone").classList.toggle("hidden", !q || any);
+}
+$("catSearch").addEventListener("input", filterCats);
 function show(id){clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);}
 
 // Pamti odigrana pitanja u ovom pregledniku.

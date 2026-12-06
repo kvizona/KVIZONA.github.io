@@ -25,3 +25,18 @@ window.KVIZONA_LOCAL = {
   zagreb:{n:"Zagreb",i:"🏙️"}, dalmacija:{n:"Dalmacija",i:"⛵"}, slavonija:{n:"Slavonija i Baranja",i:"🌾"},
   istra:{n:"Istra i Kvarner",i:"⚓"}, zagorje:{n:"Zagorje i sjever",i:"🏰"}, lika:{n:"Lika i Gorski kotar",i:"🌲"}
 };
+
+// Skupine (podkategorije) na početnoj stranici. Redoslijed ovdje = redoslijed na stranici.
+// Kategorija koja nije ni u jednoj skupini prikazuje se u skupini „Ostalo”.
+window.KVIZONA_GROUPS = [
+  {id:"opce", n:"Opće znanje", i:"🧠", open:true, cats:["povijest","geografija","umjetnost","sport","znanost","hrvatska","film","glazba","mitologija","hrana","zastave"]},
+  {id:"znanost", n:"Znanost i priroda", i:"🔬", cats:["svemir","zivotinje","biljke","dino","tech"]},
+  {id:"zabava", n:"Zabava", i:"🎭", cats:["crtici","igre","domglazba","cinjenice","mozgalice"]},
+  {id:"sportfan", n:"Sport za fanove", i:"🏆", cats:["nogomet","kosarka","rukomet","f1"]},
+  {id:"fan", n:"Za prave fanove", i:"🔮", cats:["hp","tolkien","marvel","starwars","pokemon","disney","domace","ww2"]},
+  {id:"hr", n:"Hrvatska", i:"🇭🇷", cats:["jezik","domovina"]},
+  {id:"kraj", n:"Moj kraj", i:"🗺️", cats:["zagreb","dalmacija","slavonija","istra","zagorje","lika"]},
+  {id:"blagdani", n:"Blagdani", i:"🎄", cats:["bozic","uskrs"]},
+  {id:"zivot", n:"Život i hobiji", i:"💼", cats:["zenski","majstori"]},
+  {id:"skola", n:"Škola", i:"🎒", cats:["s12","s34","s56","s78","ss12","ss34"]}
+];
