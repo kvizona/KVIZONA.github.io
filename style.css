@@ -393,3 +393,40 @@ main{position:relative;z-index:2}
 .grp .cat i{font-size:1.6rem}
 .grp .cat b{font-size:.9rem;margin-top:4px;line-height:1.2;overflow-wrap:break-word;hyphens:manual}
 @media (max-width:340px){.grp>.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Karta svijeta */
+.mode.wide{grid-column:1/-1}
+.kregs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.kreg{text-align:left;border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--card);color:var(--text);cursor:pointer}
+.kreg:first-child{grid-column:1/-1}
+.kreg:hover{border-color:var(--navy)}
+.kreg b{display:block;color:var(--navy);font-size:.98rem}
+.kreg span{display:block;font-size:.8rem;color:var(--muted);margin-top:2px}
+.khead{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;flex-wrap:wrap;margin:6px 0 8px}
+.klbl{color:var(--muted);font-size:.9rem}
+.ktarget{font-size:1.35rem;color:var(--navy)}
+.kmeta{font-size:.85rem;color:var(--muted)}
+.mapwrap{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#cfe7f6;box-shadow:inset 0 0 30px rgba(20,60,110,.15)}
+.wmap{display:block;width:100%;height:300px;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
+.wmap:active{cursor:grabbing}
+.wmap .ocean{fill:url(#oceanG)}
+.wmap .grat{fill:none;stroke:#ffffff;stroke-opacity:.45;stroke-width:.4;vector-effect:non-scaling-stroke}
+.wmap .land{stroke:#fff;stroke-width:.8;stroke-linejoin:round;cursor:pointer;transition:fill .25s}
+.wmap .land.t0{fill:#f3e3b5}.wmap .land.t1{fill:#e9d6a2}.wmap .land.t2{fill:#dfe8b8}.wmap .land.t3{fill:#f0d7b8}.wmap .land.t4{fill:#e5dcb0}
+.wmap .land:hover{fill:#ffd36b}
+.wmap .land.np{fill:#e4e1d6;cursor:default}
+.wmap .land.dim{fill:#e9e6dc;fill-opacity:.75}
+.wmap .land.found{fill:#b5ddb9}
+.wmap .land.ok,.wmap .land.reveal{fill:#2fa36b;stroke:#0d5c36;stroke-width:1.4}
+.wmap .land.reveal{animation:kpulse 1s ease-in-out infinite alternate}
+.wmap .land.bad{fill:#e2574c;animation:kshake .4s}
+@keyframes kpulse{from{fill:#2fa36b}to{fill:#7ad6a3}}
+@keyframes kshake{0%,100%{fill-opacity:1}50%{fill-opacity:.55}}
+.wmap .lbl{font-family:inherit;font-weight:700;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round;pointer-events:none;vector-effect:non-scaling-stroke}
+.wmap .lbl.good{fill:#0d5c36}.wmap .lbl.wrong{fill:#a3231a}
+.kzoom{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px}
+.kzoom button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.92);color:var(--navy);font-size:1.25rem;font-weight:700;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.kmsg{min-height:2.6em;margin:10px 0 6px;font-size:.95rem;color:var(--muted)}
+.kmsg.good{color:#1e7d4f;font-weight:600}.kmsg.bad{color:#b4362b;font-weight:600}
+.kfinal{font-size:2.2rem;font-weight:800;color:var(--navy);margin:6px 0}
+.kgrid{font-size:1.5rem;letter-spacing:2px}

@@ -182,7 +182,7 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);}
+function show(id){clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word","karta"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);}
 
 // Pamti odigrana pitanja u ovom pregledniku.
 const SEEN_KEY = "kvizona_seen2";

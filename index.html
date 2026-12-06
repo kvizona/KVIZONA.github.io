@@ -37,6 +37,7 @@
       <div class="modes">
         <button class="mode" id="blitzBtn" type="button"><b>⚡ Brzalica</b><span>60 sekundi, točno ili netočno</span></button>
         <button class="mode" id="wordBtn" type="button"><b>🔤 Riječ dana</b><span>Pogodi riječ od 5 slova</span></button>
+        <button class="mode wide" id="kartaBtn" type="button"><b>🗺️ Karta svijeta</b><span>Pronađi zadanu državu na karti</span></button>
       </div>
       <button class="hero" id="mixBtn" type="button"><b>🎲 Miks kategorija</b><span>10 nasumičnih pitanja iz svih područja</span></button>
       <div class="catsearch">
@@ -142,6 +143,41 @@
     </div>
   </section>
 
+  <section id="karta" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <div id="kMenu">
+      <h2 class="h0">🗺️ Karta svijeta</h2>
+      <p class="sub">Zadat ćemo ti 10 država, a ti ih pronađi na karti. Pogodak iz prve nosi 10 bodova, iz drugog pokušaja 6, iz trećeg 3. Kartu povećaj prstima (ili gumbima + i −) i pomiči je povlačenjem.</p>
+      <div class="kregs" id="kRegs"></div>
+    </div>
+    <div id="kGame" class="hidden">
+      <div class="khead">
+        <div><span class="klbl">Pronađi:</span> <b class="ktarget" id="kTarget"></b></div>
+        <div class="kmeta"><span id="kProg"></span> · <span id="kScore"></span></div>
+      </div>
+      <div class="mapwrap">
+        <div id="mapBox"></div>
+        <div class="kzoom">
+          <button type="button" id="kZoomIn" aria-label="Povećaj">+</button>
+          <button type="button" id="kZoomOut" aria-label="Smanji">−</button>
+          <button type="button" id="kReset" aria-label="Vrati prikaz">⟲</button>
+        </div>
+      </div>
+      <p class="kmsg" id="kMsg" aria-live="polite"></p>
+      <button class="ghost" id="kQuit" type="button">Prekini igru</button>
+    </div>
+    <div id="kEnd" class="hidden center">
+      <h2 class="h0">🗺️ Gotovo!</h2>
+      <p class="kfinal" id="kFinal"></p>
+      <p class="sub" id="kEndMsg"></p>
+      <p class="kgrid" id="kGrid"></p>
+      <button class="primary" id="kShare" type="button">📤 Podijeli rezultat</button>
+      <p class="okmsg hidden" id="kShareMsg"></p>
+      <button class="ghost" id="kAgain" type="button">Igraj ponovno</button>
+      <button class="ghost" id="kOther" type="button">Odaberi drugo područje</button>
+    </div>
+  </section>
+
   <section id="game" class="card hidden" aria-live="polite">
     <button class="back" id="backBtn" type="button">← Natrag</button>
     <div class="bar"><div id="prog"></div></div>
@@ -236,5 +272,7 @@
 <script src="app.js"></script>
 <script src="rijeci.js"></script>
 <script src="games.js"></script>
+  <script src="karta-data.js"></script>
+  <script src="karta.js"></script>
 </body>
 </html>
