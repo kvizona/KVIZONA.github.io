@@ -15,7 +15,7 @@ window.KVIZONA_FAN = {
 };
 // Tematski kvizovi (blagdani, posebni datumi).
 window.KVIZONA_THEME = {
-  bozic:{n:"Božić i Advent",i:"🎄"}, domovina:{n:"Domovina i državnost",i:"🛡️"}, uskrs:{n:"Uskrs",i:"🐣"}
+  bozic:{n:"Božić i Advent",i:"🎄"}, domovina:{n:"Domovina i državnost",i:"🛡️"}, uskrs:{n:"Uskrs",i:"🐣"}, majstori:{n:"Majstori",i:"🔧"}
 };
 // Moj kraj: lokalne kategorije.
 window.KVIZONA_LOCAL = {

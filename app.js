@@ -8,7 +8,7 @@ const CFG = window.KVIZONA || {};
 const REMOTE = /^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(String(CFG.url||"").replace(/\/$/,"")) && String(CFG.anonKey||"").length > 20;
 const API = REMOTE ? String(CFG.url).replace(/\/$/,"") : "";
 const MIX_SIZE = 10, ROUND_MAX = 10;
-const TIMES = {abc:15, upis:25, istina:12, uljez:20, tragovi:40, slike:20, prebroji:25, sat:25, redom:30, spoji:40, zastava:15, karta:20, asocijacija:150};
+const TIMES = {abc:15, upis:25, istina:12, uljez:20, tragovi:40, slike:20, prebroji:25, sat:25, redom:30, spoji:40, zastava:15, karta:20, asocijacija:150, procjena:25, veza:30, vise:12};
 const CLUE_EVERY = 8;                 // sekundi do sljedećeg traga
 const SLOW_CATS = {s12:30, s34:30, hp:22, tolkien:22, nogomet:20, domace:20, marvel:20, starwars:20, pokemon:20, ww2:22};   // mlađi razredi i teška fan pitanja imaju više vremena
 const $ = id => document.getElementById(id);
@@ -60,6 +60,9 @@ function valid(q, anyCat){
     }
     case "redom":   return strs(q.items,3,5);
     case "spoji":   return Array.isArray(q.pairs) && q.pairs.length>=2 && q.pairs.length<=4 && q.pairs.every(x => strs(x,2,2));
+    case "procjena": return [q.min,q.max,q.answer].every(Number.isFinite) && q.min < q.max && q.answer >= q.min && q.answer <= q.max && (q.step===undefined || q.step > 0);
+    case "veza":    return strs(q.clues,3,3) && strs(q.answers,1,10);
+    case "vise":    return strs(q.answers,2,2) && (q.correct===0 || q.correct===1) && (q.vals===undefined || strs(q.vals,2,2));
     case "asocijacija": return strs(q.answers,1,10) && Array.isArray(q.cols) && q.cols.length===4 && q.cols.every(c => c && strs(c.clues,4,4) && strs(c.answers,1,10));
     case undefined: case "abc": { const n = anyCat ? 2 : 3;
       return strs(q.answers,n,anyCat ? 4 : 3) && Number.isInteger(q.correct) && q.correct>=0 && q.correct<q.answers.length; }
@@ -149,7 +152,7 @@ function buildMenu(){
     if(!$(id).children.length && $(id + "H")) $(id + "H").classList.add("hidden");
   });
 }
-function show(id){clearInterval(timer);["home","game","end","account","evt","week","badges","duel"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);}
+function show(id){clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);}
 
 // Pamti odigrana pitanja u ovom pregledniku.
 const SEEN_KEY = "kvizona_seen2";
@@ -157,7 +160,7 @@ function loadSeen(){ try{ return new Set(JSON.parse(localStorage.getItem(SEEN_KE
 function saveSeen(seen){ try{ localStorage.setItem(SEEN_KEY, JSON.stringify([...seen].slice(-5000))); }catch{} }
 const qkey = q => {
   const base = q.question + "|" + (q.clues || q.answers || (q.type==="redom" ? q.items : (q.pairs || []).flat())).join("|");
-  const x = q.show || (q.type==="prebroji" ? JSON.stringify(q.items) : q.type==="sat" ? q.h + ":" + q.m : q.type==="asocijacija" ? JSON.stringify(q.cols) : "");
+  const x = q.show || (q.type==="prebroji" ? JSON.stringify(q.items) : q.type==="sat" ? q.h + ":" + q.m : q.type==="asocijacija" ? JSON.stringify(q.cols) : q.type==="procjena" ? String(q.answer) : "");
   return x ? base + "|" + x : base;
 };
 function pick(set,size){
@@ -181,6 +184,9 @@ function prep(q, rnd){
       return Object.assign(base,{opts:shuffle(q.answers.map((t,i)=>({t,ok:i===q.correct})), rnd), show:q.show, sjena:!!q.sjena, h:q.h, m:q.m, flag:q.flag, img:q.img, mark:q.mark,
         pics: q.items ? shuffle(q.items.flatMap(([e,n]) => Array(n).fill(e)), rnd) : null});
     case "redom":   return Object.assign(base,{items:q.items, mixed:shuffle(q.items, rnd), pos:0, miss:0});
+    case "procjena": return Object.assign(base,{min:q.min, max:q.max, step:q.step || 1, answer:q.answer, unit:q.unit || ""});
+    case "veza":    return Object.assign(base,{words:q.clues, accept:q.answers});
+    case "vise":    return Object.assign(base,{opts:q.answers.map((t,i)=>({t, ok:i===q.correct, v:q.vals ? q.vals[i] : ""}))});
     case "asocijacija": return Object.assign(base,{cols:q.cols, accept:q.answers, open:q.cols.map(() => [0,0,0,0]), solved:[0,0,0,0], opened:0, miss:0});
     case "spoji":   return Object.assign(base,{pairs:q.pairs, left:shuffle(q.pairs.map(p=>p[0]), rnd), right:shuffle(q.pairs.map(p=>p[1]), rnd), done:0, miss:0});
     default:        return Object.assign(base,{type:"abc", opts:shuffle(q.answers.map((t,i)=>({t,ok:i===q.correct})), rnd)});
@@ -240,7 +246,10 @@ const HINTS = {
   spoji:"🔗 Spoji parove",
   zastava:"🏳️ Čija je ovo zastava?",
   karta:"📍 Pronađi na karti",
-  asocijacija:"🧠 Asocijacija: otvaraj polja, pogodi stupce i konačno rješenje"
+  asocijacija:"🧠 Asocijacija: otvaraj polja, pogodi stupce i konačno rješenje",
+  procjena:"🎯 Procjena: što bliže, to više bodova",
+  veza:"🔗 Što povezuje ove tri riječi?",
+  vise:"⚖️ Više ili manje?"
 };
 const PICTURE = t => !/\p{L}{2,}/u.test(t) && [...t].length <= 6;   // kratko i bez riječi = sličica
 function clockSvg(h, m){
@@ -373,6 +382,42 @@ function renderSpoji(cur, box){
   cur.right.forEach(t => { const b = mk(t, "R"); b.addEventListener("click", () => click(b)); R.append(b); });
   box.append(L, R);
 }
+// ----- više ili manje: nakon odgovora prikaži vrijednosti -----
+function showVals(cur){
+  if(!cur.opts.some(o => o.v)) return;
+  [...$("options").querySelectorAll(".visebtn")].forEach((b, i) => { if(!b.querySelector("small")) b.append(el("small",null,cur.opts[i].v)); });
+}
+// ----- procjena: klizač, bodovi prema udaljenosti od točnog broja -----
+const fmtNum = n => Number(n).toLocaleString("hr-HR", {maximumFractionDigits: 2});
+function procjenaPts(cur, x){
+  const e = Math.abs(x - cur.answer) / (cur.max - cur.min);
+  return e <= 0.01 ? 10 : Math.max(0, Math.round(10 * (1 - e / 0.2)));
+}
+function renderProcjena(cur, box){
+  box.className = "procjena";
+  const mid = Math.round(((cur.min + cur.max) / 2) / cur.step) * cur.step;
+  const val = el("div","pjval"); const num = el("b",null,fmtNum(mid)); val.append(num, el("span",null," " + cur.unit));
+  const row = el("div","pjrow");
+  const r = el("input"); r.type = "range"; r.min = cur.min; r.max = cur.max; r.step = cur.step; r.value = mid; r.id = "pjRange";
+  r.setAttribute("aria-label","Tvoja procjena");
+  const upd = () => { num.textContent = fmtNum(r.value); };
+  r.addEventListener("input", upd);
+  const minus = el("button","pjstep","−"), plus = el("button","pjstep","+");
+  [minus, plus].forEach((b, k) => { b.type = "button"; b.setAttribute("aria-label", k ? "Povećaj" : "Smanji");
+    b.addEventListener("click", () => { if(locked) return; r.value = Math.min(cur.max, Math.max(cur.min, Number(r.value) + (k ? 1 : -1) * cur.step)); upd(); }); });
+  row.append(minus, r, plus);
+  const ends = el("div","pjends"); ends.append(el("span",null,fmtNum(cur.min)), el("span",null,fmtNum(cur.max)));
+  const ok = el("button","primary","Potvrdi procjenu"); ok.type = "button";
+  ok.addEventListener("click", () => {
+    if(locked) return;
+    const x = Number(r.value), pts = procjenaPts(cur, x);
+    r.disabled = true;
+    const mark = el("div","pjans"); mark.style.left = "calc(48px + " + ((cur.answer - cur.min) / (cur.max - cur.min)).toFixed(4) + " * (100% - 96px))"; row.append(mark);
+    settle(cur, pts >= 4, pts, fmtNum(x) + " " + cur.unit,
+      (pts >= 10 ? "Pogodak! " : pts >= 4 ? "Blizu! " : "Promašaj. ") + "Točno: " + fmtNum(cur.answer) + " " + cur.unit + ", tvoja procjena: " + fmtNum(x) + ". +" + pts + " bodova. ");
+  });
+  box.append(val, row, ends, ok);
+}
 // ----- asocijacija: 4 stupca × 4 traga, rješenja stupaca vode do konačnog rješenja -----
 const LET = "ABCD";
 const asocPts = cur => Math.max(3, 10 - Math.floor(cur.opened / 2) - cur.miss);
@@ -442,7 +487,8 @@ function render(){
   const box = $("options"); box.replaceChildren(); box.className = "";
   limit = Math.max(TIMES[cur.type] || TIMES.abc, SLOW_CATS[cur.cat] || 0);
 
-  if(cur.type==="upis" || cur.type==="tragovi"){
+  if(cur.type==="upis" || cur.type==="tragovi" || cur.type==="veza"){
+    if(cur.type==="veza"){ const w = el("div","veza"); cur.words.forEach(t => w.append(el("span",null,t))); box.append(w); }
     if(cur.type==="tragovi"){ const ol = el("ol","clues"); ol.id = "clues"; box.append(ol); drawClues(cur); }
     const form = el("form","upis"); form.autocomplete = "off";
     const inp = el("input"); inp.id = "upisInput"; inp.type = "text"; inp.maxLength = 80;
@@ -463,6 +509,16 @@ function render(){
     renderSpoji(cur, box);
   } else if(cur.type==="asocijacija"){
     renderAsoc(cur, box);
+  } else if(cur.type==="procjena"){
+    renderProcjena(cur, box);
+  } else if(cur.type==="vise"){
+    box.className = "vise";
+    cur.opts.forEach((o, i) => {
+      if(i===1) box.append(el("span","ili","ili"));
+      const b = el("button","opt visebtn"); b.type = "button"; b.append(el("b",null,o.t));
+      b.addEventListener("click", () => { if(locked) return; choose(o.ok, b, (bb,k)=>cur.opts[k].ok, o.t); showVals(cur); });
+      box.append(b);
+    });
   } else if(cur.type==="istina"){
     box.className = "tf";
     [["Točno",true],["Netočno",false]].forEach(([t,v]) => {
@@ -561,6 +617,7 @@ function rightText(cur){
   if(cur.type==="istina") return cur.truth ? "Točno" : "Netočno";
   if(cur.type==="redom") return cur.items.join(" → ");
   if(cur.type==="spoji") return cur.pairs.map(p => p[0] + " = " + p[1]).join(", ");
+  if(cur.type==="procjena") return fmtNum(cur.answer) + " " + cur.unit;
   if(cur.opts) return cur.opts.find(o=>o.ok).t;
   return cur.accept[0];
 }
@@ -598,7 +655,9 @@ function endTyped(ok, value, cur){
   finish(note, cur);
 }
 function timeUp(cur){
-  if(cur.type==="upis" || cur.type==="tragovi") return endTyped(false, null, cur);
+  if(cur.type==="upis" || cur.type==="tragovi" || cur.type==="veza") return endTyped(false, null, cur);
+  if(cur.type==="procjena"){ const r = $("pjRange"); if(r) r.disabled = true; return settle(cur, false, 0, "—", "Vrijeme je isteklo. Točno: " + fmtNum(cur.answer) + " " + cur.unit + ". "); }
+  if(cur.type==="vise"){ if(locked) return; locked = true; clearInterval(timer); cur.res = {ok:false, pts:0, your:"—"}; lockButtons((bb,k)=>cur.opts[k].ok); showVals(cur); return finish("Vrijeme je isteklo. ", cur); }
   if(cur.type==="redom"){ revealRedom(cur); return settle(cur, false, 0, "—", "Vrijeme je isteklo. Pravi redoslijed je označen brojevima. "); }
   if(cur.type==="asocijacija"){ revealAsoc(cur); return settle(cur, false, 0, "—", "Vrijeme je isteklo. Rješenje: " + cur.accept[0] + ". "); }
   if(cur.type==="spoji") return settle(cur, false, 0, "—", "Vrijeme je isteklo. Točni parovi: " + cur.pairs.map(p => p[0] + " = " + p[1]).join(", ") + ". ");
@@ -914,5 +973,6 @@ if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch
 let installEvt = null;
 window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; $("installBtn").classList.remove("hidden"); });
 $("installBtn").addEventListener("click", async () => { if(!installEvt) return; installEvt.prompt(); await installEvt.userChoice.catch(()=>{}); installEvt = null; $("installBtn").classList.add("hidden"); });
+window.KvizonaGames = {pool: () => POOL, sets: [CATS, FAN, THEME, LOCAL], show, today, share, el, store};
 load();
 })();

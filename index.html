@@ -34,6 +34,10 @@
         <button class="ghost small hidden" id="weekBtn" type="button">🏆 Tjedna ljestvica</button>
         <button class="ghost small" id="badgeBtn" type="button">🏅 Moje značke</button>
       </div>
+      <div class="modes">
+        <button class="mode" id="blitzBtn" type="button"><b>⚡ Brzalica</b><span>60 sekundi, točno ili netočno</span></button>
+        <button class="mode" id="wordBtn" type="button"><b>🔤 Riječ dana</b><span>Pogodi riječ od 5 slova</span></button>
+      </div>
       <button class="hero" id="mixBtn" type="button"><b>🎲 Miks kategorija</b><span>10 nasumičnih pitanja iz svih područja</span></button>
       <h2><span>Kategorije</span></h2>
       <div class="grid" id="cats"></div>
@@ -104,6 +108,43 @@
     <p class="sub" id="duelInfo"></p>
     <button class="primary" type="button" id="duelStart">Prihvaćam izazov!</button>
     <p class="sub"><a href="./">Kvizona · početna</a></p>
+  </section>
+
+  <section id="blitz" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <h2 class="h0">⚡ Brzalica</h2>
+    <div id="blIntro">
+      <p class="sub">Imaš 60 sekundi. Odgovori točno ili netočno na što više tvrdnji. Svaki točan odgovor je bod, a netočni ti samo kradu vrijeme.</p>
+      <p class="hint" id="blBest"></p>
+      <button class="primary" id="blStart" type="button">Kreni!</button>
+    </div>
+    <div id="blGame" class="hidden">
+      <div class="bar" id="blBar"><div></div></div>
+      <div class="meta"><span id="blTime"></span><span id="blScore"></span></div>
+      <p class="q blq" id="blQ"></p>
+      <div class="tf"><button class="opt tfbtn" id="blT" type="button">Točno</button><button class="opt tfbtn" id="blF" type="button">Netočno</button></div>
+    </div>
+    <div id="blEnd" class="hidden center">
+      <div class="big" id="blFinal"></div>
+      <p id="blMsg"></p>
+      <button class="primary" id="blShare" type="button">📤 Podijeli rezultat</button>
+      <p class="okmsg hidden" id="blShareMsg"></p>
+      <button class="ghost" id="blAgain" type="button">Igraj ponovno</button>
+    </div>
+  </section>
+
+  <section id="word" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <h2 class="h0">🔤 Riječ dana</h2>
+    <p class="sub">Pogodi hrvatsku riječ od 5 slova u 6 pokušaja. 🟩 slovo je na pravom mjestu, 🟨 slovo je u riječi, ali na drugom mjestu, ⬜ slova nema. Nova riječ svaki dan, ista za sve.</p>
+    <div class="wboard" id="wBoard"></div>
+    <p class="wmsg" id="wMsg" aria-live="polite"></p>
+    <div class="wkeys" id="wKeys"></div>
+    <div id="wEnd" class="hidden center">
+      <button class="primary" id="wShare" type="button">📤 Podijeli rezultat</button>
+      <p class="okmsg hidden" id="wShareMsg"></p>
+      <p class="hint" id="wStats"></p>
+    </div>
   </section>
 
   <section id="game" class="card hidden" aria-live="polite">
@@ -198,5 +239,7 @@
 <script src="scenes.js"></script>
 <script src="account.js"></script>
 <script src="app.js"></script>
+<script src="rijeci.js"></script>
+<script src="games.js"></script>
 </body>
 </html>
