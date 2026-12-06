@@ -24,11 +24,19 @@ function build(){
   svg.append(svgEl("path", {d: MAP.sphere, class: "ocean"}));
   svg.append(svgEl("path", {d: MAP.grat, class: "grat"}));
   gLand = svgEl("g", {}); gLabel = svgEl("g", {class: "labels"});
+  const gDots = svgEl("g", {}), gHit = svgEl("g", {class: "hits"});
   paths = MAP.c.map((c, i) => {
-    const p = svgEl("path", {d: c.d, class: "land t" + (hash(c.n) % 5) + (c.p ? "" : " np"), "data-i": i, "vector-effect": "non-scaling-stroke"});
+    const cls = "land t" + (hash(c.n) % 5) + (c.p ? "" : " np");
+    if(c.pt){
+      // male države: vidljivi kružić + veći nevidljivi krug (ispod kopna) za lakši dodir
+      const d = svgEl("circle", {cx: c.m[0], cy: c.m[1], r: 2, class: cls + " dot", "data-i": i, "vector-effect": "non-scaling-stroke"});
+      const h = svgEl("circle", {cx: c.m[0], cy: c.m[1], r: 5, class: "hit", "data-i": i});
+      gDots.append(d); gHit.append(h); return d;
+    }
+    const p = svgEl("path", {d: c.d, class: cls, "data-i": i, "vector-effect": "non-scaling-stroke"});
     gLand.append(p); return p;
   });
-  svg.append(gLand, gLabel);
+  svg.append(gHit, gLand, gDots, gLabel); // dodir oko kružića radi samo na moru, ne prekriva susjedne države
   box.append(svg);
   bindPanZoom();
 }
@@ -44,6 +52,9 @@ function setView(v){
   view = v; svg.setAttribute("viewBox", v.join(" "));
   const fs = (Math.min(v[2], v[3] * 2) / 30).toFixed(2);
   gLabel.querySelectorAll("text").forEach(t => t.setAttribute("font-size", fs));
+  const r = Math.min(v[2], v[3] * 2) / 85;
+  svg.querySelectorAll("circle.dot").forEach(c => c.setAttribute("r", r.toFixed(2)));
+  svg.querySelectorAll("circle.hit").forEach(c => c.setAttribute("r", (r * 2.6).toFixed(2)));
 }
 function clampView(v){
   let [x, y, w, h] = v;
@@ -94,13 +105,9 @@ function bindPanZoom(){
 
 // ---------- igra ----------
 function targetsFor(reg){
-  const box = MAP.reg[reg], scale = 340 / box[2];
-  return MAP.c.map((c, i) => i).filter(i => {
-    const c = MAP.c[i]; if(!c.p) return false;
-    if(reg !== "svijet" && c.c !== reg) return false;
-    return Math.max(c.b[2] - c.b[0], c.b[3] - c.b[1]) * scale >= 7;
-  });
+  return MAP.c.map((c, i) => i).filter(i => MAP.c[i].p && (reg === "svijet" || MAP.c[i].c === reg));
 }
+function drz(n){ const a = n % 10, b = n % 100; return n + (a === 1 && b !== 11 ? " država" : a >= 2 && a <= 4 && (b < 12 || b > 14) ? " države" : " država"); }
 function openMenu(){
   G.show("karta");
   $("kMenu").classList.remove("hidden"); $("kGame").classList.add("hidden"); $("kEnd").classList.add("hidden");
@@ -109,7 +116,7 @@ function openMenu(){
   REGIONS.forEach(([k, n]) => {
     const b = document.createElement("button"); b.type = "button"; b.className = "kreg";
     const t = document.createElement("b"); t.textContent = n;
-    const s = document.createElement("span"); s.textContent = best[k] != null ? "Rekord: " + best[k] + "/100" : targetsFor(k).length + " država";
+    const s = document.createElement("span"); s.textContent = best[k] != null ? "Rekord: " + best[k] + "/100" : drz(targetsFor(k).length);
     b.append(t, s); b.addEventListener("click", () => start(k)); list.append(b);
   });
 }
@@ -133,12 +140,14 @@ function ask(){
   $("kTarget").textContent = c.n;
   $("kProg").textContent = (st.i + 1) + "/" + st.list.length;
   $("kScore").textContent = "Bodovi: " + st.score;
-  $("kMsg").textContent = "Dodirni državu na karti. Kartu možeš povećati prstima ili gumbima.";
+  const small = c.pt || Math.max(c.b[2] - c.b[0], c.b[3] - c.b[1]) < view[2] / 45;
+  $("kMsg").textContent = c.pt ? "Mala država, označena je kružićem. Povećaj kartu da je lakše pronađeš." : small ? "Mala država: povećaj kartu prstima ili gumbom +." : "Dodirni državu na karti. Kartu možeš povećati prstima ili gumbima.";
   $("kMsg").className = "kmsg"; st.tries = 0; st.busy = false;
 }
 function label(i, cls){
   const c = MAP.c[i];
-  const t = svgEl("text", {x: c.m[0], y: c.m[1], class: "lbl " + (cls || ""), "text-anchor": "middle", "font-size": (Math.min(view[2], view[3] * 2) / 30).toFixed(2)});
+  const dy = c.pt ? -Math.min(view[2], view[3] * 2) / 40 : 0;
+  const t = svgEl("text", {x: c.m[0], y: c.m[1] + dy, class: "lbl " + (cls || ""), "text-anchor": "middle", "font-size": (Math.min(view[2], view[3] * 2) / 30).toFixed(2)});
   t.textContent = c.n; gLabel.append(t); return t;
 }
 function pick(i){
@@ -156,7 +165,7 @@ function pick(i){
     const t = label(i, "wrong"); setTimeout(() => { t.remove(); p.classList.remove("bad"); }, 1200);
     if(st.tries >= 3){
       st.grid.push("🟥"); paths[target].classList.add("reveal"); label(target, "good");
-      $("kMsg").textContent = "To je " + MAP.c[i].n + ". " + MAP.c[target].n + " je označena na karti."; $("kMsg").className = "kmsg bad";
+      $("kMsg").textContent = "To je " + MAP.c[i].n + ". Točan odgovor (" + MAP.c[target].n + ") pokazan je na karti."; $("kMsg").className = "kmsg bad";
       showTarget(target); next(2200);
     } else {
       $("kMsg").textContent = "To je " + MAP.c[i].n + ". Pokušaj ponovno (još " + (3 - st.tries) + ")."; $("kMsg").className = "kmsg bad";
@@ -166,8 +175,10 @@ function pick(i){
 }
 function showTarget(i){
   const b = MAP.c[i].b, cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2;
-  const [x, y, w, h] = view;
-  if(cx < x || cx > x + w || cy < y || cy > y + h) setView(clampView([cx - w / 2, cy - h / 2, w, h]));
+  let [x, y, w, h] = view;
+  const size = Math.max(b[2] - b[0], b[3] - b[1]);
+  if(size < w / 25){ const nw = Math.max(home[2] / 5, size * 8, 40); h = h * nw / w; w = nw; }
+  if(w !== view[2] || cx < x || cx > x + w || cy < y || cy > y + h) setView(clampView([cx - w / 2, cy - h / 2, w, h]));
 }
 function next(ms){
   st.busy = true;

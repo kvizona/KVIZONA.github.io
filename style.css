@@ -430,3 +430,6 @@ main{position:relative;z-index:2}
 .kmsg.good{color:#1e7d4f;font-weight:600}.kmsg.bad{color:#b4362b;font-weight:600}
 .kfinal{font-size:2.2rem;font-weight:800;color:var(--navy);margin:6px 0}
 .kgrid{font-size:1.5rem;letter-spacing:2px}
+.wmap .land.dot{stroke:#7a6a3e;stroke-width:1}
+.wmap .hit{fill:transparent;cursor:pointer}
+.wmap .land.dot.dim{fill-opacity:.5;stroke-opacity:.4}
