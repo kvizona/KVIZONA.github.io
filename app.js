@@ -129,7 +129,7 @@ async function load(){
     if(REMOTE){ try{ rows = await loadRemote(); if(!rows.length) rows = null; }catch(e){ console.warn("Baza nedostupna, koristim pitanja.json", e); } }
     if(!rows) rows = await loadLocal();
     rows.filter(valid).forEach(q=>(POOL[q.category] ||= []).push(q));
-    buildMenu(); drawDaily(); drawStreak(); drawBadgeBtn();
+    buildMenu(); drawDaily(); drawStreak(); drawBadgeBtn(); drawRecent();
     $("loading").classList.add("hidden"); $("menu").classList.remove("hidden");
     if(REMOTE) $("weekBtn").classList.remove("hidden");
     if(DUEL) openDuel();
@@ -184,6 +184,7 @@ function filterCats(){
 $("catSearch").addEventListener("input", filterCats);
 function show(id){clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word","karta"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
   document.body.classList.toggle("playing", id==="game" || id==="end");
+  if(id==="home") drawRecent();
   if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
 }
 
@@ -237,6 +238,16 @@ function startDaily(){
   isDaily = true; curName = "📅 Dnevni izazov"; lastKey = "mix";
   idx = 0; score = 0; show("game"); render();
 }
+function drawRecent(){
+  const box = $("recent"); if(!box) return;
+  const keys = (store("kvizona_recent") || []).filter(k => ALLC[k] && (POOL[k]||[]).length);
+  box.replaceChildren(); box.classList.toggle("hidden", !keys.length);
+  if(!keys.length) return;
+  box.append(el("p","rtitle","↩️ Nastavi gdje si stao"));
+  const row = el("div","rrow");
+  keys.forEach(k => { const b = el("button","rbtn"); b.type = "button"; b.append(el("span","ri",ALLC[k].i), el("span",null,ALLC[k].n)); b.addEventListener("click", () => start(k)); row.append(b); });
+  box.append(row);
+}
 function drawDaily(){
   const done = store("kvizona_daily"), b = $("dailyBtn");
   const played = done && done.date===today();
@@ -264,6 +275,7 @@ function start(key){
   else {const c = ALLC[key]; set = POOL[key]||[]; size = ROUND_MAX; curName = c.i + " " + c.n;}
   if(!set.length) return;
   lastKey = key;
+  if(key!=="mix" && !isEvent){ const r = (store("kvizona_recent") || []).filter(k => k!==key); r.unshift(key); store("kvizona_recent", r.slice(0,3)); }
   run = pick(set,size).map(q=>prep(q));
   idx = 0; score = 0; show("game"); render();
 }
@@ -363,6 +375,7 @@ function visual(cur){
 // Završetak za interaktivne zadatke (poredaj, spoji)
 function settle(cur, ok, pts, your, note){
   if(locked) return; locked = true; clearInterval(timer);
+  if(ok && cur.jpen) pts = Math.max(1, pts - cur.jpen);
   if(ok) pts += speedBonus();
   score += pts; cur.res = {ok, pts, your};
   $("options").querySelectorAll("button").forEach(b => b.disabled = true);
@@ -508,11 +521,31 @@ function revealAsoc(cur){
   if(f) f.replaceWith(el("div", "acell sol final", cur.accept[0]));
   $("asocPts")?.remove();
 }
-let combo = 0, bestCombo = 0;
+let combo = 0, bestCombo = 0, jk = {half: false, time: false};
+const HALF_TYPES = ["abc","uljez","slike","zastava","karta","prebroji","sat"];
+function drawJokers(cur){
+  const box = $("jokers"), canHalf = HALF_TYPES.includes(cur.type) && cur.opts && cur.opts.length >= 3;
+  box.classList.toggle("hidden", isEvent || locked || (!canHalf && jk.time) || (jk.half && jk.time));
+  $("jk50").classList.toggle("hidden", !canHalf); $("jk50").disabled = jk.half || locked;
+  $("jkTime").disabled = jk.time || locked;
+  $("jk50").textContent = jk.half ? "½ 50:50 ✓" : "½ 50:50"; $("jkTime").textContent = jk.time ? "⏱ +10 s ✓" : "⏱ +10 s";
+}
+function useHalf(){
+  const cur = run[idx]; if(locked || jk.half || !cur.opts) return;
+  jk.half = true; cur.jpen = (cur.jpen || 0) + 5;
+  const wrong = [...$("options").querySelectorAll(".opt")].filter((b, k) => cur.opts[k] && !cur.opts[k].ok);
+  shuffle(wrong).slice(0, Math.max(1, wrong.length - 1)).forEach(b => { b.disabled = true; b.classList.add("gone"); });
+  drawJokers(cur);
+}
+function useTime(){
+  const cur = run[idx]; if(locked || jk.time) return;
+  jk.time = true; cur.jpen = (cur.jpen || 0) + 3;
+  left += 10; limit = Math.max(limit, left); tick(); drawJokers(cur);
+}
 function drawCombo(){ const c = $("combo"); c.textContent = combo >= 2 ? "🔥 " + combo + " zaredom" : ""; c.classList.toggle("hidden", combo < 2); }
 function render(){
   const cur = run[idx]; locked = false;
-  if(idx === 0){ combo = 0; bestCombo = 0; }
+  if(idx === 0){ combo = 0; bestCombo = 0; jk = {half: false, time: false}; }
   drawCombo();
   window.KvizonaScene?.forCat(cur.cat);
   $("game").classList.remove("flash-ok","flash-bad");
@@ -580,7 +613,7 @@ function render(){
       box.appendChild(b);
     });
   }
-  left = limit; tick(); clearInterval(timer);
+  left = limit; tick(); clearInterval(timer); drawJokers(cur);
   timer = setInterval(()=>{
     const before = Math.ceil(left);
     left = Math.max(0,left-0.1); tick();
@@ -649,7 +682,7 @@ function drawReport(cur){
   });
 }
 function finish(note, cur){
-  drawReport(cur);
+  drawReport(cur); $("jokers").classList.add("hidden");
   $("score").textContent = "Bodovi: " + score;
   const res = cur.res || {ok:false, pts:0};
   let v = note.trim();
@@ -691,6 +724,8 @@ const Snd = (() => {
 })();
 function drawSnd(){ const b = $("sndBtn"); if(!b) return; b.textContent = Snd.on ? "🔊" : "🔇"; b.setAttribute("aria-label", Snd.on ? "Isključi zvuk" : "Uključi zvuk"); b.setAttribute("aria-pressed", String(Snd.on)); }
 $("sndBtn").addEventListener("click", () => { Snd.toggle(); drawSnd(); });
+$("jk50").addEventListener("click", useHalf);
+$("jkTime").addEventListener("click", useTime);
 drawSnd();
 // Vizualna povratna informacija: bljesak kartice, „+bodovi“ koji odleti do rezultata
 function feedback(res){
@@ -719,7 +754,7 @@ function rightText(cur){
 }
 function choose(ok, btn, isRight, your){
   if(locked) return; locked = true; clearInterval(timer);
-  const pts = ok ? 10 + speedBonus() : 0;
+  const pts = ok ? Math.max(1, 10 - (run[idx].jpen || 0)) + speedBonus() : 0;
   run[idx].res = {ok, pts, your};
   lockButtons(isRight);
   score += pts; if(!ok) btn.classList.add("bad");
@@ -736,7 +771,7 @@ function typed(value){
 }
 function endTyped(ok, value, cur){
   if(locked) return; locked = true; clearInterval(timer);
-  const gained = ok ? (cur.type==="tragovi" ? cluePoints(cur) : 10) + speedBonus() : 0;
+  const gained = ok ? Math.max(1, (cur.type==="tragovi" ? cluePoints(cur) : 10) - (cur.jpen || 0)) + speedBonus() : 0;
   score += gained;
   cur.res = {ok, pts: gained, your: value===null ? "—" : value};
   const inp = $("upisInput");

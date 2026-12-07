@@ -521,3 +521,21 @@ body.playing .scene .layer{background-position:center 40%}
   .modes.row4 .mode{flex:0 0 31%;scroll-snap-align:start;min-height:78px}
 }
 @media (min-width:700px){.top{margin-top:16vh}}
+/* ===== nastavi gdje si stao, džokeri, doba dana (v41) ===== */
+.recent{margin:0 0 8px}
+.rtitle{margin:2px 0 6px;font-weight:700;font-size:.9rem;color:var(--text)}
+.rrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.rbtn{display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--card) 90%,transparent);color:var(--text);font-weight:600;font-size:.88rem;text-align:left;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.rbtn:hover{border-color:var(--navy)}
+.rbtn span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.rbtn .ri{flex:none;font-size:1.2rem}
+.jokers{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:4px 0 2px}
+.joker{padding:7px 14px;border-radius:99px;border:1.5px dashed color-mix(in srgb,var(--navy) 45%,var(--line));background:var(--card);color:var(--navy);font-weight:700;font-size:.88rem;cursor:pointer}
+.joker:hover:not(:disabled){border-style:solid;border-color:var(--navy)}
+.joker:disabled{opacity:.45;cursor:default}
+.jkhint{font-size:.75rem;color:var(--muted)}
+#game .opt.gone{opacity:.25;filter:grayscale(1);text-decoration:line-through}
+.scene .tod{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity 2s ease}
+.tod-morning .scene .tod{opacity:1;background:linear-gradient(180deg,rgba(255,214,160,.32) 0%,rgba(255,236,200,.12) 45%,transparent 70%)}
+.tod-evening .scene .tod{opacity:1;background:linear-gradient(180deg,rgba(72,52,140,.42) 0%,rgba(230,110,90,.38) 35%,rgba(255,170,90,.22) 60%,transparent 85%)}
+.tod-night .scene .tod{opacity:1;background:radial-gradient(1.5px 1.5px at 12% 14%,#fff 60%,transparent),radial-gradient(1.5px 1.5px at 28% 8%,#fff 60%,transparent),radial-gradient(2px 2px at 46% 18%,#fff 60%,transparent),radial-gradient(1.5px 1.5px at 63% 6%,#fff 60%,transparent),radial-gradient(1.5px 1.5px at 78% 16%,#fff 60%,transparent),radial-gradient(2px 2px at 90% 9%,#fff 60%,transparent),radial-gradient(1.5px 1.5px at 36% 26%,#fff 60%,transparent),radial-gradient(1.5px 1.5px at 70% 24%,#fff 60%,transparent),linear-gradient(180deg,rgba(8,14,48,.72) 0%,rgba(16,24,70,.55) 45%,rgba(20,30,80,.35) 75%,rgba(20,30,80,.25) 100%)}

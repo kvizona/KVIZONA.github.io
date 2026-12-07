@@ -47,6 +47,14 @@
   }
   paint(front, cur); front.classList.add("on"); if(cap) cap.textContent = "📍 " + SCENES[cur][1];
   rotate();
+  // Doba dana (približno za Hrvatsku): jutro, dan, zalazak, noć
+  const RISE = [7.5,7.0,6.3,6.3,5.5,5.1,5.2,5.8,6.5,7.1,6.9,7.4], SET = [16.5,17.3,18.0,19.7,20.3,20.7,20.7,20.2,19.3,18.3,16.6,16.2];
+  function tod(){
+    const d = new Date(), h = d.getHours() + d.getMinutes()/60, m = d.getMonth();
+    const t = h < RISE[m] - .5 || h >= SET[m] + .75 ? "night" : h < RISE[m] + 1.5 ? "morning" : h >= SET[m] - 1 ? "evening" : "day";
+    ["morning","day","evening","night"].forEach(k => document.body.classList.toggle("tod-" + k, k === t));
+  }
+  tod(); setInterval(tod, 5 * 60000);
   window.KvizonaScene = {
     forCat(cat){ clearInterval(timer); timer = null; if(BY_CAT[cat]) go(BY_CAT[cat]); },
     rotate

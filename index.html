@@ -27,7 +27,7 @@
 <meta name="apple-mobile-web-app-title" content="Kvizona">
 </head>
 <body>
-<div class="scene" aria-hidden="true"><div class="layer" id="bgA"></div><div class="layer" id="bgB"></div><div class="veil"></div></div>
+<div class="scene" aria-hidden="true"><div class="layer" id="bgA"></div><div class="layer" id="bgB"></div><div class="tod" id="tod"></div><div class="veil"></div></div>
 <main>
   <section id="home">
     <header class="top glass">
@@ -52,6 +52,7 @@
         <button class="mode" id="wordBtn" type="button"><b>🔤 Riječ dana</b><span>Riječ od 5 slova</span></button>
         <button class="mode" id="kartaBtn" type="button"><b>🗺️ Karta</b><span>Pronađi državu</span></button>
       </div>
+      <div class="recent hidden" id="recent"></div>
       <div class="catsearch">
         <input id="catSearch" type="search" placeholder="🔎 Pronađi kategoriju…" autocomplete="off" aria-label="Pronađi kategoriju">
       </div>
@@ -208,6 +209,7 @@
     <div class="meta"><span id="count"></span><span class="combo hidden" id="combo"></span><span id="score"></span></div>
     <p class="qhint hidden" id="qhint"></p>
     <p class="q" id="question"></p>
+    <div class="jokers hidden" id="jokers"><button class="joker" id="jk50" type="button">½ 50:50</button><button class="joker" id="jkTime" type="button">⏱ +10 s</button><span class="jkhint">Džoker smanjuje bodove za to pitanje.</span></div>
     <div id="options"></div>
     <p class="verdict hidden" id="verdict" role="status"></p>
     <p class="expl hidden" id="expl"></p>
