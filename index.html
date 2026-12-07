@@ -7,6 +7,18 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#1e2a5e">
 <title>Kvizona – kvizovi</title>
+<meta name="description" content="Hrvatski kviz za mobitel i računalo: više od 5300 pitanja u 58 kategorija, dnevni izazov, Riječ dana, Brzalica i Karta svijeta. Besplatno.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kvizona">
+<meta property="og:locale" content="hr_HR">
+<meta property="og:title" content="Kvizona – hrvatski kviz">
+<meta property="og:description" content="Više od 5300 pitanja u 58 kategorija. Dnevni izazov, Riječ dana, Brzalica i Karta svijeta. Besplatno, na mobitelu i računalu.">
+<meta property="og:url" content="https://kvizona.github.io/">
+<meta property="og:image" content="https://kvizona.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kvizona – hrvatski kviz s pitanjem dana">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
@@ -34,12 +46,12 @@
         <button class="ghost small hidden" id="weekBtn" type="button">🏆 Tjedna ljestvica</button>
         <button class="ghost small" id="badgeBtn" type="button">🏅 Moje značke</button>
       </div>
-      <div class="modes">
-        <button class="mode" id="blitzBtn" type="button"><b>⚡ Brzalica</b><span>60 sekundi, točno ili netočno</span></button>
-        <button class="mode" id="wordBtn" type="button"><b>🔤 Riječ dana</b><span>Pogodi riječ od 5 slova</span></button>
-        <button class="mode wide" id="kartaBtn" type="button"><b>🗺️ Karta svijeta</b><span>Pronađi zadanu državu na karti</span></button>
+      <div class="modes row4">
+        <button class="mode mix" id="mixBtn" type="button"><b>🎲 Miks</b><span>10 pitanja iz svega</span></button>
+        <button class="mode" id="blitzBtn" type="button"><b>⚡ Brzalica</b><span>60 s, točno ili ne</span></button>
+        <button class="mode" id="wordBtn" type="button"><b>🔤 Riječ dana</b><span>Riječ od 5 slova</span></button>
+        <button class="mode" id="kartaBtn" type="button"><b>🗺️ Karta</b><span>Pronađi državu</span></button>
       </div>
-      <button class="hero" id="mixBtn" type="button"><b>🎲 Miks kategorija</b><span>10 nasumičnih pitanja iz svih područja</span></button>
       <div class="catsearch">
         <input id="catSearch" type="search" placeholder="🔎 Pronađi kategoriju…" autocomplete="off" aria-label="Pronađi kategoriju">
       </div>
@@ -190,7 +202,7 @@
   </section>
 
   <section id="game" class="card hidden" aria-live="polite">
-    <button class="back" id="backBtn" type="button">← Natrag</button>
+    <div class="gtop"><button class="back" id="backBtn" type="button">← Natrag</button><button class="sndbtn" id="sndBtn" type="button">🔊</button></div>
     <div class="bar"><div id="prog"></div></div>
     <div class="bar" id="tbar"><div></div></div>
     <div class="meta"><span id="count"></span><span class="combo hidden" id="combo"></span><span id="score"></span></div>
