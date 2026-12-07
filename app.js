@@ -182,7 +182,10 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word","karta"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);}
+function show(id){clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word","karta"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
+  document.body.classList.toggle("playing", id==="game" || id==="end");
+  if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
+}
 
 // Pamti odigrana pitanja u ovom pregledniku.
 const SEEN_KEY = "kvizona_seen2";
@@ -506,6 +509,9 @@ function revealAsoc(cur){
 }
 function render(){
   const cur = run[idx]; locked = false;
+  window.KvizonaScene?.forCat(cur.cat);
+  $("game").classList.remove("flash-ok","flash-bad");
+  $("verdict").classList.add("hidden");
   $("count").textContent = curName + " · " + (idx+1) + "/" + run.length;
   $("score").textContent = "Bodovi: " + score;
   $("prog").style.width = (idx/run.length*100) + "%";
@@ -563,7 +569,8 @@ function render(){
     if(pic) box.className = "picopts n" + cur.opts.length;
     if(vis){ const wrap = el("div","visual"); wrap.id = "visual"; wrap.append(vis); box.before(wrap); }
     cur.opts.forEach((o,i)=>{
-      const b = el("button", pic ? "opt big" + (PICTURE(o.t) ? " emo" : "") : "opt", pic ? o.t : letters[i] + ")  " + o.t); b.type = "button";
+      const b = el("button", pic ? "opt big" + (PICTURE(o.t) ? " emo" : "") : "opt", pic ? o.t : null); b.type = "button";
+      if(!pic){ b.append(el("span","ltr",letters[i]), el("span","otx",o.t)); }
       b.addEventListener("click",()=>choose(o.ok, b, (bb,k)=>cur.opts[k].ok, o.t));
       box.appendChild(b);
     });
@@ -635,10 +642,33 @@ function drawReport(cur){
 function finish(note, cur){
   drawReport(cur);
   $("score").textContent = "Bodovi: " + score;
-  const text = (note + cur.e).trim();
-  $("expl").textContent = text; $("expl").classList.toggle("hidden", !text);
+  const res = cur.res || {ok:false, pts:0};
+  let v = note.trim();
+  if(!v) v = res.ok ? "Točno!" : "Netočno.";
+  if(res.ok && res.pts && !/\+\d/.test(v)) v += " +" + res.pts + " bodova.";
+  if(!res.ok && !/Točan odgovor|Točno:|Rješenje|Točni parovi|redoslijed/.test(v)) { const t = String(rightText(cur)); v += " Točan odgovor: " + t + (/[.!?]$/.test(t) ? "" : "."); }
+  const late = /^Vrijeme/.test(v);
+  const vd = $("verdict"); vd.className = "verdict " + (res.ok ? "ok" : "bad");
+  vd.replaceChildren(el("span","vic", res.ok ? "✓" : late ? "⏱" : "✕"), el("span", null, v));
+  feedback(res);
+  const e = (cur.e || "").trim();
+  $("expl").replaceChildren(); if(e) $("expl").append(el("b",null,"Znaš li? "), document.createTextNode(e));
+  $("expl").classList.toggle("hidden", !e);
   $("next").textContent = idx === run.length-1 ? "Prikaži rezultat" : "Dalje";
   $("next").classList.remove("hidden"); $("next").focus();
+}
+// Vizualna povratna informacija: bljesak kartice, „+bodovi“ koji odleti do rezultata
+function feedback(res){
+  const g = $("game");
+  g.classList.remove("flash-ok","flash-bad"); void g.offsetWidth;
+  g.classList.add(res.ok ? "flash-ok" : "flash-bad");
+  const sc = $("score"); sc.classList.remove("bump"); void sc.offsetWidth; if(res.ok && res.pts) sc.classList.add("bump");
+  if(res.ok && res.pts){
+    const f = el("span","flypts","+" + res.pts); f.setAttribute("aria-hidden","true");
+    sc.append(f); setTimeout(() => f.remove(), 1200);
+  }
+  const bad = $("options").querySelector(".opt.bad");
+  if(bad){ bad.classList.remove("shake"); void bad.offsetWidth; bad.classList.add("shake"); }
 }
 function lockButtons(isRight){
   [...$("options").querySelectorAll(".opt")].forEach((b,k)=>{ b.disabled = true; if(isRight && isRight(b,k)) b.classList.add("ok"); });
