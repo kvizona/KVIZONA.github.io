@@ -132,8 +132,19 @@
   <section id="word" class="card hidden">
     <button class="back" type="button" data-home>← Natrag</button>
     <h2 class="h0">🔤 Riječ dana</h2>
-    <p class="sub">Pogodi hrvatsku riječ od 5 slova u 6 pokušaja. 🟩 slovo je na pravom mjestu, 🟨 slovo je u riječi, ali na drugom mjestu, ⬜ slova nema. Nova riječ svaki dan, ista za sve.</p>
+    <p class="sub">Pogodi hrvatsku riječ od 5 slova u 6 pokušaja. Nova riječ svaki dan, ista za sve. <button class="linkbtn" id="wHelpBtn" type="button">❓ Kako igrati</button></p>
+    <div class="whelp hidden" id="wHelp">
+      <p><b>Kako igrati?</b> Upiši bilo koju riječ od 5 slova i potvrdi. Boje ti pokazuju koliko si blizu:</p>
+      <div class="wrow wex"><div class="wcell g">l</div><div class="wcell n">o</div><div class="wcell n">p</div><div class="wcell y">t</div><div class="wcell n">a</div></div>
+      <p>🟩 <b>L</b> je u riječi i na pravom mjestu. 🟨 <b>T</b> je u riječi, ali na drugom mjestu. ⬜ <b>O</b>, <b>P</b> i <b>A</b> nema u riječi.</p>
+      <p>Pomogne ti <b>tema</b> iznad ploče, a nakon 3. pokušaja možeš otvoriti i <b>💡 trag</b>. Savjet: počni riječju s puno različitih slova, npr. KAPUT ili OBLAK, pa prati boje.</p>
+      <button class="ghost small" id="wHelpClose" type="button">Razumijem</button>
+    </div>
+    <p class="wtheme" id="wTheme"></p>
     <div class="wboard" id="wBoard"></div>
+    <p class="hint center" id="wHintWait"></p>
+    <div class="center"><button class="ghost small whbtn hidden" id="wHintBtn" type="button">💡 Daj trag</button></div>
+    <p class="whint hidden" id="wHint"></p>
     <p class="wmsg" id="wMsg" aria-live="polite"></p>
     <div class="wkeys" id="wKeys"></div>
     <div id="wEnd" class="hidden center">

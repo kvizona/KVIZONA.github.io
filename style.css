@@ -433,3 +433,10 @@ main{position:relative;z-index:2}
 .wmap .land.dot{stroke:#7a6a3e;stroke-width:1}
 .wmap .hit{fill:transparent;cursor:pointer}
 .wmap .land.dot.dim{fill-opacity:.5;stroke-opacity:.4}
+.whelp{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;background:color-mix(in srgb,var(--navy) 5%,var(--card));font-size:.95rem}
+.whelp p{margin:6px 0}
+.wex{max-width:230px;margin:8px auto}
+.wex .wcell{font-size:1.2rem}
+.wtheme{text-align:center;font-weight:700;margin:8px 0 0;font-size:1.05rem}
+.whint{text-align:center;font-weight:600;margin:8px auto;max-width:340px;padding:8px 12px;border-radius:10px;background:color-mix(in srgb,#d9a404 15%,var(--card))}
+.whbtn{width:auto;padding:9px 18px}

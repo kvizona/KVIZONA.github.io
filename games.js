@@ -80,6 +80,7 @@ document.querySelectorAll("#blitz [data-home]").forEach(b => b.addEventListener(
 
 // ================= RIJEČ DANA =================
 const WORDS = (window.KVIZONA_WORDS || []).filter(w => [...w].length === 5);
+const WINFO = window.KVIZONA_WORD_INFO || {};
 const ROWS = [["e","r","t","z","u","i","o","p","š","đ"], ["a","s","d","f","g","h","j","k","l","č","ć","ž"], ["ENTER","c","v","b","n","m","⌫"]];
 const LETTERS = new Set(ROWS.flat().filter(k => k.length === 1));
 const START = Date.UTC(2026, 11, 7);
@@ -92,10 +93,10 @@ let W = null;
 function answerFor(n){ const o = seededOrder(); return o[((n % o.length) + o.length) % o.length]; }
 function wLoad(){
   const n = dayNo(), saved = G.store("kvizona_word");
-  W = saved && saved.day === n ? saved : {day: n, guesses: [], done: false, win: false};
+  W = saved && saved.day === n ? saved : {day: n, guesses: [], done: false, win: false, hint: false};
   W.answer = answerFor(n); W.cur = "";
 }
-function wSave(){ G.store("kvizona_word", {day: W.day, guesses: W.guesses, done: W.done, win: W.win}); }
+function wSave(){ G.store("kvizona_word", {day: W.day, guesses: W.guesses, done: W.done, win: W.win, hint: !!W.hint}); }
 function score(guess, ans){
   const g = [...guess], a = [...ans], res = Array(5).fill("n"), left = {};
   a.forEach((c, i) => { if(g[i] === c) res[i] = "g"; else left[c] = (left[c] || 0) + 1; });
@@ -126,6 +127,14 @@ function wDraw(){
     });
     k.append(div);
   });
+  const inf = WINFO[W.answer] || [];
+  $("wTheme").textContent = inf[0] ? "Tema: " + inf[0] : "";
+  const canHint = !!inf[1] && (W.hint || W.done || W.guesses.length >= 3);
+  $("wHintBtn").classList.toggle("hidden", !canHint || W.hint || W.done);
+  $("wHint").classList.toggle("hidden", !(canHint && (W.hint || W.done)));
+  $("wHint").textContent = inf[1] ? "💡 " + inf[1] : "";
+  $("wHintWait").classList.toggle("hidden", !inf[1] || canHint);
+  $("wHintWait").textContent = "💡 Trag se otvara nakon 3. pokušaja (još " + Math.max(0, 3 - W.guesses.length) + ").";
   $("wEnd").classList.toggle("hidden", !W.done);
   if(W.done) wEndInfo();
 }
@@ -159,9 +168,16 @@ function wShare(){
   const em = {g: "🟩", y: "🟨", n: "⬜"};
   const grid = W.guesses.map(g => score(g, W.answer).map(r => em[r]).join("")).join("\n");
   const [y, m, d] = G.today().split("-");
-  shareText("Kvizona 🔤 Riječ dana " + Number(d) + ". " + Number(m) + ". " + (W.win ? W.guesses.length : "X") + "/6\n" + grid + "\n" + SITE, "wShareMsg");
+  shareText("Kvizona 🔤 Riječ dana " + Number(d) + ". " + Number(m) + ". " + (W.win ? W.guesses.length : "X") + "/6" + (W.hint ? " 💡" : "") + "\n" + grid + "\n" + SITE, "wShareMsg");
 }
-function wOpen(){ wLoad(); msg(""); $("wShareMsg").classList.add("hidden"); G.show("word"); wDraw(); }
+function wOpen(){
+  wLoad(); msg(""); $("wShareMsg").classList.add("hidden");
+  const first = !G.store("kvizona_word_help"); $("wHelp").classList.toggle("hidden", !first); if(first) G.store("kvizona_word_help", 1);
+  G.show("word"); wDraw();
+}
+$("wHelpBtn").addEventListener("click", () => $("wHelp").classList.toggle("hidden"));
+$("wHelpClose").addEventListener("click", () => $("wHelp").classList.add("hidden"));
+$("wHintBtn").addEventListener("click", () => { if(!W || W.done) return; W.hint = true; wSave(); wDraw(); });
 $("wordBtn").addEventListener("click", wOpen);
 $("wShare").addEventListener("click", wShare);
 document.addEventListener("keydown", e => {
