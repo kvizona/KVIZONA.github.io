@@ -507,8 +507,12 @@ function revealAsoc(cur){
   if(f) f.replaceWith(el("div", "acell sol final", cur.accept[0]));
   $("asocPts")?.remove();
 }
+let combo = 0, bestCombo = 0;
+function drawCombo(){ const c = $("combo"); c.textContent = combo >= 2 ? "🔥 " + combo + " zaredom" : ""; c.classList.toggle("hidden", combo < 2); }
 function render(){
   const cur = run[idx]; locked = false;
+  if(idx === 0){ combo = 0; bestCombo = 0; }
+  drawCombo();
   window.KvizonaScene?.forCat(cur.cat);
   $("game").classList.remove("flash-ok","flash-bad");
   $("verdict").classList.add("hidden");
@@ -597,7 +601,9 @@ function revealClue(cur){
   cur.shown++; drawClues(cur);
 }
 function tick(){
-  $("tbar").firstElementChild.style.width = (left/limit*100) + "%";
+  const fr = Math.max(0, Math.min(1, left/limit)), bar = $("tbar").firstElementChild;
+  bar.style.width = (fr*100) + "%";
+  bar.style.backgroundColor = "hsl(" + Math.round(fr > .5 ? 145 - (1-fr)*2*105 : 40*fr*2) + " " + (fr > .5 ? 55 : 75) + "% " + (fr > .5 ? 38 : 47) + "%)";
   $("tbar").classList.toggle("low", left<=5);
 }
 // ----- prijava netočnog pitanja -----
@@ -650,6 +656,8 @@ function finish(note, cur){
   const late = /^Vrijeme/.test(v);
   const vd = $("verdict"); vd.className = "verdict " + (res.ok ? "ok" : "bad");
   vd.replaceChildren(el("span","vic", res.ok ? "✓" : late ? "⏱" : "✕"), el("span", null, v));
+  combo = res.ok ? combo + 1 : 0; bestCombo = Math.max(bestCombo, combo); drawCombo();
+  if(res.ok && combo >= 3){ const c = $("combo"); c.classList.remove("hot"); void c.offsetWidth; c.classList.add("hot"); }
   feedback(res);
   const e = (cur.e || "").trim();
   $("expl").replaceChildren(); if(e) $("expl").append(el("b",null,"Znaš li? "), document.createTextNode(e));
@@ -737,9 +745,14 @@ function next(){
     $("endCat").textContent = curName;
     $("final").textContent = score + " / " + max;
     $("msg").textContent = pct>=0.8 ? "Odlično, pravi kvizaš!" : pct>=0.5 ? "Dobro ti ide, uskoro si pri vrhu." : "Dobar početak, probaj ponovno.";
+    const rk = rankFor(pct), correct = run.filter(r => r.res && r.res.ok).length;
+    $("rankIco").textContent = rk[0]; $("rankName").textContent = rk[1];
+    $("stCorrect").textContent = correct + "/" + run.length; $("stCombo").textContent = bestCombo ? "🔥 " + bestCombo : "–";
+    $("stPct").textContent = Math.round(pct*100) + " %";
     const streak = bumpStreak();
     const grid = run.map(r => !r.res || !r.res.ok ? "🟥" : r.res.pts<10 ? "🟨" : "🟩").join("");
     const title = isDaily ? "Dnevni izazov " + pretty(today()) : curName.replace(/^\S+\s/,"");
+    lastCard = {title, score, max, rank: rk, correct, total: run.length, best: bestCombo, grid: run.map(r => !r.res || !r.res.ok ? 0 : r.res.pts<10 ? 1 : 2)};
     lastShare = "Kvizona 🇭🇷 · " + title + "\n" + score + "/" + max + (streak>1 ? " · 🔥" + streak : "") + "\n" + grid + "\n" + location.origin + location.pathname.replace(/index\.html$/,"");
     if(isDaily) store("kvizona_daily", {date: today(), score, text: lastShare});
     if(window.KvizonaAccount) window.KvizonaAccount.saveResult({
@@ -755,7 +768,42 @@ function next(){
     show("end");
   } else render();
 }
-let lastShare = "";
+let lastShare = "", lastCard = null;
+const RANKS = [[0.9,"🏆","Genijalac"],[0.7,"🎓","Profesor"],[0.5,"📚","Znalac"],[0.3,"✏️","Učenik"],[0,"🌱","Početnik"]];
+function rankFor(p){ const r = RANKS.find(x => p >= x[0]); return [r[1], r[2]]; }
+// Kartica rezultata kao slika (1080×1350) za Instagram, WhatsApp…
+function cardImage(c){
+  const W = 1080, H = 1350, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+  const g = cv.getContext("2d"), serif = "Georgia, 'Times New Roman', serif", sans = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, "#1e2a5e"); bg.addColorStop(1, "#2c3d85"); g.fillStyle = bg; g.fillRect(0, 0, W, H);
+  for(let x = 0, k = 0; x < W; x += 40, k++) for(let y = 0; y < 2; y++){ g.fillStyle = (k + y) % 2 ? "#ffffff" : "#c8102e"; g.fillRect(x, y*40, 40, 40); }
+  g.textAlign = "center"; g.fillStyle = "#ffffff";
+  g.font = "800 64px " + serif; g.fillText("Kvizona", W/2, 190);
+  g.font = "500 40px " + sans; g.fillStyle = "#c9cfe8"; g.fillText(c.title.length > 34 ? c.title.slice(0, 33) + "…" : c.title, W/2, 255);
+  g.fillStyle = "#ffffff"; g.beginPath(); g.roundRect(90, 310, W - 180, 700, 40); g.fill();
+  g.font = "150px " + sans; g.fillText(c.rank[0], W/2, 490);
+  g.fillStyle = "#1b2140"; g.font = "800 84px " + serif; g.fillText(c.rank[1], W/2, 600);
+  g.fillStyle = "#c8102e"; g.font = "800 120px " + sans; g.fillText(c.score + " / " + c.max, W/2, 740);
+  const n = c.grid.length, sz = Math.min(64, Math.floor((W - 260) / n) - 10), gap = 10, gw = n*sz + (n-1)*gap;
+  c.grid.forEach((v, i) => { g.fillStyle = ["#d64545", "#e0a800", "#2e8b57"][v]; g.beginPath(); g.roundRect(W/2 - gw/2 + i*(sz+gap), 810, sz, sz, 12); g.fill(); });
+  g.fillStyle = "#4a4f68"; g.font = "500 38px " + sans;
+  g.fillText("Točnih: " + c.correct + "/" + c.total + (c.best >= 2 ? "   ·   🔥 " + c.best + " zaredom" : ""), W/2, 950);
+  g.fillStyle = "#ffffff"; g.font = "700 50px " + serif; g.fillText("Možeš li bolje?", W/2, 1120);
+  g.font = "600 44px " + sans; g.fillStyle = "#ffd36b"; g.fillText(location.host + location.pathname.replace(/index\.html$/, "").replace(/\/$/, ""), W/2, 1195);
+  ["#c8102e", "#ffffff", "#1e2a5e"].forEach((col, i) => { g.fillStyle = col; g.fillRect(i*W/3, H - 24, W/3 + 1, 24); });
+  return new Promise(res => cv.toBlob(res, "image/png"));
+}
+async function shareImage(){
+  if(!lastCard) return;
+  const msg = $("shareMsg");
+  try{
+    const blob = await cardImage(lastCard), file = new File([blob], "kvizona-rezultat.png", {type: "image/png"});
+    if(navigator.canShare && navigator.canShare({files: [file]})){ await navigator.share({files: [file], text: lastShare}); return; }
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "kvizona-rezultat.png"; document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    msg.textContent = "Slika je spremljena. Podijeli je na Instagramu, WhatsAppu ili gdje želiš."; msg.classList.remove("hidden");
+  }catch(e){ if(e && e.name === "AbortError") return; msg.textContent = "Slika se nije mogla napraviti, pokušaj s tekstom."; msg.classList.remove("hidden"); }
+}
 function drawReview(){
   const ol = $("review"); ol.replaceChildren();
   run.forEach(r => {
@@ -779,6 +827,7 @@ async function share(text){
   }
 }
 $("shareBtn").addEventListener("click",()=>share(lastShare));
+$("shareImg").addEventListener("click",shareImage);
 $("dailyBtn").addEventListener("click",startDaily);
 $("mixBtn").addEventListener("click",()=>start("mix"));
 $("next").addEventListener("click",next);
@@ -833,7 +882,7 @@ async function endEvent(){
   $("endCat").textContent = curName;
   $("final").textContent = score + " / " + max;
   $("msg").textContent = "✅ " + correct + " od " + run.length + " točnih odgovora";
-  ["shareBtn","again","saveNote","shareMsg"].forEach(id => $(id).classList.add("hidden"));
+  ["shareBtn","shareImg","rankBox","endStats","again","saveNote","shareMsg"].forEach(id => $(id).classList.add("hidden"));
   $("homeBtn").textContent = "Kvizona · početna";
   drawReview(); show("end");
   const box = $("evtBoard"); box.classList.remove("hidden"); box.replaceChildren(el("p","sub","Spremam rezultat…"));

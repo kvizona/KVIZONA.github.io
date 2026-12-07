@@ -477,3 +477,21 @@ body.playing .scene .veil{background:linear-gradient(180deg,transparent 0%,color
 body.playing .scene .layer{background-position:center 40%}
 @media (max-width:520px){#game{margin-top:3vh}}
 @media (prefers-reduced-motion:reduce){#game.flash-ok,#game.flash-bad,#score.bump,.flypts,.shake,.verdict{animation:none}}
+/* ===== niz, vrijeme, završna kartica (v39) ===== */
+.meta{align-items:center;gap:8px}
+.combo{flex:none;padding:2px 10px;border-radius:99px;font-weight:700;font-size:.85rem;color:#b54708;background:color-mix(in srgb,#f79009 16%,var(--card));border:1px solid color-mix(in srgb,#f79009 40%,var(--line))}
+.combo.hot{animation:bump .5s ease}
+#tbar div{transition:width .1s linear,background-color .3s linear}
+.rankbox{display:flex;flex-direction:column;align-items:center;gap:2px;margin:6px 0 4px}
+.rankico{font-size:3.4rem;line-height:1.1;animation:pop .6s cubic-bezier(.2,1.6,.4,1)}
+.rankname{font-family:var(--serif);font-size:1.6rem;font-weight:700;color:var(--accent)}
+.endstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 18px}
+.endstats div{display:flex;flex-direction:column;align-items:center;padding:10px 6px;border-radius:12px;background:color-mix(in srgb,var(--navy) 6%,var(--card));border:1px solid var(--line)}
+.endstats b{font-size:1.25rem;color:var(--text)}
+.endstats span{font-size:.78rem;color:var(--muted)}
+#shareImg{margin-bottom:8px}
+@keyframes pop{0%{transform:scale(.3);opacity:0}100%{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.rankico,.combo.hot{animation:none}}
+#game .meta{flex-wrap:nowrap}
+#game .meta span{white-space:nowrap}
+#count{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}

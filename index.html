@@ -193,7 +193,7 @@
     <button class="back" id="backBtn" type="button">← Natrag</button>
     <div class="bar"><div id="prog"></div></div>
     <div class="bar" id="tbar"><div></div></div>
-    <div class="meta"><span id="count"></span><span id="score"></span></div>
+    <div class="meta"><span id="count"></span><span class="combo hidden" id="combo"></span><span id="score"></span></div>
     <p class="qhint hidden" id="qhint"></p>
     <p class="q" id="question"></p>
     <div id="options"></div>
@@ -261,13 +261,16 @@
 
   <section id="end" class="card center hidden">
     <p class="sub" id="endCat"></p>
+    <div class="rankbox" id="rankBox"><span class="rankico" id="rankIco" aria-hidden="true"></span><span class="rankname" id="rankName"></span></div>
     <div class="big" id="final"></div>
     <p id="msg"></p>
+    <div class="endstats" id="endStats"><div><b id="stCorrect"></b><span>točnih</span></div><div><b id="stPct"></b><span>uspješnost</span></div><div><b id="stCombo"></b><span>najduži niz</span></div></div>
     <p class="hint hidden" id="saveNote"></p>
     <p class="duelres hidden" id="duelRes"></p>
     <div class="newbadges hidden" id="badgeNew"></div>
     <div id="evtBoard" class="hidden"></div>
-    <button class="primary" id="shareBtn" type="button">📤 Podijeli rezultat</button>
+    <button class="primary" id="shareImg" type="button">🖼️ Podijeli kao sliku</button>
+    <button class="ghost" id="shareBtn" type="button">📤 Podijeli kao tekst</button>
     <p class="okmsg hidden" id="shareMsg"></p>
     <button class="ghost hidden" id="duelBtn" type="button">⚔️ Izazovi prijatelja na ista pitanja</button>
     <p class="okmsg hidden" id="duelMsg"></p>
