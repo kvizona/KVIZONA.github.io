@@ -139,10 +139,15 @@ async function load(){
   }
 }
 function el(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text!=null) e.textContent = text; return e; }
+const NEW_CATS = {matura: "Novo", f1: "Novo", nogomet: "Novo"};
+const HARD_CATS = new Set(["hp","tolkien","domace","marvel","starwars","pokemon","ww2","disney","got","mozgalice"]);
+const GROUP_COL = {opce:"#1e2a5e", znanost:"#0f766e", zabava:"#7c3aed", sportfan:"#c2410c", fan:"#9d174d", hr:"#c8102e", jezici:"#0369a1", kraj:"#15803d", blagdani:"#b45309", zivot:"#a16207", skola:"#2563eb", ostalo:"#6b7280"};
 function tile(box,key,c){
   const n = (POOL[key]||[]).length; if(!n) return;
   const b = el("button","cat"); b.type = "button";
-  b.append(el("i",null,c.i), el("b",null,c.n));
+  b.append(el("i",null,c.i), el("b",null,c.n), el("small","cnt", n + " pitanja"));
+  if(NEW_CATS[key]) b.append(el("em","ctag new", NEW_CATS[key]));
+  else if(HARD_CATS.has(key)) b.append(el("em","ctag hard","Teško"));
   b.addEventListener("click",()=>start(key)); box.appendChild(b);
 }
 // Početna stranica: kategorije su u sklopivim skupinama (window.KVIZONA_GROUPS u categories.js).
@@ -157,7 +162,7 @@ function buildMenu(){
   groups.forEach(g => {
     const cats = g.cats.filter(k => ALLC[k] && (POOL[k] || []).length);
     if(!cats.length) return;
-    const d = el("details", "grp"); d.dataset.id = g.id;
+    const d = el("details", "grp"); d.dataset.id = g.id; d.style.setProperty("--gc", GROUP_COL[g.id] || "#1e2a5e");
     d.open = saved && g.id in saved ? !!saved[g.id] : !!g.open;
     const sum = el("summary");
     sum.append(el("span", "gi", g.i), el("b", null, g.n), el("span", "gn", String(cats.length)));
@@ -268,15 +273,31 @@ function bumpStreak(){
   st.n = st.last===yesterday() ? st.n + 1 : 1; st.last = today();
   store("kvizona_streak", st); return st.n;
 }
+// Razine težine: teška su pitanja s oznakom „🧠” i zahtjevniji formati; laka su ostala.
+const HARD_TYPES = new Set(["asocijacija","procjena","tragovi","upis","veza","spoji","redom"]);
+const isHard = q => (q.label || "").startsWith("🧠") || HARD_TYPES.has(q.type || "abc");
+const LEVELS = {easy: "Lagano", mix: "Mješovito", hard: "Teško"};
+function level(){ const l = store("kvizona_level"); return LEVELS[l] ? l : "mix"; }
+function drawLevel(){
+  const box = $("levelBox"); if(!box) return; const cur = level();
+  box.querySelectorAll("button").forEach(b => { const on = b.dataset.l === cur; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); });
+}
+function pickLevel(set, size){
+  const l = level(); if(l === "mix") return pick(set, size);
+  const want = set.filter(q => l === "hard" ? isHard(q) : !isHard(q));
+  const first = pick(want, size);
+  return first.length >= size ? first : first.concat(pick(set.filter(q => !want.includes(q)), size - first.length));
+}
 function start(key){
   isDaily = false; duelVs = null;
   let set, size;
   if(key==="mix"){set = Object.keys(CATS).flatMap(k=>POOL[k]||[]); size = MIX_SIZE; curName = "🎲 Miks";}
   else {const c = ALLC[key]; set = POOL[key]||[]; size = ROUND_MAX; curName = c.i + " " + c.n;}
+  if(level() !== "mix") curName += " · " + LEVELS[level()];
   if(!set.length) return;
   lastKey = key;
   if(key!=="mix" && !isEvent){ const r = (store("kvizona_recent") || []).filter(k => k!==key); r.unshift(key); store("kvizona_recent", r.slice(0,3)); }
-  run = pick(set,size).map(q=>prep(q));
+  run = pickLevel(set,size).map(q=>prep(q));
   idx = 0; score = 0; show("game"); render();
 }
 
@@ -725,6 +746,8 @@ const Snd = (() => {
 function drawSnd(){ const b = $("sndBtn"); if(!b) return; b.textContent = Snd.on ? "🔊" : "🔇"; b.setAttribute("aria-label", Snd.on ? "Isključi zvuk" : "Uključi zvuk"); b.setAttribute("aria-pressed", String(Snd.on)); }
 $("sndBtn").addEventListener("click", () => { Snd.toggle(); drawSnd(); });
 $("jk50").addEventListener("click", useHalf);
+$("levelBox").addEventListener("click", e => { const b = e.target.closest("button[data-l]"); if(!b) return; store("kvizona_level", b.dataset.l); drawLevel(); });
+drawLevel();
 $("jkTime").addEventListener("click", useTime);
 drawSnd();
 // Vizualna povratna informacija: bljesak kartice, „+bodovi“ koji odleti do rezultata
