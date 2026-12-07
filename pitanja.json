@@ -9473,17 +9473,6 @@
  },
  {
   "category": "s12",
-  "question": "Gdje živi pčela?",
-  "answers": [
-   "U košnici",
-   "U jazbini",
-   "U brlogu"
-  ],
-  "correct": 0,
-  "explanation": "U jazbini živi lisica."
- },
- {
-  "category": "s12",
   "question": "Iz čega izraste biljka?",
   "answers": [
    "Iz sjemenke",
@@ -11692,17 +11681,6 @@
  },
  {
   "category": "s56",
-  "question": "Koja je životinja beskralježnjak?",
-  "answers": [
-   "Puž",
-   "Riba",
-   "Žaba"
-  ],
-  "correct": 0,
-  "explanation": "Beskralježnjaci nemaju kralježnicu."
- },
- {
-  "category": "s56",
   "question": "Kako se zovu životinje koje žive i u vodi i na kopnu, poput žabe?",
   "answers": [
    "Vodozemci",
@@ -12951,13 +12929,6 @@
   "question": "Futur prvi tvori se pomoćnim glagolom „htjeti“.",
   "correct": true,
   "explanation": "Točno. Na primjer: čitat ću."
- },
- {
-  "category": "s78",
-  "type": "istina",
-  "question": "Jedan bajt ima 10 bitova.",
-  "correct": false,
-  "explanation": "Netočno. Ima 8 bitova."
  },
  {
   "category": "s78",
@@ -15202,19 +15173,6 @@
   ],
   "correct": 3,
   "explanation": "Elektroni su u omotaču."
- },
- {
-  "category": "ss34",
-  "type": "uljez",
-  "question": "Koja baza nije u DNK?",
-  "answers": [
-   "Adenin",
-   "Gvanin",
-   "Citozin",
-   "Uracil"
-  ],
-  "correct": 3,
-  "explanation": "Uracil je u RNK."
  },
  {
   "category": "ss34",
@@ -22119,17 +22077,6 @@
  },
  {
   "category": "bozic",
-  "question": "Koliko svijeća ima adventski vijenac?",
-  "answers": [
-   "4",
-   "3",
-   "7"
-  ],
-  "correct": 0,
-  "explanation": "Svaka svijeća pali se jedne adventske nedjelje."
- },
- {
-  "category": "bozic",
   "question": "Koje je boje svijeća koja se pali treće nedjelje došašća?",
   "answers": [
    "ružičaste",
@@ -22149,28 +22096,6 @@
   ],
   "correct": 0,
   "explanation": "Latinska riječ adventus znači dolazak. Hrvatski naziv je došašće."
- },
- {
-  "category": "bozic",
-  "question": "Kada se slavi blagdan Svetog Nikole?",
-  "answers": [
-   "6. prosinca",
-   "13. prosinca",
-   "19. prosinca"
-  ],
-  "correct": 0,
-  "explanation": "Djeca večer prije stavljaju čizmice na prozor."
- },
- {
-  "category": "bozic",
-  "question": "Kada je blagdan Svetog Stjepana, prvog mučenika?",
-  "answers": [
-   "26. prosinca",
-   "27. prosinca",
-   "1. siječnja"
-  ],
-  "correct": 0,
-  "explanation": "Sveti Stjepan slavi se dan nakon Božića."
  },
  {
   "category": "bozic",
@@ -22411,33 +22336,12 @@
  {
   "category": "bozic",
   "type": "upis",
-  "question": "Kako se zove škrti glavni lik Dickensove „Božićne priče”?",
-  "answers": [
-   "Scrooge",
-   "Ebenezer Scrooge"
-  ],
-  "explanation": "Posjećuju ga tri duha: prošlog, sadašnjeg i budućeg Božića."
- },
- {
-  "category": "bozic",
-  "type": "upis",
   "question": "Kako se zove sob s crvenim nosom?",
   "answers": [
    "Rudolf",
    "Rudolph"
   ],
   "explanation": "Rudolf je izmišljen 1939. za reklamnu knjižicu jedne robne kuće."
- },
- {
-  "category": "bozic",
-  "type": "upis",
-  "question": "U kojem je gradu, prema Evanđelju, rođen Isus?",
-  "answers": [
-   "Betlehem",
-   "Betlehemu",
-   "Betlehema"
-  ],
-  "explanation": "Betlehem se nalazi južno od Jeruzalema."
  },
  {
   "category": "bozic",
@@ -22449,16 +22353,6 @@
    "koledanje"
   ],
   "explanation": "Koleda je stari običaj čestitanja i pjevanja."
- },
- {
-  "category": "bozic",
-  "type": "upis",
-  "question": "Kako se advent naziva na hrvatskom?",
-  "answers": [
-   "došašće",
-   "dosasce"
-  ],
-  "explanation": "Došašće traje četiri nedjelje prije Božića."
  },
  {
   "category": "bozic",
@@ -22608,17 +22502,6 @@
  },
  {
   "category": "zagreb",
-  "question": "S koje kule svakog podneva puca Grički top?",
-  "answers": [
-   "Lotrščak",
-   "Kamenita vrata",
-   "Popov toranj"
-  ],
-  "correct": 0,
-  "explanation": "Top se s kule Lotrščak oglašava od 1877."
- },
- {
-  "category": "zagreb",
   "question": "Koliko su približno visoki tornjevi zagrebačke katedrale?",
   "answers": [
    "108 metara",
@@ -22707,17 +22590,6 @@
  },
  {
   "category": "zagreb",
-  "question": "Kako se zove najviši vrh Medvednice?",
-  "answers": [
-   "Sljeme",
-   "Klek",
-   "Učka"
-  ],
-  "correct": 0,
-  "explanation": "Sljeme je visoko 1033 metra."
- },
- {
-  "category": "zagreb",
   "question": "Koji se neobičan muzej nalazi na Gornjem gradu?",
   "answers": [
    "Muzej prekinutih veza",
@@ -22726,17 +22598,6 @@
   ],
   "correct": 0,
   "explanation": "Muzej izlaže predmete iz završenih ljubavnih veza."
- },
- {
-  "category": "zagreb",
-  "question": "Koja se zagrebačka tržnica zove „trbuh Zagreba”?",
-  "answers": [
-   "Dolac",
-   "Britanac",
-   "Kvatrić"
-  ],
-  "correct": 0,
-  "explanation": "Dolac je otvoren 1930."
  },
  {
   "category": "zagreb",
@@ -22962,17 +22823,6 @@
  },
  {
   "category": "dalmacija",
-  "question": "Koji je najviši vrh Hrvatske?",
-  "answers": [
-   "Dinara (Sinjal)",
-   "Vojak",
-   "Sveto brdo"
-  ],
-  "correct": 0,
-  "explanation": "Vrh Sinjal visok je 1831 metar."
- },
- {
-  "category": "dalmacija",
   "question": "Koje je godine kod Visa održana poznata pomorska bitka između Austrije i Italije?",
   "answers": [
    "1866.",
@@ -22995,28 +22845,6 @@
   "question": "Stari Grad na Hvaru osnovali su starogrčki doseljenici.",
   "correct": true,
   "explanation": "Grci s otoka Parosa osnovali su ga 384. pr. Kr. pod imenom Pharos."
- },
- {
-  "category": "dalmacija",
-  "type": "upis",
-  "question": "Tko je zaštitnik Splita?",
-  "answers": [
-   "sveti Duje",
-   "sv. Duje",
-   "Duje"
-  ],
-  "explanation": "Dan grada je 7. svibnja."
- },
- {
-  "category": "dalmacija",
-  "type": "upis",
-  "question": "Tko je zaštitnik Dubrovnika?",
-  "answers": [
-   "sveti Vlaho",
-   "sv. Vlaho",
-   "Vlaho"
-  ],
-  "explanation": "Festa svetog Vlaha slavi se 3. veljače."
  },
  {
   "category": "dalmacija",
@@ -23053,17 +22881,6 @@
   ],
   "correct": 3,
   "explanation": "Krk je kvarnerski otok."
- },
- {
-  "category": "slavonija",
-  "question": "Na kojoj rijeci leži Osijek?",
-  "answers": [
-   "Dravi",
-   "Savi",
-   "Dunavu"
-  ],
-  "correct": 0,
-  "explanation": "Osijek je četvrti grad po veličini u Hrvatskoj."
  },
  {
   "category": "slavonija",
@@ -23235,16 +23052,6 @@
  },
  {
   "category": "slavonija",
-  "type": "upis",
-  "question": "Kako se zove slavonska kobasica od mljevenog mesa i ljute paprike?",
-  "answers": [
-   "kulen",
-   "kulin"
-  ],
-  "explanation": "Kulen se suši i dimi i do godinu dana."
- },
- {
-  "category": "slavonija",
   "type": "spoji",
   "question": "Spoji grad i rijeku na kojoj leži.",
   "pairs": [
@@ -23332,17 +23139,6 @@
  },
  {
   "category": "istra",
-  "question": "Kojoj je svetici posvećena crkva na vrhu Rovinja?",
-  "answers": [
-   "svetoj Eufemiji",
-   "svetoj Luciji",
-   "svetoj Stošiji"
-  ],
-  "correct": 0,
-  "explanation": "Toranj crkve visok je oko 60 metara."
- },
- {
-  "category": "istra",
   "question": "Koje je oružje izumljeno u Rijeci?",
   "answers": [
    "torpedo",
@@ -23362,17 +23158,6 @@
   ],
   "correct": 0,
   "explanation": "Program je zbog pandemije dijelom održan online."
- },
- {
-  "category": "istra",
-  "question": "Koji je kip simbol Opatije?",
-  "answers": [
-   "Djevojka s galebom",
-   "Ribar sa zmijom",
-   "Zdenac života"
-  ],
-  "correct": 0,
-  "explanation": "Kip stoji na stijeni uz obalu."
  },
  {
   "category": "istra",
@@ -23446,15 +23231,6 @@
  {
   "category": "istra",
   "type": "upis",
-  "question": "Kako se zove rimski amfiteatar u Puli?",
-  "answers": [
-   "Arena"
-  ],
-  "explanation": "Arena je sagrađena u 1. stoljeću."
- },
- {
-  "category": "istra",
-  "type": "upis",
   "question": "Kako se zove glavna pješačka ulica u Rijeci?",
   "answers": [
    "Korzo"
@@ -23496,50 +23272,6 @@
   ],
   "correct": 3,
   "explanation": "Vis je dalmatinski otok."
- },
- {
-  "category": "zagorje",
-  "question": "Koji se dvorac nalazi na brežuljku iznad istoimenog jezera u Zagorju?",
-  "answers": [
-   "Trakošćan",
-   "Veliki Tabor",
-   "Miljana"
-  ],
-  "correct": 0,
-  "explanation": "Dvorac je dugo pripadao obitelji Drašković."
- },
- {
-  "category": "zagorje",
-  "question": "Tko je 1899. otkrio ostatke krapinskog pračovjeka?",
-  "answers": [
-   "Dragutin Gorjanović-Kramberger",
-   "Nikola Tesla",
-   "Ivan Kukuljević Sakcinski"
-  ],
-  "correct": 0,
-  "explanation": "Nalazište Hušnjakovo jedno je od najbogatijih neandertalskih nalazišta."
- },
- {
-  "category": "zagorje",
-  "question": "U kojem je selu rođen Josip Broz Tito?",
-  "answers": [
-   "Kumrovcu",
-   "Klanjcu",
-   "Zaboku"
-  ],
-  "correct": 0,
-  "explanation": "U Kumrovcu je danas muzej Staro selo."
- },
- {
-  "category": "zagorje",
-  "question": "Koje je nacionalno marijansko svetište u Zagorju?",
-  "answers": [
-   "Marija Bistrica",
-   "Trsat",
-   "Aljmaš"
-  ],
-  "correct": 0,
-  "explanation": "U svetištu se štuje kip Crne Gospe."
  },
  {
   "category": "zagorje",
@@ -23668,17 +23400,6 @@
  {
   "category": "zagorje",
   "type": "upis",
-  "question": "Kojim se narječjem govori u Zagorju?",
-  "answers": [
-   "kajkavskim",
-   "kajkavski",
-   "kajkavsko"
-  ],
-  "explanation": "Kajkavski je dobio ime po zamjenici „kaj”."
- },
- {
-  "category": "zagorje",
-  "type": "upis",
   "question": "Kako se zove galerija u Klanjcu posvećena velikom kiparu?",
   "answers": [
    "Galerija Antuna Augustinčića",
@@ -23757,28 +23478,6 @@
  },
  {
   "category": "lika",
-  "question": "Koja je najviša meteorološka postaja u Hrvatskoj?",
-  "answers": [
-   "Zavižan",
-   "Sljeme",
-   "Puntijarka"
-  ],
-  "correct": 0,
-  "explanation": "Postaja na Zavižanu je na 1594 metra visine."
- },
- {
-  "category": "lika",
-  "question": "Po kojoj je životinji nacionalni park Risnjak dobio ime?",
-  "answers": [
-   "risu",
-   "medvjedu",
-   "vuku"
-  ],
-  "correct": 0,
-  "explanation": "Ris je u Hrvatsku vraćen 1974."
- },
- {
-  "category": "lika",
   "question": "Koji je grad središte Gorskog kotara?",
   "answers": [
    "Delnice",
@@ -23801,28 +23500,6 @@
  },
  {
   "category": "lika",
-  "question": "Kako se zove senjska tvrđava, nekad uporište uskoka?",
-  "answers": [
-   "Nehaj",
-   "Nehajac",
-   "Frankopan"
-  ],
-  "correct": 0,
-  "explanation": "Nehaj je sagrađen 1558."
- },
- {
-  "category": "lika",
-  "question": "Kako se zove najpoznatija stijena za penjanje u Paklenici?",
-  "answers": [
-   "Anića kuk",
-   "Klek",
-   "Bijele stijene"
-  ],
-  "correct": 0,
-  "explanation": "Anića kuk je visok oko 350 metara."
- },
- {
-  "category": "lika",
   "question": "Gdje se nalazi utočište za mlade medvjede?",
   "answers": [
    "u Kutarevu",
@@ -23831,17 +23508,6 @@
   ],
   "correct": 0,
   "explanation": "Utočište vode volonteri i mještani."
- },
- {
-  "category": "lika",
-  "question": "Koja je hrvatska županija najveća po površini?",
-  "answers": [
-   "Ličko-senjska",
-   "Splitsko-dalmatinska",
-   "Osječko-baranjska"
-  ],
-  "correct": 0,
-  "explanation": "Ujedno je i najrjeđe naseljena."
  },
  {
   "category": "lika",
@@ -23889,15 +23555,6 @@
   "question": "Lička kapa tradicionalno je plave boje.",
   "correct": false,
   "explanation": "Lička kapa je crvena, s crnim resama."
- },
- {
-  "category": "lika",
-  "type": "upis",
-  "question": "Kako se zove Teslino rodno selo?",
-  "answers": [
-   "Smiljan"
-  ],
-  "explanation": "Smiljan je kraj Gospića."
  },
  {
   "category": "lika",
@@ -26450,17 +26107,6 @@
  },
  {
   "category": "domovina",
-  "question": "Kojeg se datuma u Hrvatskoj slavi Dan državnosti?",
-  "answers": [
-   "30. svibnja",
-   "25. lipnja",
-   "8. listopada"
-  ],
-  "correct": 0,
-  "explanation": "Toga se dana 1990. konstituirao prvi višestranački Sabor."
- },
- {
-  "category": "domovina",
   "question": "Kojeg je datuma 1991. Sabor proglasio samostalnost i suverenost Hrvatske?",
   "answers": [
    "25. lipnja",
@@ -26502,17 +26148,6 @@
   ],
   "correct": 0,
   "explanation": "Vukovar je pao 18. studenoga 1991."
- },
- {
-  "category": "domovina",
-  "question": "Kada se obilježava Dan sjećanja na žrtvu Vukovara i Škabrnje?",
-  "answers": [
-   "18. studenoga",
-   "5. kolovoza",
-   "30. svibnja"
-  ],
-  "correct": 0,
-  "explanation": "Toga je dana i Dan sjećanja na sve žrtve Domovinskog rata."
  },
  {
   "category": "domovina",
@@ -26649,13 +26284,6 @@
  {
   "category": "domovina",
   "type": "istina",
-  "question": "Dan pobjede i domovinske zahvalnosti slavi se 5. kolovoza.",
-  "correct": true,
-  "explanation": "Istoga dana je i Dan hrvatskih branitelja."
- },
- {
-  "category": "domovina",
-  "type": "istina",
   "question": "Hrvatska je u Schengenski prostor ušla iste godine kad je uvela euro.",
   "correct": true,
   "explanation": "Oboje se dogodilo 1. siječnja 2023."
@@ -26683,16 +26311,6 @@
    "Vukovarski vodotoranj"
   ],
   "explanation": "Obnovljeni vodotoranj otvoren je 2020."
- },
- {
-  "category": "domovina",
-  "type": "upis",
-  "question": "Koje je boje srednja pruga hrvatske zastave?",
-  "answers": [
-   "bijele",
-   "bijela"
-  ],
-  "explanation": "Zastava je crveno-bijelo-plava."
  },
  {
   "category": "domovina",
@@ -26794,28 +26412,6 @@
   ],
   "correct": 0,
   "explanation": "Zato Uskrs pada između 22. ožujka i 25. travnja."
- },
- {
-  "category": "uskrs",
-  "question": "Kako se zove nedjelja tjedan dana prije Uskrsa?",
-  "answers": [
-   "Cvjetnica",
-   "Pepelnica",
-   "Duhovi"
-  ],
-  "correct": 0,
-  "explanation": "Na Cvjetnicu se blagoslivljaju maslinove grančice."
- },
- {
-  "category": "uskrs",
-  "question": "Čega se kršćani spominju na Veliki četvrtak?",
-  "answers": [
-   "Posljednje večere",
-   "Uskrsnuća",
-   "Krštenja Isusa"
-  ],
-  "correct": 0,
-  "explanation": "Na Veliki petak spominje se Kristova muka i smrt."
  },
  {
   "category": "uskrs",
@@ -26997,24 +26593,6 @@
    "pisanica"
   ],
   "explanation": "Pisanice su jedan od simbola Uskrsa i u Hrvatskoj."
- },
- {
-  "category": "uskrs",
-  "type": "upis",
-  "question": "Kako se zove razdoblje od četrdeset dana posta prije Uskrsa?",
-  "answers": [
-   "korizma"
-  ],
-  "explanation": "Korizma počinje Pepelnicom."
- },
- {
-  "category": "uskrs",
-  "type": "upis",
-  "question": "Kojim se starim hrvatskim nazivom zove Uskrs?",
-  "answers": [
-   "Vazam"
-  ],
-  "explanation": "Odatle i izraz vazmeno vrijeme."
  },
  {
   "category": "uskrs",
@@ -27707,17 +27285,6 @@
  },
  {
   "category": "zagreb",
-  "question": "Koja se srednjovjekovna utvrda nalazi na Medvednici?",
-  "answers": [
-   "Medvedgrad",
-   "Trakošćan",
-   "Susedgrad"
-  ],
-  "correct": 0,
-  "explanation": "Na Medvedgradu je Oltar domovine."
- },
- {
-  "category": "zagreb",
   "question": "Kada se slavi Dan grada Zagreba?",
   "answers": [
    "31. svibnja",
@@ -27792,17 +27359,6 @@
   ],
   "correct": 0,
   "explanation": "Utrka se održava u slalomu, obično početkom siječnja."
- },
- {
-  "category": "zagreb",
-  "question": "Na kojoj rijeci leži Zagreb?",
-  "answers": [
-   "Savi",
-   "Dravi",
-   "Kupi"
-  ],
-  "correct": 0,
-  "explanation": "Južno od Save je Novi Zagreb."
  },
  {
   "category": "zagreb",
@@ -28057,17 +27613,6 @@
  },
  {
   "category": "dalmacija",
-  "question": "Po čemu je poznat otok Pag?",
-  "answers": [
-   "siru i čipki",
-   "tartufima",
-   "lavandi"
-  ],
-  "correct": 0,
-  "explanation": "Paška čipka upisana je na UNESCO-ov popis 2009."
- },
- {
-  "category": "dalmacija",
   "question": "Kako se zove glavna ulica u Dubrovniku?",
   "answers": [
    "Stradun (Placa)",
@@ -28112,17 +27657,6 @@
  },
  {
   "category": "dalmacija",
-  "question": "Koji se tradicionalni ples s mačevima izvodi na Korčuli?",
-  "answers": [
-   "moreška",
-   "linđo",
-   "kolo"
-  ],
-  "correct": 0,
-  "explanation": "Moreška prikazuje borbu dvojice kraljeva za djevojku."
- },
- {
-  "category": "dalmacija",
   "question": "Koje je javno kazalište na Hvaru otvoreno 1612.?",
   "answers": [
    "Hvarsko kazalište",
@@ -28131,17 +27665,6 @@
   ],
   "correct": 0,
   "explanation": "Jedno je od najstarijih javnih kazališta u Europi."
- },
- {
-  "category": "dalmacija",
-  "question": "Na kojem je otoku slavna Modra špilja?",
-  "answers": [
-   "Biševu",
-   "Visu",
-   "Lastovu"
-  ],
-  "correct": 0,
-  "explanation": "Biševo je kraj Visa."
  },
  {
   "category": "dalmacija",
@@ -28332,17 +27855,6 @@
  },
  {
   "category": "slavonija",
-  "question": "U kojem je dvorcu smješten Gradski muzej Vukovar?",
-  "answers": [
-   "dvorcu Eltz",
-   "dvorcu Odescalchi",
-   "dvorcu Pejačević"
-  ],
-  "correct": 0,
-  "explanation": "Dvorac je teško oštećen u ratu i obnovljen."
- },
- {
-  "category": "slavonija",
   "question": "Koji je park prirode u Slavoniji 2007. postao prvi hrvatski geopark u UNESCO-ovoj mreži?",
   "answers": [
    "Papuk",
@@ -28395,17 +27907,6 @@
   ],
   "correct": 0,
   "explanation": "U Batini je velik spomenik toj bitci."
- },
- {
-  "category": "slavonija",
-  "question": "Čiji je dvorac u Bilju u Baranji?",
-  "answers": [
-   "Eugena Savojskog",
-   "Marije Terezije",
-   "grofova Pejačević"
-  ],
-  "correct": 0,
-  "explanation": "Dvorac je sagrađen početkom 18. stoljeća."
  },
  {
   "category": "slavonija",
@@ -28497,17 +27998,6 @@
  },
  {
   "category": "slavonija",
-  "question": "Kako se zove dvorac u Kopačkom ritu?",
-  "answers": [
-   "Tikveš",
-   "Eltz",
-   "Odescalchi"
-  ],
-  "correct": 0,
-  "explanation": "Dvorac je bio lovačka rezidencija."
- },
- {
-  "category": "slavonija",
   "question": "Između koje dvije rijeke leži Srijem?",
   "answers": [
    "Dunava i Save",
@@ -28516,13 +28006,6 @@
   ],
   "correct": 0,
   "explanation": "Hrvatski dio Srijema je oko Iloka i Vinkovaca."
- },
- {
-  "category": "slavonija",
-  "type": "istina",
-  "question": "Ilok je najistočniji grad Hrvatske.",
-  "correct": true,
-  "explanation": "Leži na granici sa Srbijom, na Dunavu."
  },
  {
   "category": "slavonija",
@@ -28540,16 +28023,6 @@
    "Vinkovacke jeseni"
   ],
   "explanation": "Održava se svakog rujna."
- },
- {
-  "category": "slavonija",
-  "type": "upis",
-  "question": "Kako se zove glazbalo simbol Slavonije?",
-  "answers": [
-   "tamburica",
-   "tambura"
-  ],
-  "explanation": "Tamburaški sastavi sviraju na svakom slavonskom slavlju."
  },
  {
   "category": "slavonija",
@@ -28658,17 +28131,6 @@
  },
  {
   "category": "istra",
-  "question": "Koji se istarski gradić naziva gradom umjetnika?",
-  "answers": [
-   "Grožnjan",
-   "Hum",
-   "Buzet"
-  ],
-  "correct": 0,
-  "explanation": "U Grožnjanu ljeti djeluje Međunarodni kulturni centar Hrvatske glazbene mladeži."
- },
- {
-  "category": "istra",
   "question": "Koji je div iz Nazorove priče vezan uz Motovun?",
   "answers": [
    "Veli Jože",
@@ -28688,17 +28150,6 @@
   ],
   "correct": 0,
   "explanation": "Rudari su preuzeli rudnike oko Labina."
- },
- {
-  "category": "istra",
-  "question": "Po kojim je freskama iz 1474. poznata crkvica u Bermu?",
-  "answers": [
-   "Mrtvački ples",
-   "Posljednji sud",
-   "Stvaranje svijeta"
-  ],
-  "correct": 0,
-  "explanation": "Freske je naslikao Vincent iz Kastva."
  },
  {
   "category": "istra",
@@ -28867,16 +28318,6 @@
  {
   "category": "istra",
   "type": "upis",
-  "question": "Kako se zove istarska tjestenina, često uz tartufe?",
-  "answers": [
-   "fuži",
-   "fuzi"
-  ],
-  "explanation": "Fuži su ručno savijeni rombovi tijesta."
- },
- {
-  "category": "istra",
-  "type": "upis",
   "question": "Kako se zove crno vino crvenkaste boje tipično za Istru?",
   "answers": [
    "teran"
@@ -29022,17 +28463,6 @@
  },
  {
   "category": "zagorje",
-  "question": "Gdje su 1671. pogubljeni Petar Zrinski i Fran Krsto Frankopan?",
-  "answers": [
-   "u Bečkom Novom Mjestu",
-   "u Zagrebu",
-   "u Budimu"
-  ],
-  "correct": 0,
-  "explanation": "Njihovi posmrtni ostaci prenijeti su u zagrebačku katedralu 1919."
- },
- {
-  "category": "zagorje",
   "question": "Koje je tradicionalno zagorsko jelo od tijesta i svježeg sira?",
   "answers": [
    "štrukli",
@@ -29041,17 +28471,6 @@
   ],
   "correct": 0,
   "explanation": "Štrukli se kuhaju ili zapeku."
- },
- {
-  "category": "zagorje",
-  "question": "Koja je hrvatska prehrambena tvrtka iz Koprivnice?",
-  "answers": [
-   "Podravka",
-   "Kraš",
-   "Ledo"
-  ],
-  "correct": 0,
-  "explanation": "Podravkinu Vegetu 1959. osmislila je Zlata Bartl."
  },
  {
   "category": "zagorje",
@@ -29501,15 +28920,6 @@
    "Vražji prolaz"
   ],
   "explanation": "Kroz kanjon vodi staza s mostićima."
- },
- {
-  "category": "lika",
-  "type": "upis",
-  "question": "Kako se zove najveće plitvičko jezero?",
-  "answers": [
-   "Kozjak"
-  ],
-  "explanation": "Kozjak je dubok do 46 metara."
  },
  {
   "category": "lika",
@@ -44307,28 +43717,6 @@
  },
  {
   "category": "majstori",
-  "question": "Koje je boje izolacija zaštitnog vodiča?",
-  "answers": [
-   "žuto-zelene",
-   "plave",
-   "smeđe"
-  ],
-  "correct": 0,
-  "explanation": "Zaštitni vodič spaja se na uzemljenje."
- },
- {
-  "category": "majstori",
-  "question": "Koje je boje izolacija neutralnog vodiča?",
-  "answers": [
-   "plave",
-   "žuto-zelene",
-   "crne"
-  ],
-  "correct": 0,
-  "explanation": "Fazni vodiči su smeđi, crni ili sivi."
- },
- {
-  "category": "majstori",
   "question": "Za što služi FID sklopka?",
   "answers": [
    "isključuje struju kad dio struje odlazi u zemlju, npr. kroz čovjeka",
@@ -44428,17 +43816,6 @@
   "question": "Utikač tipa šuko ima zaštitne kontakte sa strane.",
   "correct": true,
   "explanation": "Točno. Ime dolazi od njemačkog Schutzkontakt."
- },
- {
-  "category": "majstori",
-  "type": "upis",
-  "question": "Koja se mjerna jedinica koristi za električni otpor?",
-  "answers": [
-   "om",
-   "ohm",
-   "Ω"
-  ],
-  "explanation": "Nazvana je po Georgu Simonu Ohmu."
  },
  {
   "category": "majstori",
@@ -44777,19 +44154,6 @@
   ],
   "correct": 0,
   "explanation": "Ima glavnu skalu i nonius."
- },
- {
-  "category": "majstori",
-  "type": "uljez",
-  "question": "Koji alat nije mjerni?",
-  "answers": [
-   "libela",
-   "metar",
-   "pomično mjerilo",
-   "čekić"
-  ],
-  "correct": 3,
-  "explanation": "Čekićem se ne mjeri."
  },
  {
   "category": "majstori",
@@ -45246,16 +44610,6 @@
  },
  {
   "category": "jezik",
-  "question": "Kako se hrvatskom riječju kaže „kompjuter”?",
-  "answers": [
-   "računalo",
-   "brojilo",
-   "stroj"
-  ],
-  "correct": 0
- },
- {
-  "category": "jezik",
   "question": "Kako se hrvatskom riječju kaže „ekran”?",
   "answers": [
    "zaslon",
@@ -45274,16 +44628,6 @@
   ],
   "correct": 0,
   "explanation": "Riječ je skovana u 19. stoljeću."
- },
- {
-  "category": "jezik",
-  "question": "Kako se hrvatskom riječju kaže „fudbal”?",
-  "answers": [
-   "nogomet",
-   "loptanje",
-   "nožna lopta"
-  ],
-  "correct": 0
  },
  {
   "category": "jezik",
@@ -45324,17 +44668,6 @@
    "val"
   ],
   "correct": 0
- },
- {
-  "category": "jezik",
-  "question": "Kako se zove dvanaesti mjesec u godini?",
-  "answers": [
-   "prosinac",
-   "studeni",
-   "listopad"
-  ],
-  "correct": 0,
-  "explanation": "Hrvatski nazivi mjeseci potječu od prirodnih pojava i poslova."
  },
  {
   "category": "jezik",
@@ -45432,18 +44765,6 @@
   ],
   "correct": 0,
   "explanation": "U Dalmatinskoj zagori govori se uglavnom štokavski."
- },
- {
-  "category": "jezik",
-  "type": "uljez",
-  "question": "Koja riječ nije glagol?",
-  "answers": [
-   "trčati",
-   "pjevati",
-   "čitati",
-   "brzina"
-  ],
-  "correct": 3
  },
  {
   "category": "jezik",
@@ -47389,12 +46710,12 @@
   "category": "f1",
   "question": "Tko je najmlađi svjetski prvak?",
   "answers": [
+   "Kimi Antonelli",
    "Sebastian Vettel",
-   "Lewis Hamilton",
-   "Max Verstappen"
+   "Lewis Hamilton"
   ],
   "correct": 0,
-  "explanation": "Naslov je osvojio 2010. s 23 godine."
+  "explanation": "Naslov je osvojio 2026. s 20 godina i 68 dana te tako srušio Vettelov rekord iz 2010."
  },
  {
   "category": "f1",
@@ -52922,18 +52243,6 @@
  },
  {
   "category": "zenski",
-  "question": "Po kojoj je glumici i pjevačici nazvana Hermèsova torba Birkin?",
-  "answers": [
-   "Jane Birkin",
-   "Brigitte Bardot",
-   "Catherine Deneuve"
-  ],
-  "correct": 0,
-  "explanation": "Torba Kelly nazvana je po Grace Kelly.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "zenski",
   "question": "Tko je dugogodišnja glavna urednica američkog Voguea?",
   "answers": [
    "Anna Wintour",
@@ -53260,18 +52569,6 @@
  },
  {
   "category": "zenski",
-  "question": "Koji je modni dodatak svijetu dala Hrvatska?",
-  "answers": [
-   "kravatu",
-   "lepezu",
-   "šal"
-  ],
-  "correct": 0,
-  "explanation": "Dan kravate obilježava se 18. listopada.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "zenski",
   "question": "Koji se tradicijski crveni kišobran nosio na zagrebačkom Dolcu?",
   "answers": [
    "šestinski kišobran",
@@ -53283,30 +52580,10 @@
  },
  {
   "category": "zenski",
-  "question": "Po kojoj je čipki poznat otok Pag?",
-  "answers": [
-   "paškoj čipki",
-   "lepoglavskoj čipki",
-   "hvarskoj čipki"
-  ],
-  "correct": 0,
-  "explanation": "Pašku čipku čini splet niti oko središnjeg kruga.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "zenski",
   "type": "istina",
   "question": "Hvarska čipka izrađuje se od niti agave.",
   "correct": true,
   "explanation": "Točno. Izrađuju je benediktinke u Hvaru.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "zenski",
-  "type": "istina",
-  "question": "Eau de toilette ima jaču koncentraciju od eau de parfuma.",
-  "correct": false,
-  "explanation": "Netočno. Eau de parfum je jači.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -53350,19 +52627,6 @@
   ],
   "correct": 3,
   "explanation": "Poliester se proizvodi od nafte.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "zenski",
-  "type": "uljez",
-  "question": "Tko nije modni dizajner?",
-  "answers": [
-   "Giorgio Armani",
-   "Karl Lagerfeld",
-   "Valentino",
-   "Pablo Picasso"
-  ],
-  "correct": 3,
   "label": "🧠 Teže pitanje"
  },
  {
@@ -53418,20 +52682,6 @@
    "omotana haljina"
   ],
   "explanation": "1926., 1947., 1960-e i 1974."
- },
- {
-  "category": "zenski",
-  "type": "vise",
-  "question": "Što je starije: Chanel No. 5 ili Diorov New Look?",
-  "answers": [
-   "Chanel No. 5",
-   "New Look"
-  ],
-  "correct": 0,
-  "vals": [
-   "1921.",
-   "1947."
-  ]
  },
  {
   "category": "zenski",
@@ -53565,27 +52815,6 @@
   ],
   "correct": 0,
   "explanation": "Kuna je zamijenila hrvatski dinar."
- },
- {
-  "category": "novac",
-  "question": "Što je prikazano na hrvatskoj kovanici od 2 eura?",
-  "answers": [
-   "karta Hrvatske",
-   "kuna",
-   "Nikola Tesla"
-  ],
-  "correct": 0,
-  "explanation": "Na kovanici od 1 euro je kuna."
- },
- {
-  "category": "novac",
-  "question": "Što je prikazano na hrvatskoj kovanici od 1 eura?",
-  "answers": [
-   "kuna",
-   "glagoljica",
-   "Nikola Tesla"
-  ],
-  "correct": 0
  },
  {
   "category": "novac",
@@ -53809,13 +53038,6 @@
  {
   "category": "novac",
   "type": "istina",
-  "question": "Hrvatska je u eurozonu ušla iste godine kad i u Schengen.",
-  "correct": true,
-  "explanation": "Točno. Oboje 2023."
- },
- {
-  "category": "novac",
-  "type": "istina",
   "question": "Deflacija znači opći rast cijena.",
   "correct": false,
   "explanation": "Netočno. Deflacija je opći pad cijena."
@@ -53834,14 +53056,6 @@
   "answers": [
    "HNB",
    "Hrvatska narodna banka"
-  ]
- },
- {
-  "category": "novac",
-  "type": "upis",
-  "question": "Kako se zove opći pad cijena?",
-  "answers": [
-   "deflacija"
   ]
  },
  {
@@ -53948,31 +53162,6 @@
    "više od 1 $",
    "manje od 1 €"
   ]
- },
- {
-  "category": "novac",
-  "type": "vise",
-  "question": "Što je bilo prije: kuna ili euro u optjecaju?",
-  "answers": [
-   "kuna",
-   "euro"
-  ],
-  "correct": 0,
-  "vals": [
-   "1994.",
-   "2002."
-  ]
- },
- {
-  "category": "novac",
-  "type": "procjena",
-  "question": "Koliko je kuna vrijedio jedan euro pri zamjeni 2023.?",
-  "min": 7,
-  "max": 8,
-  "answer": 7.53,
-  "unit": "kn",
-  "step": 0.01,
-  "explanation": "Točan tečaj bio je 7,53450 kuna."
  },
  {
   "category": "novac",
@@ -54601,38 +53790,6 @@
  },
  {
   "category": "jezici",
-  "question": "Što na njemačkom znači riječ „Gift”?",
-  "answers": [
-   "otrov",
-   "dar",
-   "kutija"
-  ],
-  "correct": 0,
-  "explanation": "Klasičan „lažni prijatelj”: na engleskom gift znači dar."
- },
- {
-  "category": "jezici",
-  "question": "Što na engleskom znači „eventually”?",
-  "answers": [
-   "na kraju, napokon",
-   "eventualno, možda",
-   "odmah"
-  ],
-  "correct": 0
- },
- {
-  "category": "jezici",
-  "question": "Što na engleskom znači „actually”?",
-  "answers": [
-   "zapravo",
-   "trenutačno",
-   "aktivno"
-  ],
-  "correct": 0,
-  "explanation": "Trenutačno je „currently”."
- },
- {
-  "category": "jezici",
   "question": "Što na talijanskom znači „burro”?",
   "answers": [
    "maslac",
@@ -54655,17 +53812,6 @@
  },
  {
   "category": "jezici",
-  "question": "Što na engleskom znači „sensible”?",
-  "answers": [
-   "razuman",
-   "osjetljiv",
-   "senzualan"
-  ],
-  "correct": 0,
-  "explanation": "Osjetljiv je „sensitive”."
- },
- {
-  "category": "jezici",
   "question": "Koji jezik ima najviše izvornih govornika na svijetu?",
   "answers": [
    "mandarinski kineski",
@@ -54683,17 +53829,6 @@
    "hindski"
   ],
   "correct": 0
- },
- {
-  "category": "jezici",
-  "question": "Koliko službenih jezika ima Europska unija?",
-  "answers": [
-   "24",
-   "12",
-   "27"
-  ],
-  "correct": 0,
-  "explanation": "Hrvatski je službeni jezik EU-a od 2013."
  },
  {
   "category": "jezici",
@@ -54870,14 +54005,6 @@
   "question": "Mađarski je srodan finskom.",
   "correct": true,
   "explanation": "Točno. Oba pripadaju ugro-finskim jezicima."
- },
- {
-  "category": "jezici",
-  "type": "upis",
-  "question": "Kako se na engleskom kaže „mačka”?",
-  "answers": [
-   "cat"
-  ]
  },
  {
   "category": "jezici",
@@ -55373,28 +54500,6 @@
  },
  {
   "category": "engleski",
-  "question": "Koji je oblik prošlog vremena (past simple) glagola „go”?",
-  "answers": [
-   "went",
-   "goed",
-   "gone"
-  ],
-  "correct": 0,
-  "explanation": "„Gone” je particip (past participle)."
- },
- {
-  "category": "engleski",
-  "question": "Koji je oblik prošlog vremena glagola „buy”?",
-  "answers": [
-   "bought",
-   "buyed",
-   "brought"
-  ],
-  "correct": 0,
-  "explanation": "„Brought” je od glagola „bring”."
- },
- {
-  "category": "engleski",
   "question": "Koji je oblik prošlog vremena glagola „think”?",
   "answers": [
    "thought",
@@ -55403,17 +54508,6 @@
   ],
   "correct": 0,
   "explanation": "„Taught” je od glagola „teach”."
- },
- {
-  "category": "engleski",
-  "question": "Koji je particip (past participle) glagola „write”?",
-  "answers": [
-   "written",
-   "wrote",
-   "writed"
-  ],
-  "correct": 0,
-  "explanation": "write – wrote – written."
  },
  {
   "category": "engleski",
@@ -55701,17 +54795,6 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači idiom „break a leg”?",
-  "answers": [
-   "sretno",
-   "budi oprezan",
-   "odmori se"
-  ],
-  "correct": 0,
-  "explanation": "Kaže se glumcima prije predstave."
- },
- {
-  "category": "engleski",
   "question": "Što znači idiom „to cost an arm and a leg”?",
   "answers": [
    "biti jako skupo",
@@ -55722,41 +54805,11 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači idiom „to be under the weather”?",
-  "answers": [
-   "biti malo bolestan",
-   "biti na kiši",
-   "biti sretan"
-  ],
-  "correct": 0
- },
- {
-  "category": "engleski",
   "question": "Što znači idiom „to hit the books”?",
   "answers": [
    "ozbiljno učiti",
    "baciti knjige",
    "kupiti knjige"
-  ],
-  "correct": 0
- },
- {
-  "category": "engleski",
-  "question": "Kako se britanski „lift” kaže na američkom engleskom?",
-  "answers": [
-   "elevator",
-   "escalator",
-   "ladder"
-  ],
-  "correct": 0
- },
- {
-  "category": "engleski",
-  "question": "Kako se britanski „flat” (stan) kaže na američkom engleskom?",
-  "answers": [
-   "apartment",
-   "house",
-   "room"
   ],
   "correct": 0
  },
@@ -55836,30 +54889,6 @@
   "question": "„Fun” i „funny” znače isto.",
   "correct": false,
   "explanation": "Netočno. „Fun” je zabavno, a „funny” smiješno."
- },
- {
-  "category": "engleski",
-  "type": "upis",
-  "question": "Kako se na engleskom kaže „prijatelj”?",
-  "answers": [
-   "friend"
-  ]
- },
- {
-  "category": "engleski",
-  "type": "upis",
-  "question": "Napiši prošlo vrijeme glagola „see”.",
-  "answers": [
-   "saw"
-  ]
- },
- {
-  "category": "engleski",
-  "type": "upis",
-  "question": "Napiši prošlo vrijeme glagola „take”.",
-  "answers": [
-   "took"
-  ]
  },
  {
   "category": "engleski",
@@ -56748,17 +55777,6 @@
  },
  {
   "category": "gastro",
-  "question": "Na kojem je otoku domovina pošipa?",
-  "answers": [
-   "Korčuli",
-   "Hvaru",
-   "Braču"
-  ],
-  "correct": 0,
-  "explanation": "Potječe iz okolice Čare i Smokvice."
- },
- {
-  "category": "gastro",
   "question": "U kojem se mjestu na Korčuli uzgaja grk?",
   "answers": [
    "Lumbardi",
@@ -56774,16 +55792,6 @@
    "babić",
    "teran",
    "frankovka"
-  ],
-  "correct": 0
- },
- {
-  "category": "gastro",
-  "question": "Koja se bijela sorta uzgaja u Vrbniku na Krku?",
-  "answers": [
-   "žlahtina",
-   "vugava",
-   "bogdanuša"
   ],
   "correct": 0
  },
@@ -56867,16 +55875,6 @@
   ],
   "correct": 0,
   "explanation": "Orasi se beru oko Ivanja, dok su još zeleni."
- },
- {
-  "category": "gastro",
-  "question": "Kako se zove samoborski kolač s kremom između listova lisnatog tijesta?",
-  "answers": [
-   "samoborska kremšnita",
-   "rožata",
-   "makarana"
-  ],
-  "correct": 0
  },
  {
   "category": "gastro",
@@ -57025,20 +56023,6 @@
  },
  {
   "category": "gastro",
-  "type": "istina",
-  "question": "Dingač je prvo zaštićeno vino u Hrvatskoj (1961.).",
-  "correct": true,
-  "explanation": "Točno."
- },
- {
-  "category": "gastro",
-  "type": "istina",
-  "question": "Paški sir radi se od kozjeg mlijeka.",
-  "correct": false,
-  "explanation": "Netočno. Radi se od mlijeka paške ovce."
- },
- {
-  "category": "gastro",
   "type": "upis",
   "question": "Kako se zove dalmatinsko jelo od govedine marinirane u octu i kuhane u umaku?",
   "answers": [
@@ -57145,16 +56129,6 @@
    "babić (Primošten)",
    "plavac mali (Pelješac)"
   ]
- },
- {
-  "category": "gastro",
-  "type": "vise",
-  "question": "Koja se sorta uzgaja na većoj površini u Hrvatskoj: graševina ili plavac mali?",
-  "answers": [
-   "graševina",
-   "plavac mali"
-  ],
-  "correct": 0
  },
  {
   "category": "gastro",
@@ -57417,17 +56391,6 @@
  },
  {
   "category": "matura",
-  "question": "Tko je autor zbirke „Preobraženja” (1920.), vrhunca hrvatskog ekspresionizma?",
-  "answers": [
-   "Antun Branko Šimić",
-   "Tin Ujević",
-   "Miroslav Krleža"
-  ],
-  "correct": 0,
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
   "question": "Koja je zbirka Milana Begovića 1900. izazvala skandal i obilježila početak hrvatske moderne?",
   "answers": [
    "Knjiga Boccadoro",
@@ -57489,17 +56452,6 @@
    "Emma",
    "Anna",
    "Nora"
-  ],
-  "correct": 0,
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
-  "question": "Tko je autor „Preobrazbe”, u kojoj se Gregor Samsa pretvori u kukca?",
-  "answers": [
-   "Franz Kafka",
-   "Thomas Mann",
-   "Albert Camus"
   ],
   "correct": 0,
   "label": "🎓 Matura"
@@ -57659,17 +56611,6 @@
    "jedanaesterac",
    "deseterac",
    "dvanaesterac (aleksandrinac)"
-  ],
-  "correct": 0,
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
-  "question": "Koja je pjesnička vrsta od 14 stihova, dva katrena i dvije tercine?",
-  "answers": [
-   "sonet",
-   "rondel",
-   "glosa"
   ],
   "correct": 0,
   "label": "🎓 Matura"
@@ -58374,18 +57315,6 @@
  },
  {
   "category": "matura",
-  "question": "Koje je godine srušen Berlinski zid?",
-  "answers": [
-   "1989.",
-   "1991.",
-   "1987."
-  ],
-  "correct": 0,
-  "explanation": "9. studenoga 1989.",
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
   "question": "Koje je godine Hrvatska postala članica NATO-a?",
   "answers": [
    "2009.",
@@ -58889,17 +57818,6 @@
  },
  {
   "category": "matura",
-  "question": "Koja dušična baza zamjenjuje timin u RNA?",
-  "answers": [
-   "uracil",
-   "citozin",
-   "gvanin"
-  ],
-  "correct": 0,
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
   "question": "Koliko kromosoma ima ljudska tjelesna stanica?",
   "answers": [
    "46",
@@ -58908,17 +57826,6 @@
   ],
   "correct": 0,
   "explanation": "Spolne stanice imaju 23.",
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
-  "question": "Kako se zove dioba stanice kojom nastaju spolne stanice s upola manjim brojem kromosoma?",
-  "answers": [
-   "mejoza",
-   "mitoza",
-   "amitoza"
-  ],
-  "correct": 0,
   "label": "🎓 Matura"
  },
  {
@@ -58969,17 +57876,6 @@
  },
  {
   "category": "matura",
-  "question": "Koja žlijezda luči hormon rasta?",
-  "answers": [
-   "hipofiza",
-   "štitnjača",
-   "nadbubrežna žlijezda"
-  ],
-  "correct": 0,
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
   "question": "Gdje se u bubregu filtrira krv?",
   "answers": [
    "u glomerulu (Malpighijevo tjelešce)",
@@ -59010,17 +57906,6 @@
   ],
   "correct": 0,
   "explanation": "Pepsin razgrađuje bjelančevine u želucu.",
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
-  "question": "U kojem se dijelu probavnog sustava apsorbira najviše hranjivih tvari?",
-  "answers": [
-   "u tankom crijevu",
-   "u želucu",
-   "u debelom crijevu"
-  ],
-  "correct": 0,
   "label": "🎓 Matura"
  },
  {
@@ -59244,17 +58129,6 @@
  },
  {
   "category": "matura",
-  "question": "Koja je mjerna jedinica sile?",
-  "answers": [
-   "njutn (N)",
-   "džul (J)",
-   "vat (W)"
-  ],
-  "correct": 0,
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
   "question": "Koliko iznosi brzina svjetlosti u vakuumu (približno)?",
   "answers": [
    "300 000 km/s",
@@ -59285,18 +58159,6 @@
    "farad (F)"
   ],
   "correct": 0,
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
-  "question": "Što opisuje formula E = mc²?",
-  "answers": [
-   "ekvivalentnost mase i energije",
-   "kinetičku energiju",
-   "Newtonov zakon gravitacije"
-  ],
-  "correct": 0,
-  "explanation": "Albert Einstein, 1905.",
   "label": "🎓 Matura"
  },
  {
@@ -59483,18 +58345,6 @@
  },
  {
   "category": "matura",
-  "question": "Kolika je površina kruga polumjera r?",
-  "answers": [
-   "r²π",
-   "2rπ",
-   "rπ"
-  ],
-  "correct": 0,
-  "explanation": "Opseg je 2rπ.",
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
   "question": "Kako se zove niz u kojem je svaki član zbroj dvaju prethodnih (1, 1, 2, 3, 5, 8…)?",
   "answers": [
    "Fibonaccijev niz",
@@ -59502,18 +58352,6 @@
    "geometrijski niz"
   ],
   "correct": 0,
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
-  "question": "Koliki je zbroj prvih 100 prirodnih brojeva?",
-  "answers": [
-   "5050",
-   "5000",
-   "10 100"
-  ],
-  "correct": 0,
-  "explanation": "Gaussova dosjetka: 100 · 101 / 2.",
   "label": "🎓 Matura"
  },
  {
@@ -59556,13 +58394,6 @@
   "question": "Broj 1 je prost broj.",
   "correct": false,
   "explanation": "Prost broj ima točno dva djelitelja, a 1 ima samo jedan.",
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
-  "type": "istina",
-  "question": "π je iracionalan broj.",
-  "correct": true,
   "label": "🎓 Matura"
  },
  {
@@ -59627,29 +58458,6 @@
   ],
   "correct": 0,
   "explanation": "Lat. „Cogito, ergo sum”.",
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
-  "question": "Tko je napisao „Državu” u kojoj se nalazi alegorija o špilji?",
-  "answers": [
-   "Platon",
-   "Aristotel",
-   "Sokrat"
-  ],
-  "correct": 0,
-  "explanation": "Sokrat nije ništa napisao.",
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
-  "question": "Koji je filozof bio učitelj Aleksandra Velikog?",
-  "answers": [
-   "Aristotel",
-   "Platon",
-   "Diogen"
-  ],
-  "correct": 0,
   "label": "🎓 Matura"
  },
  {
@@ -59860,29 +58668,6 @@
  },
  {
   "category": "matura",
-  "question": "Na koliko godina se bira predsjednik Republike Hrvatske?",
-  "answers": [
-   "5",
-   "4",
-   "6"
-  ],
-  "correct": 0,
-  "explanation": "Najviše dva puta.",
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
-  "question": "Što je inflacija?",
-  "answers": [
-   "opći rast razine cijena",
-   "pad cijena",
-   "rast nezaposlenosti"
-  ],
-  "correct": 0,
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
   "question": "Kako se naziva ukupna vrijednost dobara i usluga proizvedenih u državi u jednoj godini?",
   "answers": [
    "BDP (bruto domaći proizvod)",
@@ -59890,18 +58675,6 @@
    "bilanca plaćanja"
   ],
   "correct": 0,
-  "label": "🎓 Matura"
- },
- {
-  "category": "matura",
-  "question": "Koja institucija vodi monetarnu politiku europodručja?",
-  "answers": [
-   "Europska središnja banka",
-   "Europska komisija",
-   "Svjetska banka"
-  ],
-  "correct": 0,
-  "explanation": "Sjedište je u Frankfurtu.",
   "label": "🎓 Matura"
  },
  {
@@ -67337,5 +66110,1238 @@
   ],
   "correct": 3,
   "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "domovina",
+  "question": "Tko je 1990. postao predsjednik prvog višestranačkog Hrvatskog sabora?",
+  "answers": [
+   "Žarko Domljan",
+   "Stjepan Mesić",
+   "Vladimir Šeks"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "domovina",
+  "question": "Kada je osnovan Zbor narodne garde?",
+  "answers": [
+   "u travnju 1991.",
+   "u lipnju 1990.",
+   "u siječnju 1992."
+  ],
+  "correct": 0,
+  "explanation": "Smotra je održana 28. svibnja 1991. na stadionu u Kranjčevićevoj.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "domovina",
+  "question": "Kako se zvao francuski dragovoljac ubijen na Ovčari 1991.?",
+  "answers": [
+   "Jean-Michel Nicolier",
+   "Blago Zadro",
+   "Siniša Glavašević"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "domovina",
+  "type": "istina",
+  "question": "Hrvatska je postala članica Ujedinjenih naroda 22. svibnja 1992.",
+  "correct": true,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "gastro",
+  "question": "Koja je autohtona bijela sorta s Hvara?",
+  "answers": [
+   "bogdanuša",
+   "grk",
+   "žlahtina"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "gastro",
+  "question": "Što je gemišt?",
+  "answers": [
+   "vino pomiješano s mineralnom vodom",
+   "rakija s medom",
+   "kuhano vino sa začinima"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "gastro",
+  "question": "Kako se zove zagorski kolač od kukuruznog brašna, sira i vrhnja?",
+  "answers": [
+   "zlevanka",
+   "bučnica",
+   "štrukli"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "gastro",
+  "question": "Od čega se radi bučnica?",
+  "answers": [
+   "od tikve i svježeg sira",
+   "od krumpira i luka",
+   "od kiselog kupusa"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "gastro",
+  "type": "upis",
+  "question": "Kako se zove istarska „juha” od crnog vina, maslinova ulja i prepečenog kruha, koja se pije iz bukaleta?",
+  "answers": [
+   "supa",
+   "istarska supa"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "gastro",
+  "type": "istina",
+  "question": "Maraschino se u Zadru proizvodi još od 16. stoljeća.",
+  "correct": true,
+  "explanation": "Prvi su ga radili dominikanci.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "jezik",
+  "question": "Kako se pravilno piše?",
+  "answers": [
+   "uopće",
+   "uopšte",
+   "u opće"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "jezik",
+  "question": "Kako se pravilno piše?",
+  "answers": [
+   "bez veze",
+   "bezveze",
+   "bes veze"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "jezik",
+  "question": "Što znači riječ „hrđa”?",
+  "answers": [
+   "korozija željeza",
+   "vrsta gljive",
+   "nemir"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "jezik",
+  "type": "upis",
+  "question": "Kako se hrvatskom riječju kaže „lift”?",
+  "answers": [
+   "dizalo"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "engleski",
+  "question": "Koji je particip (past participle) glagola „choose”?",
+  "answers": [
+   "chosen",
+   "chose",
+   "choosed"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "engleski",
+  "question": "Koji je oblik prošlog vremena glagola „catch”?",
+  "answers": [
+   "caught",
+   "catched",
+   "cought"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "engleski",
+  "question": "Što znači „to rely on”?",
+  "answers": [
+   "osloniti se na",
+   "odmoriti se",
+   "ponoviti"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "engleski",
+  "question": "Što znači idiom „to spill the beans”?",
+  "answers": [
+   "odati tajnu",
+   "prosuti hranu",
+   "pogriješiti"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "engleski",
+  "question": "Što znači idiom „once in a blue moon”?",
+  "answers": [
+   "vrlo rijetko",
+   "svake noći",
+   "za punog mjeseca"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "engleski",
+  "question": "Dovrši: „I've been waiting ___ two hours.”",
+  "answers": [
+   "for",
+   "since",
+   "during"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "engleski",
+  "question": "Koja je rečenica točna?",
+  "answers": [
+   "There are fewer people here.",
+   "There are less people here.",
+   "There is fewer people here."
+  ],
+  "correct": 0,
+  "explanation": "Fewer ide uz brojive imenice.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "engleski",
+  "question": "Što znači „embarrassed”?",
+  "answers": [
+   "posramljen",
+   "trudna",
+   "umoran"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "engleski",
+  "type": "upis",
+  "question": "Napiši množinu riječi „knife”.",
+  "answers": [
+   "knives"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "engleski",
+  "type": "istina",
+  "question": "Riječ „news” u engleskom se slaže s glagolom u jednini.",
+  "correct": true,
+  "explanation": "Kaže se „The news is good.”",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "jezici",
+  "question": "Što na talijanskom znači „camera”?",
+  "answers": [
+   "soba",
+   "kamera",
+   "kamenje"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "jezici",
+  "question": "Što na njemačkom znači „Rathaus”?",
+  "answers": [
+   "gradska vijećnica",
+   "kuća štakora",
+   "bolnica"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "jezici",
+  "question": "Koji su službeni jezici Belgije?",
+  "answers": [
+   "nizozemski, francuski i njemački",
+   "francuski i engleski",
+   "nizozemski i engleski"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "jezici",
+  "question": "Iz kojeg je jezika k nama stigla riječ „kiosk”?",
+  "answers": [
+   "iz turskog",
+   "iz francuskog",
+   "iz njemačkog"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "jezici",
+  "type": "upis",
+  "question": "Kako se na njemačkom kaže „molim”?",
+  "answers": [
+   "Bitte",
+   "bitte"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "jezici",
+  "type": "istina",
+  "question": "Baskijski jezik nije srodan nijednom drugom poznatom jeziku.",
+  "correct": true,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zagreb",
+  "question": "Tko je autor skulpture „Prizemljeno sunce” u Bogovićevoj ulici?",
+  "answers": [
+   "Ivan Kožarić",
+   "Vojin Bakić",
+   "Dušan Džamonja"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zagreb",
+  "question": "Kako se zove zagrebačka zračna luka?",
+  "answers": [
+   "Zračna luka Franjo Tuđman",
+   "Zračna luka Ivan Meštrović",
+   "Zračna luka Nikola Tesla"
+  ],
+  "correct": 0,
+  "explanation": "Zagrepčani je zovu i Pleso.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zagreb",
+  "question": "U kojem je dijelu grada jezero Bundek?",
+  "answers": [
+   "u Novom Zagrebu",
+   "u Dubravi",
+   "na Trešnjevci"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zagreb",
+  "type": "upis",
+  "question": "Kako se kraticom zove zagrebački gradski prijevoznik?",
+  "answers": [
+   "ZET"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zagreb",
+  "type": "istina",
+  "question": "Botanički vrt dio je Lenucijeve potkove.",
+  "correct": true,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "dalmacija",
+  "question": "Koji je slap na Krki poznat po nizu malih slapova zvanih „ogrlice”?",
+  "answers": [
+   "Roški slap",
+   "Skradinski buk",
+   "Manojlovac"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "dalmacija",
+  "question": "Kako se zove dubrovačka tvrđava na stijeni nad morem, izvan gradskih zidina?",
+  "answers": [
+   "Lovrijenac",
+   "Revelin",
+   "Minčeta"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "dalmacija",
+  "question": "Koja je kula najviša točka dubrovačkih zidina?",
+  "answers": [
+   "Minčeta",
+   "Bokar",
+   "Revelin"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "dalmacija",
+  "question": "Kako se zove ljetni festival na kojem se u Dioklecijanovoj palači izvode opere?",
+  "answers": [
+   "Splitsko ljeto",
+   "Dubrovačke ljetne igre",
+   "Zadarske noći"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "dalmacija",
+  "type": "upis",
+  "question": "Kako se zove splitska šetnica s palmama ispred Dioklecijanove palače?",
+  "answers": [
+   "Riva",
+   "splitska riva"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "dalmacija",
+  "type": "istina",
+  "question": "Kaštela su niz od sedam naselja između Splita i Trogira.",
+  "correct": true,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "slavonija",
+  "question": "Koja je najviša planina Slavonije?",
+  "answers": [
+   "Psunj",
+   "Papuk",
+   "Krndija"
+  ],
+  "correct": 0,
+  "explanation": "Vrh Brezovo polje visok je 984 m.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "slavonija",
+  "question": "Kako se zove sveučilište u Osijeku?",
+  "answers": [
+   "Sveučilište Josipa Jurja Strossmayera",
+   "Sveučilište Ruđera Boškovića",
+   "Sveučilište Franje Kuhača"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "slavonija",
+  "question": "Koji je osječki skladatelj i etnomuzikolog skupljao hrvatske narodne napjeve?",
+  "answers": [
+   "Franjo Kuhač",
+   "Vatroslav Lisinski",
+   "Ivan Zajc"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "slavonija",
+  "question": "Čiji je dvorac u Našicama?",
+  "answers": [
+   "obitelji Pejačević",
+   "obitelji Eltz",
+   "obitelji Odescalchi"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "slavonija",
+  "type": "upis",
+  "question": "Kako se zove srednjovjekovna utvrda na Papuku kraj Orahovice?",
+  "answers": [
+   "Ružica grad",
+   "Ružica",
+   "Ružica-grad"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "slavonija",
+  "type": "upis",
+  "question": "Koja rijeka teče kroz Vinkovce?",
+  "answers": [
+   "Bosut"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "slavonija",
+  "type": "istina",
+  "question": "Kopački rit jedna je od najvećih riječnih močvara u Europi.",
+  "correct": true,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "istra",
+  "question": "Koja je najdulja rijeka u Istri?",
+  "answers": [
+   "Mirna",
+   "Raša",
+   "Dragonja"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "istra",
+  "question": "Koja rijeka u Istri čini dio granice sa Slovenijom?",
+  "answers": [
+   "Dragonja",
+   "Mirna",
+   "Raša"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "istra",
+  "question": "Na kojem je otočiću u Puntarskoj dragi na Krku franjevački samostan?",
+  "answers": [
+   "Košljun",
+   "Galešnjak",
+   "Susak"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "istra",
+  "question": "Na kojem je otoku gradić Osor?",
+  "answers": [
+   "Cresu",
+   "Lošinju",
+   "Krku"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "istra",
+  "type": "upis",
+  "question": "Kako se zove zaštićeni rt na najjužnijem dijelu Istre?",
+  "answers": [
+   "Kamenjak",
+   "rt Kamenjak",
+   "Premanturski rt"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "istra",
+  "type": "istina",
+  "question": "Limski kanal dug je oko 10 kilometara.",
+  "correct": true,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zagorje",
+  "question": "U kojim je toplicama vodeni park Aquae Vivae?",
+  "answers": [
+   "u Krapinskim Toplicama",
+   "u Tuheljskim Toplicama",
+   "u Stubičkim Toplicama"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zagorje",
+  "question": "Koja je obitelj stoljećima bila vlasnik Trakošćana?",
+  "answers": [
+   "Drašković",
+   "Zrinski",
+   "Oršić"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zagorje",
+  "question": "Koja rijeka čini granicu Hrvatskog zagorja i Slovenije?",
+  "answers": [
+   "Sutla",
+   "Krapina",
+   "Mura"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zagorje",
+  "question": "Tko je napisao zbirku pripovijesti „Pod starimi krovovi”?",
+  "answers": [
+   "Ksaver Šandor Gjalski",
+   "Miroslav Krleža",
+   "Antun Mihanović"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zagorje",
+  "question": "Na kojoj rijeci leži Varaždin?",
+  "answers": [
+   "na Dravi",
+   "na Muri",
+   "na Savi"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zagorje",
+  "type": "upis",
+  "question": "Kako se zove međimurski slojeviti kolač s makom, orasima, jabukama i sirom?",
+  "answers": [
+   "međimurska gibanica",
+   "gibanica",
+   "Međimurska gibanica"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zagorje",
+  "type": "istina",
+  "question": "Hrvatsko zagorje graniči sa Slovenijom.",
+  "correct": true,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "lika",
+  "question": "Kako se zove umjetno jezero u Fužinama?",
+  "answers": [
+   "Bajer",
+   "Lokvarsko jezero",
+   "Kozjak"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "lika",
+  "question": "Na kojoj rijeci leži Ogulin?",
+  "answers": [
+   "na Dobri",
+   "na Kupi",
+   "na Gacki"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "lika",
+  "question": "Kako se zove tunel autoceste A1 kroz Velebit?",
+  "answers": [
+   "Sveti Rok",
+   "Mala Kapela",
+   "Učka"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "lika",
+  "question": "Koja je planina na granici Like i Bosne i Hercegovine?",
+  "answers": [
+   "Plješevica",
+   "Velika Kapela",
+   "Dinara"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "lika",
+  "question": "Koji je nacionalni park osnovan 1999. na Velebitu?",
+  "answers": [
+   "Sjeverni Velebit",
+   "Paklenica",
+   "Risnjak"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "lika",
+  "type": "upis",
+  "question": "Koji je grad sjedište Ličko-senjske županije?",
+  "answers": [
+   "Gospić"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "lika",
+  "type": "istina",
+  "question": "Mala Kapela najdulji je cestovni tunel u Hrvatskoj.",
+  "correct": true,
+  "explanation": "Dug je oko 5,8 km.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "question": "U kojoj se zemlji za Božić podiže golemi slamnati jarac, poznat iz grada Gävlea?",
+  "answers": [
+   "u Švedskoj",
+   "u Norveškoj",
+   "u Finskoj"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "question": "Koja je pjevačica otpjevala „All I Want for Christmas Is You”?",
+  "answers": [
+   "Mariah Carey",
+   "Whitney Houston",
+   "Celine Dion"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "question": "Koji je sastav otpjevao „Last Christmas”?",
+  "answers": [
+   "Wham!",
+   "Queen",
+   "ABBA"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "question": "Koji se blagdan slavi 28. prosinca?",
+  "answers": [
+   "Nevina dječica (Mladenci)",
+   "Sveta obitelj",
+   "Sveti Ivan apostol"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "type": "upis",
+  "question": "Kako se zove posljednji dan u godini, 31. prosinca?",
+  "answers": [
+   "Silvestrovo",
+   "Stara godina",
+   "Silvestrovo (Stara godina)"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "type": "istina",
+  "question": "„Tiha noć” prevedena je na više od 300 jezika.",
+  "correct": true,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "uskrs",
+  "question": "Koliko dana traje korizma, ne računajući nedjelje?",
+  "answers": [
+   "40",
+   "30",
+   "50"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "uskrs",
+  "question": "Kako se zove blagdan 40 dana nakon Uskrsa?",
+  "answers": [
+   "Uzašašće (Spasovo)",
+   "Tijelovo",
+   "Duhovi"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "uskrs",
+  "question": "Koji se dan nakon Uskrsa slave Duhovi?",
+  "answers": [
+   "pedeseti",
+   "četrdeseti",
+   "trideseti"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "uskrs",
+  "type": "istina",
+  "question": "Tijelovo se uvijek slavi u četvrtak.",
+  "correct": true,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zenski",
+  "question": "Tko je bio kreativni direktor Chanela od 1983. do 2019.?",
+  "answers": [
+   "Karl Lagerfeld",
+   "Tom Ford",
+   "Marc Jacobs"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zenski",
+  "question": "Koja je modna kuća poznata po bež kariranom uzorku na podstavi trenčkota?",
+  "answers": [
+   "Burberry",
+   "Gucci",
+   "Hermès"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zenski",
+  "question": "Po kojoj je boji prepoznatljiv Valentino?",
+  "answers": [
+   "crvenoj",
+   "plavoj",
+   "zelenoj"
+  ],
+  "correct": 0,
+  "explanation": "Nijansa se i zove „Valentino crvena”.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zenski",
+  "question": "Kako se kemijski zove vitamin C u serumima za lice?",
+  "answers": [
+   "askorbinska kiselina",
+   "niacinamid",
+   "retinol"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zenski",
+  "type": "upis",
+  "question": "Kako se zove tehnika šminkanja kod koje se puder ostavi da „odstoji” na licu pa se otrese?",
+  "answers": [
+   "baking",
+   "bejking"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zenski",
+  "type": "istina",
+  "question": "Niacinamid je oblik vitamina B3.",
+  "correct": true,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "majstori",
+  "question": "Što štiti instalaciju od preopterećenja i kratkog spoja?",
+  "answers": [
+   "automatski osigurač",
+   "FID sklopka",
+   "grebenasta sklopka"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "majstori",
+  "question": "Kojom se oznakom označava zaštita uređaja od prašine i vode, npr. 44?",
+  "answers": [
+   "IP oznakom",
+   "CE oznakom",
+   "ATEX oznakom"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "majstori",
+  "question": "Što se stavlja ispod laminata ili parketa da priguši zvuk i izravna sitne neravnine?",
+  "answers": [
+   "podloga od pjene ili pluta",
+   "estrih",
+   "glet masa"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "majstori",
+  "type": "istina",
+  "question": "Sanitarni silikon za kupaonice obično sadrži sredstvo protiv plijesni.",
+  "correct": true,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "novac",
+  "question": "Što je ETF?",
+  "answers": [
+   "investicijski fond kojim se trguje na burzi",
+   "europski porezni fond",
+   "elektronički prijenos novca"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "novac",
+  "question": "Tko je napisao „Opću teoriju zaposlenosti, kamate i novca” (1936.)?",
+  "answers": [
+   "John Maynard Keynes",
+   "Milton Friedman",
+   "Karl Marx"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "novac",
+  "question": "Kako se zove burzovni indeks 500 velikih američkih tvrtki?",
+  "answers": [
+   "S&P 500",
+   "Dow Jones",
+   "Nikkei"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "novac",
+  "question": "Koja je država 2021. prva uvela Bitcoin kao zakonsko sredstvo plaćanja?",
+  "answers": [
+   "Salvador",
+   "Venezuela",
+   "Estonija"
+  ],
+  "correct": 0,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "novac",
+  "type": "upis",
+  "question": "Kako se zove plan prihoda i rashoda države ili grada za jednu godinu?",
+  "answers": [
+   "proračun",
+   "budžet"
+  ],
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "novac",
+  "type": "istina",
+  "question": "Euro se koristi i u nekim državama izvan Europske unije, npr. u Crnoj Gori.",
+  "correct": true,
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "f1",
+  "question": "Tko je osvojio naslov svjetskog prvaka Formule 1 2026.?",
+  "answers": [
+   "Kimi Antonelli",
+   "Lando Norris",
+   "Max Verstappen"
+  ],
+  "correct": 0,
+  "explanation": "Mercedesov vozač postao je prvi talijanski prvak nakon 73 godine i najmlađi prvak u povijesti.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "matura",
+  "type": "istina",
+  "question": "Svaki prost broj veći od 2 je neparan.",
+  "correct": true,
+  "explanation": "Točno. Jedini paran prost broj je 2.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko dijagonala ima šesterokut?",
+  "answers": [
+   "9",
+   "6",
+   "12"
+  ],
+  "correct": 0,
+  "explanation": "Formula je n(n − 3)/2, dakle 6 · 3 / 2 = 9.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Koji hormon luči nadbubrežna žlijezda u stresnim situacijama?",
+  "answers": [
+   "adrenalin",
+   "melatonin",
+   "tiroksin"
+  ],
+  "correct": 0,
+  "explanation": "Ubrzava rad srca i disanje („bori se ili bježi”).",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Na koliko se godina bira Hrvatski sabor?",
+  "answers": [
+   "4",
+   "5",
+   "6"
+  ],
+  "correct": 0,
+  "explanation": "Predsjednik Republike bira se na pet godina.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove škola koju je Aristotel osnovao u Ateni?",
+  "answers": [
+   "Licej",
+   "Akademija",
+   "Stoa"
+  ],
+  "correct": 0,
+  "explanation": "Akademiju je osnovao Platon, a Stou Zenon.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "U kojem se gradu nalazi Sud Europske unije?",
+  "answers": [
+   "Luxembourg",
+   "Strasbourg",
+   "Bruxelles"
+  ],
+  "correct": 0,
+  "explanation": "U Strasbourgu zasjeda Europski parlament.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Tko je autor romana „Buddenbrookovi” o propasti jedne trgovačke obitelji?",
+  "answers": [
+   "Thomas Mann",
+   "Hermann Hesse",
+   "Günter Grass"
+  ],
+  "correct": 0,
+  "explanation": "Za njega je 1929. dobio Nobelovu nagradu.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Tko je autor zbirke pjesama „Ojađeno zvono”?",
+  "answers": [
+   "Tin Ujević",
+   "Antun Branko Šimić",
+   "Dobriša Cesarić"
+  ],
+  "correct": 0,
+  "explanation": "Zbirka je objavljena 1933.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove sinteza proteina na ribosomima prema zapisu mRNA?",
+  "answers": [
+   "translacija",
+   "transkripcija",
+   "replikacija"
+  ],
+  "correct": 0,
+  "explanation": "Transkripcija je prepisivanje DNA u mRNA.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove pigment u crvenim krvnim stanicama koji prenosi kisik?",
+  "answers": [
+   "hemoglobin",
+   "mioglobin",
+   "klorofil"
+  ],
+  "correct": 0,
+  "explanation": "Sadrži željezo, zato je krv crvena.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Koji organ proizvodi žuč?",
+  "answers": [
+   "jetra",
+   "žučni mjehur",
+   "gušterača"
+  ],
+  "correct": 0,
+  "explanation": "Žučni mjehur žuč samo pohranjuje.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je obujam kugle polumjera r?",
+  "answers": [
+   "4/3 · r³π",
+   "4 · r²π",
+   "r³π"
+  ],
+  "correct": 0,
+  "explanation": "4r²π je oplošje kugle.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove strofa od osam stihova?",
+  "answers": [
+   "oktava",
+   "sestina",
+   "tercina"
+  ],
+  "correct": 0,
+  "explanation": "Sestina ima šest, a tercina tri stiha.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Tko je 1896. otkrio radioaktivnost proučavajući soli urana?",
+  "answers": [
+   "Henri Becquerel",
+   "Marie Curie",
+   "Ernest Rutherford"
+  ],
+  "correct": 0,
+  "explanation": "Nobelovu nagradu 1903. podijelio je s Pierreom i Marie Curie.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove istodobna pojava visoke inflacije i gospodarske stagnacije?",
+  "answers": [
+   "stagflacija",
+   "deflacija",
+   "recesija"
+  ],
+  "correct": 0,
+  "explanation": "Pojam je obilježio krizu 1970-ih.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Koje je godine izgrađen Berlinski zid?",
+  "answers": [
+   "1961.",
+   "1949.",
+   "1953."
+  ],
+  "correct": 0,
+  "explanation": "Srušen je 1989.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Koji je francuski egzistencijalist napisao „Biće i ništo”?",
+  "answers": [
+   "Jean-Paul Sartre",
+   "Albert Camus",
+   "Michel Foucault"
+  ],
+  "correct": 0,
+  "explanation": "Odbio je Nobelovu nagradu 1964.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "matura",
+  "question": "Koja je mjerna jedinica električnog kapaciteta?",
+  "answers": [
+   "farad (F)",
+   "henri (H)",
+   "kulon (C)"
+  ],
+  "correct": 0,
+  "explanation": "Nazvan je po Michaelu Faradayu.",
+  "label": "🎓 Matura"
+ },
+ {
+  "category": "s12",
+  "question": "Gdje živi krtica?",
+  "answers": [
+   "Pod zemljom",
+   "Na drvetu",
+   "U vodi"
+  ],
+  "correct": 0,
+  "explanation": "Krtica kopa hodnike i izbacuje krtičnjake."
+ },
+ {
+  "category": "s56",
+  "question": "Koja životinja diše škrgama?",
+  "answers": [
+   "Riba",
+   "Dupin",
+   "Kit"
+  ],
+  "correct": 0,
+  "explanation": "Dupin i kit su sisavci i dišu plućima."
+ },
+ {
+  "category": "ss34",
+  "type": "uljez",
+  "question": "Što nije nukleinska kiselina?",
+  "answers": [
+   "DNK",
+   "mRNK",
+   "tRNK",
+   "Glukoza"
+  ],
+  "correct": 3,
+  "explanation": "Glukoza je ugljikohidrat."
+ },
+ {
+  "category": "s78",
+  "type": "istina",
+  "question": "U binarnom sustavu koriste se samo znamenke 0 i 1.",
+  "correct": true,
+  "explanation": "Točno. Zato se zove binarni (dvojni) sustav."
  }
 ]
