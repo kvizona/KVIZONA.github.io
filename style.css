@@ -606,3 +606,24 @@ body.playing .snow{display:none}
 .bar.off{display:none}
 .matnt{display:flex;align-items:center;gap:10px;margin:6px 0 4px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--card) 92%,transparent);cursor:pointer;font-size:.92rem}
 .matnt input{width:20px;height:20px;accent-color:var(--navy);flex:none}
+/* ===== v55: Ponovi i zapamti, Moj napredak, mobilni raspored ===== */
+.quick{flex-wrap:wrap}
+.cat .prog{display:block;margin-top:3px;font-size:.72rem;color:#14803c;font-weight:600}
+@media (prefers-color-scheme:dark){.cat .prog{color:#4ade80}}
+.progrev{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:8px 0 12px;padding:12px 14px;border-radius:12px;border:1px solid color-mix(in srgb,#14803c 35%,var(--line));background:color-mix(in srgb,#14803c 8%,var(--card))}
+.progrev b{flex-basis:100%;color:var(--navyt)}
+.progtop{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}
+.progbox{display:flex;flex-direction:column;gap:3px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;font-size:.85rem}
+.progbox b{color:var(--navyt);margin-bottom:2px}
+.proglist{display:flex;flex-direction:column;gap:8px}
+.progrow{display:grid;grid-template-columns:1fr auto;gap:2px 8px;font-size:.9rem}
+.progrow .pv{color:var(--muted);font-size:.8rem}
+.pbar{grid-column:1/-1;height:6px;border-radius:99px;background:var(--line);overflow:hidden}
+.pbar i{display:block;height:100%;background:linear-gradient(90deg,#c8102e,#f4b740 50%,#14803c);background-size:200% 100%}
+@media (max-width:600px){
+  .modes.row4{display:grid;grid-template-columns:1fr 1fr;overflow:visible;margin:0 0 8px;padding:0;scroll-snap-type:none}
+  .modes.row4 .mode{flex:none;min-height:0}
+}
+.scene-cap{transition:opacity .8s ease}
+.scene-cap.fade{opacity:0}
+@media (max-width:600px){.quick{display:grid;grid-template-columns:1fr 1fr;gap:8px}.quick .ghost.small{width:100%;margin:0}}

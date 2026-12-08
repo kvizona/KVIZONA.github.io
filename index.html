@@ -45,6 +45,8 @@
       <div class="quick">
         <button class="ghost small hidden" id="weekBtn" type="button">🏆 Tjedna ljestvica</button>
         <button class="ghost small" id="badgeBtn" type="button">🏅 Moje značke</button>
+        <button class="ghost small" id="progBtn" type="button">📊 Moj napredak</button>
+        <button class="ghost small hidden" id="reviewBtn" type="button">🔁 Ponovi i zapamti</button>
       </div>
       <div class="modes row4">
         <button class="mode mix" id="mixBtn" type="button"><b>🎲 Miks</b><span>10 pitanja iz svega</span></button>
@@ -111,6 +113,17 @@
     <p class="sub" id="badgeInfo"></p>
     <div class="badges" id="badgeList"></div>
     <p class="hint">Značke se spremaju u ovom pregledniku.</p>
+  </section>
+
+  <section id="napredak" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <h2 class="h0">📊 Moj napredak</h2>
+    <p class="sub" id="progSum"></p>
+    <div class="progrev" id="progRev"></div>
+    <div id="progTop"></div>
+    <h3 class="mathd">Sve odigrane kategorije</h3>
+    <div class="proglist" id="progList"></div>
+    <p class="hint">Napredak se sprema u ovom pregledniku.</p>
   </section>
 
   <section id="matura" class="card hidden">

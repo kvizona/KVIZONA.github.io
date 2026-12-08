@@ -157,7 +157,7 @@ async function rpc(name, body){
 function usePool(rows){
   Object.keys(POOL).forEach(k => delete POOL[k]);
   rows.filter(valid).forEach(q=>(POOL[q.category] ||= []).push(q));
-  buildMenu(); drawMaturaBtn(); drawDaily(); drawStreak(); drawBadgeBtn(); drawRecent();
+  REV_INDEX = null; buildMenu(); drawMaturaBtn(); drawReviewBtn(); drawDaily(); drawStreak(); drawBadgeBtn(); drawRecent();
   if($("catSearch").value.trim()) filterCats();
 }
 async function load(){
@@ -198,12 +198,106 @@ const HARD_CATS = new Set(["automoto","hp","tolkien","domace","marvel","starwars
 const GROUP_COL = {opce:"#1e2a5e", znanost:"#0f766e", zabava:"#7c3aed", sportfan:"#c2410c", fan:"#9d174d", hr:"#c8102e", jezici:"#0369a1", kraj:"#15803d", blagdani:"#b45309", zivot:"#a16207", skola:"#2563eb", ostalo:"#6b7280"};
 function tile(box,key,c){
   const n = (POOL[key]||[]).length; if(!n) return;
-  const b = el("button","cat"); b.type = "button";
+  const b = el("button","cat"); b.type = "button"; b.dataset.key = key;
   b.append(el("i",null,c.i), el("b",null,c.n));   // broj pitanja prikazuje se samo u Maturi
+  const pl = progLine(key); if(pl) b.append(el("small","prog", pl));
   if(NEW_CATS[key]) b.append(el("em","ctag new", NEW_CATS[key]));
   else if(HARD_CATS.has(key)) b.append(el("em","ctag hard","Teško"));
   b.addEventListener("click",()=>start(key)); box.appendChild(b);
 }
+// ===== Ponovi i zapamti: pogrešno odgovorena pitanja vraćaju se nakon 1, 3, 7 i 14 dana =====
+const REV_KEY = "kvizona_review", REV_DAYS = [1, 3, 7, 14];
+let REV_INDEX = null;
+const dayNo = () => { const d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
+function revIndex(){
+  if(REV_INDEX) return REV_INDEX;
+  REV_INDEX = new Map();
+  Object.values(POOL).forEach(list => list.forEach(q => REV_INDEX.set(hashKey(qkey(q)), q)));
+  return REV_INDEX;
+}
+function reviewDue(){
+  const rv = store(REV_KEY) || {}, day = dayNo(), idx = revIndex();
+  return Object.keys(rv).filter(h => rv[h][1] <= day && idx.has(h)).map(h => idx.get(h));
+}
+function trackReview(cur, ok){
+  if(isEvent || !cur || !cur.src || !ALLC[cur.src.category]) return;
+  const rv = store(REV_KEY) || {}, h = hashKey(qkey(cur.src)), day = dayNo();
+  if(!ok) rv[h] = [0, day + REV_DAYS[0]];
+  else if(rv[h] && rv[h][1] <= day){
+    const box = rv[h][0] + 1;
+    if(box >= REV_DAYS.length) delete rv[h]; else rv[h] = [box, day + REV_DAYS[box]];
+  } else return;
+  const keys = Object.keys(rv); if(keys.length > 1500) keys.slice(0, keys.length - 1500).forEach(k => delete rv[k]);
+  store(REV_KEY, rv);
+}
+function drawReviewBtn(){
+  const btn = $("reviewBtn"); if(!btn || !Object.keys(POOL).length) return;
+  const rv = store(REV_KEY) || {}, total = Object.keys(rv).length, due = total ? reviewDue().length : 0;
+  btn.classList.toggle("hidden", !total);
+  btn.disabled = !due;
+  btn.textContent = due ? "🔁 Ponovi i zapamti · " + due : "🔁 U učenju · " + total;
+}
+$("reviewBtn").addEventListener("click", () => start("review"));
+
+// ===== Moj napredak: najbolji rezultat, broj igara i točnost po kategoriji =====
+const PROG_KEY = "kvizona_prog";
+function trackProgress(correct, total){
+  if(isEvent || isDaily || duelVs || lastKey === "mix" || lastKey === "review" || !total) return;
+  const k = lastKey + (lastKey === "matura" && lastSubj ? ":" + lastSubj : "");
+  const p = store(PROG_KEY) || {}, s = p[k] || {n:0, b:0, t:total, c:0, a:0};
+  s.n++; s.c += correct; s.a += total;
+  if(correct / total >= s.b / (s.t || 1)){ s.b = correct; s.t = total; }
+  p[k] = s; store(PROG_KEY, p);
+}
+function progLine(k){
+  const s = (store(PROG_KEY) || {})[k]; if(!s) return "";
+  return "★ " + s.b + "/" + s.t + " · " + s.n + "×";
+}
+function refreshProgTiles(){
+  document.querySelectorAll("#groups .cat").forEach(b => {
+    const k = b.dataset.key; if(!k) return;
+    const pl = progLine(k), old = b.querySelector(".prog");
+    if(pl){ if(old) old.textContent = pl; else b.append(el("small","prog",pl)); } else if(old) old.remove();
+  });
+}
+function progName(k){
+  const [c, sub] = k.split(":");
+  if(c === "matura" && sub){ const s = SUBJ.find(x => x.k === sub); return "🎓 Matura · " + (s ? s.n : sub); }
+  return ALLC[c] ? ALLC[c].i + " " + ALLC[c].n : null;
+}
+// hrvatski oblik uz broj: 1 partiju, 2 partije, 5 partija (11–14 uvijek treći oblik)
+const hrN = (n, one, few, many) => { const t = n % 100, u = n % 10; return t >= 11 && t <= 14 ? many : u === 1 ? one : u >= 2 && u <= 4 ? few : many; };
+function openProgress(){
+  const p = store(PROG_KEY) || {}, rows = Object.entries(p).filter(([k]) => progName(k)).map(([k, s]) => ({k, s, acc: s.a ? s.c / s.a : 0}));
+  const games = rows.reduce((x, r) => x + r.s.n, 0), corr = rows.reduce((x, r) => x + r.s.c, 0), ans = rows.reduce((x, r) => x + r.s.a, 0);
+  $("progSum").textContent = rows.length
+    ? "Odigrao si " + games + " " + hrN(games, "partiju", "partije", "partija") + " u " + rows.length + " " + hrN(rows.length, "kategoriji", "kategorije", "kategorija") + " · točnost " + Math.round(100 * corr / ans) + " %"
+    : "Još nema podataka. Odigraj neku kategoriju i ovdje će se pojaviti tvoj napredak.";
+  const rv = store(REV_KEY) || {}, total = Object.keys(rv).length, due = total ? reviewDue().length : 0;
+  const rb = $("progRev"); rb.replaceChildren();
+  if(total){
+    rb.append(el("b", null, "🔁 Ponovi i zapamti"), el("span", null, due ? "Danas za ponavljanje: " + due + ". Ukupno u učenju: " + total + "." : "U učenju: " + total + ". Sljedeće ponavljanje je uskoro."));
+    if(due){ const go = el("button", "ghost small", "Ponovi sada"); go.type = "button"; go.addEventListener("click", () => start("review")); rb.append(go); }
+  }
+  rb.classList.toggle("hidden", !total);
+  const top = $("progTop"); top.replaceChildren();
+  const enough = rows.filter(r => r.s.a >= 10).sort((a, b) => b.acc - a.acc);
+  if(enough.length >= 2){
+    const box = (title, list) => { const d = el("div", "progbox"); d.append(el("b", null, title)); list.forEach(r => d.append(el("span", null, progName(r.k) + " · " + Math.round(r.acc * 100) + " %"))); return d; };
+    const n = Math.min(3, Math.floor(enough.length / 2));
+    const wrap = el("div", "progtop"); wrap.append(box("💪 Najjače", enough.slice(0, n)), box("🎯 Za vježbu", enough.slice(-n).reverse())); top.append(wrap);
+  }
+  const list = $("progList"); list.replaceChildren();
+  rows.sort((a, b) => b.s.n - a.s.n).forEach(r => {
+    const row = el("div", "progrow"), bar = el("div", "pbar"), fill = el("i");
+    fill.style.width = Math.round(r.acc * 100) + "%"; bar.append(fill);
+    row.append(el("span", "pn", progName(r.k)), el("span", "pv", "★ " + r.s.b + "/" + r.s.t + " · " + r.s.n + "× · " + Math.round(r.acc * 100) + " %"), bar);
+    list.append(row);
+  });
+  show("napredak");
+}
+$("progBtn").addEventListener("click", openProgress);
+
 // Državna matura: zaseban ulaz s izborom predmeta (polje "subj" u pitanju).
 const SUBJ = [
   {k:"mat", n:"Matematika", i:"📐", ob:1}, {k:"hrv", n:"Hrvatski jezik", i:"📖", ob:1}, {k:"eng", n:"Engleski jezik", i:"🇬🇧", ob:1},
@@ -229,6 +323,7 @@ function openMatura(){
       const n = all.filter(q => q.subj===s.k).length; if(n < MIN_SUBJ) return;
       const b = el("button", "cat matcat"); b.type = "button";
       b.append(el("i", null, s.i), el("b", null, s.n), el("small", "cnt", n + " pitanja"));
+      const pl = progLine("matura:" + s.k); if(pl) b.append(el("small", "prog", pl));
       const hasRaz = all.some(q => q.subj===s.k && q.raz);
       b.addEventListener("click", () => hasRaz ? openRazine(s) : start("matura", s.k)); box.append(b);
     });
@@ -289,9 +384,9 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
+function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
   document.body.classList.toggle("playing", id==="game" || id==="end");
-  if(id==="home") drawRecent();
+  if(id==="home"){ drawRecent(); drawReviewBtn(); refreshProgTiles(); }
   if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
 }
 
@@ -393,13 +488,18 @@ function pickLevel(set, size){
 function start(key, subj, raz){
   isDaily = false; duelVs = null; lastSubj = subj || null; lastRaz = raz || null;
   let set, size;
+  if(key==="review"){
+    const due = reviewDue(); if(!due.length){ show("home"); return; }
+    lastKey = "review"; curName = "🔁 Ponovi i zapamti";
+    run = shuffle(due).slice(0, ROUND_MAX).map(q => prep(q)); idx = 0; score = 0; show("game"); render(); return;
+  }
   if(key==="mix"){set = Object.keys(CATS).flatMap(k=>POOL[k]||[]); size = MIX_SIZE; curName = "🎲 Miks";}
   else if(key==="matura" && subj){const s = SUBJ.find(x => x.k===subj) || {i:"🎓", n:"Matura"}; set = (POOL.matura||[]).filter(q => q.subj===subj && (!raz || q.raz===raz)); size = ROUND_MAX; curName = "🎓 Matura · " + s.n + (raz ? " · " + RAZ_N[raz].toLowerCase() : "");}
   else {const c = ALLC[key]; set = POOL[key]||[]; size = ROUND_MAX; curName = c.i + " " + c.n;}
   if(level() !== "mix") curName += " · " + LEVELS[level()];
   if(!set.length) return;
   lastKey = key;
-  if(key!=="mix" && !isEvent){ const r = (store("kvizona_recent") || []).filter(k => k!==key); r.unshift(key); store("kvizona_recent", r.slice(0,3)); }
+  if(key!=="mix" && key!=="review" && !isEvent){ const r = (store("kvizona_recent") || []).filter(k => k!==key); r.unshift(key); store("kvizona_recent", r.slice(0,3)); }
   run = pickLevel(set,size).map(q=>prep(q));
   idx = 0; score = 0; show("game"); render();
 }
@@ -812,6 +912,7 @@ function finish(note, cur){
   drawReport(cur); $("jokers").classList.add("hidden");
   $("score").textContent = "Bodovi: " + score;
   const res = cur.res || {ok:false, pts:0};
+  trackReview(cur, res.ok);
   let v = note.trim();
   if(!v) v = res.ok ? "Točno!" : "Netočno.";
   if(res.ok && res.pts && !/\+\d/.test(v)) v += " +" + res.pts + " bodova.";
@@ -942,6 +1043,7 @@ function next(){
     $("rankIco").textContent = rk[0]; $("rankName").textContent = rk[1];
     $("stCorrect").textContent = correct + "/" + run.length; $("stCombo").textContent = bestCombo ? "🔥 " + bestCombo : "–";
     $("stPct").textContent = Math.round(pct*100) + " %";
+    trackProgress(correct, run.length);
     const streak = bumpStreak();
     const grid = run.map(r => !r.res || !r.res.ok ? "🟥" : r.res.pts<10 ? "🟨" : "🟩").join("");
     const title = isDaily ? "Dnevni izazov " + pretty(today()) : curName.replace(/^\S+\s/,"");
@@ -949,8 +1051,8 @@ function next(){
     lastShare = "Kvizona 🇭🇷 · " + title + "\n" + score + "/" + max + (streak>1 ? " · 🔥" + streak : "") + "\n" + grid + "\n" + location.origin + location.pathname.replace(/index\.html$/,"");
     if(isDaily) store("kvizona_daily", {date: today(), score, text: lastShare});
     if(window.KvizonaAccount) window.KvizonaAccount.saveResult({
-      day: today(), mode: isDaily ? "dnevni" : lastKey==="mix" ? "miks" : "kategorija",
-      category: isDaily || lastKey==="mix" ? "mix" : lastKey, score, max,
+      day: today(), mode: isDaily ? "dnevni" : lastKey==="mix" || lastKey==="review" ? "miks" : "kategorija",
+      category: isDaily || lastKey==="mix" || lastKey==="review" ? "mix" : lastKey, score, max,
       correct: run.filter(r => r.res && r.res.ok).length, total: run.length,
       answers: run.map(r => ({c: r.cat, ok: !!(r.res && r.res.ok)}))
     });
@@ -1193,7 +1295,7 @@ function openBadges(){
 function endExtras(max){
   const s = loadStats(), correct = run.filter(r => r.res && r.res.ok).length;
   s.rounds++;
-  if(lastKey !== "mix" && !isDaily) s.cats[lastKey] = true;
+  if(lastKey !== "mix" && lastKey !== "review" && !isDaily) s.cats[lastKey] = true;
   if(isDaily) s.daily++;
   if(correct === run.length){ s.perfect++; if(FAN[lastKey] && !isDaily) s.fanPerfect[lastKey] = true; }
   // dvoboj

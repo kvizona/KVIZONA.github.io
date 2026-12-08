@@ -29,6 +29,8 @@
   };
   const ROT = ["vodotoranj", "velebit", "dvorac", "bascanska", "srebrni", "arena", "plitvice", "dubrovnik", "more", "svemir"];
   const A = document.getElementById("bgA"), B = document.getElementById("bgB"), cap = document.getElementById("sceneCap");
+  let capT = 0;   // natpis s imenom pozadine pokaže se 5 sekundi pa nestane
+  const showCap = t => { cap.textContent = t; cap.classList.remove("fade"); clearTimeout(capT); capT = setTimeout(() => cap.classList.add("fade"), 5000); };
   if(!A || !B) return;
   const r = new Uint32Array(1); crypto.getRandomValues(r);
   let i = r[0] % ROT.length, cur = ROT[i], front = A, back = B, timer = null;
@@ -38,14 +40,14 @@
     if(!SCENES[key] || key === cur) return;
     cur = key; paint(back, key);
     const img = new Image(); img.src = "bg/" + SCENES[key][0];
-    const swap = () => { if(cur !== key) return; back.classList.add("on"); front.classList.remove("on"); [front, back] = [back, front]; if(cap) cap.textContent = "📍 " + SCENES[key][1]; };
+    const swap = () => { if(cur !== key) return; back.classList.add("on"); front.classList.remove("on"); [front, back] = [back, front]; if(cap) showCap("📍 " + SCENES[key][1]); };
     if(img.complete) swap(); else img.onload = swap;
   }
   function rotate(){
     if(timer || still) return;
     timer = setInterval(() => { if(document.hidden) return; i = (i + 1) % ROT.length; go(ROT[i]); }, 20000);
   }
-  paint(front, cur); front.classList.add("on"); if(cap) cap.textContent = "📍 " + SCENES[cur][1];
+  paint(front, cur); front.classList.add("on"); if(cap) showCap("📍 " + SCENES[cur][1]);
   rotate();
   // Doba dana (približno za Hrvatsku): jutro, dan, zalazak, noć
   const RISE = [7.5,7.0,6.3,6.3,5.5,5.1,5.2,5.8,6.5,7.1,6.9,7.4], SET = [16.5,17.3,18.0,19.7,20.3,20.7,20.7,20.2,19.3,18.3,16.6,16.2];
