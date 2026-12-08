@@ -603,3 +603,6 @@ body.playing .snow{display:none}
 .matgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
 .matcat b{font-size:.95rem}
 .matmix{width:100%;margin-top:14px}
+.bar.off{display:none}
+.matnt{display:flex;align-items:center;gap:10px;margin:6px 0 4px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--card) 92%,transparent);cursor:pointer;font-size:.92rem}
+.matnt input{width:20px;height:20px;accent-color:var(--navy);flex:none}

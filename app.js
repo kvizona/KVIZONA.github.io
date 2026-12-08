@@ -212,6 +212,9 @@ const SUBJ = [
   {k:"umj", n:"Likovna i glazbena umjetnost", i:"🎨"}, {k:"lat", n:"Latinski jezik", i:"📜"}
 ];
 const MIN_SUBJ = 8;
+// Vježba bez štoperice za Maturu (uključena dok je igrač ne isključi; izbor se pamti).
+const noTimerNow = () => lastKey==="matura" && !isDaily && !duelVs && !isEvent && store("kvizona_notimer") !== false;
+$("matNoTimer").addEventListener("change", e => store("kvizona_notimer", e.target.checked));
 function drawMaturaBtn(){
   const n = (POOL.matura||[]).length;
   $("maturaBtn").classList.toggle("hidden", !n);
@@ -219,6 +222,7 @@ function drawMaturaBtn(){
 }
 function openMatura(){
   const all = POOL.matura || [];
+  $("matNoTimer").checked = store("kvizona_notimer") !== false;
   [["matObv", 1], ["matIzb", 0]].forEach(([id, ob]) => {
     const box = $(id); box.replaceChildren();
     SUBJ.filter(s => !!s.ob === !!ob).forEach(s => {
@@ -734,6 +738,9 @@ function render(){
     });
   }
   left = limit; tick(); clearInterval(timer); drawJokers(cur);
+  const nt = noTimerNow();   // Matura bez štoperice: nema odbrojavanja ni džokera za vrijeme
+  $("tbar").classList.toggle("off", nt); $("jkTime").classList.toggle("hidden", nt);
+  if(nt){ if($("jk50").classList.contains("hidden")) $("jokers").classList.add("hidden"); return; }
   timer = setInterval(()=>{
     const before = Math.ceil(left);
     left = Math.max(0,left-0.1); tick();
