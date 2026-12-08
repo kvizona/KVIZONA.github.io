@@ -16,7 +16,7 @@ const POOL = {};
 const EVT = (new URLSearchParams(location.search).get("k") || "").toUpperCase().trim();
 const EVT_ON = REMOTE && /^[A-HJ-NP-Z2-9]{6}$/.test(EVT);
 let isEvent = false, evtData = null, evtName = "";
-let run, idx, score, locked, curName, lastKey = "mix", timer, left, limit;
+let run, idx, score, locked, curName, lastKey = "mix", lastSubj = null, timer, left, limit;
 
 function shuffle(arr, rnd){
   const a = arr.slice(), r = new Uint32Array(a.length);
@@ -157,7 +157,7 @@ async function rpc(name, body){
 function usePool(rows){
   Object.keys(POOL).forEach(k => delete POOL[k]);
   rows.filter(valid).forEach(q=>(POOL[q.category] ||= []).push(q));
-  buildMenu(); drawDaily(); drawStreak(); drawBadgeBtn(); drawRecent();
+  buildMenu(); drawMaturaBtn(); drawDaily(); drawStreak(); drawBadgeBtn(); drawRecent();
   if($("catSearch").value.trim()) filterCats();
 }
 async function load(){
@@ -204,13 +204,41 @@ function tile(box,key,c){
   else if(HARD_CATS.has(key)) b.append(el("em","ctag hard","Teško"));
   b.addEventListener("click",()=>start(key)); box.appendChild(b);
 }
+// Državna matura: zaseban ulaz s izborom predmeta (polje "subj" u pitanju).
+const SUBJ = [
+  {k:"mat", n:"Matematika", i:"📐", ob:1}, {k:"hrv", n:"Hrvatski jezik", i:"📖", ob:1}, {k:"eng", n:"Engleski jezik", i:"🇬🇧", ob:1},
+  {k:"pov", n:"Povijest", i:"🏛️"}, {k:"geo", n:"Geografija", i:"🌍"}, {k:"bio", n:"Biologija", i:"🧬"}, {k:"kem", n:"Kemija", i:"⚗️"},
+  {k:"fiz", n:"Fizika", i:"🔭"}, {k:"fil", n:"Filozofija, psihologija i sociologija", i:"🤔"}, {k:"pol", n:"Politika i gospodarstvo", i:"🏛"},
+  {k:"umj", n:"Likovna i glazbena umjetnost", i:"🎨"}, {k:"lat", n:"Latinski jezik", i:"📜"}
+];
+const MIN_SUBJ = 8;
+function drawMaturaBtn(){
+  const n = (POOL.matura||[]).length;
+  $("maturaBtn").classList.toggle("hidden", !n);
+  if(n) $("maturaSub").textContent = "Vježbaj po predmetima · " + n + " pitanja iz matematike, hrvatskog, engleskog i izbornih predmeta";
+}
+function openMatura(){
+  const all = POOL.matura || [];
+  [["matObv", 1], ["matIzb", 0]].forEach(([id, ob]) => {
+    const box = $(id); box.replaceChildren();
+    SUBJ.filter(s => !!s.ob === !!ob).forEach(s => {
+      const n = all.filter(q => q.subj===s.k).length; if(n < MIN_SUBJ) return;
+      const b = el("button", "cat matcat"); b.type = "button";
+      b.append(el("i", null, s.i), el("b", null, s.n), el("small", "cnt", n + " pitanja"));
+      b.addEventListener("click", () => start("matura", s.k)); box.append(b);
+    });
+  });
+  show("matura");
+}
+$("maturaBtn").addEventListener("click", openMatura);
+$("matMix").addEventListener("click", () => start("matura"));
 // Početna stranica: kategorije su u sklopivim skupinama (window.KVIZONA_GROUPS u categories.js).
 function groupState(){ return Object.fromEntries([...$("groups").children].map(d => [d.dataset.id, d.open])); }
 function buildMenu(){
   const wrap = $("groups"); wrap.replaceChildren();
   const groups = (window.KVIZONA_GROUPS || []).map(g => Object.assign({}, g));
   const placed = new Set(groups.flatMap(g => g.cats));
-  const rest = Object.keys(ALLC).filter(k => !placed.has(k));
+  const rest = Object.keys(ALLC).filter(k => !placed.has(k) && k !== "matura");
   if(rest.length) groups.push({id: "ostalo", n: "Ostalo", i: "✨", cats: rest});
   const saved = store("kvizona_groups");
   groups.forEach(g => {
@@ -241,7 +269,7 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word","karta"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
+function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
   document.body.classList.toggle("playing", id==="game" || id==="end");
   if(id==="home") drawRecent();
   if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
@@ -304,7 +332,7 @@ function drawRecent(){
   if(!keys.length) return;
   box.append(el("p","rtitle","↩️ Nastavi gdje si stao"));
   const row = el("div","rrow");
-  keys.forEach(k => { const b = el("button","rbtn"); b.type = "button"; b.append(el("span","ri",ALLC[k].i), el("span",null,ALLC[k].n)); b.addEventListener("click", () => start(k)); row.append(b); });
+  keys.forEach(k => { const b = el("button","rbtn"); b.type = "button"; b.append(el("span","ri",ALLC[k].i), el("span",null,ALLC[k].n)); b.addEventListener("click", () => k==="matura" ? openMatura() : start(k)); row.append(b); });
   box.append(row);
 }
 function drawDaily(){
@@ -342,10 +370,11 @@ function pickLevel(set, size){
   const first = pick(want, size);
   return first.length >= size ? first : first.concat(pick(set.filter(q => !want.includes(q)), size - first.length));
 }
-function start(key){
-  isDaily = false; duelVs = null;
+function start(key, subj){
+  isDaily = false; duelVs = null; lastSubj = subj || null;
   let set, size;
   if(key==="mix"){set = Object.keys(CATS).flatMap(k=>POOL[k]||[]); size = MIX_SIZE; curName = "🎲 Miks";}
+  else if(key==="matura" && subj){const s = SUBJ.find(x => x.k===subj) || {i:"🎓", n:"Matura"}; set = (POOL.matura||[]).filter(q => q.subj===subj); size = ROUND_MAX; curName = "🎓 Matura · " + s.n;}
   else {const c = ALLC[key]; set = POOL[key]||[]; size = ROUND_MAX; curName = c.i + " " + c.n;}
   if(level() !== "mix") curName += " · " + LEVELS[level()];
   if(!set.length) return;
@@ -972,7 +1001,7 @@ $("shareImg").addEventListener("click",shareImage);
 $("dailyBtn").addEventListener("click",startDaily);
 $("mixBtn").addEventListener("click",()=>start("mix"));
 $("next").addEventListener("click",next);
-$("again").addEventListener("click",()=>start(isDaily ? "mix" : lastKey));
+$("again").addEventListener("click",()=>start(isDaily ? "mix" : lastKey, isDaily ? null : lastSubj));
 $("homeTop").addEventListener("click",()=>$("homeBtn").click());
 $("homeBtn").addEventListener("click",()=>{ if(isEvent){ location.href = location.pathname; return; } drawDaily(); drawStreak(); show("home"); });
 $("backBtn").addEventListener("click",()=>{ if(isEvent){ if(confirmLeave()) show("evt"); return; } show("home"); });

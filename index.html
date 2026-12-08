@@ -52,6 +52,7 @@
         <button class="mode" id="wordBtn" type="button"><b>🔤 Riječ dana</b><span>Riječ od 5 slova</span></button>
         <button class="mode" id="kartaBtn" type="button"><b>🗺️ Karta</b><span>Pronađi državu</span></button>
       </div>
+      <button class="hero matbtn hidden" id="maturaBtn" type="button"><b>🎓 Državna matura</b><span id="maturaSub">Vježbaj po predmetima: matematika, hrvatski, engleski i izborni predmeti</span></button>
       <div class="recent hidden" id="recent"></div>
       <div class="levelbox" id="levelBox" role="group" aria-label="Težina pitanja"><span>Težina:</span><button type="button" data-l="easy">🌱 Lagano</button><button type="button" data-l="mix">🎯 Mješovito</button><button type="button" data-l="hard">🧠 Teško</button></div>
       <div class="catsearch">
@@ -110,6 +111,17 @@
     <p class="sub" id="badgeInfo"></p>
     <div class="badges" id="badgeList"></div>
     <p class="hint">Značke se spremaju u ovom pregledniku.</p>
+  </section>
+
+  <section id="matura" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <h2 class="h0">🎓 Državna matura</h2>
+    <p class="sub">Izaberi predmet koji želiš vježbati. Pitanja su složena po ispitnim katalozima i gradivu gimnazije.</p>
+    <h3 class="mathd">Obvezni predmeti</h3>
+    <div class="matgrid" id="matObv"></div>
+    <h3 class="mathd">Izborni predmeti</h3>
+    <div class="matgrid" id="matIzb"></div>
+    <button class="ghost matmix" id="matMix" type="button">🎲 Sve izmiješano</button>
   </section>
 
   <section id="duel" class="card hidden">

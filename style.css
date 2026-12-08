@@ -596,3 +596,10 @@ body.playing .scene .layer{background-position:center 40%}
 .snow span{text-shadow:none;will-change:transform}
 body.scrolling .snow span{animation-play-state:paused}
 body.playing .snow{display:none}
+/* ===== v50: Državna matura ===== */
+.matbtn{margin:2px 0 10px}
+.matbtn b{font-size:1.2rem}
+.mathd{margin:14px 0 8px;font-size:1rem;color:var(--navyt)}
+.matgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.matcat b{font-size:.95rem}
+.matmix{width:100%;margin-top:14px}
