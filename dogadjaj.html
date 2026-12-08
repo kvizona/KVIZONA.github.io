@@ -42,6 +42,23 @@
       <input id="fTitle" maxlength="60" placeholder="npr. Team building · Ured Zagreb">
       <label for="fMax">Najveći broj igrača ili timova (2–50)</label>
       <input id="fMax" type="number" min="2" max="50" value="50">
+      <details class="card sub-card tplbox" id="tplBox">
+        <summary><b>🎉 Složi kviz za prigodu</b> <span class="sub">(rođendan, momačka, vjenčanje…)</span></summary>
+        <p class="hint">Odaberi prigodu i upiši što znaš o slavljeniku. Prazna polja se preskaču, a sva pitanja poslije možeš urediti ili obrisati.</p>
+        <div class="chips" id="tplChips"></div>
+        <div class="hidden" id="tplForm">
+          <div id="tplFields"></div>
+          <p class="h0"><b>Što voli? Opća pitanja iz Kvizone</b></p>
+          <p class="hint">Označi teme koje slavljenik ili društvo voli. Pitanja iz tih tema dodaju se uz osobna.</p>
+          <div class="chips" id="tplCats"></div>
+          <div class="filters">
+            <select id="tplN" aria-label="Broj općih pitanja"><option value="0">Bez općih pitanja</option><option value="5">5 općih pitanja</option><option value="10" selected>10 općih pitanja</option><option value="15">15 općih pitanja</option></select>
+            <select id="tplLvl" aria-label="Težina općih pitanja"><option value="easy">🌱 Lagano</option><option value="mix" selected>🎯 Mješovito</option><option value="hard">🧠 Teško</option></select>
+          </div>
+          <button class="primary" type="button" id="tplGo">✨ Složi pitanja</button>
+          <p class="hidden" id="tplMsg"></p>
+        </div>
+      </details>
       <h2><span>Pitanja <small id="qCount"></small></span></h2>
       <div id="qList"></div>
       <div class="addrow">
@@ -89,6 +106,7 @@
 <script src="config.js"></script>
 <script src="categories.js"></script>
 <script src="qr.js"></script>
+<script src="predlosci.js"></script>
 <script src="dogadjaj.js"></script>
 </body>
 </html>

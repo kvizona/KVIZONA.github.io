@@ -124,6 +124,7 @@ function openEdit(ev){
   Q = ev ? JSON.parse(JSON.stringify(ev.questions)) : [blank("abc")];
   Q.forEach(q => { if(typeOf(q) === "abc") while(q.answers.length < 4) q.answers.push(""); });
   $("saveMsg").className = "hidden"; $("impMsg").className = "hidden";
+  $("tplBox").open = !ev; $("tplMsg").className = "hidden";
   drawQ(); view("edit");
 }
 function input(value, ph, max, onInput){
@@ -201,6 +202,103 @@ $("impBtn").addEventListener("click", async () => {
     msg(m, "Dodano " + picked.length + " pitanja. Možeš ih urediti ili obrisati.", true);
   }catch(ex){ msg(m, human(ex)); }
 });
+
+// ---------- predlošci za prigode ----------
+const TPL = window.KVIZONA_TEMPLATES || {};
+const LIKES = ["nogomet","f1","sport","kosarka","rukomet","film","glazba","domglazba","povijest","geografija","hrvatska","hrana","gastro","zivotinje","svemir","tech","igre","crtici","cinjenice","mozgalice","zenski","majstori","hp","marvel","starwars","disney","s12","s34","s56","s78","ss12","ss34"];
+let tplKey = null, tplV = {}, tplCats = new Set();
+const HARD_T = new Set(["asocijacija","procjena","tragovi","upis","veza","spoji","redom"]);
+const hardQ = d => (d.label || "").startsWith("🧠") || HARD_T.has(d.type || "abc");
+function drawTplChips(){
+  const box = $("tplChips"); box.replaceChildren();
+  Object.entries(TPL).forEach(([k, t]) => {
+    const b = btn("chip" + (k === tplKey ? " on" : ""), t.i + " " + t.n, () => pickTpl(k));
+    b.setAttribute("aria-pressed", String(k === tplKey)); box.append(b);
+  });
+}
+function pickTpl(k){
+  tplKey = k; tplV = {g: ""}; tplCats = new Set(TPL[k].cats.filter(c => ALL[c]));
+  drawTplChips(); drawTplForm(); $("tplForm").classList.remove("hidden"); $("tplMsg").className = "hidden";
+}
+function drawTplForm(){
+  const t = TPL[tplKey], box = $("tplFields"); box.replaceChildren();
+  if(t.gender){
+    const lab = el("label", null, "Slavljenik je"), s = el("select");
+    [["", "muško"], ["a", "žensko"]].forEach(([v, txt]) => { const o = el("option", null, txt); o.value = v; s.append(o); });
+    s.value = tplV.g || ""; s.addEventListener("change", () => tplV.g = s.value);
+    box.append(lab, s);
+  }
+  const names = t.fields.filter(f => f.t === "text" && f.req).map(f => f.k);
+  const whoSelects = [];
+  const fillWho = () => whoSelects.forEach(([s, k]) => {
+    const cur = tplV[k] || ""; s.replaceChildren();
+    [["", "— ne znam / preskoči —"], ["a", tplV[names[0]] || "Prva osoba"], ["b", tplV[names[1]] || "Druga osoba"]].forEach(([v, txt]) => { const o = el("option", null, txt); o.value = v; s.append(o); });
+    s.value = cur;
+  });
+  t.fields.forEach(f => {
+    const id = "tf_" + f.k; box.append(Object.assign(el("label", null, f.l + (f.req ? " *" : "")), {htmlFor: id}));
+    if(f.t === "who"){
+      const s = el("select"); s.id = id; s.addEventListener("change", () => tplV[f.k] = s.value);
+      whoSelects.push([s, f.k]); box.append(s); return;
+    }
+    const i = input(tplV[f.k], f.ph, 80, v => { tplV[f.k] = v.trim(); if(names.includes(f.k)) fillWho(); });
+    i.id = id; if(f.t !== "text"){ i.inputMode = "numeric"; i.maxLength = 6; }
+    box.append(i);
+  });
+  fillWho();
+  const cats = $("tplCats"); cats.replaceChildren();
+  LIKES.filter(c => ALL[c]).forEach(c => {
+    const b = btn("chip" + (tplCats.has(c) ? " on" : ""), ALL[c].i + " " + ALL[c].n, () => {
+      tplCats.has(c) ? tplCats.delete(c) : tplCats.add(c);
+      b.classList.toggle("on", tplCats.has(c)); b.setAttribute("aria-pressed", String(tplCats.has(c)));
+    });
+    b.setAttribute("aria-pressed", String(tplCats.has(c))); cats.append(b);
+  });
+}
+async function catPool(cat){
+  if(!poolCache[cat]) poolCache[cat] = await call("/rest/v1/questions?select=data&status=eq.approved&category=eq." + encodeURIComponent(cat) + "&limit=1000");
+  return poolCache[cat].map(r => r.data).filter(d => d && d.question);
+}
+function shuffled(a){ const r = new Uint32Array(a.length); crypto.getRandomValues(r); for(let i = a.length-1; i > 0; i--){ const j = r[i] % (i+1); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+$("tplGo").addEventListener("click", async () => {
+  const t = TPL[tplKey], m = $("tplMsg"); if(!t) return;
+  const miss = t.fields.find(f => f.req && !n(tplV[f.k]));
+  if(miss) return msg(m, "Upiši: " + f2(miss.l) + ".");
+  const v = Object.assign({}, tplV); t.fields.forEach(f => { if(f.t === "text") v[f.k] = n(v[f.k]); });
+  const personal = t.q(v).filter(Boolean);
+  const want = +$("tplN").value, lvl = $("tplLvl").value, cats = [...tplCats];
+  if(Q.filter(q => n(q.question)).length + personal.length + want > 50) return msg(m, "Kviz može imati najviše 50 pitanja. Smanji broj općih pitanja ili obriši neka postojeća.");
+  msg(m, "Slažem pitanja…", true);
+  try{
+    const general = [];
+    if(want && cats.length){
+      const have = new Set(Q.map(q => q.question));
+      const pools = await Promise.all(cats.map(async c => shuffled((await catPool(c)).filter(d => !have.has(d.question)))
+        .sort((a, b) => lvl === "mix" ? 0 : (lvl === "hard" ? hardQ(b) - hardQ(a) : hardQ(a) - hardQ(b)))));
+      for(let i = 0; general.length < want && pools.some(p => p.length); i++){
+        const p = pools[i % pools.length]; if(!p.length) continue;
+        const d = p.shift(); if(have.has(d.question)) continue; have.add(d.question);
+        const q = JSON.parse(JSON.stringify(d)); delete q.category; delete q.label; general.push(q);
+      }
+    }
+    if(Q.length === 1 && !n(Q[0].question)) Q = [];
+    // osobna i opća pitanja naizmjence, da kviz bude zanimljiviji
+    const mixed = []; let a = 0, b = 0;
+    while(a < personal.length || b < general.length){
+      if(a < personal.length) mixed.push(personal[a++]);
+      if(b < general.length) mixed.push(general[b++]);
+      if(b < general.length && general.length > personal.length) mixed.push(general[b++]);
+    }
+    Q.push(...mixed.map(q => { if(typeOf(q) === "abc") while(q.answers.length < 4) q.answers.push(""); return q; }));
+    if(!n($("fTitle").value)){ const who = v[t.fields[0].k]; $("fTitle").value = (t.n + " · " + who).slice(0, 60); }
+    drawQ();
+    msg(m, "Dodana pitanja – osobna: " + personal.length + ", opća: " + general.length + ". Pregledaj ih ispod pa spremi kviz.", true);
+    $("qList").scrollIntoView({behavior: "smooth", block: "start"});
+  }catch(ex){ msg(m, human(ex)); }
+});
+const n = s => String(s || "").trim();
+const f2 = s => s.charAt(0).toLowerCase() + s.slice(1);
+drawTplChips();
 
 function clean(){
   const out = [];
