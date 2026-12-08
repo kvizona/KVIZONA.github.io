@@ -312,7 +312,7 @@ $("matNoTimer").addEventListener("change", e => store("kvizona_notimer", e.targe
 function drawMaturaBtn(){
   const n = (POOL.matura||[]).length;
   $("maturaBtn").classList.toggle("hidden", !n);
-  if(n) $("maturaSub").textContent = "Vježbaj po predmetima · " + n + " pitanja iz matematike, hrvatskog, engleskog i izbornih predmeta";
+  if(n) $("maturaSub").textContent = "Vježbaj po predmetima · " + n + " " + hrN(n, "pitanje", "pitanja", "pitanja") + " iz matematike, hrvatskog, engleskog i izbornih predmeta";
 }
 function openMatura(){
   const all = POOL.matura || [];
@@ -322,7 +322,7 @@ function openMatura(){
     SUBJ.filter(s => !!s.ob === !!ob).forEach(s => {
       const n = all.filter(q => q.subj===s.k).length; if(n < MIN_SUBJ) return;
       const b = el("button", "cat matcat"); b.type = "button";
-      b.append(el("i", null, s.i), el("b", null, s.n), el("small", "cnt", n + " pitanja"));
+      b.append(el("i", null, s.i), el("b", null, s.n), el("small", "cnt", n + " " + hrN(n, "pitanje", "pitanja", "pitanja")));
       const pl = progLine("matura:" + s.k); if(pl) b.append(el("small", "prog", pl));
       const hasRaz = all.some(q => q.subj===s.k && q.raz);
       b.addEventListener("click", () => hasRaz ? openRazine(s) : start("matura", s.k)); box.append(b);
@@ -339,7 +339,7 @@ function openRazine(s){
   [["osn","🟢","Osnovna razina"],["vis","🔴","Viša razina"],[null,"🎯","Obje razine"]].forEach(([r, ic, nm]) => {
     const n = r ? qs.filter(q => q.raz===r).length : qs.length; if(!n) return;
     const b = el("button", "cat matcat"); b.type = "button";
-    b.append(el("i", null, ic), el("b", null, nm), el("small", "cnt", n + " pitanja"));
+    b.append(el("i", null, ic), el("b", null, nm), el("small", "cnt", n + " " + hrN(n, "pitanje", "pitanja", "pitanja")));
     b.addEventListener("click", () => start("matura", s.k, r)); box.append(b);
   });
   $("matSubj").classList.add("hidden"); $("matLvl").classList.remove("hidden"); window.scrollTo(0, 0);

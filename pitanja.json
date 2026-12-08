@@ -71778,7 +71778,8 @@
   "explanation": "Uz since za stanje koje traje do sada koristi se present perfect.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -71792,7 +71793,8 @@
   "explanation": "Radnja u tijeku (past continuous) prekinuta kraćom radnjom (past simple).",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -71806,7 +71808,8 @@
   "explanation": "Radnja dovršena prije druge prošle radnje: past perfect.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -71820,7 +71823,8 @@
   "explanation": "Kad postoje znakovi da će se nešto dogoditi, koristi se going to.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -71834,7 +71838,8 @@
   "explanation": "Radnja u tijeku u određenom trenutku u budućnosti: future continuous.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -71848,7 +71853,8 @@
   "explanation": "Radnja dovršena do nekog trenutka u budućnosti: future perfect.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -71862,7 +71868,8 @@
   "explanation": "Opće istine izriču se present simpleom.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -71876,7 +71883,8 @@
   "explanation": "Radnja koja je trajala do sada i ima posljedicu: present perfect continuous.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -71890,7 +71898,8 @@
   "explanation": "Used to + infinitiv izriče prošlu naviku koje više nema.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -71904,7 +71913,8 @@
   "explanation": "Has been znači da je bio i vratio se; has gone da je otišao i još je ondje.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -71918,7 +71928,8 @@
   "explanation": "Uz yesterday koristi se past simple, a iza did dolazi infinitiv.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -71932,7 +71943,8 @@
   "explanation": "Be used to znači biti naviknut, a iza to dolazi -ing oblik.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -71942,7 +71954,8 @@
   "explanation": "Netočno. Uz yesterday ide past simple: I finished my homework yesterday.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -71956,7 +71969,8 @@
   "explanation": "Pomoćni glagol does dolazi ispred subjekta, a glavni glagol ostaje u infinitivu.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Glagolska vremena"
+  "tema": "Glagolska vremena",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -71970,7 +71984,8 @@
   "explanation": "Prvi kondicional: if + present simple, will + infinitiv.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -71984,7 +71999,8 @@
   "explanation": "Treći kondicional: if + past perfect, would have + particip.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -71998,7 +72014,8 @@
   "explanation": "Nulti kondicional izriče opće istine: present simple u obje surečenice.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72012,7 +72029,8 @@
   "explanation": "Wish + past simple izriče želju vezanu uz sadašnjost.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72026,7 +72044,8 @@
   "explanation": "Unless znači „ako ne“: ako ne požuriš, propustit ćeš autobus.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72040,7 +72059,8 @@
   "explanation": "Past simple pasiv: was/were + particip prošli.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72054,7 +72074,8 @@
   "explanation": "Present simple pasiv: am/is/are + particip prošli.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72068,7 +72089,8 @@
   "explanation": "Kuća se upravo boji: present continuous pasiv.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72082,7 +72104,8 @@
   "explanation": "Future simple pasiv: will be + particip prošli.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72096,7 +72119,8 @@
   "explanation": "Have something done: netko drugi obavi uslugu za nas.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72110,7 +72134,8 @@
   "explanation": "Vrijeme se pomiče jedan korak unatrag: am → was.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72124,7 +72149,8 @@
   "explanation": "U neupravnom pitanju red riječi je kao u izjavnoj rečenici, bez do/did.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72138,7 +72164,8 @@
   "explanation": "Zapovijed se prenosi s tell + objekt + (not) to + infinitiv.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72152,7 +72179,8 @@
   "explanation": "Iza it's high time dolazi past simple, iako se misli na sadašnjost.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72166,7 +72194,8 @@
   "explanation": "Iza I'd rather + drugi subjekt dolazi past simple.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72180,7 +72209,8 @@
   "explanation": "Iza negativnih priloga na početku rečenice dolazi inverzija.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72194,7 +72224,8 @@
   "explanation": "Not only na početku rečenice traži inverziju.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72220,7 +72251,8 @@
   ],
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Kondicionali, pasiv i neupravni govor"
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72234,7 +72266,8 @@
   "explanation": "Mustn't izriče zabranu.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Modalni glagoli"
+  "tema": "Modalni glagoli",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72248,7 +72281,8 @@
   "explanation": "Don't have to znači da nešto nije obavezno.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Modalni glagoli"
+  "tema": "Modalni glagoli",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72262,7 +72296,8 @@
   "explanation": "Must izriče logički zaključak: sigurno spava.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Modalni glagoli"
+  "tema": "Modalni glagoli",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72276,7 +72311,8 @@
   "explanation": "Should izriče savjet.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Modalni glagoli"
+  "tema": "Modalni glagoli",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72290,7 +72326,8 @@
   "explanation": "Could je prošli oblik od can za sposobnost.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Modalni glagoli"
+  "tema": "Modalni glagoli",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72304,7 +72341,8 @@
   "explanation": "Should have + particip izriče prijekor za nešto što se nije učinilo.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Modalni glagoli"
+  "tema": "Modalni glagoli",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72320,7 +72358,8 @@
   "explanation": "Want je obični glagol: iza njega dolazi to + infinitiv.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Modalni glagoli"
+  "tema": "Modalni glagoli",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72334,7 +72373,8 @@
   "explanation": "H se u riječi honest ne izgovara, pa riječ počinje samoglasnikom.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Članovi, prijedlozi i količina"
+  "tema": "Članovi, prijedlozi i količina",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72348,7 +72388,8 @@
   "explanation": "Imena rijeka pišu se s određenim članom the.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Članovi, prijedlozi i količina"
+  "tema": "Članovi, prijedlozi i količina",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72362,7 +72403,8 @@
   "explanation": "By + prijevozno sredstvo bez člana: by bus, by car, by train.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Članovi, prijedlozi i količina"
+  "tema": "Članovi, prijedlozi i količina",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72376,7 +72418,8 @@
   "explanation": "In se koristi uz godine, mjesece i godišnja doba.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Članovi, prijedlozi i količina"
+  "tema": "Članovi, prijedlozi i količina",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72390,7 +72433,8 @@
   "explanation": "On se koristi uz dane i datume, pa i uz Friday morning.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Članovi, prijedlozi i količina"
+  "tema": "Članovi, prijedlozi i količina",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72404,7 +72448,8 @@
   "explanation": "Depend on znači ovisiti o.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Članovi, prijedlozi i količina"
+  "tema": "Članovi, prijedlozi i količina",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72418,7 +72463,8 @@
   "explanation": "Afraid of znači bojati se nečega.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Članovi, prijedlozi i količina"
+  "tema": "Članovi, prijedlozi i količina",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72432,7 +72478,8 @@
   "explanation": "Much ide uz nebrojive imenice, a many uz brojive.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Članovi, prijedlozi i količina"
+  "tema": "Članovi, prijedlozi i količina",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72446,7 +72493,8 @@
   "explanation": "People je brojiva imenica u množini.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Članovi, prijedlozi i količina"
+  "tema": "Članovi, prijedlozi i količina",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72460,7 +72508,8 @@
   "explanation": "A few znači nekoliko (dovoljno), few malo (nedovoljno), a a little ide uz nebrojive imenice.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Članovi, prijedlozi i količina"
+  "tema": "Članovi, prijedlozi i količina",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72474,7 +72523,8 @@
   "explanation": "Neither … nor znači ni … ni.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Članovi, prijedlozi i količina"
+  "tema": "Članovi, prijedlozi i količina",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72490,7 +72540,8 @@
   "explanation": "Furniture (namještaj) je nebrojiva imenica: a piece of furniture.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Članovi, prijedlozi i količina"
+  "tema": "Članovi, prijedlozi i količina",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72504,7 +72555,8 @@
   "explanation": "Dugi pridjevi tvore superlativ s the most.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Pridjevi, gerund i infinitiv"
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72518,7 +72570,8 @@
   "explanation": "Kratki pridjevi tvore komparativ nastavkom -er.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Pridjevi, gerund i infinitiv"
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72532,7 +72585,8 @@
   "explanation": "Pridjev na -ing opisuje ono što izaziva osjećaj, a na -ed kako se osoba osjeća.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Pridjevi, gerund i infinitiv"
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72546,7 +72600,8 @@
   "explanation": "Pridjev na -ed opisuje kako se netko osjeća.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Pridjevi, gerund i infinitiv"
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72560,7 +72615,8 @@
   "explanation": "Glagol se opisuje prilogom: careful + ly.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Pridjevi, gerund i infinitiv"
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72574,7 +72630,8 @@
   "explanation": "The + komparativ …, the + komparativ: što više, to bolje.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Pridjevi, gerund i infinitiv"
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72588,7 +72645,8 @@
   "explanation": "As … as služi za usporedbu jednakosti.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Pridjevi, gerund i infinitiv"
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72602,7 +72660,8 @@
   "explanation": "Iza enjoy dolazi -ing oblik.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Pridjevi, gerund i infinitiv"
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72616,7 +72675,8 @@
   "explanation": "Iza decide dolazi to + infinitiv.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Pridjevi, gerund i infinitiv"
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72630,7 +72690,8 @@
   "explanation": "U izrazu look forward to riječ to je prijedlog, pa iza nje dolazi -ing oblik.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Pridjevi, gerund i infinitiv"
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72644,7 +72705,8 @@
   "explanation": "Stop + -ing znači prestati nešto raditi. Stop + to znači zastati da bi se nešto učinilo.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Pridjevi, gerund i infinitiv"
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72658,7 +72720,8 @@
   "explanation": "Iza mind dolazi -ing oblik.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Pridjevi, gerund i infinitiv"
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72672,7 +72735,8 @@
   ],
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Pridjevi, gerund i infinitiv"
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72686,7 +72750,8 @@
   "explanation": "Who se odnosi na osobe, a which na stvari.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Rečenica"
+  "tema": "Rečenica",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72700,7 +72765,8 @@
   "explanation": "Whose izriče posvojnost: čiji otac.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Rečenica"
+  "tema": "Rečenica",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72714,7 +72780,8 @@
   "explanation": "Where se odnosi na mjesto.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Rečenica"
+  "tema": "Rečenica",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72728,7 +72795,8 @@
   "explanation": "Upitni dodatak ponavlja pomoćni glagol s obrnutim predznakom.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Rečenica"
+  "tema": "Rečenica",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72742,7 +72810,8 @@
   "explanation": "Iza niječne rečenice dolazi potvrdni upitni dodatak.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Rečenica"
+  "tema": "Rečenica",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72757,7 +72826,8 @@
   ],
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Rečenica"
+  "tema": "Rečenica",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72770,7 +72840,8 @@
   "explanation": "Whose pita čije je što.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Rečenica"
+  "tema": "Rečenica",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72784,7 +72855,8 @@
   "explanation": "To je „lažni prijatelj“. Aktualan se kaže current ili topical.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72798,7 +72870,8 @@
   "explanation": "Osjetljiv je sensitive.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72812,7 +72885,8 @@
   "explanation": "Attend znači biti nazočan.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72826,7 +72900,8 @@
   "explanation": "Kaže se make a mistake.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72840,7 +72915,8 @@
   "explanation": "Kaže se do someone a favour.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72854,7 +72930,8 @@
   "explanation": "Rise (rose, risen) je neprijelazan: nešto raste. Raise znači podići nešto.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72868,7 +72945,8 @@
   "explanation": "Lend znači posuditi nekome, a borrow posuditi od nekoga.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72882,7 +72960,8 @@
   "explanation": "Položiti ispit je to pass an exam.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72896,7 +72975,8 @@
   "explanation": "Molba za posao je job application.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72910,7 +72990,8 @@
   "explanation": "Glagol je rely on: osloniti se na.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72924,7 +73005,8 @@
   "explanation": "Sustainable development znači održivi razvoj.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -72938,7 +73020,8 @@
   "explanation": "Employer je poslodavac, a employment zaposlenje.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72952,7 +73035,8 @@
   "explanation": "decide – decision.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72966,7 +73050,8 @@
   "explanation": "Nastavak -ous tvori pridjeve: danger – dangerous.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72980,7 +73065,8 @@
   "explanation": "impossible. Ispred p, b i m često dolazi im-.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -72994,7 +73080,8 @@
   "explanation": "Generous znači velikodušan, a stingy škrt.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -73006,7 +73093,8 @@
   "explanation": "go – went – gone.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -73018,7 +73106,8 @@
   "explanation": "buy – bought – bought.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -73030,7 +73119,8 @@
   "explanation": "Riječi grčkog podrijetla na -is u množini dobivaju -es: crisis – crises.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -73056,7 +73146,8 @@
   ],
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -73066,7 +73157,8 @@
   "explanation": "Točno: January, February…",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Vokabular"
+  "tema": "Vokabular",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -73080,7 +73172,8 @@
   "explanation": "Otkazati je call off.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -73094,7 +73187,8 @@
   "explanation": "The match was called off because of rain.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -73108,7 +73202,8 @@
   "explanation": "I get along well with my sister.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -73122,7 +73217,8 @@
   "explanation": "She takes after her mother: nalik je majci.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -73136,7 +73232,8 @@
   "explanation": "Carry on working znači nastavi raditi.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -73150,7 +73247,8 @@
   "explanation": "Look up znači potražiti podatak.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -73164,7 +73262,8 @@
   "explanation": "Break down se kaže za strojeve koji prestanu raditi.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -73178,7 +73277,8 @@
   "explanation": "They set up their own company in 2020.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -73192,7 +73292,8 @@
   "explanation": "Over the moon znači oduševljen.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -73206,7 +73307,8 @@
   "explanation": "Kaže se kad netko prvi započne razgovor među neznancima.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -73220,7 +73322,8 @@
   "explanation": "Primjer: He got cold feet before the wedding.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -73234,7 +73337,8 @@
   "explanation": "Svi imaju isti problem.",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -73248,7 +73352,8 @@
   "explanation": "Can you keep an eye on my bag?",
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -73274,7 +73379,8 @@
   ],
   "label": "🎓 Matura",
   "subj": "eng",
-  "tema": "Frazni glagoli i idiomi"
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -74281,6 +74387,1759 @@
   "label": "🎓 Matura",
   "subj": "mat",
   "tema": "Podatci i vjerojatnost",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je redni broj ugljika?",
+  "answers": [
+   "6",
+   "12",
+   "14"
+  ],
+  "correct": 0,
+  "explanation": "Redni broj jednak je broju protona u jezgri.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko elektrona ima neutralni atom kisika?",
+  "answers": [
+   "8",
+   "6",
+   "16"
+  ],
+  "correct": 0,
+  "explanation": "Broj elektrona u neutralnom atomu jednak je broju protona.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koja je kemijska formula kuhinjske soli?",
+  "answers": [
+   "NaCl",
+   "KCl",
+   "NaOH"
+  ],
+  "correct": 0,
+  "explanation": "Natrijev klorid.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koja je formula ozona?",
+  "answers": [
+   "O₃",
+   "O₂",
+   "CO₃"
+  ],
+  "correct": 0,
+  "explanation": "Ozonski sloj štiti Zemlju od UV zračenja.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Kakva je otopina kojoj je pH 12?",
+  "answers": [
+   "lužnata",
+   "kisela",
+   "neutralna"
+  ],
+  "correct": 0,
+  "explanation": "Iznad 7 otopina je lužnata.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Što određuje o kojem je kemijskom elementu riječ?",
+  "answers": [
+   "broj protona u jezgri",
+   "broj neutrona",
+   "broj elektronskih ljuski"
+  ],
+  "correct": 0,
+  "explanation": "Atomi s različitim brojem neutrona su izotopi istog elementa.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko neutrona ima ugljik-14?",
+  "answers": [
+   "8",
+   "6",
+   "14"
+  ],
+  "correct": 0,
+  "explanation": "Maseni broj 14 minus 6 protona.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koji je element najlakši?",
+  "answers": [
+   "vodik",
+   "helij",
+   "litij"
+  ],
+  "correct": 0,
+  "explanation": "Vodik ima jedan proton i jedan elektron.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je molarna masa ugljikova dioksida (C = 12, O = 16)?",
+  "answers": [
+   "44 g/mol",
+   "28 g/mol",
+   "32 g/mol"
+  ],
+  "correct": 0,
+  "explanation": "12 + 2 · 16 = 44.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko molova vode ima u 36 g vode?",
+  "answers": [
+   "2",
+   "1",
+   "18"
+  ],
+  "correct": 0,
+  "explanation": "Molarna masa vode je 18 g/mol.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove reakcija tvari s kisikom uz oslobađanje topline i svjetlosti?",
+  "answers": [
+   "gorenje",
+   "neutralizacija",
+   "hidroliza"
+  ],
+  "correct": 0,
+  "explanation": "Gorenje je brza oksidacija.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove reakcija pri kojoj se oslobađa toplina?",
+  "answers": [
+   "egzotermna",
+   "endotermna",
+   "izotermna"
+  ],
+  "correct": 0,
+  "explanation": "Endotermna reakcija toplinu troši.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Kako povišenje temperature najčešće utječe na brzinu kemijske reakcije?",
+  "answers": [
+   "povećava je",
+   "smanjuje je",
+   "ne utječe"
+  ],
+  "correct": 0,
+  "explanation": "Čestice se gibaju brže i češće se sudaraju.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "U kojoj su skupini periodnog sustava alkalijski metali?",
+  "answers": [
+   "u 1. skupini",
+   "u 2. skupini",
+   "u 17. skupini"
+  ],
+  "correct": 0,
+  "explanation": "Litij, natrij, kalij i ostali.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zovu elementi 17. skupine periodnog sustava?",
+  "answers": [
+   "halogeni elementi",
+   "plemeniti plinovi",
+   "zemnoalkalijski metali"
+  ],
+  "correct": 0,
+  "explanation": "Fluor, klor, brom i jod.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koji je element najelektronegativniji?",
+  "answers": [
+   "fluor",
+   "kisik",
+   "klor"
+  ],
+  "correct": 0,
+  "explanation": "Najjače privlači elektrone u kemijskoj vezi.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Kakva veza povezuje atome u metalu?",
+  "answers": [
+   "metalna veza",
+   "ionska veza",
+   "vodikova veza"
+  ],
+  "correct": 0,
+  "explanation": "Elektroni se slobodno gibaju između iona metala.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko kovalentnih veza najčešće tvori atom ugljika?",
+  "answers": [
+   "četiri",
+   "dvije",
+   "tri"
+  ],
+  "correct": 0,
+  "explanation": "Zato je ugljik temelj organske kemije.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koji plin nastaje zagrijavanjem vapnenca (CaCO₃)?",
+  "answers": [
+   "ugljikov dioksid",
+   "kisik",
+   "vodik"
+  ],
+  "correct": 0,
+  "explanation": "Ostaje živo vapno, CaO.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Kojim se postupkom odvajaju tekućine različitih vrelišta?",
+  "answers": [
+   "destilacijom",
+   "filtracijom",
+   "dekantiranjem"
+  ],
+  "correct": 0,
+  "explanation": "Tako se, primjerice, dobiva rakija.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Kojim se postupkom odvajaju boje iz tinte?",
+  "answers": [
+   "kromatografijom",
+   "destilacijom",
+   "sublimacijom"
+  ],
+  "correct": 0,
+  "explanation": "Boje se različito brzo kreću po papiru.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove otopina u kojoj se pri određenoj temperaturi više ne može otopiti ista tvar?",
+  "answers": [
+   "zasićena otopina",
+   "razrijeđena otopina",
+   "nezasićena otopina"
+  ],
+  "correct": 0,
+  "explanation": "Višak tvari ostaje na dnu.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Što su alkeni?",
+  "answers": [
+   "ugljikovodici s jednom dvostrukom vezom",
+   "ugljikovodici samo s jednostrukim vezama",
+   "ugljikovodici s trostrukom vezom"
+  ],
+  "correct": 0,
+  "explanation": "Najjednostavniji alken je eten, C₂H₄.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove spoj C₂H₅OH?",
+  "answers": [
+   "etanol",
+   "metanol",
+   "etan"
+  ],
+  "correct": 0,
+  "explanation": "Etanol je alkohol u alkoholnim pićima.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koja je kiselina u octu?",
+  "answers": [
+   "octena (etanska) kiselina",
+   "limunska kiselina",
+   "mliječna kiselina"
+  ],
+  "correct": 0,
+  "explanation": "Octena kiselina ima karboksilnu skupinu −COOH.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koji je glavni sastojak prirodnog plina?",
+  "answers": [
+   "metan",
+   "propan",
+   "butan"
+  ],
+  "correct": 0,
+  "explanation": "Propan i butan čine ukapljeni naftni plin.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je oksidacijski broj kisika u većini spojeva?",
+  "answers": [
+   "−2",
+   "+2",
+   "−1"
+  ],
+  "correct": 0,
+  "explanation": "U peroksidima iznosi −1.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koja je formula gašenog vapna?",
+  "answers": [
+   "Ca(OH)₂",
+   "CaO",
+   "CaCO₃"
+  ],
+  "correct": 0,
+  "explanation": "CaO je živo vapno, a CaCO₃ vapnenac.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "type": "istina",
+  "question": "Plemeniti plinovi imaju popunjenu vanjsku elektronsku ljusku.",
+  "correct": true,
+  "explanation": "Točno. Zato vrlo teško reagiraju.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "type": "istina",
+  "question": "Molekula vode je nepolarna.",
+  "correct": false,
+  "explanation": "Netočno. Voda je polarna molekula, zato dobro otapa soli.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "type": "spoji",
+  "question": "Spoji element i njegov simbol.",
+  "pairs": [
+   [
+    "željezo",
+    "Fe"
+   ],
+   [
+    "olovo",
+    "Pb"
+   ],
+   [
+    "živa",
+    "Hg"
+   ],
+   [
+    "kalij",
+    "K"
+   ]
+  ],
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Koji je kemijski simbol zlata?",
+  "answers": [
+   "Au"
+  ],
+  "explanation": "Od latinskog naziva aurum.",
+  "label": "🎓 Matura",
+  "subj": "kem",
+  "tema": "Kemija"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko je ubrzanje tijela koje u 5 s poveća brzinu od 0 na 20 m/s?",
+  "answers": [
+   "4 m/s²",
+   "100 m/s²",
+   "0,25 m/s²"
+  ],
+  "correct": 0,
+  "explanation": "a = Δv / Δt = 20 : 5.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je sila potrebna da tijelo mase 3 kg dobije ubrzanje 2 m/s²?",
+  "answers": [
+   "6 N",
+   "1,5 N",
+   "5 N"
+  ],
+  "correct": 0,
+  "explanation": "F = m · a.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je težina tijela mase 10 kg na Zemlji (g ≈ 10 m/s²)?",
+  "answers": [
+   "100 N",
+   "10 N",
+   "1 N"
+  ],
+  "correct": 0,
+  "explanation": "G = m · g.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Koji Newtonov zakon kaže da svakom djelovanju odgovara jednako i suprotno protudjelovanje?",
+  "answers": [
+   "treći",
+   "prvi",
+   "drugi"
+  ],
+  "correct": 0,
+  "explanation": "Zakon akcije i reakcije.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je gravitacijska potencijalna energija tijela mase 2 kg na visini 5 m (g = 10 m/s²)?",
+  "answers": [
+   "100 J",
+   "10 J",
+   "50 J"
+  ],
+  "correct": 0,
+  "explanation": "Ep = m · g · h.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je snaga stroja koji za 10 s obavi rad od 500 J?",
+  "answers": [
+   "50 W",
+   "5000 W",
+   "5 W"
+  ],
+  "correct": 0,
+  "explanation": "P = W / t.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Što se događa s kinetičkom energijom tijela kad mu se brzina udvostruči?",
+  "answers": [
+   "poveća se četiri puta",
+   "udvostruči se",
+   "ostane ista"
+  ],
+  "correct": 0,
+  "explanation": "Ek = m · v² / 2.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Koja veličina ostaje sačuvana pri sudaru u zatvorenom sustavu?",
+  "answers": [
+   "ukupna količina gibanja",
+   "ukupna brzina",
+   "ukupna kinetička energija u svakom sudaru"
+  ],
+  "correct": 0,
+  "explanation": "Kinetička energija sačuvana je samo u elastičnom sudaru.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je približno atmosferski tlak na razini mora?",
+  "answers": [
+   "oko 101 325 Pa",
+   "oko 10 Pa",
+   "oko 1 000 000 Pa"
+  ],
+  "correct": 0,
+  "explanation": "To je otprilike 1 bar.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove sila kojom tekućina djeluje prema gore na uronjeno tijelo?",
+  "answers": [
+   "uzgon",
+   "trenje",
+   "napetost površine"
+  ],
+  "correct": 0,
+  "explanation": "Uzgon je jednak težini istisnute tekućine.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Tko je otkrio zakon uzgona?",
+  "answers": [
+   "Arhimed",
+   "Newton",
+   "Pascal"
+  ],
+  "correct": 0,
+  "explanation": "Prema predaji, uzviknuo je „Eureka!“.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je otpor vodiča kroz koji uz napon 12 V teče struja 2 A?",
+  "answers": [
+   "6 Ω",
+   "24 Ω",
+   "10 Ω"
+  ],
+  "correct": 0,
+  "explanation": "R = U / I.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se promijeni ukupni otpor kad se dva jednaka otpornika spoje serijski umjesto jednog?",
+  "answers": [
+   "udvostruči se",
+   "prepolovi se",
+   "ne promijeni se"
+  ],
+  "correct": 0,
+  "explanation": "U serijskom spoju otpori se zbrajaju.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je ukupni otpor dvaju otpornika od 4 Ω spojenih paralelno?",
+  "answers": [
+   "2 Ω",
+   "8 Ω",
+   "4 Ω"
+  ],
+  "correct": 0,
+  "explanation": "1/R = 1/4 + 1/4.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Koja se pojava koristi u generatoru za proizvodnju električne struje?",
+  "answers": [
+   "elektromagnetska indukcija",
+   "fotoelektrični efekt",
+   "supravodljivost"
+  ],
+  "correct": 0,
+  "explanation": "Promjenljivo magnetsko polje inducira napon.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Koja je mjerna jedinica magnetske indukcije?",
+  "answers": [
+   "tesla",
+   "veber",
+   "henri"
+  ],
+  "correct": 0,
+  "explanation": "Nazvana je po Nikoli Tesli.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove pojava savijanja vala oko prepreke?",
+  "answers": [
+   "ogib (difrakcija)",
+   "lom (refrakcija)",
+   "odbijanje (refleksija)"
+  ],
+  "correct": 0,
+  "explanation": "Zato zvuk čujemo i iza ugla.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Koja boja vidljive svjetlosti ima najveću valnu duljinu?",
+  "answers": [
+   "crvena",
+   "ljubičasta",
+   "zelena"
+  ],
+  "correct": 0,
+  "explanation": "Ljubičasta ima najmanju valnu duljinu.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je frekvencija vala valne duljine 2 m koji se širi brzinom 340 m/s?",
+  "answers": [
+   "170 Hz",
+   "680 Hz",
+   "342 Hz"
+  ],
+  "correct": 0,
+  "explanation": "f = v / λ.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Kakvu sliku daje ravno zrcalo?",
+  "answers": [
+   "uspravnu, prividnu i jednake veličine",
+   "obrnutu i realnu",
+   "uvećanu i realnu"
+  ],
+  "correct": 0,
+  "explanation": "Slika je iza zrcala jednako daleko kao predmet ispred njega.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove leća koja raspršuje svjetlost?",
+  "answers": [
+   "rastresna (konkavna)",
+   "sabirna (konveksna)",
+   "plankonveksna"
+  ],
+  "correct": 0,
+  "explanation": "Koristi se u naočalama za kratkovidnost.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko je 0 °C u kelvinima?",
+  "answers": [
+   "273,15 K",
+   "0 K",
+   "100 K"
+  ],
+  "correct": 0,
+  "explanation": "T = t + 273,15.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Koji zakon termodinamike kaže da toplina sama ne prelazi s hladnijeg na toplije tijelo?",
+  "answers": [
+   "drugi",
+   "prvi",
+   "nulti"
+  ],
+  "correct": 0,
+  "explanation": "Prvi zakon govori o očuvanju energije.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove prijenos topline strujanjem tekućine ili plina?",
+  "answers": [
+   "konvekcija",
+   "kondukcija",
+   "zračenje"
+  ],
+  "correct": 0,
+  "explanation": "Kondukcija je vođenje topline kroz tvar.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Što je alfa-čestica?",
+  "answers": [
+   "jezgra helija",
+   "elektron",
+   "foton"
+  ],
+  "correct": 0,
+  "explanation": "Sastoji se od dva protona i dva neutrona.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Tko je postavio teoriju relativnosti?",
+  "answers": [
+   "Albert Einstein",
+   "Isaac Newton",
+   "Niels Bohr"
+  ],
+  "correct": 0,
+  "explanation": "Specijalnu teoriju objavio je 1905.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "type": "istina",
+  "question": "Zvuk se može širiti vakuumom.",
+  "correct": false,
+  "explanation": "Netočno. Zvuku treba sredstvo, poput zraka ili vode.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "type": "spoji",
+  "question": "Spoji fizikalnu veličinu i mjernu jedinicu.",
+  "pairs": [
+   [
+    "brzina",
+    "m/s"
+   ],
+   [
+    "sila",
+    "N"
+   ],
+   [
+    "električni naboj",
+    "C"
+   ],
+   [
+    "električni otpor",
+    "Ω"
+   ]
+  ],
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kolika je sila (u njutnima) potrebna da tijelo mase 5 kg dobije ubrzanje 3 m/s²?",
+  "answers": [
+   "15",
+   "15 N"
+  ],
+  "explanation": "F = m · a = 5 · 3.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Tko u Hrvatskoj povjerava mandat za sastavljanje Vlade?",
+  "answers": [
+   "predsjednik Republike",
+   "predsjednik Sabora",
+   "Ustavni sud"
+  ],
+  "correct": 0,
+  "explanation": "Mandatar je osoba koja uživa povjerenje većine zastupnika.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Tko izglasava povjerenje Vladi Republike Hrvatske?",
+  "answers": [
+   "Hrvatski sabor",
+   "predsjednik Republike",
+   "Ustavni sud"
+  ],
+  "correct": 0,
+  "explanation": "Vladi je potrebna potpora većine zastupnika.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Koji je najviši sud u Hrvatskoj, uz Ustavni sud koji nije dio redovnog sudstva?",
+  "answers": [
+   "Vrhovni sud",
+   "Visoki upravni sud",
+   "Županijski sud"
+  ],
+  "correct": 0,
+  "explanation": "Vrhovni sud osigurava jedinstvenu primjenu prava.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Tko je vrhovni zapovjednik Oružanih snaga Republike Hrvatske?",
+  "answers": [
+   "predsjednik Republike",
+   "ministar obrane",
+   "predsjednik Vlade"
+  ],
+  "correct": 0,
+  "explanation": "Tako određuje Ustav.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Na koliko se izbornih jedinica u Hrvatskoj biraju zastupnici, ne računajući dijasporu i manjine?",
+  "answers": [
+   "10",
+   "5",
+   "20"
+  ],
+  "correct": 0,
+  "explanation": "U svakoj se bira po 14 zastupnika.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je izborni prag na izborima za Hrvatski sabor?",
+  "answers": [
+   "5 % u izbornoj jedinici",
+   "3 % na razini države",
+   "10 %"
+  ],
+  "correct": 0,
+  "explanation": "Prag vrijedi za svaku izbornu jedinicu posebno.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Kojom se metodom u Hrvatskoj glasovi pretvaraju u mandate?",
+  "answers": [
+   "D'Hondtovom metodom",
+   "većinskom metodom",
+   "Hareovom metodom"
+  ],
+  "correct": 0,
+  "explanation": "To je metoda najvećeg količnika.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Što je referendum?",
+  "answers": [
+   "neposredno odlučivanje građana o nekom pitanju",
+   "izbor predsjednika Vlade",
+   "sjednica Sabora"
+  ],
+  "correct": 0,
+  "explanation": "Primjer je referendum o samostalnosti 1991.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Koja grana vlasti donosi zakone?",
+  "answers": [
+   "zakonodavna",
+   "izvršna",
+   "sudbena"
+  ],
+  "correct": 0,
+  "explanation": "U Hrvatskoj je to Hrvatski sabor.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Čime se bavi pučki pravobranitelj?",
+  "answers": [
+   "štiti prava građana pred tijelima vlasti",
+   "sudi u kaznenim predmetima",
+   "vodi državni proračun"
+  ],
+  "correct": 0,
+  "explanation": "Ova se služba u svijetu zove i ombudsman.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko država članica ima Europska unija?",
+  "answers": [
+   "27",
+   "28",
+   "25"
+  ],
+  "correct": 0,
+  "explanation": "Ujedinjeno Kraljevstvo izašlo je 2020.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Koja institucija Europske unije predlaže zakone?",
+  "answers": [
+   "Europska komisija",
+   "Europski parlament",
+   "Vijeće Europe"
+  ],
+  "correct": 0,
+  "explanation": "Parlament i Vijeće EU-a zakone usvajaju.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Gdje je sjedište Europske komisije?",
+  "answers": [
+   "u Bruxellesu",
+   "u Strasbourgu",
+   "u Luxembourgu"
+  ],
+  "correct": 0,
+  "explanation": "Europski parlament zasjeda u Strasbourgu i Bruxellesu.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko stalnih članica ima Vijeće sigurnosti UN-a?",
+  "answers": [
+   "5",
+   "10",
+   "15"
+  ],
+  "correct": 0,
+  "explanation": "SAD, Rusija, Kina, Francuska i Ujedinjeno Kraljevstvo imaju pravo veta.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Koji sud odlučuje o povredama Europske konvencije o ljudskim pravima?",
+  "answers": [
+   "Europski sud za ljudska prava",
+   "Sud Europske unije",
+   "Međunarodni kazneni sud"
+  ],
+  "correct": 0,
+  "explanation": "Sjedište mu je u Strasbourgu.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Što se najčešće događa s potražnjom kad cijena proizvoda raste?",
+  "answers": [
+   "potražnja pada",
+   "potražnja raste",
+   "potražnja se ne mijenja"
+  ],
+  "correct": 0,
+  "explanation": "To je zakon potražnje.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Što je oportunitetni trošak?",
+  "answers": [
+   "vrijednost najbolje propuštene mogućnosti",
+   "trošak proizvodnje jednog proizvoda",
+   "porez na dobit"
+  ],
+  "correct": 0,
+  "explanation": "Svaki izbor znači odricanje od nečeg drugog.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Što je oligopol?",
+  "answers": [
+   "tržište s malim brojem velikih prodavača",
+   "tržište s jednim prodavačem",
+   "tržište s mnogo malih prodavača"
+  ],
+  "correct": 0,
+  "explanation": "Primjer su mobilni operateri.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Što je progresivni porez?",
+  "answers": [
+   "porez čija stopa raste s visinom dohotka",
+   "jednak porez za sve",
+   "porez na potrošnju"
+  ],
+  "correct": 0,
+  "explanation": "Porez na dohodak u Hrvatskoj ima dvije stope.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Čime se bavi fiskalna politika?",
+  "answers": [
+   "javnim prihodima i rashodima države",
+   "kamatnim stopama i količinom novca",
+   "tečajem valute"
+  ],
+  "correct": 0,
+  "explanation": "Monetarnu politiku vodi središnja banka.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Tko vodi monetarnu politiku u Hrvatskoj nakon uvođenja eura?",
+  "answers": [
+   "Europska središnja banka, zajedno s HNB-om u Eurosustavu",
+   "Ministarstvo financija",
+   "Vlada Republike Hrvatske"
+  ],
+  "correct": 0,
+  "explanation": "HNB je dio Eurosustava od 2023.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove dio stanovništva koji radi ili aktivno traži posao?",
+  "answers": [
+   "radna snaga (aktivno stanovništvo)",
+   "umirovljenici",
+   "uzdržavano stanovništvo"
+  ],
+  "correct": 0,
+  "explanation": "Stopa nezaposlenosti računa se u odnosu na radnu snagu.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Što je dividenda?",
+  "answers": [
+   "dio dobiti koji se isplaćuje dioničarima",
+   "kamata na štednju",
+   "porez na dionice"
+  ],
+  "correct": 0,
+  "explanation": "O isplati odlučuje skupština dioničkog društva.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Što je javni dug?",
+  "answers": [
+   "ukupni dug države",
+   "dug građana bankama",
+   "dug poduzeća dobavljačima"
+  ],
+  "correct": 0,
+  "explanation": "Često se izražava kao postotak BDP-a.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Što je civilno društvo?",
+  "answers": [
+   "udruge i inicijative građana neovisne o državi",
+   "sve državne institucije",
+   "političke stranke na vlasti"
+  ],
+  "correct": 0,
+  "explanation": "Primjeri su udruge za zaštitu okoliša i ljudskih prava.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove demokracija u kojoj građani biraju predstavnike koji odlučuju umjesto njih?",
+  "answers": [
+   "predstavnička demokracija",
+   "neposredna demokracija",
+   "apsolutna monarhija"
+  ],
+  "correct": 0,
+  "explanation": "Neposredna je kad građani sami odlučuju, npr. referendumom.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se zove vladavina jedne osobe s neograničenom vlašću?",
+  "answers": [
+   "autokracija",
+   "oligarhija",
+   "demokracija"
+  ],
+  "correct": 0,
+  "explanation": "Oligarhija je vladavina malobrojne skupine.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Koje tijelo provodi izbore u Hrvatskoj?",
+  "answers": [
+   "Državno izborno povjerenstvo",
+   "Ustavni sud",
+   "Ministarstvo uprave"
+  ],
+  "correct": 0,
+  "explanation": "Ustavni sud nadzire ustavnost i zakonitost izbora.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "type": "istina",
+  "question": "U Hrvatskoj pravo glasa imaju državljani s navršenih 18 godina.",
+  "correct": true,
+  "explanation": "Točno. Pravo glasa je opće i jednako.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "type": "istina",
+  "question": "Isti predsjednik Republike Hrvatske može biti biran više od dva puta.",
+  "correct": false,
+  "explanation": "Netočno. Može biti biran najviše dvaput.",
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "type": "spoji",
+  "question": "Spoji instituciju i njezinu ulogu.",
+  "pairs": [
+   [
+    "Hrvatski sabor",
+    "donosi zakone"
+   ],
+   [
+    "Vlada",
+    "izvršna vlast"
+   ],
+   [
+    "Ustavni sud",
+    "ocjenjuje ustavnost zakona"
+   ],
+   [
+    "predsjednik Republike",
+    "predstavlja državu"
+   ]
+  ],
+  "label": "🎓 Matura",
+  "subj": "pol",
+  "tema": "Politika i gospodarstvo"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „By the time she arrives, we ___ for three hours.“",
+  "answers": [
+   "will have been waiting",
+   "will wait",
+   "are waiting"
+  ],
+  "correct": 0,
+  "explanation": "Radnja koja će trajati do nekog trenutka u budućnosti: future perfect continuous.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Glagolska vremena",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „It was the first time I ___ snow.“",
+  "answers": [
+   "had seen",
+   "have seen",
+   "saw"
+  ],
+  "correct": 0,
+  "explanation": "Iza it was the first time dolazi past perfect.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Glagolska vremena",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „She can't have ___ the email.“",
+  "answers": [
+   "received",
+   "receive",
+   "receiving"
+  ],
+  "correct": 0,
+  "explanation": "Can't have + particip izriče zaključak da se nešto u prošlosti sigurno nije dogodilo.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Glagolska vremena",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „He wishes he ___ to the party last night.“",
+  "answers": [
+   "had gone",
+   "went",
+   "would go"
+  ],
+  "correct": 0,
+  "explanation": "Žaljenje zbog prošlosti: wish + past perfect.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Glagolska vremena",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „If I had studied harder, I ___ a better job now.“",
+  "answers": [
+   "would have",
+   "would have had",
+   "will have"
+  ],
+  "correct": 0,
+  "explanation": "Mješoviti kondicional: uvjet u prošlosti, posljedica u sadašnjosti.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „Were I you, I ___ accept the offer.“",
+  "answers": [
+   "would",
+   "will",
+   "am"
+  ],
+  "correct": 0,
+  "explanation": "Inverzija umjesto if I were you.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „No sooner had he left ___ it started raining.“",
+  "answers": [
+   "than",
+   "when",
+   "then"
+  ],
+  "correct": 0,
+  "explanation": "No sooner … than: tek što … kad.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „Little ___ that she was being watched.“",
+  "answers": [
+   "did she know",
+   "she knew",
+   "she did know"
+  ],
+  "correct": 0,
+  "explanation": "Iza little na početku rečenice dolazi inverzija.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „Not until I got home ___ that I had lost my keys.“",
+  "answers": [
+   "did I realise",
+   "I realised",
+   "I did realise"
+  ],
+  "correct": 0,
+  "explanation": "Not until na početku rečenice traži inverziju u glavnoj surečenici.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „The report must ___ by Friday.“",
+  "answers": [
+   "be finished",
+   "finish",
+   "be finishing"
+  ],
+  "correct": 0,
+  "explanation": "Pasiv s modalnim glagolom: modal + be + particip prošli.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „He is said ___ very rich.“",
+  "answers": [
+   "to be",
+   "being",
+   "be"
+  ],
+  "correct": 0,
+  "explanation": "Bezlični pasiv: he is said to + infinitiv.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Kondicionali, pasiv i neupravni govor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „She suggested ___ to the cinema.“",
+  "answers": [
+   "going",
+   "to go",
+   "go"
+  ],
+  "correct": 0,
+  "explanation": "Iza suggest dolazi -ing oblik ili surečenica s that.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „I'd rather ___ at home tonight.“",
+  "answers": [
+   "stay",
+   "to stay",
+   "staying"
+  ],
+  "correct": 0,
+  "explanation": "Iza I'd rather dolazi infinitiv bez to.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „You'd better ___ now.“",
+  "answers": [
+   "leave",
+   "to leave",
+   "leaving"
+  ],
+  "correct": 0,
+  "explanation": "Iza had better dolazi infinitiv bez to.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „We regret ___ you that your application has been rejected.“",
+  "answers": [
+   "to inform",
+   "informing",
+   "inform"
+  ],
+  "correct": 0,
+  "explanation": "Regret to znači sa žaljenjem obavijestiti, a regret -ing žaliti zbog nečega učinjenog.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „He denied ___ the money.“",
+  "answers": [
+   "stealing",
+   "to steal",
+   "steal"
+  ],
+  "correct": 0,
+  "explanation": "Iza deny dolazi -ing oblik.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „It's no use ___ about it now.“",
+  "answers": [
+   "worrying",
+   "to worry",
+   "worry"
+  ],
+  "correct": 0,
+  "explanation": "It's no use + -ing: nema smisla …",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „Despite ___ tired, she finished the race.“",
+  "answers": [
+   "being",
+   "she was",
+   "to be"
+  ],
+  "correct": 0,
+  "explanation": "Iza despite dolazi imenica ili -ing oblik.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „Although ___ tired, she finished the race.“",
+  "answers": [
+   "she was",
+   "being",
+   "despite"
+  ],
+  "correct": 0,
+  "explanation": "Iza although dolazi cijela surečenica sa subjektom i glagolom.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „The more he earns, ___ he spends.“",
+  "answers": [
+   "the more",
+   "more",
+   "the most"
+  ],
+  "correct": 0,
+  "explanation": "The + komparativ …, the + komparativ.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Pridjevi, gerund i infinitiv",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „She's the person ___ I told you about.“",
+  "answers": [
+   "whom",
+   "which",
+   "whose"
+  ],
+  "correct": 0,
+  "explanation": "Whom je objektni oblik od who, za osobe.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Rečenica",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Dovrši rečenicu: „Hardly anyone ___ the answer.“",
+  "answers": [
+   "knew",
+   "didn't know",
+   "not knew"
+  ],
+  "correct": 0,
+  "explanation": "Hardly već ima niječno značenje, pa se ne dodaje not.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Rečenica",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Što znači izraz „to take something for granted“?",
+  "answers": [
+   "uzimati nešto zdravo za gotovo",
+   "uzeti nešto bez pitanja",
+   "dobiti nešto na dar"
+  ],
+  "correct": 0,
+  "explanation": "Ne cijeniti nešto jer se čini samo po sebi razumljivo.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Vokabular",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Što znači riječ „notwithstanding“?",
+  "answers": [
+   "unatoč tomu",
+   "osim toga",
+   "zahvaljujući tomu"
+  ],
+  "correct": 0,
+  "explanation": "Formalna riječ, slična despite.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Vokabular",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Što znači riječ „thorough“?",
+  "answers": [
+   "temeljit",
+   "grub",
+   "prolazan"
+  ],
+  "correct": 0,
+  "explanation": "A thorough check znači temeljita provjera.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Vokabular",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "type": "uljez",
+  "question": "Koja riječ nije sinonim za „important“?",
+  "answers": [
+   "crucial",
+   "essential",
+   "significant",
+   "trivial"
+  ],
+  "correct": 3,
+  "explanation": "Trivial znači nevažan, trivijalan.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Vokabular",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Što znači frazni glagol „come up with“ (an idea)?",
+  "answers": [
+   "smisliti",
+   "odbiti",
+   "zaboraviti"
+  ],
+  "correct": 0,
+  "explanation": "She came up with a great idea.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Što znači frazni glagol „turn out“?",
+  "answers": [
+   "ispostaviti se",
+   "isključiti",
+   "izaći van"
+  ],
+  "correct": 0,
+  "explanation": "It turned out that he was right.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Što znači frazni glagol „put up with“?",
+  "answers": [
+   "trpjeti, podnositi",
+   "postaviti",
+   "odgoditi"
+  ],
+  "correct": 0,
+  "explanation": "I can't put up with this noise.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Frazni glagoli i idiomi",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Što znači frazni glagol „bring up“ (a child)?",
+  "answers": [
+   "odgojiti",
+   "donijeti gore",
+   "kazniti"
+  ],
+  "correct": 0,
+  "explanation": "She was brought up by her grandparents.",
+  "label": "🎓 Matura",
+  "subj": "eng",
+  "tema": "Frazni glagoli i idiomi",
   "raz": "vis"
  },
  {
@@ -75978,5 +77837,1006 @@
   ],
   "correct": 0,
   "explanation": "Nakon nesreće Mercedes se povukao iz natjecanja."
+ },
+ {
+  "category": "domovina",
+  "question": "Koliko se grbova nalazi u kruni iznad hrvatskog grba?",
+  "answers": [
+   "pet",
+   "tri",
+   "sedam"
+  ],
+  "correct": 0,
+  "explanation": "Najstariji hrvatski grb te grbovi Dubrovnika, Dalmacije, Istre i Slavonije."
+ },
+ {
+  "category": "domovina",
+  "question": "Čiji se grb nalazi na krajnjem desnom dijelu krune hrvatskog grba?",
+  "answers": [
+   "Slavonije",
+   "Istre",
+   "Dalmacije"
+  ],
+  "correct": 0,
+  "explanation": "Redom slijeva: najstariji hrvatski grb, Dubrovnik, Dalmacija, Istra i Slavonija."
+ },
+ {
+  "category": "domovina",
+  "question": "Koja je životinja na grbu Istre u kruni hrvatskog grba?",
+  "answers": [
+   "koza",
+   "kuna",
+   "lav"
+  ],
+  "correct": 0,
+  "explanation": "Zlatna koza s crvenim rogovima i papcima na plavom polju."
+ },
+ {
+  "category": "domovina",
+  "question": "Što prikazuje grb Dalmacije u kruni hrvatskog grba?",
+  "answers": [
+   "tri okrunjene glave leoparda",
+   "kunu između dviju rijeka",
+   "šestokraku zvijezdu i polumjesec"
+  ],
+  "correct": 0,
+  "explanation": "Tri zlatne leopardove glave na plavom polju."
+ },
+ {
+  "category": "domovina",
+  "question": "Što prikazuje grb Slavonije u kruni hrvatskog grba?",
+  "answers": [
+   "kunu između dviju rijeka i šestokraku zvijezdu",
+   "tri leopardove glave",
+   "kozu na plavom polju"
+  ],
+  "correct": 0,
+  "explanation": "Rijeke su Sava i Drava."
+ },
+ {
+  "category": "domovina",
+  "question": "Tko je oblikovao današnji hrvatski grb?",
+  "answers": [
+   "Miroslav Šutej",
+   "Ivan Meštrović",
+   "Edo Murtić"
+  ],
+  "correct": 0,
+  "explanation": "Šutej je bio slikar i grafičar."
+ },
+ {
+  "category": "domovina",
+  "question": "Kojeg je datuma 1990. donesen zakon o hrvatskom grbu, zastavi i himni?",
+  "answers": [
+   "21. prosinca",
+   "22. prosinca",
+   "30. svibnja"
+  ],
+  "correct": 0,
+  "explanation": "Dan poslije donesen je Ustav Republike Hrvatske."
+ },
+ {
+  "category": "domovina",
+  "question": "Kojeg je datuma 1991. počela opsada Dubrovnika?",
+  "answers": [
+   "1. listopada",
+   "25. lipnja",
+   "18. studenoga"
+  ],
+  "correct": 0,
+  "explanation": "Najteži napad na stari grad bio je 6. prosinca 1991."
+ },
+ {
+  "category": "domovina",
+  "question": "Kojeg je datuma 1991. raketirana zgrada Banskih dvora u Zagrebu?",
+  "answers": [
+   "7. listopada",
+   "8. listopada",
+   "5. kolovoza"
+  ],
+  "correct": 0,
+  "explanation": "Dan poslije Sabor je donio odluku o raskidu svih veza s Jugoslavijom."
+ },
+ {
+  "category": "domovina",
+  "question": "Tko je bio prvi predsjednik Republike Hrvatske?",
+  "answers": [
+   "Franjo Tuđman",
+   "Stjepan Mesić",
+   "Žarko Domljan"
+  ],
+  "correct": 0,
+  "explanation": "Predsjednik je bio od 1990. do smrti 1999."
+ },
+ {
+  "category": "domovina",
+  "question": "Tko je bio prvi predsjednik Vlade Republike Hrvatske, 1990.?",
+  "answers": [
+   "Stjepan Mesić",
+   "Josip Manolić",
+   "Franjo Gregurić"
+  ],
+  "correct": 0,
+  "explanation": "Na čelu Vlade bio je nekoliko mjeseci 1990."
+ },
+ {
+  "category": "domovina",
+  "question": "Na kojem su mjestu kraj Vukovara 1991. ubijeni ranjenici i civili odvedeni iz vukovarske bolnice?",
+  "answers": [
+   "na Ovčari",
+   "u Borovu",
+   "na Dudiku"
+  ],
+  "correct": 0,
+  "explanation": "Ubijeno je više od 200 ljudi."
+ },
+ {
+  "category": "domovina",
+  "type": "istina",
+  "question": "Hrvatska himna izvorno je objavljena pod naslovom „Horvatska domovina“.",
+  "correct": true,
+  "explanation": "Točno. Pjesmu Antuna Mihanovića objavila je Danica 1835."
+ },
+ {
+  "category": "domovina",
+  "question": "Kojim stihom počinje hrvatska himna?",
+  "answers": [
+   "„Lijepa naša domovino“",
+   "„Oj junačka zemljo mila“",
+   "„Teci Dravo, teci Savo“"
+  ],
+  "correct": 0,
+  "explanation": "Ostali stihovi pripadaju kiticama himne."
+ },
+ {
+  "category": "domovina",
+  "type": "upis",
+  "question": "Kako se zove most kod Zadra srušen 1991., po kojem je ime dobila oslobodilačka operacija 1993.?",
+  "answers": [
+   "Maslenički most",
+   "Maslenički"
+  ],
+  "explanation": "Operacija Maslenica počela je 22. siječnja 1993."
+ },
+ {
+  "category": "domovina",
+  "question": "Koja je država prva priznala Hrvatsku, 26. lipnja 1991.?",
+  "answers": [
+   "Slovenija",
+   "Njemačka",
+   "Island"
+  ],
+  "correct": 0,
+  "explanation": "Slovenija i Hrvatska priznale su jedna drugu dan nakon proglašenja samostalnosti."
+ },
+ {
+  "category": "domovina",
+  "question": "Koja je država priznala Hrvatsku 19. prosinca 1991., među prvima u svijetu?",
+  "answers": [
+   "Island",
+   "Austrija",
+   "Italija"
+  ],
+  "correct": 0,
+  "explanation": "Njemačka ju je priznala 23. prosinca 1991."
+ },
+ {
+  "category": "uskrs",
+  "question": "Kojim danom počinje Vazmeno trodnevlje?",
+  "answers": [
+   "Velikim četvrtkom",
+   "Cvjetnicom",
+   "Velikom subotom"
+  ],
+  "correct": 0,
+  "explanation": "Trodnevlje traje od večeri Velikog četvrtka do Uskrsa."
+ },
+ {
+  "category": "uskrs",
+  "question": "Što se tradicionalno nosi na blagoslov na Cvjetnicu?",
+  "answers": [
+   "maslinove grančice",
+   "pisanice",
+   "kruh i sol"
+  ],
+  "correct": 0,
+  "explanation": "U kontinentalnim krajevima nose se i grančice drijena ili vrbe."
+ },
+ {
+  "category": "uskrs",
+  "question": "Što se tradicionalno jede na Veliki petak?",
+  "answers": [
+   "posnu hranu, najčešće ribu",
+   "šunku i jaja",
+   "janjetinu"
+  ],
+  "correct": 0,
+  "explanation": "Veliki petak je dan posta i nemrsa."
+ },
+ {
+  "category": "uskrs",
+  "question": "Kako se na kajkavskom kaže Uskrs?",
+  "answers": [
+   "Vuzem",
+   "Vazam",
+   "Pasha"
+  ],
+  "correct": 0,
+  "explanation": "Od toga dolazi i riječ vuzmenka."
+ },
+ {
+  "category": "uskrs",
+  "question": "Kako se zovu uskrsni krijesovi koji se pale u noći Velike subote u sjevernoj Hrvatskoj?",
+  "answers": [
+   "vuzmenke",
+   "kolede",
+   "ivanjski krijesovi"
+  ],
+  "correct": 0,
+  "explanation": "Paljenjem vatre slavi se uskrsnuće."
+ },
+ {
+  "category": "uskrs",
+  "question": "Što simbolizira jaje u uskrsnoj tradiciji?",
+  "answers": [
+   "novi život i uskrsnuće",
+   "plodnost polja",
+   "post"
+  ],
+  "correct": 0,
+  "explanation": "Iz naizgled mrtve ljuske rađa se život."
+ },
+ {
+  "category": "uskrs",
+  "question": "U kojem je gradu, prema Evanđeljima, Isus razapet?",
+  "answers": [
+   "u Jeruzalemu",
+   "u Nazaretu",
+   "u Betlehemu"
+  ],
+  "correct": 0,
+  "explanation": "Razapet je izvan gradskih zidina."
+ },
+ {
+  "category": "uskrs",
+  "question": "Kako se zove brdo na kojem je Isus razapet?",
+  "answers": [
+   "Golgota (Kalvarija)",
+   "Sinaj",
+   "Tabor"
+  ],
+  "correct": 0,
+  "explanation": "Golgota na aramejskom znači mjesto lubanje."
+ },
+ {
+  "category": "uskrs",
+  "question": "Koji je apostol izdao Isusa?",
+  "answers": [
+   "Juda Iškariotski",
+   "Toma",
+   "Petar"
+  ],
+  "correct": 0,
+  "explanation": "Izdao ga je poljupcem u Getsemanskom vrtu."
+ },
+ {
+  "category": "uskrs",
+  "question": "Za koliko je srebrnjaka Juda izdao Isusa?",
+  "answers": [
+   "30",
+   "10",
+   "40"
+  ],
+  "correct": 0,
+  "explanation": "Prema Matejevu evanđelju."
+ },
+ {
+  "category": "uskrs",
+  "question": "Koji je apostol triput zatajio Isusa prije nego što je pijetao zapjevao?",
+  "answers": [
+   "Petar",
+   "Ivan",
+   "Andrija"
+  ],
+  "correct": 0,
+  "explanation": "Isus mu je to prorekao na Posljednjoj večeri."
+ },
+ {
+  "category": "uskrs",
+  "question": "Koji je rimski upravitelj osudio Isusa na smrt?",
+  "answers": [
+   "Poncije Pilat",
+   "Herod Antipa",
+   "Kajfa"
+  ],
+  "correct": 0,
+  "explanation": "Pilat je bio upravitelj Judeje."
+ },
+ {
+  "category": "uskrs",
+  "question": "Koje je Bachovo djelo posvećeno Isusovoj muci prema Mateju?",
+  "answers": [
+   "Muka po Mateju",
+   "Mesija",
+   "Stvaranje svijeta"
+  ],
+  "correct": 0,
+  "explanation": "Mesiju je skladao Händel, a Stvaranje svijeta Haydn."
+ },
+ {
+  "category": "uskrs",
+  "question": "Kojom se biljkom tradicionalno dobiva zelena boja pisanica?",
+  "answers": [
+   "koprivom",
+   "lukovinom",
+   "ciklom"
+  ],
+  "correct": 0,
+  "explanation": "Lukovina daje smeđe-crvenu, a cikla ružičastu boju."
+ },
+ {
+  "category": "uskrs",
+  "type": "istina",
+  "question": "Katolički i pravoslavni Uskrs ponekad padaju na isti dan.",
+  "correct": true,
+  "explanation": "Točno. Dogodilo se, primjerice, 2017. i 2025."
+ },
+ {
+  "category": "uskrs",
+  "type": "upis",
+  "question": "Kako se zove razdoblje posta od 40 dana prije Uskrsa?",
+  "answers": [
+   "korizma"
+  ],
+  "explanation": "Počinje Pepelnicom."
+ },
+ {
+  "category": "uskrs",
+  "question": "Što se slavi na Duhove?",
+  "answers": [
+   "silazak Duha Svetoga na apostole",
+   "Isusovo uzašašće",
+   "rođenje Marije"
+  ],
+  "correct": 0,
+  "explanation": "Duhovi se slave pedeseti dan nakon Uskrsa."
+ },
+ {
+  "category": "uskrs",
+  "question": "Kako se Uskrs kaže na engleskom?",
+  "answers": [
+   "Easter",
+   "Eastern",
+   "Passover"
+  ],
+  "correct": 0,
+  "explanation": "Passover je židovski Pesah."
+ },
+ {
+  "category": "uskrs",
+  "question": "Kako se zove obred Velikog petka u kojem vjernici ljube križ?",
+  "answers": [
+   "klanjanje križu",
+   "pranje nogu",
+   "blagoslov ognja"
+  ],
+  "correct": 0,
+  "explanation": "Na Veliki petak ne slavi se misa."
+ },
+ {
+  "category": "uskrs",
+  "question": "Što se blagoslivlja na početku vazmenog bdjenja?",
+  "answers": [
+   "oganj i uskrsna svijeća",
+   "maslinove grančice",
+   "pisanice"
+  ],
+  "correct": 0,
+  "explanation": "Uskrsna svijeća zove se i vazmena svijeća."
+ },
+ {
+  "category": "crtici",
+  "question": "Kako se zove vođa Štrumpfova, s crvenom kapom i bradom?",
+  "answers": [
+   "Papa Štrumpf",
+   "Štrumpfeta",
+   "Gargamel"
+  ],
+  "correct": 0,
+  "explanation": "Gargamel je zli čarobnjak koji ih lovi."
+ },
+ {
+  "category": "tech",
+  "question": "Koja je tvrtka razvila operacijski sustav iOS?",
+  "answers": [
+   "Apple",
+   "Google",
+   "Microsoft"
+  ],
+  "correct": 0,
+  "explanation": "Android je razvio Google."
+ },
+ {
+  "category": "dino",
+  "question": "Što znači ime „velociraptor“?",
+  "answers": [
+   "brzi lopov",
+   "strašni gušter",
+   "kralj gušter"
+  ],
+  "correct": 0,
+  "explanation": "Od latinskih riječi velox (brz) i raptor (lopov)."
+ },
+ {
+  "category": "dino",
+  "question": "Na kojem je kontinentu pronađen argentinosaur?",
+  "answers": [
+   "u Južnoj Americi",
+   "u Africi",
+   "u Aziji"
+  ],
+  "correct": 0,
+  "explanation": "Ime je dobio po Argentini."
+ },
+ {
+  "category": "dino",
+  "question": "Koji je od ovih dinosaura živio u razdoblju jure?",
+  "answers": [
+   "brahiosaur",
+   "tiranosaur",
+   "triceratops"
+  ],
+  "correct": 0,
+  "explanation": "Tiranosaur i triceratops živjeli su u kredi."
+ },
+ {
+  "category": "domglazba",
+  "question": "Koja je grupa izvela pjesmu „Lipe cvatu“?",
+  "answers": [
+   "Novi fosili",
+   "Magazin",
+   "Parni valjak"
+  ],
+  "correct": 0,
+  "explanation": "Pjesma je hit iz 1987."
+ },
+ {
+  "category": "domglazba",
+  "question": "Koja je grupa poznata po pjesmi „Sve još miriše na nju“?",
+  "answers": [
+   "Parni valjak",
+   "Prljavo kazalište",
+   "Daleka obala"
+  ],
+  "correct": 0,
+  "explanation": "Pjesmu pjeva Aki Rahimovski."
+ },
+ {
+  "category": "domglazba",
+  "question": "Koja je grupa snimila pjesmu „Mojoj majci“?",
+  "answers": [
+   "Prljavo kazalište",
+   "Film",
+   "Hladno pivo"
+  ],
+  "correct": 0,
+  "explanation": "Pjeva je Mladen Bodalec."
+ },
+ {
+  "category": "domglazba",
+  "question": "Koja je grupa 1968. predstavljala Jugoslaviju na Euroviziji s pjesmom „Jedan dan“?",
+  "answers": [
+   "Dubrovački trubaduri",
+   "Novi fosili",
+   "Riva"
+  ],
+  "correct": 0,
+  "explanation": "Nastupili su u srednjovjekovnim nošnjama."
+ },
+ {
+  "category": "domglazba",
+  "question": "Koju je državu Tereza Kesovija predstavljala na Euroviziji 1966.?",
+  "answers": [
+   "Monako",
+   "Francusku",
+   "Jugoslaviju"
+  ],
+  "correct": 0,
+  "explanation": "Za Jugoslaviju je nastupila 1972."
+ },
+ {
+  "category": "kosarka",
+  "question": "Koliko igrača jedne momčadi istodobno igra na terenu?",
+  "answers": [
+   "5",
+   "6",
+   "7"
+  ],
+  "correct": 0,
+  "explanation": "Ukupno je na terenu deset igrača."
+ },
+ {
+  "category": "kosarka",
+  "question": "Koliko vrijedi pogodak iz slobodnog bacanja?",
+  "answers": [
+   "1 poen",
+   "2 poena",
+   "3 poena"
+  ],
+  "correct": 0,
+  "explanation": "Izvodi se s linije slobodnih bacanja, bez ometanja protivnika."
+ },
+ {
+  "category": "kosarka",
+  "question": "U koliko sekundi momčad mora prenijeti loptu na protivničku polovicu?",
+  "answers": [
+   "8",
+   "5",
+   "10"
+  ],
+  "correct": 0,
+  "explanation": "Pravilo vrijedi i u FIBA-i i u NBA ligi."
+ },
+ {
+  "category": "kosarka",
+  "question": "Kako se zove prekršaj kad napadačka momčad vrati loptu iz prednjeg u zadnje polje?",
+  "answers": [
+   "povratna lopta",
+   "koraci",
+   "dupla"
+  ],
+  "correct": 0,
+  "explanation": "Lopta tada prelazi protivniku."
+ },
+ {
+  "category": "rukomet",
+  "question": "Koliko igrača jedne momčadi istodobno igra, s vratarom?",
+  "answers": [
+   "7",
+   "6",
+   "8"
+  ],
+  "correct": 0,
+  "explanation": "Šest igrača u polju i vratar."
+ },
+ {
+  "category": "rukomet",
+  "question": "Kolike su dimenzije rukometnog gola?",
+  "answers": [
+   "3 × 2 m",
+   "2 × 1,5 m",
+   "5 × 2 m"
+  ],
+  "correct": 0,
+  "explanation": "Nogometni gol je 7,32 × 2,44 m."
+ },
+ {
+  "category": "rukomet",
+  "question": "Koliko najdulje igrač smije držati loptu u ruci bez dodavanja ili vođenja?",
+  "answers": [
+   "3 sekunde",
+   "5 sekundi",
+   "10 sekundi"
+  ],
+  "correct": 0,
+  "explanation": "Uz to smije napraviti najviše tri koraka."
+ },
+ {
+  "category": "rukomet",
+  "question": "U kojem je gradu Hrvatska osvojila olimpijsko zlato 2004.?",
+  "answers": [
+   "u Ateni",
+   "u Pekingu",
+   "u Sydneyju"
+  ],
+  "correct": 0,
+  "explanation": "U finalu je pobijedila Njemačku."
+ },
+ {
+  "category": "rukomet",
+  "question": "U kojem je gradu Hrvatska osvojila olimpijsko zlato 1996.?",
+  "answers": [
+   "u Atlanti",
+   "u Barceloni",
+   "u Seulu"
+  ],
+  "correct": 0,
+  "explanation": "U finalu je pobijedila Švedsku."
+ },
+ {
+  "category": "rukomet",
+  "question": "Koja je država bila domaćin Svjetskog prvenstva 2003., na kojem je Hrvatska postala svjetski prvak?",
+  "answers": [
+   "Portugal",
+   "Švedska",
+   "Njemačka"
+  ],
+  "correct": 0,
+  "explanation": "U finalu u Lisabonu Hrvatska je pobijedila Njemačku."
+ },
+ {
+  "category": "rukomet",
+  "question": "Što sudac dosuđuje kad branič ulaskom u vratarov prostor spriječi sigurnu priliku za gol?",
+  "answers": [
+   "sedmerac",
+   "slobodno bacanje s 9 m",
+   "izravni crveni karton"
+  ],
+  "correct": 0,
+  "explanation": "Sedmerac se izvodi sa 7 metara."
+ },
+ {
+  "category": "novac",
+  "question": "Što je hipoteka?",
+  "answers": [
+   "zajam osiguran nekretninom",
+   "porez na nekretnine",
+   "vrsta štednje"
+  ],
+  "correct": 0,
+  "explanation": "Ako se zajam ne vraća, banka može prodati nekretninu."
+ },
+ {
+  "category": "novac",
+  "question": "Koja je međunarodna oznaka švicarskog franka?",
+  "answers": [
+   "CHF",
+   "SFR",
+   "SWF"
+  ],
+  "correct": 0,
+  "explanation": "Oznaka dolazi od latinskog naziva Confoederatio Helvetica."
+ },
+ {
+  "category": "novac",
+  "question": "Kako se zove razdoblje dugotrajnog pada cijena dionica?",
+  "answers": [
+   "medvjeđe tržište",
+   "bikovsko tržište",
+   "vučje tržište"
+  ],
+  "correct": 0,
+  "explanation": "Bikovsko tržište je razdoblje rasta."
+ },
+ {
+  "category": "novac",
+  "question": "Čiji je lik na novčanici od 100 američkih dolara?",
+  "answers": [
+   "Benjamina Franklina",
+   "Georgea Washingtona",
+   "Abrahama Lincolna"
+  ],
+  "correct": 0,
+  "explanation": "Washington je na novčanici od jednog dolara."
+ },
+ {
+  "category": "novac",
+  "question": "Što je kriptovaluta?",
+  "answers": [
+   "digitalna valuta zaštićena kriptografijom",
+   "kovanica od plemenitog metala",
+   "virtualna kreditna kartica"
+  ],
+  "correct": 0,
+  "explanation": "Najpoznatija je Bitcoin."
+ },
+ {
+  "category": "novac",
+  "question": "Koja je međunarodna oznaka eura?",
+  "answers": [
+   "EUR",
+   "EU",
+   "ERO"
+  ],
+  "correct": 0,
+  "explanation": "Znak eura je €."
+ },
+ {
+  "category": "zdravlje",
+  "question": "Koji vitamin tijelo stvara pod utjecajem sunčeve svjetlosti?",
+  "answers": [
+   "vitamin D",
+   "vitamin C",
+   "vitamin A"
+  ],
+  "correct": 0,
+  "explanation": "Važan je za zdrave kosti."
+ },
+ {
+  "category": "zdravlje",
+  "question": "Koliko kostiju ima lubanja odrasle osobe?",
+  "answers": [
+   "22",
+   "8",
+   "32"
+  ],
+  "correct": 0,
+  "explanation": "Osam kostiju čini moždanu, a 14 lice."
+ },
+ {
+  "category": "zdravlje",
+  "question": "Koji je najveći organ ljudskog tijela?",
+  "answers": [
+   "koža",
+   "jetra",
+   "pluća"
+  ],
+  "correct": 0,
+  "explanation": "Jetra je najveći unutarnji organ."
+ },
+ {
+  "category": "zdravlje",
+  "question": "Od koje se vrijednosti krvni tlak smatra povišenim (hipertenzijom)?",
+  "answers": [
+   "od 140/90 mmHg",
+   "od 110/70 mmHg",
+   "od 120/80 mmHg"
+  ],
+  "correct": 0,
+  "explanation": "Vrijednost 120/80 smatra se optimalnom."
+ },
+ {
+  "category": "zdravlje",
+  "question": "Koliko otprilike traje inkubacija gripe?",
+  "answers": [
+   "1 do 4 dana",
+   "2 do 3 tjedna",
+   "oko mjesec dana"
+  ],
+  "correct": 0,
+  "explanation": "Simptomi počinju naglo."
+ },
+ {
+  "category": "biljke",
+  "question": "Koja je biljka nacionalni simbol Irske?",
+  "answers": [
+   "djetelina",
+   "ruža",
+   "čičak"
+  ],
+  "correct": 0,
+  "explanation": "Prema predaji, sveti Patrik njome je objašnjavao Trojstvo."
+ },
+ {
+  "category": "biljke",
+  "question": "Od sjemenki koje se biljke dobiva čokolada?",
+  "answers": [
+   "kakaovca",
+   "kave",
+   "oraha"
+  ],
+  "correct": 0,
+  "explanation": "Kakaovac potječe iz Srednje i Južne Amerike."
+ },
+ {
+  "category": "biljke",
+  "question": "Koja biljka u Hrvatskoj cvjeta među prvima, često još u snijegu?",
+  "answers": [
+   "visibaba",
+   "ljubičica",
+   "tratinčica"
+  ],
+  "correct": 0,
+  "explanation": "Visibaba cvjeta od veljače."
+ },
+ {
+  "category": "biljke",
+  "question": "Koju biljku često nazivaju kraljicom cvijeća?",
+  "answers": [
+   "ružu",
+   "ljiljan",
+   "tulipan"
+  ],
+  "correct": 0,
+  "explanation": "Ruža se uzgaja tisućama godina."
+ },
+ {
+  "category": "igre",
+  "question": "U kojoj igri igrač istražuje kraljevstvo Hyrule?",
+  "answers": [
+   "The Legend of Zelda",
+   "Final Fantasy",
+   "Dark Souls"
+  ],
+  "correct": 0,
+  "explanation": "Glavni junak serijala je Link."
+ },
+ {
+  "category": "igre",
+  "question": "U kojem se podmorskom gradu odvija igra BioShock?",
+  "answers": [
+   "Rapture",
+   "Atlantis",
+   "City 17"
+  ],
+  "correct": 0,
+  "explanation": "City 17 je iz igre Half-Life 2."
+ },
+ {
+  "category": "igre",
+  "question": "Koji je studio razvio igru The Witcher 3?",
+  "answers": [
+   "CD Projekt Red",
+   "Ubisoft",
+   "Bethesda"
+  ],
+  "correct": 0,
+  "explanation": "Studio je iz Poljske."
+ },
+ {
+  "category": "igre",
+  "question": "Koja je najprodavanija igra za Nintendo Switch?",
+  "answers": [
+   "Mario Kart 8 Deluxe",
+   "The Legend of Zelda: Breath of the Wild",
+   "Animal Crossing: New Horizons"
+  ],
+  "correct": 0,
+  "explanation": "Prodana je u više od 60 milijuna primjeraka."
+ },
+ {
+  "category": "igre",
+  "question": "Kako se zove svijet u igri World of Warcraft?",
+  "answers": [
+   "Azeroth",
+   "Tamriel",
+   "Middle-earth"
+  ],
+  "correct": 0,
+  "explanation": "Tamriel je svijet serijala The Elder Scrolls."
+ },
+ {
+  "category": "cinjenice",
+  "question": "Koliko je otprilike dug Kineski zid, sa svim ograncima?",
+  "answers": [
+   "oko 21 000 km",
+   "oko 2000 km",
+   "oko 8000 km"
+  ],
+  "correct": 0,
+  "explanation": "Takav je rezultat kineskog mjerenja iz 2012."
+ },
+ {
+  "category": "cinjenice",
+  "question": "Zašto je krv hobotnice plava?",
+  "answers": [
+   "zbog hemocijanina, koji sadrži bakar",
+   "zbog visokog udjela soli",
+   "zbog niske temperature mora"
+  ],
+  "correct": 0,
+  "explanation": "Ljudska krv sadrži hemoglobin sa željezom."
+ },
+ {
+  "category": "cinjenice",
+  "question": "Koji se planet okreće oko svoje osi u suprotnom smjeru od većine planeta?",
+  "answers": [
+   "Venera",
+   "Mars",
+   "Jupiter"
+  ],
+  "correct": 0,
+  "explanation": "Na Veneri Sunce izlazi na zapadu."
+ },
+ {
+  "category": "cinjenice",
+  "question": "Koliko otprilike ljudi danas živi na Zemlji?",
+  "answers": [
+   "više od 8 milijardi",
+   "oko 6 milijardi",
+   "oko 12 milijardi"
+  ],
+  "correct": 0,
+  "explanation": "Granica od 8 milijardi prijeđena je 2022."
+ },
+ {
+  "category": "cinjenice",
+  "question": "Koji je metal tekuć pri sobnoj temperaturi?",
+  "answers": [
+   "živa",
+   "olovo",
+   "aluminij"
+  ],
+  "correct": 0,
+  "explanation": "Živa se nekad koristila u toplomjerima."
+ },
+ {
+  "category": "disney",
+  "question": "Kako se zove slonić koji leti pomoću velikih ušiju?",
+  "answers": [
+   "Dumbo",
+   "Bambi",
+   "Babar"
+  ],
+  "correct": 0,
+  "explanation": "Film je izašao 1941."
+ },
+ {
+  "category": "disney",
+  "question": "Kako se zove lisac, prevarant iz filma „Zootropola“?",
+  "answers": [
+   "Nick Wilde",
+   "Robin Hood",
+   "Fantastični gospodin Lisac"
+  ],
+  "correct": 0,
+  "explanation": "Udružuje se sa zečicom policajkom Judy Hopps."
+ },
+ {
+  "category": "jezici",
+  "question": "Kojim se pismom piše ruski jezik?",
+  "answers": [
+   "ćirilicom",
+   "latinicom",
+   "glagoljicom"
+  ],
+  "correct": 0,
+  "explanation": "Ruska ćirilica ima 33 slova."
+ },
+ {
+  "category": "jezici",
+  "question": "Kako se na španjolskom kaže „laku noć“?",
+  "answers": [
+   "Buenas noches",
+   "Buenos días",
+   "Buenas tardes"
+  ],
+  "correct": 0,
+  "explanation": "Buenos días je dobro jutro, a buenas tardes dobar dan."
+ },
+ {
+  "category": "jezici",
+  "question": "Što na francuskom znači „merci beaucoup“?",
+  "answers": [
+   "hvala lijepa",
+   "dobar tek",
+   "doviđenja"
+  ],
+  "correct": 0,
+  "explanation": "Beaucoup znači mnogo."
+ },
+ {
+  "category": "jezici",
+  "question": "Kojim se pismom piše grčki jezik?",
+  "answers": [
+   "grčkim alfabetom",
+   "ćirilicom",
+   "latinicom"
+  ],
+  "correct": 0,
+  "explanation": "Iz grčkog alfabeta razvili su se latinica i ćirilica."
+ },
+ {
+  "category": "gastro",
+  "question": "Kako se zove dalmatinski suhi svinjski but koji se suši na buri?",
+  "answers": [
+   "pršut",
+   "kulen",
+   "čajna"
+  ],
+  "correct": 0,
+  "explanation": "Dalmatinski pršut zaštićen je u Europskoj uniji."
+ },
+ {
+  "category": "gastro",
+  "question": "Što je fritaja?",
+  "answers": [
+   "jelo od jaja, često sa šparogama",
+   "prženo tijesto s grožđicama",
+   "vrsta ribljeg paprikaša"
+  ],
+  "correct": 0,
+  "explanation": "Fritule su prženo tijesto, a fritaja jelo od jaja."
+ },
+ {
+  "category": "gastro",
+  "question": "Koja se podzemna gljiva skuplja u istarskim šumama uz pomoć pasa?",
+  "answers": [
+   "tartuf",
+   "vrganj",
+   "lisičarka"
+  ],
+  "correct": 0,
+  "explanation": "Najcjenjeniji je bijeli tartuf."
  }
 ]
