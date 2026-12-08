@@ -37775,7 +37775,7 @@
     "clues": [
      "rijeka",
      "Ostija",
-     "Tiberina",
+     "Milvijski most",
      "ušće"
     ],
     "answers": [
@@ -38516,7 +38516,7 @@
    },
    {
     "clues": [
-     "pomrčina",
+     "korona",
      "Mjesec",
      "sjena",
      "potpuna"
@@ -39075,8 +39075,8 @@
    },
    {
     "clues": [
-     "dvanaest",
-     "bodovi",
+     "maksimum",
+     "glasovanje",
      "francuski",
      "žiri"
     ],
@@ -40084,7 +40084,7 @@
     "clues": [
      "Rio",
      "1950.",
-     "Maracanazo",
+     "Ghiggia",
      "stadion"
     ],
     "answers": [
@@ -40108,7 +40108,7 @@
      "Jules Rimet",
      "Gazzaniga",
      "zlatni kip",
-     "pehar"
+     "18 karata"
     ],
     "answers": [
      "trofej",
@@ -40274,7 +40274,7 @@
    },
    {
     "clues": [
-     "snijeg",
+     "oluja",
      "zima",
      "nanosi",
      "vjetar"
@@ -40954,7 +40954,7 @@
    },
    {
     "clues": [
-     "podmornica",
+     "Atlantik",
      "vučji čopor",
      "Kriegsmarine",
      "Das Boot"
@@ -41114,7 +41114,7 @@
    },
    {
     "clues": [
-     "dimnjačar",
+     "dim",
      "krov",
      "kamin",
      "čađa"
@@ -41800,9 +41800,9 @@
    },
    {
     "clues": [
-     "Vela Spila",
+     "pretpovijesna špilja",
      "Oliver Dragojević",
-     "luka",
+     "Blato",
      "zapad otoka"
     ],
     "answers": [
@@ -41901,7 +41901,7 @@
     "clues": [
      "bijeli konji",
      "ergela",
-     "Lipica",
+     "pastusi",
      "jahačka škola"
     ],
     "answers": [
@@ -42230,7 +42230,7 @@
      "ulični festival",
      "kolovoz",
      "šetnja",
-     "špancir"
+     "zabavljači"
     ],
     "answers": [
      "Špancirfest"
@@ -42340,10 +42340,10 @@
   "cols": [
    {
     "clues": [
-     "jezero",
+     "brod",
      "najveće",
      "koza",
-     "Gornja jezera"
+     "Štefanijin otok"
     ],
     "answers": [
      "Kozjak"
@@ -42401,7 +42401,7 @@
      "endem",
      "žuti cvjetovi",
      "biljka",
-     "Degen"
+     "zaštićena"
     ],
     "answers": [
      "degenija",
@@ -42434,7 +42434,7 @@
    {
     "clues": [
      "šumska",
-     "Vila Velebita",
+     "nadnaravno biće",
      "bajka",
      "krila"
     ],
@@ -47109,13 +47109,13 @@
  {
   "category": "f1",
   "type": "procjena",
-  "question": "Koliko otprilike traje vrhunski zaustavni pit stop za promjenu sve četiri gume?",
+  "question": "Koliko je trajao najbrži pit stop u povijesti Formule 1?",
   "min": 1,
-  "max": 10,
-  "answer": 2,
+  "max": 5,
+  "answer": 1.8,
   "unit": "s",
   "step": 0.1,
-  "explanation": "Rekordi su oko 1,8 sekundi."
+  "explanation": "McLaren je Landu Norrisu promijenio sve četiri gume za 1,80 s na VN Katara 2023. U sezoni 2026. najbrži su bili oko 2,0 s."
  },
  {
   "category": "f1",
@@ -47131,18 +47131,16 @@
  {
   "category": "f1",
   "type": "veza",
-  "question": "Što povezuje ove tri riječi?",
+  "question": "Koja momčad povezuje ova tri vozača?",
   "clues": [
    "Senna",
    "Prost",
    "Lauda"
   ],
   "answers": [
-   "McLaren",
-   "prvaci Formule 1",
-   "svjetski prvaci"
+   "McLaren"
   ],
-  "explanation": "Sva trojica bili su prvaci s McLarenom."
+  "explanation": "Lauda (1984.), Prost (1985., 1986., 1989.) i Senna (1988., 1990., 1991.) osvojili su naslov vozeći za McLaren."
  },
  {
   "category": "f1",
@@ -47177,7 +47175,7 @@
    },
    {
     "clues": [
-     "konj",
+     "Baracca",
      "propinjući",
      "žuta podloga",
      "grb"
@@ -47259,7 +47257,7 @@
    },
    {
     "clues": [
-     "Senna",
+     "Brazilac",
      "šest pobjeda",
      "rekord",
      "McLaren"
@@ -47782,7 +47780,7 @@
    {
     "clues": [
      "Google",
-     "traži",
+     "ključne riječi",
      "rezultati",
      "upit"
     ],
@@ -48748,7 +48746,7 @@
    },
    {
     "clues": [
-     "Riva",
+     "obala",
      "palme",
      "šetnica",
      "kafići"
@@ -48759,7 +48757,7 @@
    },
    {
     "clues": [
-     "festival",
+     "melodije",
      "zabavna glazba",
      "ljeto",
      "Prokurative"
@@ -51050,19 +51048,17 @@
  {
   "category": "cinjenice",
   "type": "veza",
-  "question": "Što povezuje ove tri riječi?",
+  "question": "Koja životinja povezuje ove tri činjenice?",
   "clues": [
-   "Oxford",
-   "Kleopatra",
-   "Nintendo"
+   "spava stojeći",
+   "ne može povraćati",
+   "ima najveće oči među kopnenim sisavcima"
   ],
   "answers": [
-   "neobične činjenice",
-   "starost",
-   "povijest",
-   "činjenice"
+   "konj",
+   "konji"
   ],
-  "explanation": "Sve troje povezuje iznenađujuća starost."
+  "explanation": "Konj može drijemati stojeći, ne može povraćati i ima najveće oči od svih kopnenih sisavaca."
  },
  {
   "category": "cinjenice",
@@ -51074,7 +51070,7 @@
      "zlatna ribica",
      "tri sekunde",
      "zaboravljanje",
-     "pamćenje"
+     "akvarij"
     ],
     "answers": [
      "pamćenje"
@@ -52756,7 +52752,7 @@
    },
    {
     "clues": [
-     "model",
+     "šetnja",
      "pista",
      "fotograf",
      "kampanja"
@@ -54214,7 +54210,7 @@
      "a, b, c",
      "slova",
      "latinica",
-     "abeceda"
+     "ćirilica"
     ],
     "answers": [
      "pismo",
@@ -60172,9 +60168,9 @@
    },
    {
     "clues": [
-     "himna",
+     "Händel",
      "zvijezde",
-     "lopta",
+     "Tony Britten",
      "logotip"
     ],
     "answers": [

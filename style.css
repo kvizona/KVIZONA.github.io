@@ -573,3 +573,5 @@ body.playing .scene .layer{background-position:center 40%}
   .rbtn{color:var(--text)}
   .scene-cap{color:var(--text)}
 }
+/* gumb Početna na vrhu završnog ekrana (ostaje vidljiv pri pomicanju) */
+.endtop{position:sticky;top:8px;z-index:5;display:flex;margin:0 auto 4px 0;padding:8px 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);box-shadow:var(--shadow);font-weight:600;color:var(--text)}

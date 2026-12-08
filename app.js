@@ -99,16 +99,36 @@ function matches(input, accepted){
 }
 
 async function loadRemote(){
-  const out = [];
-  for(let from = 0; from < 50000; from += 1000){
-    const res = await fetch(API + "/rest/v1/questions?select=category,data&status=eq.approved&order=id&offset=" + from + "&limit=1000",
-      {headers:{apikey: CFG.anonKey}, referrerPolicy:"no-referrer", cache:"no-cache"});
+  const url = from => API + "/rest/v1/questions?select=category,data&status=eq.approved&order=id&offset=" + from + "&limit=1000";
+  const get = async (from, count) => {
+    const res = await fetch(url(from), {headers: Object.assign({apikey: CFG.anonKey}, count ? {Prefer: "count=exact"} : {}), referrerPolicy:"no-referrer", cache:"no-store"});
     if(!res.ok) throw new Error("Supabase HTTP " + res.status);
-    const page = await res.json();
-    page.forEach(r => { if(r && r.data && typeof r.data==="object") out.push(Object.assign({}, r.data, {category: r.category})); });
-    if(page.length < 1000) break;
+    return {rows: await res.json(), total: count ? +((res.headers.get("Content-Range") || "").split("/")[1]) : 0};
+  };
+  const first = await get(0, true), pages = [first.rows];
+  if(first.total > 1000){                       // ostale stranice preuzmi istodobno
+    const froms = []; for(let f = 1000; f < first.total && f < 50000; f += 1000) froms.push(f);
+    (await Promise.all(froms.map(f => get(f)))).forEach(p => pages.push(p.rows));
+  } else if(!first.total && first.rows.length === 1000){   // bez ukupnog broja: stranicu po stranicu
+    for(let f = 1000; f < 50000; f += 1000){ const p = await get(f); pages.push(p.rows); if(p.rows.length < 1000) break; }
   }
+  const out = [];
+  pages.flat().forEach(r => { if(r && r.data && typeof r.data==="object") out.push(Object.assign({}, r.data, {category: r.category})); });
   return out;
+}
+// Spremljena kopija pitanja u pregledniku: početna se otvara odmah, a svježa pitanja stižu u pozadini.
+const DATA_CACHE = "kvizona-data";
+async function loadCached(){
+  try{
+    if(!window.caches) return null;
+    const r = await caches.match("pitanja-db.json", {cacheName: DATA_CACHE}) || await caches.match("pitanja.json", {ignoreSearch: true});
+    if(!r) return null;
+    const rows = await r.json();
+    return Array.isArray(rows) && rows.length ? rows : null;
+  }catch(e){ return null; }
+}
+async function saveCached(rows){
+  try{ if(window.caches) await (await caches.open(DATA_CACHE)).put("pitanja-db.json", new Response(JSON.stringify(rows), {headers: {"Content-Type": "application/json"}})); }catch(e){}
 }
 async function loadLocal(){
   const res = await fetch("pitanja.json",{cache:"no-cache"});
@@ -122,14 +142,21 @@ async function rpc(name, body){
   if(!res.ok){ const e = new Error(String(data && data.message || "HTTP " + res.status)); e.status = res.status; throw e; }
   return data;
 }
+function usePool(rows){
+  Object.keys(POOL).forEach(k => delete POOL[k]);
+  rows.filter(valid).forEach(q=>(POOL[q.category] ||= []).push(q));
+  buildMenu(); drawDaily(); drawStreak(); drawBadgeBtn(); drawRecent();
+  if($("catSearch").value.trim()) filterCats();
+}
 async function load(){
   if(EVT_ON) return loadEvent();
   try{
-    let rows = null;
-    if(REMOTE){ try{ rows = await loadRemote(); if(!rows.length) rows = null; }catch(e){ console.warn("Baza nedostupna, koristim pitanja.json", e); } }
-    if(!rows) rows = await loadLocal();
-    rows.filter(valid).forEach(q=>(POOL[q.category] ||= []).push(q));
-    buildMenu(); drawDaily(); drawStreak(); drawBadgeBtn(); drawRecent();
+    let rows = await loadCached(), shown = false;
+    if(rows){ usePool(rows); shown = true; }
+    let fresh = null;
+    const remote = REMOTE ? loadRemote().then(r => r.length ? r : null).catch(e => { console.warn("Baza nedostupna", e); return null; }) : Promise.resolve(null);
+    if(!shown){ fresh = await remote; if(fresh) saveCached(fresh); else fresh = await loadLocal(); usePool(fresh); shown = true; }
+    else remote.then(r => { if(r){ usePool(r); saveCached(r); } });
     $("loading").classList.add("hidden"); $("menu").classList.remove("hidden");
     if(REMOTE) $("weekBtn").classList.remove("hidden");
     if(DUEL) openDuel();
@@ -919,6 +946,7 @@ $("dailyBtn").addEventListener("click",startDaily);
 $("mixBtn").addEventListener("click",()=>start("mix"));
 $("next").addEventListener("click",next);
 $("again").addEventListener("click",()=>start(isDaily ? "mix" : lastKey));
+$("homeTop").addEventListener("click",()=>$("homeBtn").click());
 $("homeBtn").addEventListener("click",()=>{ if(isEvent){ location.href = location.pathname; return; } drawDaily(); drawStreak(); show("home"); });
 $("backBtn").addEventListener("click",()=>{ if(isEvent){ if(confirmLeave()) show("evt"); return; } show("home"); });
 
