@@ -5,14 +5,14 @@
   "answers": [
    "Westfalski mir",
    "Utrechtski mir",
-   "Versailleski mir"
+   "Versajski mir"
   ],
   "correct": 0,
   "explanation": "Westfalski mir označio je i početak modernog sustava država."
  },
  {
   "category": "povijest",
-  "question": "Koje je godine bila bitka kod Mohača?",
+  "question": "Koje se godine odigrala bitka kod Mohača?",
   "answers": [
    "1453.",
    "1526.",
@@ -25,12 +25,12 @@
   "category": "povijest",
   "question": "Koji je događaj 1789. simbolično označio početak Francuske revolucije?",
   "answers": [
-   "Zauzimanje Bastille",
+   "Zauzimanje Bastilje",
    "Krunidba Napoleona",
    "Pogubljenje Luja XVI."
   ],
   "correct": 0,
-  "explanation": "Bastille je pala 14. srpnja."
+  "explanation": "Bastilja je pala 14. srpnja."
  },
  {
   "category": "povijest",
@@ -173,7 +173,7 @@
    "Azija"
   ],
   "correct": 0,
-  "explanation": "Smještena je u Čileu i jedna je od najsuših."
+  "explanation": "Smještena je u Čileu i jedna je od najsušnijih na svijetu."
  },
  {
   "category": "geografija",
@@ -1070,7 +1070,7 @@
   "category": "povijest",
   "question": "Koji je mirovni ugovor 1919. potpisan s Njemačkom nakon Prvog svjetskog rata?",
   "answers": [
-   "Versailleski",
+   "Versajski",
    "Trianonski",
    "Brest-Litovski"
   ],
@@ -1229,7 +1229,7 @@
    "Rat ruža"
   ],
   "correct": 0,
-  "explanation": "Unatoč imenu, trajao je 116 godina."
+  "explanation": "Vođen je oko prava na francusko prijestolje i završio je francuskom pobjedom."
  },
  {
   "category": "povijest",
@@ -1657,7 +1657,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Koji je instrument proslavio Jimija Hendrixa?",
+  "question": "Kojim se instrumentom proslavio Jimi Hendrix?",
   "answers": [
    "Električna gitara",
    "Bubnjevi",
@@ -3107,7 +3107,7 @@
  },
  {
   "category": "povijest",
-  "question": "Kojem je hrvatskom gradu u prosincu 1991. granatirana stara jezgra pod zaštitom UNESCO-a?",
+  "question": "Koji je hrvatski grad u prosincu 1991. pretrpio granatiranje stare jezgre zaštićene UNESCO-om?",
   "answers": [
    "Dubrovnik",
    "Split",
@@ -3228,7 +3228,7 @@
  },
  {
   "category": "povijest",
-  "question": "Koje je godine bila bitka kod Siska u kojoj su Osmanlije teško poraženi?",
+  "question": "Koje su godine Osmanlije teško poraženi u bitci kod Siska?",
   "answers": [
    "1593.",
    "1526.",
@@ -3406,7 +3406,7 @@
  },
  {
   "category": "povijest",
-  "question": "Dubrovačka Republika 1416. donijela je odluku kojom je bila ispred većine Europe. Što je zabranila?",
+  "question": "Dubrovačka Republika donijela je 1416. odluku kojom je preduhitrila većinu Europe. Što je zabranila?",
   "answers": [
    "Trgovinu robljem",
    "Ribolov",
@@ -4288,7 +4288,7 @@
    "Rosario"
   ],
   "correct": 0,
-  "explanation": "Ime znači „dobri zrakovi“."
+  "explanation": "Ime znači „dobar zrak“."
  },
  {
   "category": "geografija",
@@ -4448,7 +4448,7 @@
  },
  {
   "category": "geografija",
-  "question": "Sjedište vlade ove države leži na oko 3600 m nadmorske visine, više od bilo kojeg drugog. Koji je to grad?",
+  "question": "Koje sjedište vlade leži najviše na svijetu, na oko 3600 m nadmorske visine?",
   "answers": [
    "La Paz",
    "Quito",
@@ -4550,7 +4550,7 @@
  {
   "category": "geografija",
   "type": "upis",
-  "question": "Koja je najveća država kojoj je cijeli teritorij u Europi?",
+  "question": "Koja je najveća država koja se cijelim teritorijem nalazi u Europi?",
   "answers": [
    "Ukrajina"
   ],
@@ -4607,7 +4607,7 @@
  {
   "category": "geografija",
   "type": "istina",
-  "question": "Mount Everest je najviša planina na svijetu i mjereno od podnožja do vrha.",
+  "question": "Mount Everest najviša je planina na svijetu i kad se mjeri od podnožja do vrha.",
   "correct": false,
   "explanation": "Netočno. Mauna Kea na Havajima od podnožja na dnu oceana ima više od 10 000 m."
  },
@@ -4712,7 +4712,7 @@
    "Morava"
   ],
   "correct": 3,
-  "explanation": "Rijeke Morava teku kroz Srbiju i Češku."
+  "explanation": "Postoje dvije Morave: jedna teče kroz Srbiju, a druga kroz Češku."
  },
  {
   "category": "geografija",
@@ -5476,7 +5476,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Ovaj je skladatelj s pet godina počeo skladati, a do smrti u 35. godini napisao je više od 600 djela. Tko je to?",
+  "question": "Ovaj je skladatelj s pet godina počeo skladati, a do smrti s 35 godina napisao je više od 600 djela. Tko je to?",
   "answers": [
    "W. A. Mozart",
    "Franz Schubert",
@@ -5488,7 +5488,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Ovaj kip, visok više od pet metara, isklesan je iz bloka mramora koji su drugi kipari godinama izbjegavali. Tko je isklesao Davida?",
+  "question": "Kip Davida, visok više od pet metara, isklesan je iz bloka mramora koji su drugi kipari godinama izbjegavali. Tko ga je isklesao?",
   "answers": [
    "Michelangelo",
    "Donatello",
@@ -5568,7 +5568,7 @@
    "Grgur Ninski",
    "Grgur"
   ],
-  "explanation": "Dodirivanje palca na kipu donosi sreću, kaže predaja."
+  "explanation": "Prema predaji, dodirivanje palca kipa donosi sreću."
  },
  {
   "category": "umjetnost",
@@ -32557,9 +32557,9 @@
   "category": "povijest",
   "question": "Koja je bitka oko 1274. pr. Kr. dovela do prvog poznatog pisanog mirovnog ugovora?",
   "answers": [
-   "bitka kod Kadeša",
-   "bitka kod Megida",
-   "bitka kod Gaugamele"
+   "Bitka kod Kadeša",
+   "Bitka kod Megida",
+   "Bitka kod Gaugamele"
   ],
   "correct": 0,
   "explanation": "Sukobili su se Egipat Ramzesa II. i Hetitsko Carstvo.",
@@ -32591,7 +32591,7 @@
  },
  {
   "category": "povijest",
-  "question": "Tko je napisao „Povijest Peloponeskog rata”?",
+  "question": "Tko je napisao „Povijest Peloponeskog rata“?",
   "answers": [
    "Tukidid",
    "Herodot",
@@ -32819,11 +32819,11 @@
  },
  {
   "category": "povijest",
-  "question": "Kako se zove Napoleonova pobjeda 1805., poznata kao „bitka triju careva”?",
+  "question": "Kako se zove Napoleonova pobjeda 1805., poznata kao „bitka triju careva“?",
   "answers": [
-   "bitka kod Austerlitza",
-   "bitka kod Jene",
-   "bitka kod Wagrama"
+   "Bitka kod Austerlitza",
+   "Bitka kod Jene",
+   "Bitka kod Wagrama"
   ],
   "correct": 0,
   "explanation": "Napoleon je porazio Austriju i Rusiju.",
@@ -32857,7 +32857,7 @@
   "category": "povijest",
   "question": "Kako se naziva revolucionarna 1848. godina u Europi?",
   "answers": [
-   "proljeće naroda",
+   "Proljeće naroda",
    "zlatno doba",
    "doba prosvjetiteljstva"
   ],
@@ -33213,7 +33213,7 @@
  },
  {
   "category": "geografija",
-  "question": "Koja je najsušnija ne-polarna pustinja na svijetu?",
+  "question": "Koja je najsušnija nepolarna pustinja na svijetu?",
   "answers": [
    "Atacama",
    "Sahara",
@@ -33297,7 +33297,7 @@
  },
  {
   "category": "geografija",
-  "question": "Koje dvije države graniče s najviše susjeda (14)?",
+  "question": "Koje dvije države imaju najviše susjeda (po 14)?",
   "answers": [
    "Kina i Rusija",
    "Brazil i Njemačka",
@@ -33500,7 +33500,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "U kojem se muzeju nalazi Rembrandtova „Noćna straža”?",
+  "question": "U kojem se muzeju nalazi Rembrandtova „Noćna straža“?",
   "answers": [
    "Rijksmuseumu u Amsterdamu",
    "Louvreu",
@@ -33512,7 +33512,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "U kojem je muzeju „Djevojka s bisernom naušnicom”?",
+  "question": "U kojem je muzeju „Djevojka s bisernom naušnicom“?",
   "answers": [
    "Mauritshuisu u Haagu",
    "Rijksmuseumu",
@@ -33524,7 +33524,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "U kojem se muzeju danas nalazi Picassova „Guernica”?",
+  "question": "U kojem se muzeju danas nalazi Picassova „Guernica“?",
   "answers": [
    "Reina Sofíi u Madridu",
    "Pradu",
@@ -33536,7 +33536,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Gdje je Van Gogh naslikao „Zvjezdanu noć”?",
+  "question": "Gdje je Van Gogh naslikao „Zvjezdanu noć“?",
   "answers": [
    "u bolnici u Saint-Rémyju",
    "u Arlesu",
@@ -33548,7 +33548,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "U kojoj se galeriji nalazi Botticellijevo „Rođenje Venere”?",
+  "question": "U kojoj se galeriji nalazi Botticellijevo „Rođenje Venere“?",
   "answers": [
    "Uffizijima u Firenci",
    "Louvreu",
@@ -33560,7 +33560,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "U kojoj je milanskoj crkvi Leonardova „Posljednja večera”?",
+  "question": "U kojoj je milanskoj crkvi Leonardova „Posljednja večera“?",
   "answers": [
    "Santa Maria delle Grazie",
    "Duomo",
@@ -33572,7 +33572,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je naslikao „Postojanost pamćenja” s rastopljenim satovima?",
+  "question": "Tko je naslikao „Postojanost pamćenja“ s rastopljenim satovima?",
   "answers": [
    "Salvador Dalí",
    "René Magritte",
@@ -33596,7 +33596,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je naslikao „Las Meninas”?",
+  "question": "Tko je naslikao „Las Meninas“?",
   "answers": [
    "Diego Velázquez",
    "Francisco Goya",
@@ -33608,7 +33608,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je naslikao „Vrt zemaljskih užitaka”?",
+  "question": "Tko je naslikao „Vrt zemaljskih užitaka“?",
   "answers": [
    "Hieronymus Bosch",
    "Pieter Bruegel",
@@ -33620,7 +33620,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "U kojem je bečkom muzeju Klimtov „Poljubac”?",
+  "question": "U kojem je bečkom muzeju Klimtov „Poljubac“?",
   "answers": [
    "Belvedereu",
    "Albertini",
@@ -33632,7 +33632,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je autor drvoreza „Veliki val kod Kanagawe”?",
+  "question": "Tko je autor drvoreza „Veliki val kod Kanagawe“?",
   "answers": [
    "Katsushika Hokusai",
    "Utagawa Hiroshige",
@@ -33644,7 +33644,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Za koje je veće djelo Rodin izvorno zamislio „Mislioca”?",
+  "question": "Za koje je veće djelo Rodin izvorno zamislio „Mislioca“?",
   "answers": [
    "Vrata pakla",
    "Građane Calaisa",
@@ -33692,7 +33692,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Kojom je tehnikom Seurat naslikao „Nedjeljno poslijepodne na otoku La Grande Jatte”?",
+  "question": "Kojom je tehnikom Seurat naslikao „Nedjeljno poslijepodne na otoku La Grande Jatte“?",
   "answers": [
    "pointilizmom",
    "akvarelom",
@@ -33716,7 +33716,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je projektirao „Kuću nad slapom” (Fallingwater)?",
+  "question": "Tko je projektirao „Kuću nad slapom“ (Fallingwater)?",
   "answers": [
    "Frank Lloyd Wright",
    "Le Corbusier",
@@ -33768,7 +33768,7 @@
   "answers": [
    "Diega Riveru",
    "Pabla Picassa",
-   "Lea Trockog"
+   "Lava Trockog"
   ],
   "correct": 0,
   "explanation": "Rivera je bio poznat po golemim muralima.",
@@ -33788,7 +33788,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Koji je hrvatski slikar naslikao zastor „Hrvatski narodni preporod” u zagrebačkom HNK?",
+  "question": "Koji je hrvatski slikar naslikao zastor „Hrvatski narodni preporod“ u zagrebačkom HNK?",
   "answers": [
    "Vlaho Bukovac",
    "Celestin Medović",
@@ -33800,7 +33800,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je naslikao „Atensku školu” u Vatikanu?",
+  "question": "Tko je naslikao „Atensku školu“ u Vatikanu?",
   "answers": [
    "Rafael",
    "Michelangelo",
@@ -33824,7 +33824,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je naslikao „Slobodu koja predvodi narod”?",
+  "question": "Tko je naslikao „Slobodu koja predvodi narod“?",
   "answers": [
    "Eugène Delacroix",
    "Jacques-Louis David",
@@ -33848,11 +33848,11 @@
  },
  {
   "category": "umjetnost",
-  "question": "Koja je Banksyjeva slika 2018. samu sebe izrezala na aukciji?",
+  "question": "Koja se Banksyjeva slika 2018. sama izrezala na aukciji?",
   "answers": [
    "Djevojka s balonom",
    "Bacač cvijeća",
-   "Majmun parlament"
+   "Parlament majmuna"
   ],
   "correct": 0,
   "explanation": "Nakon izrezivanja dobila je ime Ljubav je u kanti.",
@@ -33920,7 +33920,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je naslikao „Ljuljačku”, simbol rokokoa?",
+  "question": "Tko je naslikao „Ljuljačku“, simbol rokokoa?",
   "answers": [
    "Jean-Honoré Fragonard",
    "Antoine Watteau",
@@ -33933,7 +33933,7 @@
  {
   "category": "umjetnost",
   "type": "istina",
-  "question": "Postoji više verzija Munchova „Krika”.",
+  "question": "Postoji više verzija Munchova „Krika“.",
   "correct": true,
   "explanation": "Munch je napravio dvije slike, crteže pastelom i litografije.",
   "label": "🧠 Teže pitanje"
@@ -33957,7 +33957,7 @@
  {
   "category": "umjetnost",
   "type": "upis",
-  "question": "Koji je španjolski umjetnik naslikao „Guernicu”?",
+  "question": "Koji je španjolski umjetnik naslikao „Guernicu“?",
   "answers": [
    "Picasso",
    "Pablo Picasso"
@@ -37484,7 +37484,7 @@
   "answers": [
    "Sejšeli",
    "Gambija",
-   "Svazi"
+   "Esvatini"
   ],
   "correct": 0,
   "explanation": "Na kopnu je najmanja Gambija.",
@@ -42750,7 +42750,7 @@
  {
   "category": "umjetnost",
   "type": "procjena",
-  "question": "Koliko je otprilike Van Gogh slika prodao za života?",
+  "question": "Koliko je slika Van Gogh otprilike prodao za života?",
   "min": 0,
   "max": 100,
   "answer": 1,
@@ -60497,7 +60497,7 @@
    "Čile"
   ],
   "correct": 3,
-  "explanation": "S Brazilom ne graniče samo Čile i Ekvador.",
+  "explanation": "Od južnoameričkih država s Brazilom ne graniče samo Čile i Ekvador.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -60701,16 +60701,16 @@
   "category": "povijest",
   "question": "Kako se zove ekspedicija koja je 1804.–1806. istražila zapad SAD-a do Tihog oceana?",
   "answers": [
-   "ekspedicija Lewisa i Clarka",
-   "ekspedicija Hudsona",
-   "ekspedicija Cabota"
+   "Ekspedicija Lewisa i Clarka",
+   "Ekspedicija Hudsona",
+   "Ekspedicija Cabota"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje"
  },
  {
   "category": "povijest",
-  "question": "Koji je sovjetski vođa 1956. u „tajnom govoru” osudio Staljinov kult ličnosti?",
+  "question": "Koji je sovjetski vođa 1956. u „tajnom govoru“ osudio Staljinov kult ličnosti?",
   "answers": [
    "Nikita Hruščov",
    "Leonid Brežnjev",
@@ -60772,7 +60772,7 @@
   "type": "istina",
   "question": "Kraljica Viktorija bila je baka i njemačkog cara Vilima II. i ruske carice Aleksandre.",
   "correct": true,
-  "explanation": "Zato je zovu „bakom Europe”.",
+  "explanation": "Zato je zovu „bakom Europe“.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -60813,7 +60813,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je naslikao „Splav Meduze”?",
+  "question": "Tko je naslikao „Splav Meduze“?",
   "answers": [
    "Théodore Géricault",
    "Eugène Delacroix",
@@ -60825,7 +60825,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je napisao roman „Lolita”?",
+  "question": "Tko je napisao roman „Lolita“?",
   "answers": [
    "Vladimir Nabokov",
    "Ivan Bunjin",
@@ -60836,7 +60836,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je napisao roman „Majstor i Margarita”?",
+  "question": "Tko je napisao roman „Majstor i Margarita“?",
   "answers": [
    "Mihail Bulgakov",
    "Boris Pasternak",
@@ -60847,7 +60847,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je napisao roman „Uliks” (1922.)?",
+  "question": "Tko je napisao roman „Uliks“ (1922.)?",
   "answers": [
    "James Joyce",
    "Samuel Beckett",
@@ -60859,7 +60859,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Koji je slikar naslikao „Olimpiju” i „Doručak na travi”?",
+  "question": "Koji je slikar naslikao „Olimpiju“ i „Doručak na travi“?",
   "answers": [
    "Édouard Manet",
    "Claude Monet",
@@ -60881,7 +60881,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je naslikao „Crni kvadrat” (1915.)?",
+  "question": "Tko je naslikao „Crni kvadrat“ (1915.)?",
   "answers": [
    "Kazimir Maljevič",
    "Vasilij Kandinski",
@@ -60893,7 +60893,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je napisao komediju „Lisistrata”?",
+  "question": "Tko je napisao komediju „Lisistrata“?",
   "answers": [
    "Aristofan",
    "Sofoklo",
@@ -60904,7 +60904,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je skladao orkestralnu suitu „Planeti”?",
+  "question": "Tko je skladao orkestralnu suitu „Planeti“?",
   "answers": [
    "Gustav Holst",
    "Edward Elgar",
@@ -60927,7 +60927,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Koji je kipar autor skulpture „Zanos svete Terezije” u Rimu?",
+  "question": "Koji je kipar autor skulpture „Zanos svete Terezije“ u Rimu?",
   "answers": [
    "Gian Lorenzo Bernini",
    "Antonio Canova",
@@ -60949,7 +60949,7 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je skladao „Dobro ugođeni klavir”?",
+  "question": "Tko je skladao „Dobro ugođeni klavir“?",
   "answers": [
    "Johann Sebastian Bach",
    "Georg Friedrich Händel",
@@ -60960,9 +60960,9 @@
  },
  {
   "category": "umjetnost",
-  "question": "Kojeg skladatelja nazivaju „ocem simfonije”?",
+  "question": "Kojeg skladatelja nazivaju „ocem simfonije“?",
   "answers": [
-   "Joseph Haydna",
+   "Josepha Haydna",
    "Wolfganga Amadeusa Mozarta",
    "Ludwiga van Beethovena"
   ],
