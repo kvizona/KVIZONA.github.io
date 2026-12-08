@@ -16,7 +16,7 @@ const POOL = {};
 const EVT = (new URLSearchParams(location.search).get("k") || "").toUpperCase().trim();
 const EVT_ON = REMOTE && /^[A-HJ-NP-Z2-9]{6}$/.test(EVT);
 let isEvent = false, evtData = null, evtName = "";
-let run, idx, score, locked, curName, lastKey = "mix", lastSubj = null, timer, left, limit;
+let run, idx, score, locked, curName, lastKey = "mix", lastSubj = null, lastRaz = null, timer, left, limit;
 
 function shuffle(arr, rnd){
   const a = arr.slice(), r = new Uint32Array(a.length);
@@ -225,11 +225,27 @@ function openMatura(){
       const n = all.filter(q => q.subj===s.k).length; if(n < MIN_SUBJ) return;
       const b = el("button", "cat matcat"); b.type = "button";
       b.append(el("i", null, s.i), el("b", null, s.n), el("small", "cnt", n + " pitanja"));
-      b.addEventListener("click", () => start("matura", s.k)); box.append(b);
+      const hasRaz = all.some(q => q.subj===s.k && q.raz);
+      b.addEventListener("click", () => hasRaz ? openRazine(s) : start("matura", s.k)); box.append(b);
     });
   });
+  $("matSubj").classList.remove("hidden"); $("matLvl").classList.add("hidden");
   show("matura");
 }
+// Predmeti s dvije razine ispita (npr. matematika): izbor osnovne, više ili obiju.
+const RAZ_N = {osn: "Osnovna razina", vis: "Viša razina"};
+function openRazine(s){
+  const qs = (POOL.matura || []).filter(q => q.subj===s.k), box = $("matLvlBox"); box.replaceChildren();
+  $("matLvlTitle").textContent = s.i + " " + s.n + ": izaberi razinu";
+  [["osn","🟢","Osnovna razina"],["vis","🔴","Viša razina"],[null,"🎯","Obje razine"]].forEach(([r, ic, nm]) => {
+    const n = r ? qs.filter(q => q.raz===r).length : qs.length; if(!n) return;
+    const b = el("button", "cat matcat"); b.type = "button";
+    b.append(el("i", null, ic), el("b", null, nm), el("small", "cnt", n + " pitanja"));
+    b.addEventListener("click", () => start("matura", s.k, r)); box.append(b);
+  });
+  $("matSubj").classList.add("hidden"); $("matLvl").classList.remove("hidden"); window.scrollTo(0, 0);
+}
+$("matLvlBack").addEventListener("click", () => { $("matSubj").classList.remove("hidden"); $("matLvl").classList.add("hidden"); });
 $("maturaBtn").addEventListener("click", openMatura);
 $("matMix").addEventListener("click", () => start("matura"));
 // Početna stranica: kategorije su u sklopivim skupinama (window.KVIZONA_GROUPS u categories.js).
@@ -370,11 +386,11 @@ function pickLevel(set, size){
   const first = pick(want, size);
   return first.length >= size ? first : first.concat(pick(set.filter(q => !want.includes(q)), size - first.length));
 }
-function start(key, subj){
-  isDaily = false; duelVs = null; lastSubj = subj || null;
+function start(key, subj, raz){
+  isDaily = false; duelVs = null; lastSubj = subj || null; lastRaz = raz || null;
   let set, size;
   if(key==="mix"){set = Object.keys(CATS).flatMap(k=>POOL[k]||[]); size = MIX_SIZE; curName = "🎲 Miks";}
-  else if(key==="matura" && subj){const s = SUBJ.find(x => x.k===subj) || {i:"🎓", n:"Matura"}; set = (POOL.matura||[]).filter(q => q.subj===subj); size = ROUND_MAX; curName = "🎓 Matura · " + s.n;}
+  else if(key==="matura" && subj){const s = SUBJ.find(x => x.k===subj) || {i:"🎓", n:"Matura"}; set = (POOL.matura||[]).filter(q => q.subj===subj && (!raz || q.raz===raz)); size = ROUND_MAX; curName = "🎓 Matura · " + s.n + (raz ? " · " + RAZ_N[raz].toLowerCase() : "");}
   else {const c = ALLC[key]; set = POOL[key]||[]; size = ROUND_MAX; curName = c.i + " " + c.n;}
   if(level() !== "mix") curName += " · " + LEVELS[level()];
   if(!set.length) return;
@@ -1001,7 +1017,7 @@ $("shareImg").addEventListener("click",shareImage);
 $("dailyBtn").addEventListener("click",startDaily);
 $("mixBtn").addEventListener("click",()=>start("mix"));
 $("next").addEventListener("click",next);
-$("again").addEventListener("click",()=>start(isDaily ? "mix" : lastKey, isDaily ? null : lastSubj));
+$("again").addEventListener("click",()=>start(isDaily ? "mix" : lastKey, isDaily ? null : lastSubj, isDaily ? null : lastRaz));
 $("homeTop").addEventListener("click",()=>$("homeBtn").click());
 $("homeBtn").addEventListener("click",()=>{ if(isEvent){ location.href = location.pathname; return; } drawDaily(); drawStreak(); show("home"); });
 $("backBtn").addEventListener("click",()=>{ if(isEvent){ if(confirmLeave()) show("evt"); return; } show("home"); });

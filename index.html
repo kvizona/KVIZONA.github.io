@@ -117,11 +117,18 @@
     <button class="back" type="button" data-home>← Natrag</button>
     <h2 class="h0">🎓 Državna matura</h2>
     <p class="sub">Izaberi predmet koji želiš vježbati. Pitanja su složena po ispitnim katalozima i gradivu gimnazije.</p>
-    <h3 class="mathd">Obvezni predmeti</h3>
-    <div class="matgrid" id="matObv"></div>
-    <h3 class="mathd">Izborni predmeti</h3>
-    <div class="matgrid" id="matIzb"></div>
-    <button class="ghost matmix" id="matMix" type="button">🎲 Sve izmiješano</button>
+    <div id="matSubj">
+      <h3 class="mathd">Obvezni predmeti</h3>
+      <div class="matgrid" id="matObv"></div>
+      <h3 class="mathd">Izborni predmeti</h3>
+      <div class="matgrid" id="matIzb"></div>
+      <button class="ghost matmix" id="matMix" type="button">🎲 Sve izmiješano</button>
+    </div>
+    <div id="matLvl" class="hidden">
+      <h3 class="mathd" id="matLvlTitle"></h3>
+      <div class="matgrid" id="matLvlBox"></div>
+      <button class="ghost matmix" id="matLvlBack" type="button">← Svi predmeti</button>
+    </div>
   </section>
 
   <section id="duel" class="card hidden">

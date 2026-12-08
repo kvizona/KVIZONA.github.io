@@ -58461,7 +58461,8 @@
   "correct": 0,
   "explanation": "(n − 2) · 180°",
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -58473,7 +58474,8 @@
   ],
   "correct": 0,
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -58485,7 +58487,8 @@
   ],
   "correct": 0,
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -58497,7 +58500,8 @@
   ],
   "correct": 0,
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -58510,7 +58514,8 @@
   "correct": 0,
   "explanation": "5! = 120",
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -58522,7 +58527,8 @@
   ],
   "correct": 0,
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -58534,7 +58540,8 @@
   ],
   "correct": 0,
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -58547,7 +58554,8 @@
   "correct": 0,
   "explanation": "6 povoljnih od 36 mogućih.",
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -58559,7 +58567,8 @@
   ],
   "correct": 0,
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -58571,7 +58580,8 @@
   ],
   "correct": 0,
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -58580,7 +58590,8 @@
   "correct": false,
   "explanation": "Prost broj ima točno dva djelitelja, a 1 ima samo jedan.",
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -58588,7 +58599,8 @@
   "question": "Zbroj kutova u svakom trokutu u ravnini iznosi 180°.",
   "correct": true,
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -58598,7 +58610,8 @@
    "1024"
   ],
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -58610,7 +58623,8 @@
    "Pitagorin"
   ],
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -58622,7 +58636,8 @@
   "unit": "",
   "step": 0.01,
   "explanation": "√2 ≈ 1,41421…",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -58637,7 +58652,8 @@
    "1024",
    "1000"
   ],
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -59366,7 +59382,8 @@
    "trigonometrijske funkcije",
    "kutne funkcije"
   ],
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67347,7 +67364,8 @@
   "correct": true,
   "explanation": "Točno. Jedini paran prost broj je 2.",
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67360,7 +67378,8 @@
   "correct": 0,
   "explanation": "Formula je n(n − 3)/2, dakle 6 · 3 / 2 = 9.",
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67490,7 +67509,8 @@
   "correct": 0,
   "explanation": "4r²π je oplošje kugle.",
   "label": "🎓 Matura",
-  "subj": "mat"
+  "subj": "mat",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67582,7 +67602,8 @@
   "explanation": "25 % je četvrtina: 360 : 4 = 90.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67596,7 +67617,8 @@
   "explanation": "80 · 0,85 = 68 €.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67610,7 +67632,8 @@
   "explanation": "Porast je 10 €, a 10 : 50 = 0,2 = 20 %.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67624,7 +67647,8 @@
   "explanation": "Stara cijena · 1,1 = 77, pa je stara cijena 77 : 1,1 = 70 €.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67638,7 +67662,8 @@
   "explanation": "1000 · 1,05² = 1102,50 €. Kamata se drugu godinu računa i na kamatu.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67650,7 +67675,8 @@
   "explanation": "120 : 4 · 3 = 90.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67664,7 +67690,8 @@
   "explanation": "2/3 = 4/6, a 4/6 + 1/6 = 5/6.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67678,7 +67705,8 @@
   "explanation": "3 · 2 = 6, a ukupno su dvije decimale.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67692,7 +67720,8 @@
   "explanation": "(−2) · (−2) · (−2) = −8. Neparna potencija negativnog broja je negativna.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67706,7 +67735,8 @@
   "explanation": "Negativni eksponent znači recipročnu vrijednost: 2⁻³ = 1/2³ = 1/8.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67720,7 +67750,8 @@
   "explanation": "Pri množenju potencija iste baze eksponenti se zbrajaju: 5 + (−2) = 3.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67734,7 +67765,8 @@
   "explanation": "Decimalna točka pomiče se četiri mjesta udesno, pa je eksponent −4.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67748,7 +67780,8 @@
   "explanation": "Potencija se potencira množenjem eksponenata: 3 · 2 = 6.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67762,7 +67795,8 @@
   "explanation": "Eksponent 1/3 znači treći korijen: ∛8 = 2.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67776,7 +67810,8 @@
   "explanation": "16^(1/4) = 2, a 2³ = 8.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67790,7 +67825,8 @@
   "explanation": "√50 = √(25 · 2) = 5√2.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67804,7 +67840,8 @@
   "explanation": "√12 · √3 = √36 = 6.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67818,7 +67855,8 @@
   "explanation": "Brojnik i nazivnik pomnože se s √2: √2/2.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67830,7 +67868,8 @@
   "explanation": "24 = 2³ · 3, 36 = 2² · 3², zajedničko je 2² · 3 = 12.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67842,7 +67881,8 @@
   "explanation": "6 = 2 · 3, 8 = 2³, pa je NZV 2³ · 3 = 24.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67856,7 +67896,8 @@
   "explanation": "√3 nije moguće zapisati kao razlomak cijelih brojeva.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67866,7 +67907,8 @@
   "explanation": "Točno. Svaki cijeli broj n može se zapisati kao n/1.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67876,7 +67918,8 @@
   "explanation": "Netočno. To je 1/3, dakle racionalan broj.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67890,7 +67933,8 @@
   "explanation": "Apsolutna vrijednost je udaljenost od nule: 7 + 3 = 10.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67904,7 +67948,8 @@
   "explanation": "Ukupno je 5 dijelova po 6 učenika, a dječaci su 2 dijela: 12.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67918,7 +67963,8 @@
   "explanation": "Obrnuta proporcionalnost: 4 · 6 = 24 radna dana, a 24 : 3 = 8.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67932,21 +67978,8 @@
   "explanation": "Uglata zagrada znači da je rub uključen, a šiljasta da nije.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
- },
- {
-  "category": "matura",
-  "question": "Koliko je i² (i je imaginarna jedinica)?",
-  "answers": [
-   "−1",
-   "1",
-   "i"
-  ],
-  "correct": 0,
-  "explanation": "Po definiciji imaginarne jedinice vrijedi i² = −1.",
-  "label": "🎓 Matura",
-  "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -67960,7 +67993,8 @@
   "explanation": "Zbrajaju se realni dijelovi (2 + 1) i imaginarni dijelovi (3 − 5).",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -67974,7 +68008,8 @@
   "explanation": "(2 + i)(2 − i) = 4 − i² = 4 + 1 = 5.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -67988,7 +68023,8 @@
   "explanation": "Konjugiranjem se mijenja predznak imaginarnog dijela.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68000,7 +68036,8 @@
   "explanation": "|z| = √(3² + 4²) = √25 = 5.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68014,7 +68051,8 @@
   "explanation": "To je kvadrat razlike.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68028,7 +68066,8 @@
   "explanation": "To je razlika kvadrata.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68042,7 +68081,8 @@
   "explanation": "x² − 9 = x² − 3² je razlika kvadrata.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68056,7 +68096,8 @@
   "explanation": "3x + 6 − 2x + 2 = x + 8.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68070,7 +68111,8 @@
   "explanation": "x² − 4 = (x − 2)(x + 2), pa se x − 2 skrati.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68084,7 +68126,8 @@
   "explanation": "5x = 25, pa je x = 5.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68098,7 +68141,8 @@
   "explanation": "2x − 6 = x + 4, pa je x = 10.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68112,7 +68156,8 @@
   "explanation": "x/3 = 3, pa je x = 9.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68126,7 +68171,8 @@
   "explanation": "2x > 10, pa je x > 5.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68140,7 +68186,8 @@
   "explanation": "Pri dijeljenju negativnim brojem znak nejednakosti se okreće.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68154,7 +68201,8 @@
   "explanation": "Zbrajanjem jednadžbi dobije se 2x = 14, pa je x = 7 i y = 3.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68168,7 +68216,8 @@
   "explanation": "Zbrajanjem jednadžbi dobije se 3x = 9, pa je x = 3 i y = 1.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68182,7 +68231,8 @@
   "explanation": "x² − 7x + 10 = (x − 2)(x − 5).",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68196,7 +68246,8 @@
   "explanation": "x² + 2x − 8 = (x − 2)(x + 4).",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68210,7 +68261,8 @@
   "explanation": "x² = −4 nema rješenja jer kvadrat realnog broja nije negativan.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68224,7 +68276,8 @@
   "explanation": "D = b² − 4ac = 16 − 16 = 0, pa jednadžba ima jedno (dvostruko) rješenje.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68238,7 +68291,8 @@
   "explanation": "Po Vièteovim formulama zbroj rješenja je −b/a = 6.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68252,7 +68306,8 @@
   "explanation": "Po Vièteovim formulama umnožak rješenja je c/a = 6 : 2 = 3.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68266,7 +68321,8 @@
   "explanation": "32 = 2⁵.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68280,7 +68336,8 @@
   "explanation": "81 = 3⁴.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68294,7 +68351,8 @@
   "explanation": "log₂ x = 3 znači x = 2³ = 8.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68308,7 +68366,8 @@
   "explanation": "0,01 = 10⁻².",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68322,7 +68381,8 @@
   "explanation": "Logaritam umnoška jednak je zbroju logaritama.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68336,7 +68396,8 @@
   "explanation": "Svaki broj različit od nule na nultu potenciju daje 1: 3⁰ = 1.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68346,7 +68407,8 @@
   "explanation": "Točno. Logaritam je definiran samo za pozitivne brojeve.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68360,7 +68422,8 @@
   "explanation": "U zapisu y = kx + l odsječak na osi y je l.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68374,7 +68437,8 @@
   "explanation": "Za x = 1 dobije se y = 3 · 1 − 1 = 2.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68388,7 +68452,8 @@
   "explanation": "2x − 6 = 0, pa je x = 3.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68402,7 +68467,8 @@
   "explanation": "k = (8 − 2) : (3 − 1) = 3.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68416,7 +68482,8 @@
   "explanation": "Imaju isti koeficijent smjera, a različit odsječak.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68430,7 +68497,8 @@
   "explanation": "Umnožak koeficijenata smjera okomitih pravaca je −1.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68444,7 +68512,8 @@
   "explanation": "U zapisu y = a(x − x₀)² + y₀ tjeme je (x₀, y₀).",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68458,7 +68527,8 @@
   "explanation": "x₀ = −b/2a = 2, a y₀ = 4 − 8 + 1 = −3.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68472,7 +68542,8 @@
   "explanation": "Vodeći koeficijent je negativan, pa je otvor okrenut prema dolje.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68486,7 +68557,8 @@
   "explanation": "(−2)² − 3 · (−2) = 4 + 6 = 10.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68500,7 +68572,8 @@
   "explanation": "g(3) = 9, a f(9) = 19. (g(f(3)) bi bio 49.)",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68514,7 +68587,8 @@
   "explanation": "Iz y = 2x + 4 slijedi x = (y − 4)/2.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68528,7 +68602,8 @@
   "explanation": "Izraz pod drugim korijenom ne smije biti negativan.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68542,7 +68617,8 @@
   "explanation": "Nazivnik ne smije biti nula.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68556,7 +68632,8 @@
   "explanation": "Eksponencijalna funkcija s bazom većom od 1 uvijek raste.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68566,7 +68643,8 @@
   "explanation": "Točno. log 1 = 0 za svaku bazu.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68580,7 +68658,8 @@
   "explanation": "2⁰ = 1, pa je f(0) = 3.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68594,7 +68673,8 @@
   "explanation": "Razlika je 4.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68606,7 +68686,8 @@
   "explanation": "aₙ = a₁ + (n − 1)d = 2 + 9 · 3 = 29.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68620,7 +68701,8 @@
   "explanation": "Količnik je 3: 54 · 3 = 162.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68634,7 +68716,8 @@
   "explanation": "Svaki je član za 3 manji od prethodnog.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68648,7 +68731,8 @@
   "explanation": "Sₙ = n(n + 1)/2 = 20 · 21 / 2 = 210.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68662,7 +68746,8 @@
   "explanation": "(xⁿ)′ = n · xⁿ⁻¹, pa je (3x²)′ = 6x, a (2x)′ = 2.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68676,7 +68761,8 @@
   "explanation": "Konstanta se ne mijenja, pa joj je derivacija 0.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68690,7 +68776,8 @@
   "explanation": "f′(x₀) je nagib tangente na graf u točki x₀.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68704,7 +68791,8 @@
   "explanation": "Pozitivna derivacija znači da funkcija raste.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68718,7 +68806,8 @@
   "explanation": "Što je nazivnik veći, razlomak je bliži nuli.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68732,7 +68821,8 @@
   "explanation": "(sin x)′ = cos x.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68744,7 +68834,8 @@
   "explanation": "c² = 25 + 144 = 169, pa je c = 13.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68756,7 +68847,8 @@
   "explanation": "b² = 100 − 36 = 64, pa je b = 8.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68770,7 +68862,8 @@
   "explanation": "d = a√2.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68784,7 +68877,8 @@
   "explanation": "Po Pitagorinu poučku: v² = a² − (a/2)² = 3a²/4.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68798,7 +68892,8 @@
   "explanation": "Zbroj kutova je (6 − 2) · 180° = 720°, a 720° : 6 = 120°.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68812,7 +68907,8 @@
   "explanation": "Zbroj vanjskih kutova uvijek je 360°, a 360° : 8 = 45°.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68826,7 +68922,8 @@
   "explanation": "d = √(3² + 4²) = 5.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68840,7 +68937,8 @@
   "explanation": "Polovište je aritmetička sredina koordinata.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68854,7 +68952,8 @@
   "explanation": "Jednadžba kružnice je (x − p)² + (y − q)² = r².",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -68868,7 +68967,8 @@
   "explanation": "Površine sličnih likova odnose se kao kvadrat omjera stranica.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68882,7 +68982,8 @@
   "explanation": "Svaki obodni kut nad promjerom iznosi 90°.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68896,7 +68997,8 @@
   "explanation": "Simetrale stranica sijeku se u središtu kružnice opisane trokutu.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68910,7 +69012,8 @@
   "explanation": "Težište dijeli svaku težišnicu u omjeru 2 : 1.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68924,7 +69027,8 @@
   "explanation": "Simetrale kutova sijeku se u središtu kružnice upisane trokutu.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68938,7 +69042,8 @@
   "explanation": "Središnji kut dvostruko je veći od obodnog kuta nad istim lukom.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68952,7 +69057,8 @@
   "explanation": "a · b = 2 · 4 + 3 · (−1) = 5.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68966,7 +69072,8 @@
   "explanation": "|a| = √(36 + 64) = 10.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68980,7 +69087,8 @@
   "explanation": "Vektori se zbrajaju po koordinatama.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -68990,7 +69098,8 @@
   "explanation": "Točno. a · b = |a||b|cos 90° = 0.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69000,7 +69109,8 @@
   "explanation": "Točno. Kvadrat ima sve stranice jednake, kao i romb.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69010,7 +69120,8 @@
   "explanation": "Točno. Dijagonala ga dijeli na dva trokuta.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Oblik i prostor"
+  "tema": "Oblik i prostor",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69024,7 +69135,8 @@
   "explanation": "P = a · v / 2 = 10 · 6 / 2.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69038,7 +69150,8 @@
   "explanation": "P = r²π.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69052,7 +69165,8 @@
   "explanation": "O = 2rπ = dπ.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69066,7 +69180,8 @@
   "explanation": "P = a²√3/4 = 4√3/4 = √3.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69080,7 +69195,8 @@
   "explanation": "V = a³.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69094,7 +69210,8 @@
   "explanation": "O = 6a² = 6 · 9.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69108,7 +69225,8 @@
   "explanation": "V = r²πh = 4 · 5 · π.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69122,7 +69240,8 @@
   "explanation": "Stožac ima trećinu obujma valjka iste baze i visine.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69136,7 +69255,8 @@
   "explanation": "V = 4r³π/3 = 4 · 27 · π / 3 = 36π.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69150,7 +69270,8 @@
   "explanation": "O = 4r²π = 16π.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69164,7 +69285,8 @@
   "explanation": "Iz polovine jednakostraničnog trokuta.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69178,7 +69300,8 @@
   "explanation": "U jednakokračnom pravokutnom trokutu katete su jednake.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69192,7 +69315,8 @@
   "explanation": "Iz polovine kvadrata: kateta / dijagonala = 1/√2.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69206,7 +69330,8 @@
   "explanation": "Omjer priležeće katete i hipotenuze je kosinus, a omjer kateta tangens.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69220,7 +69345,8 @@
   "explanation": "Puni kut od 360° ima 2π radijana.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -69234,7 +69360,8 @@
   "explanation": "π je 180°, pa je π/3 = 60°.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -69248,7 +69375,8 @@
   "explanation": "Sinus se ponavlja nakon punog kruga.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -69262,7 +69390,8 @@
   "explanation": "sin x je najviše 1, pa je 3 sin x najviše 3.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -69276,7 +69405,8 @@
   "explanation": "a = c · sin 30° = 10 · 1/2 = 5.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69290,7 +69420,8 @@
   "explanation": "Poučak o kosinusu vrijedi za svaki trokut. Za α = 90° prelazi u Pitagorin.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69304,7 +69435,8 @@
   "explanation": "Sinus je nula na x-osi jedinične kružnice.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -69318,7 +69450,8 @@
   "explanation": "(4 + 8 + 6 + 10 + 7) : 5 = 35 : 5 = 7.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69332,7 +69465,8 @@
   "explanation": "Poredani su 1, 3, 4, 7, 9, a srednji je 4.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69346,7 +69480,8 @@
   "explanation": "Kod parnog broja podataka medijan je sredina dvaju srednjih: (5 + 8) : 2.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69360,7 +69495,8 @@
   "explanation": "Mod je podatak koji se najčešće pojavljuje.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69374,7 +69510,8 @@
   "explanation": "1/2 · 1/2 = 1/4.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69388,7 +69525,8 @@
   "explanation": "Povoljnih je 3, a ukupno 8.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69402,7 +69540,8 @@
   "explanation": "Povoljni su 2, 4 i 6, dakle 3 od 6.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69416,7 +69555,8 @@
   "explanation": "Suprotni događaj: 1 − 1/6 = 5/6.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69430,7 +69570,8 @@
   "explanation": "4! = 4 · 3 · 2 · 1 = 24.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -69444,7 +69585,8 @@
   "explanation": "Od 10 do 99 ima ih 90.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69458,7 +69600,8 @@
   "explanation": "C(6, 2) = 6 · 5 / 2 = 15. Redoslijed nije važan.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -69472,7 +69615,8 @@
   "explanation": "Redoslijed je važan: 5 · 4 = 20.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -69486,7 +69630,8 @@
   "explanation": "Svaka od 4 znamenke ima 10 mogućnosti: 10⁴.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "vis"
  },
  {
   "category": "matura",
@@ -69496,7 +69641,8 @@
   "explanation": "Netočno. Vjerojatnost je uvijek između 0 i 1.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Podatci i vjerojatnost"
+  "tema": "Podatci i vjerojatnost",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69522,7 +69668,8 @@
   ],
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69537,7 +69684,8 @@
   ],
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69551,7 +69699,8 @@
   ],
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69565,7 +69714,8 @@
   "explanation": "π ≈ 3,14159…",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69579,7 +69729,8 @@
   "explanation": "√10 ≈ 3,162, a to se zaokružuje na 3,2.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69596,7 +69747,8 @@
   ],
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69613,7 +69765,8 @@
   ],
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Brojevi"
+  "tema": "Brojevi",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69639,7 +69792,8 @@
   ],
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69665,7 +69819,8 @@
   ],
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Mjerenje"
+  "tema": "Mjerenje",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69691,7 +69846,8 @@
   ],
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -69701,7 +69857,8 @@
   "explanation": "Netočno. Graf linearne funkcije je pravac.",
   "label": "🎓 Matura",
   "subj": "mat",
-  "tema": "Algebra i funkcije"
+  "tema": "Algebra i funkcije",
+  "raz": "osn"
  },
  {
   "category": "matura",
@@ -73118,6 +73275,1013 @@
   "label": "🎓 Matura",
   "subj": "eng",
   "tema": "Frazni glagoli i idiomi"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Riješi jednadžbu 4ˣ − 3 · 2ˣ − 4 = 0. Koliki je x?",
+  "answers": [
+   "2",
+   "x=2",
+   "x = 2"
+  ],
+  "explanation": "Uz t = 2ˣ: t² − 3t − 4 = 0, pa je t = 4 ili t = −1. Kako je 2ˣ > 0, vrijedi 2ˣ = 4, x = 2.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Riješi jednadžbu log₂(x + 3) + log₂(x − 3) = 4. Koliki je x?",
+  "answers": [
+   "5",
+   "x=5",
+   "x = 5"
+  ],
+  "explanation": "log₂((x + 3)(x − 3)) = 4, pa je x² − 9 = 16 i x = ±5. Rješenje x = −5 ne zadovoljava uvjet x > 3.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Riješi jednadžbu 3^(2x − 1) = 27. Koliki je x?",
+  "answers": [
+   "2",
+   "x=2",
+   "x = 2"
+  ],
+  "explanation": "27 = 3³, pa je 2x − 1 = 3 i x = 2.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko je log₂ 12 − log₂ 3?",
+  "answers": [
+   "2",
+   "log₂ 9",
+   "4"
+  ],
+  "correct": 0,
+  "explanation": "Razlika logaritama je logaritam kvocijenta: log₂(12 : 3) = log₂ 4 = 2.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko je log₃ √27?",
+  "answers": [
+   "3/2",
+   "3",
+   "1/2"
+  ],
+  "correct": 0,
+  "explanation": "√27 = 3^(3/2).",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Koliko je 25^(log₅ 3)?",
+  "answers": [
+   "9"
+  ],
+  "explanation": "25^(log₅ 3) = (5²)^(log₅ 3) = (5^(log₅ 3))² = 3² = 9.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Za približno koliko se godina udvostruči ulog uz 6 % godišnjih složenih kamata?",
+  "answers": [
+   "12",
+   "17",
+   "6"
+  ],
+  "correct": 0,
+  "explanation": "1,06ⁿ = 2, pa je n = log 2 / log 1,06 ≈ 11,9.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Broj bakterija udvostruči se svaka 3 sata. Koliko ih je puta više nakon jednog dana?",
+  "answers": [
+   "256",
+   "16",
+   "48"
+  ],
+  "correct": 0,
+  "explanation": "U 24 sata ima 8 udvostručenja: 2⁸ = 256.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koje je rješenje nejednadžbe (1/2)ˣ > 8?",
+  "answers": [
+   "x < −3",
+   "x > −3",
+   "x > 3"
+  ],
+  "correct": 0,
+  "explanation": "(1/2)ˣ = 2⁻ˣ > 2³, pa je −x > 3, tj. x < −3.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koja je domena funkcije f(x) = log(x² − 4)?",
+  "answers": [
+   "x < −2 ili x > 2",
+   "−2 < x < 2",
+   "x > 2"
+  ],
+  "correct": 0,
+  "explanation": "Logaritmirani izraz mora biti pozitivan: x² > 4.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koja su rješenja jednadžbe cos x = 1/2 na intervalu [0, 2π⟩?",
+  "answers": [
+   "π/3 i 5π/3",
+   "π/6 i 5π/6",
+   "π/3 i 2π/3"
+  ],
+  "correct": 0,
+  "explanation": "Kosinus je pozitivan u I. i IV. kvadrantu.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koja su rješenja jednadžbe 2 sin x = −1 na intervalu [0, 2π⟩?",
+  "answers": [
+   "7π/6 i 11π/6",
+   "5π/6 i 7π/6",
+   "π/6 i 11π/6"
+  ],
+  "correct": 0,
+  "explanation": "sin x = −1/2, a sinus je negativan u III. i IV. kvadrantu.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je temeljni period funkcije f(x) = sin(3x)?",
+  "answers": [
+   "2π/3",
+   "3π",
+   "6π"
+  ],
+  "correct": 0,
+  "explanation": "Period funkcije sin(bx) je 2π/b.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je temeljni period funkcije f(x) = tg x?",
+  "answers": [
+   "π",
+   "2π",
+   "π/2"
+  ],
+  "correct": 0,
+  "explanation": "Tangens se ponavlja nakon π.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Čemu je jednako sin 2x?",
+  "answers": [
+   "2 sin x cos x",
+   "2 sin x",
+   "sin²x − cos²x"
+  ],
+  "correct": 0,
+  "explanation": "To je formula za sinus dvostrukog kuta.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Čemu je jednako cos²x − sin²x?",
+  "answers": [
+   "cos 2x",
+   "1",
+   "sin 2x"
+  ],
+  "correct": 0,
+  "explanation": "To je formula za kosinus dvostrukog kuta. Zbroj sin²x + cos²x jednak je 1.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko je sin 150°?",
+  "answers": [
+   "1/2",
+   "−1/2",
+   "√3/2"
+  ],
+  "correct": 0,
+  "explanation": "sin(180° − α) = sin α, pa je sin 150° = sin 30°.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko je cos 120°?",
+  "answers": [
+   "−1/2",
+   "1/2",
+   "−√3/2"
+  ],
+  "correct": 0,
+  "explanation": "cos(180° − α) = −cos α, pa je cos 120° = −cos 60°.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Ako je sin α = 3/5 i α je šiljasti kut, koliko je cos α?",
+  "answers": [
+   "4/5",
+   "2/5",
+   "5/3"
+  ],
+  "correct": 0,
+  "explanation": "cos²α = 1 − 9/25 = 16/25.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Ako je sin α = 3/5 i α je šiljasti kut, koliko je tg α?",
+  "answers": [
+   "3/4",
+   "4/3",
+   "3/5"
+  ],
+  "correct": 0,
+  "explanation": "cos α = 4/5, pa je tg α = sin α / cos α = 3/4.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je amplituda funkcije f(x) = −2 sin(x − π/4) + 1?",
+  "answers": [
+   "2",
+   "−2",
+   "1"
+  ],
+  "correct": 0,
+  "explanation": "Amplituda je apsolutna vrijednost koeficijenta ispred sinusa.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "U trokutu je a = 7, b = 5, a kut između njih γ = 60°. Kolika je stranica c?",
+  "answers": [
+   "√39",
+   "√74",
+   "6"
+  ],
+  "correct": 0,
+  "explanation": "Po poučku o kosinusu: c² = 49 + 25 − 2 · 7 · 5 · 1/2 = 39.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "U trokutu je a = 10, α = 30° i β = 45°. Kolika je stranica b?",
+  "answers": [
+   "10√2",
+   "5√2",
+   "20"
+  ],
+  "correct": 0,
+  "explanation": "Po poučku o sinusima: b = a · sin β / sin α = 10 · (√2/2) : (1/2).",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je površina trokuta kojemu stranice duljine 6 i 8 zatvaraju kut od 30°?",
+  "answers": [
+   "12",
+   "24",
+   "48"
+  ],
+  "correct": 0,
+  "explanation": "P = (1/2) · a · b · sin γ = (1/2) · 6 · 8 · (1/2).",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Mjerenje",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je limes niza (2n² + 1)/(n² − 3) kad n teži u beskonačnost?",
+  "answers": [
+   "2",
+   "0",
+   "beskonačno"
+  ],
+  "correct": 0,
+  "explanation": "Brojnik i nazivnik podijele se s n²: ostaje 2/1.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je limes (x² − 4)/(x − 2) kad x teži prema 2?",
+  "answers": [
+   "4",
+   "0",
+   "ne postoji"
+  ],
+  "correct": 0,
+  "explanation": "Razlomak se skrati na x + 2, a 2 + 2 = 4.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je limes (sin x)/x kad x teži prema 0?",
+  "answers": [
+   "1",
+   "0",
+   "beskonačno"
+  ],
+  "correct": 0,
+  "explanation": "To je jedan od osnovnih limesa.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je derivacija funkcije f(x) = x³ − 6x² + 9x?",
+  "answers": [
+   "3x² − 12x + 9",
+   "3x² − 6x + 9",
+   "x² − 12x + 9"
+  ],
+  "correct": 0,
+  "explanation": "Derivira se svaki član: 3x², −12x i 9.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "U kojim točkama funkcija f(x) = x³ − 6x² + 9x ima lokalne ekstreme?",
+  "answers": [
+   "x = 1 i x = 3",
+   "x = 0 i x = 3",
+   "x = 2 i x = 3"
+  ],
+  "correct": 0,
+  "explanation": "f′(x) = 3(x − 1)(x − 3) = 0.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Koliki je lokalni maksimum funkcije f(x) = x³ − 6x² + 9x?",
+  "answers": [
+   "4"
+  ],
+  "explanation": "Maksimum je u x = 1 (derivacija prelazi iz pozitivne u negativnu): f(1) = 1 − 6 + 9 = 4.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koja je jednadžba tangente na graf funkcije f(x) = x² u točki T(1, 1)?",
+  "answers": [
+   "y = 2x − 1",
+   "y = 2x + 1",
+   "y = x"
+  ],
+  "correct": 0,
+  "explanation": "f′(1) = 2, pa je tangenta y − 1 = 2(x − 1).",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je derivacija funkcije f(x) = x · eˣ?",
+  "answers": [
+   "eˣ(x + 1)",
+   "eˣ",
+   "x · eˣ⁻¹"
+  ],
+  "correct": 0,
+  "explanation": "Derivacija umnoška: (uv)′ = u′v + uv′ = eˣ + x eˣ.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je derivacija funkcije f(x) = ln(2x)?",
+  "answers": [
+   "1/x",
+   "2/x",
+   "1/(2x)"
+  ],
+  "correct": 0,
+  "explanation": "ln(2x) = ln 2 + ln x, a ln 2 je konstanta.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je derivacija funkcije f(x) = (2x + 1)³?",
+  "answers": [
+   "6(2x + 1)²",
+   "3(2x + 1)²",
+   "6(2x + 1)"
+  ],
+  "correct": 0,
+  "explanation": "Derivacija složene funkcije: 3(2x + 1)² · 2.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je derivacija funkcije f(x) = cos x?",
+  "answers": [
+   "−sin x",
+   "sin x",
+   "−cos x"
+  ],
+  "correct": 0,
+  "explanation": "(cos x)′ = −sin x.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Tijelo se giba po zakonu s(t) = t³ − 2t (s u metrima, t u sekundama). Kolika mu je brzina u trenutku t = 2 s?",
+  "answers": [
+   "10 m/s",
+   "4 m/s",
+   "12 m/s"
+  ],
+  "correct": 0,
+  "explanation": "Brzina je derivacija puta: v(t) = 3t² − 2, pa je v(2) = 10.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Na kojem intervalu raste funkcija f(x) = x² − 4x?",
+  "answers": [
+   "x > 2",
+   "x < 2",
+   "x > 4"
+  ],
+  "correct": 0,
+  "explanation": "f′(x) = 2x − 4 > 0 za x > 2.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kolika je najmanja vrijednost funkcije f(x) = x² − 6x + 11?",
+  "answers": [
+   "2"
+  ],
+  "explanation": "Minimum je u tjemenu x = 3: f(3) = 9 − 18 + 11 = 2.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Pravokutnik opsega 20 cm ima najveću površinu kad su mu stranice duge:",
+  "answers": [
+   "5 cm i 5 cm",
+   "4 cm i 6 cm",
+   "2 cm i 8 cm"
+  ],
+  "correct": 0,
+  "explanation": "P = x(10 − x) najveća je za x = 5, dakle za kvadrat.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "type": "spoji",
+  "question": "Spoji funkciju i njezinu derivaciju.",
+  "pairs": [
+   [
+    "x³",
+    "3x²"
+   ],
+   [
+    "sin x",
+    "cos x"
+   ],
+   [
+    "eˣ",
+    "eˣ"
+   ],
+   [
+    "ln x",
+    "1/x"
+   ]
+  ],
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko je i²⁰²⁷?",
+  "answers": [
+   "−i",
+   "i",
+   "−1"
+  ],
+  "correct": 0,
+  "explanation": "Potencije od i ponavljaju se s periodom 4, a 2027 pri dijeljenju s 4 daje ostatak 3: i³ = −i.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Brojevi",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko je (1 + i)²?",
+  "answers": [
+   "2i",
+   "2",
+   "1 + i²"
+  ],
+  "correct": 0,
+  "explanation": "(1 + i)² = 1 + 2i + i² = 2i.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Brojevi",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko je (3 + i)/(1 − i)?",
+  "answers": [
+   "1 + 2i",
+   "2 + i",
+   "3 − i"
+  ],
+  "correct": 0,
+  "explanation": "Brojnik i nazivnik pomnože se s 1 + i: (2 + 4i)/2 = 1 + 2i.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Brojevi",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "U kojem kvadrantu Gaussove ravnine leži broj z = −2 + 3i?",
+  "answers": [
+   "u drugom",
+   "u prvom",
+   "u trećem"
+  ],
+  "correct": 0,
+  "explanation": "Realni dio je negativan, a imaginarni pozitivan.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Brojevi",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koji je trigonometrijski oblik broja z = 1 + i?",
+  "answers": [
+   "√2(cos π/4 + i sin π/4)",
+   "2(cos π/4 + i sin π/4)",
+   "√2(cos π/2 + i sin π/2)"
+  ],
+  "correct": 0,
+  "explanation": "|z| = √2, a argument je π/4.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Brojevi",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je udaljenost točke T(3, 4) od pravca 3x + 4y − 5 = 0?",
+  "answers": [
+   "4",
+   "5",
+   "20"
+  ],
+  "correct": 0,
+  "explanation": "d = |3 · 3 + 4 · 4 − 5| / √(3² + 4²) = 20 : 5.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Oblik i prostor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koja je jednadžba kružnice sa središtem S(2, −1) i polumjerom 3?",
+  "answers": [
+   "(x − 2)² + (y + 1)² = 9",
+   "(x + 2)² + (y − 1)² = 9",
+   "(x − 2)² + (y + 1)² = 3"
+  ],
+  "correct": 0,
+  "explanation": "(x − p)² + (y − q)² = r².",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Oblik i prostor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koje je središte kružnice x² + y² − 4x + 6y − 3 = 0?",
+  "answers": [
+   "S(2, −3)",
+   "S(−2, 3)",
+   "S(4, −6)"
+  ],
+  "correct": 0,
+  "explanation": "Nadopunjavanjem do kvadrata: (x − 2)² + (y + 3)² = 16.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Oblik i prostor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Koliki je polumjer kružnice x² + y² − 4x + 6y − 3 = 0?",
+  "answers": [
+   "4",
+   "r=4",
+   "r = 4"
+  ],
+  "explanation": "(x − 2)² + (y + 3)² = 4 + 9 + 3 = 16, pa je r = 4.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Oblik i prostor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je kut između vektora a = (1, 0) i b = (1, 1)?",
+  "answers": [
+   "45°",
+   "90°",
+   "30°"
+  ],
+  "correct": 0,
+  "explanation": "cos φ = (a · b)/(|a||b|) = 1/√2.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Oblik i prostor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "U kojim točkama pravac 2x − y + 4 = 0 siječe koordinatne osi?",
+  "answers": [
+   "(−2, 0) i (0, 4)",
+   "(2, 0) i (0, −4)",
+   "(4, 0) i (0, 2)"
+  ],
+  "correct": 0,
+  "explanation": "Za y = 0 dobije se x = −2, a za x = 0 dobije se y = 4.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Oblik i prostor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je prostorna dijagonala kocke s bridom a?",
+  "answers": [
+   "a√3",
+   "a√2",
+   "3a"
+  ],
+  "correct": 0,
+  "explanation": "D² = a² + a² + a² = 3a².",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Oblik i prostor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Pravilna četverostrana piramida ima brid baze 6, a visinu pobočke 5. Kolika joj je visina?",
+  "answers": [
+   "4",
+   "√61",
+   "3"
+  ],
+  "correct": 0,
+  "explanation": "h² = 5² − 3² = 16.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Oblik i prostor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Kugla i valjak imaju isti polumjer r, a visina valjka je 2r. U kojem su omjeru njihovi obujmi (kugla : valjak)?",
+  "answers": [
+   "2 : 3",
+   "1 : 2",
+   "3 : 4"
+  ],
+  "correct": 0,
+  "explanation": "(4r³π/3) : (2r³π) = 2 : 3.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Oblik i prostor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko se puta poveća obujam kocke kad joj se brid udvostruči?",
+  "answers": [
+   "8 puta",
+   "4 puta",
+   "2 puta"
+  ],
+  "correct": 0,
+  "explanation": "Obujam ovisi o kubu brida: 2³ = 8.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Oblik i prostor",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Koliki je zbroj prvih 10 članova aritmetičkog niza 3, 7, 11, …?",
+  "answers": [
+   "210"
+  ],
+  "explanation": "S₁₀ = 10/2 · (2 · 3 + 9 · 4) = 5 · 42 = 210.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je zbroj beskonačnog geometrijskog reda 8 + 4 + 2 + 1 + …?",
+  "answers": [
+   "16",
+   "15",
+   "beskonačno"
+  ],
+  "correct": 0,
+  "explanation": "S = a₁ / (1 − q) = 8 / (1 − 1/2).",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je peti član geometrijskog niza s prvim članom 3 i količnikom 2?",
+  "answers": [
+   "48",
+   "24",
+   "96"
+  ],
+  "correct": 0,
+  "explanation": "a₅ = a₁ · q⁴ = 3 · 16.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Koliko članova ima aritmetički niz 5, 9, 13, …, 85?",
+  "answers": [
+   "21"
+  ],
+  "explanation": "85 = 5 + (n − 1) · 4, pa je n = 21.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Algebra i funkcije",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Na koliko se načina između 10 učenika mogu izabrati 3 za natjecanje?",
+  "answers": [
+   "120",
+   "720",
+   "30"
+  ],
+  "correct": 0,
+  "explanation": "C(10, 3) = 10 · 9 · 8 / 3! = 120.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Podatci i vjerojatnost",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko se različitih nizova slova (i besmislenih) može složiti od slova riječi MAMA?",
+  "answers": [
+   "6",
+   "24",
+   "12"
+  ],
+  "correct": 0,
+  "explanation": "Permutacije s ponavljanjem: 4! / (2! · 2!) = 6.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Podatci i vjerojatnost",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je vjerojatnost da pri bacanju dviju kocki padne zbroj 10?",
+  "answers": [
+   "1/12",
+   "1/6",
+   "1/36"
+  ],
+  "correct": 0,
+  "explanation": "Povoljni su (4, 6), (5, 5) i (6, 4): 3 od 36.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Podatci i vjerojatnost",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je vjerojatnost da u tri bacanja novčića barem jednom padne pismo?",
+  "answers": [
+   "7/8",
+   "1/2",
+   "3/8"
+  ],
+  "correct": 0,
+  "explanation": "Suprotni događaj je tri puta glava: 1 − 1/8.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Podatci i vjerojatnost",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Iz špila od 52 karte izvlači se jedna. Kolika je vjerojatnost da je as ili srce?",
+  "answers": [
+   "4/13",
+   "17/52",
+   "1/4"
+  ],
+  "correct": 0,
+  "explanation": "13 srca + 4 asa − 1 (as srce) = 16 povoljnih od 52.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Podatci i vjerojatnost",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Strijelac pogađa metu s vjerojatnošću 0,8. Kolika je vjerojatnost da u dva gađanja oba puta promaši?",
+  "answers": [
+   "0,04",
+   "0,2",
+   "0,16"
+  ],
+  "correct": 0,
+  "explanation": "0,2 · 0,2 = 0,04.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Podatci i vjerojatnost",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "question": "Koliko dijagonala ima deseterokut?",
+  "answers": [
+   "35",
+   "45",
+   "20"
+  ],
+  "correct": 0,
+  "explanation": "n(n − 3)/2 = 10 · 7 / 2.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Podatci i vjerojatnost",
+  "raz": "vis"
+ },
+ {
+  "category": "matura",
+  "type": "procjena",
+  "question": "Koliko je Eulerov broj e na dvije decimale?",
+  "min": 2,
+  "max": 3,
+  "answer": 2.72,
+  "unit": "",
+  "step": 0.01,
+  "explanation": "e ≈ 2,71828…, a to se zaokružuje na 2,72.",
+  "label": "🎓 Matura",
+  "subj": "mat",
+  "tema": "Podatci i vjerojatnost",
+  "raz": "vis"
  },
  {
   "category": "s12",
