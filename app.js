@@ -199,7 +199,7 @@ const GROUP_COL = {opce:"#1e2a5e", znanost:"#0f766e", zabava:"#7c3aed", sportfan
 function tile(box,key,c){
   const n = (POOL[key]||[]).length; if(!n) return;
   const b = el("button","cat"); b.type = "button";
-  b.append(el("i",null,c.i), el("b",null,c.n), el("small","cnt", n + " pitanja"));
+  b.append(el("i",null,c.i), el("b",null,c.n));   // broj pitanja prikazuje se samo u Maturi
   if(NEW_CATS[key]) b.append(el("em","ctag new", NEW_CATS[key]));
   else if(HARD_CATS.has(key)) b.append(el("em","ctag hard","Teško"));
   b.addEventListener("click",()=>start(key)); box.appendChild(b);
