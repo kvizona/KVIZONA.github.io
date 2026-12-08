@@ -21,7 +21,7 @@
     povijest: "dubrovnik", geografija: "velebit", umjetnost: "dvorac", sport: "srebrni", znanost: "svemir",
     hrvatska: "bascanska", mitologija: "arena", 
     svemir: "svemir", zivotinje: "plitvice", biljke: "plitvice", dino: "velebit", tech: "svemir",
-    nogomet: "srebrni", f1: "pista",
+    nogomet: "srebrni", f1: "pista", automoto: "pista",
     domovina: "vodotoranj", gastro: "more", jezik: "bascanska", jezici: "skola", engleski: "skola",
     dalmacija: "more", slavonija: "vodotoranj", istra: "arena", zagorje: "dvorac", lika: "velebit",
     cinjenice: "svemir", mozgalice: "skola",

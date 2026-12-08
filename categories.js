@@ -19,7 +19,7 @@ window.KVIZONA_THEME = {
   jezik:{n:"Hrvatski jezik",i:"🗣️"}, zivotinje:{n:"Životinje",i:"🐾"}, svemir:{n:"Svemir",i:"🚀"}, crtici:{n:"Crtići i djetinjstvo",i:"📺"},
   tech:{n:"Tehnologija i internet",i:"💻"}, dino:{n:"Dinosauri",i:"🦖"}, domglazba:{n:"Domaća glazba",i:"🎤"}, mozgalice:{n:"Mozgalice",i:"🧩"},
   biljke:{n:"Biljke i priroda",i:"🌱"}, igre:{n:"Videoigre",i:"🎮"}, cinjenice:{n:"Neobične činjenice",i:"😲"}, zenski:{n:"Ženski kutak",i:"👗"},
-  novac:{n:"Novac i ekonomija",i:"💶"}, zdravlje:{n:"Zdravlje i tijelo",i:"🩺"}, jezici:{n:"Strani jezici",i:"🌍"}, engleski:{n:"Engleski jezik",i:"🇬🇧"}, matura:{n:"Državna matura",i:"🎓"}, gastro:{n:"Hrvatska vina i gastronomija",i:"🍷"}
+  novac:{n:"Novac i ekonomija",i:"💶"}, zdravlje:{n:"Zdravlje i tijelo",i:"🩺"}, jezici:{n:"Strani jezici",i:"🌍"}, engleski:{n:"Engleski jezik",i:"🇬🇧"}, matura:{n:"Državna matura",i:"🎓"}, automoto:{n:"Auto-moto",i:"🚗"}, gastro:{n:"Hrvatska vina i gastronomija",i:"🍷"}
 };
 // Moj kraj: lokalne kategorije.
 window.KVIZONA_LOCAL = {
@@ -33,7 +33,7 @@ window.KVIZONA_GROUPS = [
   {id:"opce", n:"Opće znanje", i:"🧠", open:true, cats:["povijest","geografija","umjetnost","sport","znanost","hrvatska","film","glazba","mitologija","hrana","zastave"]},
   {id:"znanost", n:"Znanost i priroda", i:"🔬", cats:["svemir","zivotinje","biljke","dino","tech","zdravlje"]},
   {id:"zabava", n:"Zabava", i:"🎭", cats:["crtici","igre","domglazba","cinjenice","mozgalice"]},
-  {id:"sportfan", n:"Sport za fanove", i:"🏆", cats:["nogomet","kosarka","rukomet","f1"]},
+  {id:"sportfan", n:"Sport za fanove", i:"🏆", cats:["nogomet","kosarka","rukomet","f1","automoto"]},
   {id:"fan", n:"Za prave fanove", i:"🔮", cats:["hp","tolkien","got","marvel","starwars","pokemon","disney","domace","ww2"]},
   {id:"hr", n:"Hrvatska", i:"🇭🇷", cats:["domovina","gastro"]},
   {id:"jezici", n:"Jezici", i:"🗣️", cats:["jezik","engleski","jezici"]},

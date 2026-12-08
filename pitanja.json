@@ -74324,5 +74324,1659 @@
   "question": "U binarnom sustavu koriste se samo znamenke 0 i 1.",
   "correct": true,
   "explanation": "Točno. Zato se zove binarni (dvojni) sustav."
+ },
+ {
+  "category": "automoto",
+  "type": "redom",
+  "question": "Poredaj taktove četverotaktnog motora.",
+  "items": [
+   "usis",
+   "kompresija",
+   "ekspanzija (radni takt)",
+   "ispuh"
+  ],
+  "explanation": "Za jedan ciklus radilica se okrene dvaput."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove motor s okretnim klipom koji je proslavila Mazda?",
+  "answers": [
+   "Wankelov motor",
+   "bokser motor",
+   "Atkinsonov motor"
+  ],
+  "correct": 0,
+  "explanation": "Rotor u obliku trokuta okreće se u kućištu posebnog, ovalnog oblika."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se pali smjesa u dizelskom motoru?",
+  "answers": [
+   "samozapaljenjem zbog visoke kompresije",
+   "iskrom svjećice",
+   "plamenom iz žarnice"
+  ],
+  "correct": 0,
+  "explanation": "Žarnice služe samo za lakše paljenje hladnog motora."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je najčešći redoslijed paljenja rednog četverocilindričnog motora?",
+  "answers": [
+   "1-3-4-2",
+   "1-2-3-4",
+   "1-4-2-3"
+  ],
+  "correct": 0,
+  "explanation": "Takav redoslijed ravnomjerno raspoređuje opterećenje radilice."
+ },
+ {
+  "category": "automoto",
+  "question": "Što mjeri lambda-sonda?",
+  "answers": [
+   "udio kisika u ispušnim plinovima",
+   "temperaturu rashladne tekućine",
+   "tlak ulja"
+  ],
+  "correct": 0,
+  "explanation": "Upravljačka jedinica prema njoj podešava smjesu goriva i zraka."
+ },
+ {
+  "category": "automoto",
+  "question": "Koliki je stehiometrijski omjer zraka i benzina?",
+  "answers": [
+   "oko 14,7 : 1",
+   "oko 10 : 1",
+   "oko 20 : 1"
+  ],
+  "correct": 0,
+  "explanation": "Pri tom omjeru izgori sve gorivo i sav kisik."
+ },
+ {
+  "category": "automoto",
+  "question": "Što pokreće turbinu turbopunjača?",
+  "answers": [
+   "ispušni plinovi",
+   "remen s radilice",
+   "električni motor"
+  ],
+  "correct": 0,
+  "explanation": "Turbina na istom vratilu pokreće kompresor koji tlači usisni zrak."
+ },
+ {
+  "category": "automoto",
+  "question": "Po čemu se mehanički kompresor razlikuje od turbopunjača?",
+  "answers": [
+   "pogoni ga radilica, najčešće remenom",
+   "pogone ga ispušni plinovi",
+   "radi samo na dizelskim motorima"
+  ],
+  "correct": 0,
+  "explanation": "Zato nema kašnjenja odziva, ali troši dio snage motora."
+ },
+ {
+  "category": "automoto",
+  "question": "Što je „turbo lag“?",
+  "answers": [
+   "kašnjenje odziva turbopunjača",
+   "pregrijavanje turbine",
+   "gubitak ulja iz turbine"
+  ],
+  "correct": 0,
+  "explanation": "Turbini treba vremena da se zavrti dovoljno brzo."
+ },
+ {
+  "category": "automoto",
+  "question": "Čemu služi intercooler?",
+  "answers": [
+   "hladi stlačeni usisni zrak",
+   "hladi ulje u mjenjaču",
+   "grije motor zimi"
+  ],
+  "correct": 0,
+  "explanation": "Hladniji zrak je gušći, pa u cilindar ulazi više kisika."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji ventil propušta dio ispušnih plinova mimo turbine i tako ograničava tlak punjenja?",
+  "answers": [
+   "wastegate",
+   "EGR ventil",
+   "termostat"
+  ],
+  "correct": 0,
+  "explanation": "Blow-off ventil, za razliku od njega, ispušta višak tlaka s usisne strane."
+ },
+ {
+  "category": "automoto",
+  "question": "Čemu služi EGR ventil?",
+  "answers": [
+   "vraća dio ispušnih plinova u usis radi smanjenja dušikovih oksida",
+   "povećava tlak turbopunjača",
+   "ispušta paru iz hladnjaka"
+  ],
+  "correct": 0,
+  "explanation": "Niža temperatura izgaranja znači manje NOx-a."
+ },
+ {
+  "category": "automoto",
+  "question": "Što zadržava DPF filtar?",
+  "answers": [
+   "čađu iz dizelskih ispušnih plinova",
+   "vodu iz goriva",
+   "prašinu iz usisnog zraka"
+  ],
+  "correct": 0,
+  "explanation": "Čađa se povremeno spaljuje u postupku regeneracije."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove otopina uree koju koriste SCR sustavi za smanjenje dušikovih oksida?",
+  "answers": [
+   "AdBlue",
+   "antifriz",
+   "LPG"
+  ],
+  "correct": 0,
+  "explanation": "Ubrizgava se u ispuh ispred katalizatora."
+ },
+ {
+  "category": "automoto",
+  "question": "Koje tri štetne tvari smanjuje trostazni katalizator?",
+  "answers": [
+   "CO, ugljikovodike i NOx",
+   "CO₂, vodu i dušik",
+   "čađu, sumpor i olovo"
+  ],
+  "correct": 0,
+  "explanation": "Pretvara ih u ugljikov dioksid, vodu i dušik."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji se plemeniti metali koriste u katalizatoru?",
+  "answers": [
+   "platina, paladij i rodij",
+   "zlato, srebro i bakar",
+   "titanij, krom i nikal"
+  ],
+  "correct": 0,
+  "explanation": "Zato su katalizatori česta meta krađa."
+ },
+ {
+  "category": "automoto",
+  "question": "Što znači oznaka DOHC?",
+  "answers": [
+   "dva bregasta vratila u glavi motora",
+   "dvostruko ubrizgavanje goriva",
+   "dvije svjećice po cilindru"
+  ],
+  "correct": 0,
+  "explanation": "Jedno vratilo pokreće usisne, a drugo ispušne ventile."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove nekontrolirano izgaranje smjese koje se čuje kao lupanje motora?",
+  "answers": [
+   "detonacija",
+   "kavitacija",
+   "ovalizacija"
+  ],
+  "correct": 0,
+  "explanation": "Može oštetiti klipove i ležajeve."
+ },
+ {
+  "category": "automoto",
+  "question": "Što pokazuje oktanski broj benzina?",
+  "answers": [
+   "otpornost na detonaciju",
+   "udio etanola",
+   "energetsku vrijednost"
+  ],
+  "correct": 0,
+  "explanation": "Viši oktanski broj dopušta veći stupanj kompresije."
+ },
+ {
+  "category": "automoto",
+  "question": "Što pokazuje cetanski broj dizelskog goriva?",
+  "answers": [
+   "sklonost samozapaljenju",
+   "otpornost na detonaciju",
+   "udio sumpora"
+  ],
+  "correct": 0,
+  "explanation": "Viši cetanski broj znači brže i mirnije paljenje."
+ },
+ {
+  "category": "automoto",
+  "question": "Što u oznaci motornog ulja 5W-30 označava „5W“?",
+  "answers": [
+   "viskoznost pri niskoj temperaturi",
+   "viskoznost pri radnoj temperaturi",
+   "maksimalnu temperaturu rada"
+  ],
+  "correct": 0,
+  "explanation": "W dolazi od engleske riječi winter (zima)."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji dio pretvara pravocrtno gibanje klipova u okretno?",
+  "answers": [
+   "radilica (koljenasto vratilo)",
+   "bregasto vratilo",
+   "zamašnjak"
+  ],
+  "correct": 0,
+  "explanation": "Klipnjače povezuju klipove s radilicom."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji dio povezuje klip s radilicom?",
+  "answers": [
+   "klipnjača",
+   "osovinica ventila",
+   "podizač ventila"
+  ],
+  "correct": 0,
+  "explanation": "Na klip je spojena osovinicom, a na radilicu ležajem."
+ },
+ {
+  "category": "automoto",
+  "question": "Što pokreće zupčasti remen ili lanac razvoda?",
+  "answers": [
+   "bregasto vratilo",
+   "alternator",
+   "kardansko vratilo"
+  ],
+  "correct": 0,
+  "explanation": "Usklađuje otvaranje ventila s položajem klipova."
+ },
+ {
+  "category": "automoto",
+  "type": "istina",
+  "question": "U „interference“ motoru puknuće remena razvoda može dovesti do udara ventila u klipove.",
+  "correct": true,
+  "explanation": "Točno. Zato je važno remen mijenjati na vrijeme."
+ },
+ {
+  "category": "automoto",
+  "question": "Čemu služi zamašnjak?",
+  "answers": [
+   "ujednačava rad motora i pohranjuje kinetičku energiju",
+   "hladi radilicu",
+   "pokreće pumpu za vodu"
+  ],
+  "correct": 0,
+  "explanation": "Na njemu je i vijenac za elektropokretač."
+ },
+ {
+  "category": "automoto",
+  "question": "Koja je zadaća diferencijala?",
+  "answers": [
+   "omogućuje da se kotači iste osovine u zavoju okreću različitom brzinom",
+   "mijenja prijenosni omjer",
+   "spaja motor i mjenjač"
+  ],
+  "correct": 0,
+  "explanation": "Vanjski kotač u zavoju prelazi dulji put."
+ },
+ {
+  "category": "automoto",
+  "question": "Što radi samoblokirajući diferencijal?",
+  "answers": [
+   "ograničava razliku u okretanju kotača i šalje više momenta kotaču s boljim prianjanjem",
+   "blokira kotače pri kočenju",
+   "isključuje pogon na stražnje kotače"
+  ],
+  "correct": 0,
+  "explanation": "Koristan je na skliskoj podlozi i na stazi."
+ },
+ {
+  "category": "automoto",
+  "question": "Kakav je mjenjač DSG?",
+  "answers": [
+   "mjenjač s dvostrukom spojkom",
+   "kontinuirano varijabilni mjenjač",
+   "klasični automatski s pretvaračem momenta"
+  ],
+  "correct": 0,
+  "explanation": "Jedna spojka služi neparnim, a druga parnim stupnjevima prijenosa."
+ },
+ {
+  "category": "automoto",
+  "question": "Što je CVT?",
+  "answers": [
+   "kontinuirano varijabilni mjenjač",
+   "mjenjač s dvostrukom spojkom",
+   "sekvencijalni mjenjač"
+  ],
+  "correct": 0,
+  "explanation": "Umjesto stupnjeva prijenosa ima beskonačno mnogo omjera."
+ },
+ {
+  "category": "automoto",
+  "question": "Što klasični automatski mjenjač koristi umjesto tarne spojke?",
+  "answers": [
+   "hidrodinamički pretvarač momenta",
+   "elektromagnetsku kočnicu",
+   "dvostruku spojku"
+  ],
+  "correct": 0,
+  "explanation": "Moment se prenosi preko ulja."
+ },
+ {
+  "category": "automoto",
+  "question": "Što je kardansko vratilo?",
+  "answers": [
+   "vratilo koje prenosi moment od mjenjača do stražnjeg diferencijala",
+   "vratilo koje pokreće ventile",
+   "dio upravljačkog mehanizma"
+  ],
+  "correct": 0,
+  "explanation": "Imaju ga vozila sa stražnjim ili pogonom na sve kotače."
+ },
+ {
+  "category": "automoto",
+  "question": "Što je „common rail“?",
+  "answers": [
+   "zajednička visokotlačna cijev za ubrizgavanje goriva",
+   "vrsta ovjesa",
+   "sustav za podmazivanje"
+  ],
+  "correct": 0,
+  "explanation": "Svi brizgaljci dobivaju gorivo iz iste cijevi pod vrlo visokim tlakom."
+ },
+ {
+  "category": "automoto",
+  "question": "Čemu služi termostat u sustavu hlađenja?",
+  "answers": [
+   "regulira protok rashladne tekućine kroz hladnjak",
+   "mjeri temperaturu u kabini",
+   "pali ventilator klima-uređaja"
+  ],
+  "correct": 0,
+  "explanation": "Dok je motor hladan, termostat je zatvoren."
+ },
+ {
+  "category": "automoto",
+  "question": "Što je bokser motor?",
+  "answers": [
+   "motor s cilindrima položenima vodoravno, jedan nasuprot drugome",
+   "motor s cilindrima u obliku slova V",
+   "motor s jednim cilindrom"
+  ],
+  "correct": 0,
+  "explanation": "Takav motor ima nisko težište."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je proizvođač poznat po bokser motorima u modelu 911?",
+  "answers": [
+   "Porsche",
+   "Ferrari",
+   "Alfa Romeo"
+  ],
+  "correct": 0,
+  "explanation": "Bokser motore koristi i Subaru."
+ },
+ {
+  "category": "automoto",
+  "question": "Koliko cilindara ima motor Bugattija Veyrona?",
+  "answers": [
+   "16",
+   "12",
+   "10"
+  ],
+  "correct": 0,
+  "explanation": "Motor W16 ima četiri turbopunjača."
+ },
+ {
+  "category": "automoto",
+  "question": "Koliko vata ima jedna metrička konjska snaga?",
+  "answers": [
+   "oko 735,5 W",
+   "oko 1000 W",
+   "oko 500 W"
+  ],
+  "correct": 0,
+  "explanation": "Engleska (mehanička) konjska snaga iznosi oko 745,7 W."
+ },
+ {
+  "category": "automoto",
+  "question": "U čemu se izražava kapacitet baterije električnog automobila?",
+  "answers": [
+   "u kilovatsatima (kWh)",
+   "u kilovatima (kW)",
+   "u amperima (A)"
+  ],
+  "correct": 0,
+  "explanation": "kW je snaga, a kWh količina energije."
+ },
+ {
+  "category": "automoto",
+  "question": "Što je regenerativno kočenje?",
+  "answers": [
+   "pretvaranje kinetičke energije u električnu pri usporavanju",
+   "kočenje motorom u nižem stupnju",
+   "automatsko kočenje pred preprekom"
+  ],
+  "correct": 0,
+  "explanation": "Elektromotor tada radi kao generator."
+ },
+ {
+  "category": "automoto",
+  "type": "istina",
+  "question": "Rotacijski (Wankelov) motor nema klipove koji se gibaju gore-dolje.",
+  "correct": true,
+  "explanation": "Točno. Rotor se okreće u kućištu."
+ },
+ {
+  "category": "automoto",
+  "type": "istina",
+  "question": "Dizelski motori pale smjesu svjećicama.",
+  "correct": false,
+  "explanation": "Netočno. Smjesa se pali sama od visoke temperature stlačenog zraka."
+ },
+ {
+  "category": "automoto",
+  "type": "uljez",
+  "question": "Koji dio ne pripada kočnom sustavu?",
+  "answers": [
+   "kočioni disk",
+   "kočione pločice",
+   "kočiona kliješta",
+   "klipnjača"
+  ],
+  "correct": 3,
+  "explanation": "Klipnjača je dio motora."
+ },
+ {
+  "category": "automoto",
+  "question": "Što je podupravljanje?",
+  "answers": [
+   "auto u zavoju ide šire jer prednji kotači gube prianjanje",
+   "stražnji dio auta izlazi iz zavoja",
+   "auto se previše naginje"
+  ],
+  "correct": 0,
+  "explanation": "Tipično je za automobile s prednjim pogonom."
+ },
+ {
+  "category": "automoto",
+  "question": "Što je preupravljanje?",
+  "answers": [
+   "stražnji kotači gube prianjanje i stražnji dio izlazi iz zavoja",
+   "prednji kotači gube prianjanje",
+   "auto ne reagira na upravljač"
+  ],
+  "correct": 0,
+  "explanation": "Driftanje je namjerno preupravljanje."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji sustav sprječava blokiranje kotača pri naglom kočenju?",
+  "answers": [
+   "ABS",
+   "ESP",
+   "ASR"
+  ],
+  "correct": 0,
+  "explanation": "S ABS-om vozač može upravljati i dok snažno koči."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako ESP stabilizira automobil?",
+  "answers": [
+   "koči pojedine kotače i po potrebi smanjuje snagu motora",
+   "povećava tlak u gumama",
+   "spušta karoseriju"
+  ],
+  "correct": 0,
+  "explanation": "Sprječava zanošenje u zavoju."
+ },
+ {
+  "category": "automoto",
+  "question": "Što je McPhersonova opružna noga?",
+  "answers": [
+   "vrsta ovjesa",
+   "vrsta kočnice",
+   "vrsta mjenjača"
+  ],
+  "correct": 0,
+  "explanation": "Najčešći je prednji ovjes suvremenih automobila."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove nagib kotača gledano sprijeda (camber)?",
+  "answers": [
+   "bočni nagib kotača",
+   "usmjerenost kotača",
+   "nagib osi zakretanja"
+  ],
+  "correct": 0,
+  "explanation": "Negativan bočni nagib poboljšava prianjanje u zavoju."
+ },
+ {
+  "category": "automoto",
+  "question": "Što znači da su kotači postavljeni „toe-in“?",
+  "answers": [
+   "prednji dijelovi kotača usmjereni su malo prema unutra",
+   "kotači su nagnuti prema van",
+   "kotači su pomaknuti unatrag"
+  ],
+  "correct": 0,
+  "explanation": "To pridonosi stabilnosti pri pravocrtnoj vožnji."
+ },
+ {
+  "category": "automoto",
+  "question": "Što u oznaci gume 225/45 R17 znači broj 45?",
+  "answers": [
+   "visinu boka kao postotak širine gume",
+   "promjer naplatka u colima",
+   "širinu gume u milimetrima"
+  ],
+  "correct": 0,
+  "explanation": "Bok je visok 45 % od 225 mm."
+ },
+ {
+  "category": "automoto",
+  "question": "Što znači slovo R u oznaci gume 225/45 R17?",
+  "answers": [
+   "radijalna konstrukcija",
+   "brzinski indeks",
+   "zimska guma"
+  ],
+  "correct": 0,
+  "explanation": "Gotovo sve suvremene gume su radijalne."
+ },
+ {
+  "category": "automoto",
+  "question": "Što znači oznaka DOT „2319“ na boku gume?",
+  "answers": [
+   "guma je proizvedena u 23. tjednu 2019.",
+   "guma podnosi 2319 kg",
+   "guma je testirana 23. 1. 2019."
+  ],
+  "correct": 0,
+  "explanation": "Prve dvije znamenke su tjedan, a druge dvije godina."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove pojava kad guma na mokroj cesti izgubi dodir s kolnikom?",
+  "answers": [
+   "akvaplaning",
+   "kavitacija",
+   "blokiranje"
+  ],
+  "correct": 0,
+  "explanation": "Ispred gume stvara se klin vode."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove tehnika kojom vozač pri kočenju petom dodaje gas radi usklađivanja okretaja?",
+  "answers": [
+   "peta-prst (heel-and-toe)",
+   "lijevom nogom kočenje",
+   "skandinavski zaokret"
+  ],
+  "correct": 0,
+  "explanation": "Tako se izbjegava trzaj pri spuštanju u niži stupanj."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove točka u zavoju u kojoj je auto najbliže unutarnjem rubu?",
+  "answers": [
+   "vrh zavoja (apex)",
+   "točka kočenja",
+   "izlazna točka"
+  ],
+  "correct": 0,
+  "explanation": "Pravilna putanja ide izvana, kroz apex, pa opet van."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove reli tehnika naglog zanošenja u suprotnom smjeru prije zavoja?",
+  "answers": [
+   "skandinavski zaokret (Scandinavian flick)",
+   "handbrake turn",
+   "heel-and-toe"
+  ],
+  "correct": 0,
+  "explanation": "Prijenos težine pomaže autu da lakše uđe u zavoj."
+ },
+ {
+  "category": "automoto",
+  "question": "Na kojoj se stazi vozi utrka 24 sata Le Mansa?",
+  "answers": [
+   "Circuit de la Sarthe",
+   "Circuit Paul Ricard",
+   "Magny-Cours"
+  ],
+  "correct": 0,
+  "explanation": "Velik dio staze čine javne ceste."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove čuvena duga ravnina na stazi u Le Mansu?",
+  "answers": [
+   "Mulsanne (Hunaudières)",
+   "Kemmel",
+   "Hangar"
+  ],
+  "correct": 0,
+  "explanation": "Od 1990. prekidaju je dvije šikane."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji proizvođač ima najviše pobjeda na 24 sata Le Mansa?",
+  "answers": [
+   "Porsche",
+   "Ferrari",
+   "Audi"
+  ],
+  "correct": 0,
+  "explanation": "Porsche ih ima gotovo dvadeset."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji vozač ima rekordnih devet pobjeda na 24 sata Le Mansa?",
+  "answers": [
+   "Tom Kristensen",
+   "Jacky Ickx",
+   "Derek Bell"
+  ],
+  "correct": 0,
+  "explanation": "Danac je zbog toga dobio nadimak Mr. Le Mans."
+ },
+ {
+  "category": "automoto",
+  "question": "S kojim je modelom Ford 1966. pobijedio na Le Mansu i prekinuo Ferrarijev niz?",
+  "answers": [
+   "GT40",
+   "Mustang",
+   "Thunderbird"
+  ],
+  "correct": 0,
+  "explanation": "Ford je zauzeo prva tri mjesta."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je proizvođač pobijedio na 24 sata Le Mansa pet puta zaredom, od 2018. do 2022.?",
+  "answers": [
+   "Toyota",
+   "Porsche",
+   "Audi"
+  ],
+  "correct": 0,
+  "explanation": "Na pobjedničkom automobilu 2018. vozio je i Fernando Alonso."
+ },
+ {
+  "category": "automoto",
+  "type": "istina",
+  "question": "Mazda 787B jedini je automobil s Wankelovim motorom koji je pobijedio na 24 sata Le Mansa.",
+  "correct": true,
+  "explanation": "Točno. Pobijedio je 1991."
+ },
+ {
+  "category": "automoto",
+  "question": "Što je bio „Le Mans start“?",
+  "answers": [
+   "vozači su na znak trčali preko staze do svojih automobila",
+   "start iza sigurnosnog automobila",
+   "start s pola staze"
+  ],
+  "correct": 0,
+  "explanation": "Ukinut je krajem 1960-ih zbog sigurnosti."
+ },
+ {
+  "category": "automoto",
+  "question": "Koje tri utrke čine Trostruku krunu motosporta?",
+  "answers": [
+   "VN Monaka, Indianapolis 500 i 24 sata Le Mansa",
+   "Daytona 500, Dakar i Le Mans",
+   "VN Monaka, VN Velike Britanije i Monza"
+  ],
+  "correct": 0,
+  "explanation": "Riječ je o neslužbenom, ali vrlo cijenjenom naslovu."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je jedini vozač osvojio Trostruku krunu motosporta?",
+  "answers": [
+   "Graham Hill",
+   "Fernando Alonso",
+   "Juan Pablo Montoya"
+  ],
+  "correct": 0,
+  "explanation": "Alonsu nedostaje pobjeda na Indianapolisu."
+ },
+ {
+  "category": "automoto",
+  "question": "Što tradicionalno pije pobjednik utrke Indianapolis 500?",
+  "answers": [
+   "mlijeko",
+   "šampanjac",
+   "pivo"
+  ],
+  "correct": 0,
+  "explanation": "Običaj traje od 1930-ih."
+ },
+ {
+  "category": "automoto",
+  "question": "Koliko krugova ima utrka Indianapolis 500?",
+  "answers": [
+   "200",
+   "500",
+   "250"
+  ],
+  "correct": 0,
+  "explanation": "Krug je dug 2,5 milje, ukupno 500 milja."
+ },
+ {
+  "category": "automoto",
+  "question": "Koja je najprestižnija utrka NASCAR-a?",
+  "answers": [
+   "Daytona 500",
+   "Indianapolis 500",
+   "Coca-Cola 600"
+  ],
+  "correct": 0,
+  "explanation": "Otvara sezonu i zovu je Super Bowlom NASCAR-a."
+ },
+ {
+  "category": "automoto",
+  "question": "Gdje se danas vozi Reli Dakar?",
+  "answers": [
+   "u Saudijskoj Arabiji",
+   "u Južnoj Americi",
+   "između Pariza i Dakara"
+  ],
+  "correct": 0,
+  "explanation": "Do 2007. vozio se do Dakara, a od 2020. u Saudijskoj Arabiji."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zvala najjača reli klasa iz 1980-ih, ukinuta nakon 1986.?",
+  "answers": [
+   "Grupa B",
+   "Grupa A",
+   "WRC Plus"
+  ],
+  "correct": 0,
+  "explanation": "Bili su to vrlo snažni i opasni automobili."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je automobil početkom 1980-ih uveo pogon na sva četiri kotača u svjetski reli?",
+  "answers": [
+   "Audi Quattro",
+   "Lancia 037",
+   "Peugeot 205 T16"
+  ],
+  "correct": 0,
+  "explanation": "Pogon na sve kotače ubrzo je postao nužan."
+ },
+ {
+  "category": "automoto",
+  "question": "Koliko je uzastopnih naslova svjetskog prvaka u reliju osvojio Sébastien Loeb od 2004. do 2012.?",
+  "answers": [
+   "devet",
+   "sedam",
+   "pet"
+  ],
+  "correct": 0,
+  "explanation": "Sve je osvojio s Citroënom."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je model Lancije donio šest uzastopnih konstruktorskih naslova u reliju (1987. – 1992.)?",
+  "answers": [
+   "Delta",
+   "Stratos",
+   "Fulvia"
+  ],
+  "correct": 0,
+  "explanation": "Najpoznatija inačica je Delta HF Integrale."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se nekad zvao Reli Finska?",
+  "answers": [
+   "Reli 1000 jezera",
+   "Arktički reli",
+   "Reli polarne svjetlosti"
+  ],
+  "correct": 0,
+  "explanation": "Poznat je po brzim šljunčanim dionicama i skokovima."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji reli tradicionalno otvara sezonu svjetskog prvenstva?",
+  "answers": [
+   "Reli Monte Carlo",
+   "Reli Švedska",
+   "Reli Finska"
+  ],
+  "correct": 0,
+  "explanation": "Vozi se u siječnju, često po snijegu i ledu."
+ },
+ {
+  "category": "automoto",
+  "question": "Što radi suvozač u reliju?",
+  "answers": [
+   "čita bilješke o dionici",
+   "mijenja gume u vožnji",
+   "upravlja automobilom na zavojima"
+  ],
+  "correct": 0,
+  "explanation": "Bilješke opisuju zavoje, skokove i opasnosti."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove stara, oko 20,8 km duga petlja Nürburgringa?",
+  "answers": [
+   "Nordschleife",
+   "Südschleife",
+   "GP-Strecke"
+  ],
+  "correct": 0,
+  "explanation": "Jackie Stewart nazvao ju je Zelenim paklom."
+ },
+ {
+  "category": "automoto",
+  "type": "procjena",
+  "question": "Koliko je otprilike kilometara duga Nordschleife na Nürburgringu?",
+  "min": 10,
+  "max": 30,
+  "answer": 20.8,
+  "unit": "km",
+  "step": 0.1,
+  "explanation": "Petlja ima desetke zavoja i velike visinske razlike."
+ },
+ {
+  "category": "automoto",
+  "question": "Koja se motociklistička utrka vozi po javnim cestama na otoku Man?",
+  "answers": [
+   "Isle of Man TT",
+   "Dakar",
+   "Bol d'Or"
+  ],
+  "correct": 0,
+  "explanation": "Smatra se jednom od najopasnijih utrka na svijetu."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove poznata utrka uzbrdo u američkoj saveznoj državi Colorado?",
+  "answers": [
+   "Pikes Peak",
+   "Goodwood",
+   "Shelsley Walsh"
+  ],
+  "correct": 0,
+  "explanation": "Cilj je na oko 4300 metara nadmorske visine."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je automobil 2018. prvi spustio rekord utrke Pikes Peak ispod osam minuta?",
+  "answers": [
+   "Volkswagen I.D. R",
+   "Peugeot 208 T16",
+   "Audi Quattro S1"
+  ],
+  "correct": 0,
+  "explanation": "Bio je to električni prototip."
+ },
+ {
+  "category": "automoto",
+  "question": "Kroz koju se zemlju vozila slavna cestovna utrka Mille Miglia?",
+  "answers": [
+   "Italiju",
+   "Francusku",
+   "Španjolsku"
+  ],
+  "correct": 0,
+  "explanation": "Danas se vozi kao reli starodobnih automobila."
+ },
+ {
+  "category": "automoto",
+  "question": "Na kojem se otoku vozila Targa Florio?",
+  "answers": [
+   "na Siciliji",
+   "na Sardiniji",
+   "na Korzici"
+  ],
+  "correct": 0,
+  "explanation": "Jedna je od najstarijih automobilističkih utrka."
+ },
+ {
+  "category": "automoto",
+  "question": "Koliko je duga klasična staza u drag utrkama?",
+  "answers": [
+   "četvrt milje (oko 402 m)",
+   "pola milje",
+   "jedan kilometar"
+  ],
+  "correct": 0,
+  "explanation": "Najjači dragsteri prijeđu je za manje od četiri sekunde."
+ },
+ {
+  "category": "automoto",
+  "type": "spoji",
+  "question": "Spoji zastavu i njezino značenje u automobilskim utrkama.",
+  "pairs": [
+   [
+    "plava",
+    "propusti bržeg vozača"
+   ],
+   [
+    "žuta",
+    "opasnost, zabranjeno pretjecanje"
+   ],
+   [
+    "crvena",
+    "prekid utrke"
+   ],
+   [
+    "crno-bijela kockasta",
+    "kraj utrke"
+   ]
+  ]
+ },
+ {
+  "category": "automoto",
+  "question": "Koja je momčad 1981. uvela u Formulu 1 šasiju od karbonskih vlakana?",
+  "answers": [
+   "McLaren",
+   "Ferrari",
+   "Williams"
+  ],
+  "correct": 0,
+  "explanation": "Bio je to McLaren MP4/1."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove aerodinamički učinak kojim je Lotus 79 bio „usisan“ za stazu?",
+  "answers": [
+   "efekt tla (ground effect)",
+   "Magnusov efekt",
+   "efekt zavjetrine"
+  ],
+  "correct": 0,
+  "explanation": "Zrak ubrzava ispod automobila i stvara potisak prema tlu."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je jedini vozač postao svjetski prvak Formule 1 posthumno?",
+  "answers": [
+   "Jochen Rindt",
+   "Ayrton Senna",
+   "Gilles Villeneuve"
+  ],
+  "correct": 0,
+  "explanation": "Poginuo je u Monzi 1970."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je jedini vozač osvojio svjetski naslov i u Formuli 1 i u motociklizmu?",
+  "answers": [
+   "John Surtees",
+   "Mike Hailwood",
+   "Valentino Rossi"
+  ],
+  "correct": 0,
+  "explanation": "Naslov u Formuli 1 osvojio je 1964. s Ferrarijem."
+ },
+ {
+  "category": "automoto",
+  "question": "Tko ima najviše naslova u najjačoj klasi motociklističkog prvenstva?",
+  "answers": [
+   "Giacomo Agostini",
+   "Valentino Rossi",
+   "Mick Doohan"
+  ],
+  "correct": 0,
+  "explanation": "Osam naslova u klasi 500 cm³, a ukupno 15."
+ },
+ {
+  "category": "automoto",
+  "question": "S kojom je momčadi Marc Márquez osvojio šest naslova u MotoGP-u od 2013. do 2019.?",
+  "answers": [
+   "Honda",
+   "Yamaha",
+   "Ducati"
+  ],
+  "correct": 0,
+  "explanation": "Bio je prvak 2013., 2014., 2016., 2017., 2018. i 2019."
+ },
+ {
+  "category": "automoto",
+  "type": "upis",
+  "question": "Koji je broj Valentina Rossija?",
+  "answers": [
+   "46"
+  ],
+  "explanation": "Broj je umirovljen u MotoGP-u."
+ },
+ {
+  "category": "automoto",
+  "question": "U kojem gradu Ducati ima sjedište?",
+  "answers": [
+   "u Bologni",
+   "u Milanu",
+   "u Torinu"
+  ],
+  "correct": 0,
+  "explanation": "Tvornica je u četvrti Borgo Panigale."
+ },
+ {
+  "category": "automoto",
+  "question": "Koja je japanska tvrtka proizvela motocikl Fireblade?",
+  "answers": [
+   "Honda",
+   "Suzuki",
+   "Kawasaki"
+  ],
+  "correct": 0,
+  "explanation": "CBR900RR Fireblade predstavljen je 1992."
+ },
+ {
+  "category": "automoto",
+  "question": "Koja je britanska marka poznata po motociklima Bonneville i Speed Triple?",
+  "answers": [
+   "Triumph",
+   "Norton",
+   "BSA"
+  ],
+  "correct": 0,
+  "explanation": "Bonneville je ime dobio po slanoj ravnici u Utahu."
+ },
+ {
+  "category": "automoto",
+  "question": "Što je proizvodila slovenska tvrtka Tomos?",
+  "answers": [
+   "mopede i motocikle",
+   "kamione",
+   "traktore"
+  ],
+  "correct": 0,
+  "explanation": "Tomos APN bio je omiljen moped u bivšoj Jugoslaviji."
+ },
+ {
+  "category": "automoto",
+  "question": "Na kojoj se stazi od 1978. do 1990. vozila Velika nagrada Jugoslavije u motociklizmu?",
+  "answers": [
+   "na Grobniku",
+   "u Opatiji",
+   "na Jarunu u Zagrebu"
+  ],
+  "correct": 0,
+  "explanation": "Staza Grobnik nalazi se kraj Rijeke."
+ },
+ {
+  "category": "automoto",
+  "question": "U kojem se gradu do 1977. vozila motociklistička utrka po gradskoj stazi Preluk?",
+  "answers": [
+   "u Opatiji",
+   "u Puli",
+   "u Zadru"
+  ],
+  "correct": 0,
+  "explanation": "Staza je zatvorena zbog sigurnosti."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zvalo vozilo koje je Karl Benz patentirao 1886.?",
+  "answers": [
+   "Benz Patent-Motorwagen",
+   "Daimler Reitwagen",
+   "Mercedes 35 HP"
+  ],
+  "correct": 0,
+  "explanation": "Imalo je tri kotača."
+ },
+ {
+  "category": "automoto",
+  "question": "Tko je 1888. prvi prevalio dulju relaciju automobilom, oko 100 km?",
+  "answers": [
+   "Bertha Benz",
+   "Gottlieb Daimler",
+   "Henry Ford"
+  ],
+  "correct": 0,
+  "explanation": "Vožnjom je pokazala da je automobil upotrebljiv."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je model 1913. postao prvi automobil proizveden na pokretnoj traci?",
+  "answers": [
+   "Ford Model T",
+   "Ford Model A",
+   "Oldsmobile Curved Dash"
+  ],
+  "correct": 0,
+  "explanation": "Pokretna traka skratila je izradu na oko sat i pol."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je automobil najprodavaniji model svih vremena?",
+  "answers": [
+   "Toyota Corolla",
+   "Volkswagen Buba",
+   "Ford F-150"
+  ],
+  "correct": 0,
+  "explanation": "Prodano je više od 50 milijuna primjeraka."
+ },
+ {
+  "category": "automoto",
+  "question": "Tko je konstruirao Volkswagen Bubu?",
+  "answers": [
+   "Ferdinand Porsche",
+   "Béla Barényi",
+   "Hans Ledwinka"
+  ],
+  "correct": 0,
+  "explanation": "Proizvodnja je trajala do 2003., u Meksiku."
+ },
+ {
+  "category": "automoto",
+  "type": "spoji",
+  "question": "Spoji marku i simbol na njezinu znaku.",
+  "pairs": [
+   [
+    "Ferrari",
+    "propeti konj"
+   ],
+   [
+    "Lamborghini",
+    "bik"
+   ],
+   [
+    "Peugeot",
+    "lav"
+   ],
+   [
+    "Alfa Romeo",
+    "zmija (biscione)"
+   ]
+  ]
+ },
+ {
+  "category": "automoto",
+  "question": "Koje su četiri tvrtke činile Auto Union, simboliziran Audijevim prstenovima?",
+  "answers": [
+   "Audi, DKW, Horch i Wanderer",
+   "Audi, BMW, Opel i NSU",
+   "Audi, Porsche, Volkswagen i Seat"
+  ],
+  "correct": 0,
+  "explanation": "Udružile su se 1932."
+ },
+ {
+  "category": "automoto",
+  "question": "Što prikazuje Subaruov znak?",
+  "answers": [
+   "zviježđe Plejade (Vlašići)",
+   "japansku zastavu",
+   "šest planina"
+  ],
+  "correct": 0,
+  "explanation": "Subaru je japanski naziv za Plejade."
+ },
+ {
+  "category": "automoto",
+  "question": "Pod kojim je imenom Škoda osnovana 1895.?",
+  "answers": [
+   "Laurin & Klement",
+   "Tatra",
+   "Praga"
+  ],
+  "correct": 0,
+  "explanation": "Tvrtka je počela s biciklima."
+ },
+ {
+  "category": "automoto",
+  "question": "Što je Ferruccio Lamborghini proizvodio prije automobila?",
+  "answers": [
+   "traktore",
+   "motocikle",
+   "zrakoplovne motore"
+  ],
+  "correct": 0,
+  "explanation": "Prema predaji, zbog svađe s Enzom Ferrarijem odlučio je izraditi bolji sportski automobil."
+ },
+ {
+  "category": "automoto",
+  "question": "Što je BMW izvorno proizvodio?",
+  "answers": [
+   "zrakoplovne motore",
+   "bicikle",
+   "šivaće strojeve"
+  ],
+  "correct": 0,
+  "explanation": "BMW znači Bayerische Motoren Werke."
+ },
+ {
+  "category": "automoto",
+  "question": "Koja marka koristi slogan „Vorsprung durch Technik“?",
+  "answers": [
+   "Audi",
+   "BMW",
+   "Mercedes-Benz"
+  ],
+  "correct": 0,
+  "explanation": "Slogan znači napredak kroz tehniku."
+ },
+ {
+  "category": "automoto",
+  "question": "Koja je japanska marka proizvodila Skyline GT-R, nadimka „Godzilla“?",
+  "answers": [
+   "Nissan",
+   "Toyota",
+   "Mitsubishi"
+  ],
+  "correct": 0,
+  "explanation": "Nadimak su mu dali australski novinari."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je model 1997. postao prvi masovno proizvedeni hibridni automobil?",
+  "answers": [
+   "Toyota Prius",
+   "Honda Insight",
+   "Lexus RX 400h"
+  ],
+  "correct": 0,
+  "explanation": "Prvo se prodavao samo u Japanu."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je automobil glumio vremeplov u filmu „Povratak u budućnost“?",
+  "answers": [
+   "DeLorean DMC-12",
+   "Ford Mustang",
+   "Chevrolet Corvette"
+  ],
+  "correct": 0,
+  "explanation": "Karoserija mu je od nehrđajućeg čelika."
+ },
+ {
+  "category": "automoto",
+  "type": "upis",
+  "question": "Koliko je milja na sat trebao postići DeLorean u filmu „Povratak u budućnost“ da bi putovao kroz vrijeme?",
+  "answers": [
+   "88"
+  ],
+  "explanation": "Oko 141 km/h."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je serijski automobil 2005. prvi premašio 400 km/h?",
+  "answers": [
+   "Bugatti Veyron",
+   "McLaren F1",
+   "Koenigsegg CCR"
+  ],
+  "correct": 0,
+  "explanation": "Imao je 1001 KS."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je posljednji Ferrarijev model koji je osobno odobrio Enzo Ferrari?",
+  "answers": [
+   "F40",
+   "Testarossa",
+   "Enzo"
+  ],
+  "correct": 0,
+  "explanation": "Predstavljen je 1987., godinu dana prije njegove smrti."
+ },
+ {
+  "category": "automoto",
+  "question": "Tko je dizajnirao McLaren F1, superautomobil s vozačem u sredini?",
+  "answers": [
+   "Gordon Murray",
+   "Adrian Newey",
+   "Giorgetto Giugiaro"
+  ],
+  "correct": 0,
+  "explanation": "Godinama je bio najbrži serijski automobil na svijetu."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je talijanski studio dizajnirao Lamborghini Countach?",
+  "answers": [
+   "Bertone",
+   "Pininfarina",
+   "Zagato"
+  ],
+  "correct": 0,
+  "explanation": "Dizajner je bio Marcello Gandini."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je Lamborghinijev model iz 1966. često nazivan prvim superautomobilom?",
+  "answers": [
+   "Miura",
+   "Countach",
+   "Diablo"
+  ],
+  "correct": 0,
+  "explanation": "Motor V12 bio mu je postavljen poprečno iza vozača."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je model nazvan „Gullwing“ zbog vrata koja se otvaraju prema gore?",
+  "answers": [
+   "Mercedes-Benz 300 SL",
+   "Jaguar E-Type",
+   "Porsche 356"
+  ],
+  "correct": 0,
+  "explanation": "Galebova krila."
+ },
+ {
+  "category": "automoto",
+  "question": "Tko je dizajnirao originalni Mini iz 1959.?",
+  "answers": [
+   "Alec Issigonis",
+   "Colin Chapman",
+   "Ian Callum"
+  ],
+  "correct": 0,
+  "explanation": "Poprečno postavljen motor ostavio je mnogo prostora za putnike."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove legendarni Mercedesov terenac koji se proizvodi od 1979.?",
+  "answers": [
+   "G-klasa",
+   "ML-klasa",
+   "GLS"
+  ],
+  "correct": 0,
+  "explanation": "Razvijen je i za vojsku."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove Porscheov hibridni hiperautomobil iz 2013.?",
+  "answers": [
+   "918 Spyder",
+   "Carrera GT",
+   "959"
+  ],
+  "correct": 0,
+  "explanation": "Proizvedeno ih je 918 primjeraka."
+ },
+ {
+  "category": "automoto",
+  "question": "Koja je hrvatska tvrtka 2021. postala većinski vlasnik Bugattija u zajedničkoj tvrtki s Porscheom?",
+  "answers": [
+   "Rimac",
+   "Končar",
+   "Đuro Đaković"
+  ],
+  "correct": 0,
+  "explanation": "Nova tvrtka zove se Bugatti Rimac."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je Fiatov model u Jugoslaviji proizvodila Zastava kao Zastavu 750, zvanu „Fićo“?",
+  "answers": [
+   "Fiat 600",
+   "Fiat 500",
+   "Fiat 850"
+  ],
+  "correct": 0,
+  "explanation": "Proizvodio se u Kragujevcu."
+ },
+ {
+  "category": "automoto",
+  "question": "Koji je Zastavin model bio popularno nazvan „Stojadin“?",
+  "answers": [
+   "Zastava 101",
+   "Zastava 750",
+   "Yugo 45"
+  ],
+  "correct": 0,
+  "explanation": "Temeljio se na Fiatu 128."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove karoserija koja spaja kupe i karavan?",
+  "answers": [
+   "shooting brake",
+   "targa",
+   "roadster"
+  ],
+  "correct": 0,
+  "explanation": "Ime potječe od kočija za lovce."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove krov s izvadivim središnjim dijelom i čvrstim lukom iza vozača?",
+  "answers": [
+   "targa",
+   "landaulet",
+   "fastback"
+  ],
+  "correct": 0,
+  "explanation": "Ime je dobio po utrci Targa Florio."
+ },
+ {
+  "category": "automoto",
+  "question": "Iz koje je zemlje proizvođač hiperautomobila Koenigsegg?",
+  "answers": [
+   "Švedske",
+   "Nizozemske",
+   "Danske"
+  ],
+  "correct": 0,
+  "explanation": "Tvrtku je 1994. osnovao Christian von Koenigsegg."
+ },
+ {
+  "category": "automoto",
+  "type": "spoji",
+  "question": "Spoji marku i zemlju podrijetla.",
+  "pairs": [
+   [
+    "Koenigsegg",
+    "Švedska"
+   ],
+   [
+    "Pagani",
+    "Italija"
+   ],
+   [
+    "Tatra",
+    "Češka"
+   ],
+   [
+    "Dacia",
+    "Rumunjska"
+   ]
+  ]
+ },
+ {
+  "category": "automoto",
+  "type": "uljez",
+  "question": "Koji proizvođač nije talijanski?",
+  "answers": [
+   "Ferrari",
+   "Maserati",
+   "Pagani",
+   "Koenigsegg"
+  ],
+  "correct": 3,
+  "explanation": "Koenigsegg je švedski proizvođač."
+ },
+ {
+  "category": "automoto",
+  "type": "redom",
+  "question": "Poredaj automobile po godini predstavljanja.",
+  "items": [
+   "Benz Patent-Motorwagen",
+   "Ford Model T",
+   "Volkswagen Buba",
+   "Toyota Prius"
+  ],
+  "explanation": "1886., 1908., 1938. i 1997."
+ },
+ {
+  "category": "automoto",
+  "type": "vise",
+  "question": "Što se počelo voziti prije: Indianapolis 500 ili 24 sata Le Mansa?",
+  "answers": [
+   "Indianapolis 500",
+   "24 sata Le Mansa"
+  ],
+  "correct": 0,
+  "vals": [
+   "1911.",
+   "1923."
+  ]
+ },
+ {
+  "category": "automoto",
+  "type": "vise",
+  "question": "Koji automobil ima više cilindara: Bugatti Chiron ili Lamborghini Aventador?",
+  "answers": [
+   "Bugatti Chiron",
+   "Lamborghini Aventador"
+  ],
+  "correct": 0,
+  "vals": [
+   "16",
+   "12"
+  ]
+ },
+ {
+  "category": "automoto",
+  "type": "procjena",
+  "question": "Kolika je bila najveća brzina Bugattija Veyrona 16.4 prema tvorničkim podacima (km/h)?",
+  "min": 300,
+  "max": 500,
+  "answer": 407,
+  "unit": "km/h",
+  "step": 1,
+  "explanation": "Bio je prvi serijski automobil brži od 400 km/h."
+ },
+ {
+  "category": "automoto",
+  "type": "istina",
+  "question": "Ford GT40 dobio je ime po visini od 40 inča.",
+  "correct": true,
+  "explanation": "Točno. Visok je oko 102 cm."
+ },
+ {
+  "category": "automoto",
+  "type": "istina",
+  "question": "Prva utrka 24 sata Le Mansa održana je 1923.",
+  "correct": true,
+  "explanation": "Točno. Održava se svake godine osim u ratnim i kriznim godinama."
+ },
+ {
+  "category": "automoto",
+  "type": "istina",
+  "question": "Grupa B ukinuta je nakon niza teških nesreća 1986.",
+  "correct": true,
+  "explanation": "Točno. Među njima je i pogibija Henrija Toivonena na Korzici."
+ },
+ {
+  "category": "automoto",
+  "type": "istina",
+  "question": "Porsche 911 ima motor ispred prednje osovine.",
+  "correct": false,
+  "explanation": "Netočno. Motor je iza stražnje osovine."
+ },
+ {
+  "category": "automoto",
+  "type": "istina",
+  "question": "Električni automobili nemaju mjenjač s više stupnjeva prijenosa (uz rijetke iznimke).",
+  "correct": true,
+  "explanation": "Točno. Elektromotor daje pun moment od nule okretaja. Iznimke su npr. Porsche Taycan i Audi e-tron GT s dvobrzinskim mjenjačem."
+ },
+ {
+  "category": "automoto",
+  "type": "istina",
+  "question": "Benzin s oktanskim brojem 100 sadrži više energije od benzina s oktanskim brojem 95.",
+  "correct": false,
+  "explanation": "Netočno. Oktanski broj govori o otpornosti na detonaciju, a ne o energiji."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove natjecanje u kojem vozači namjerno i kontrolirano zanose automobil kroz zavoje?",
+  "answers": [
+   "drift",
+   "autocross",
+   "slalom"
+  ],
+  "correct": 0,
+  "explanation": "Ocjenjuju se kut, brzina i linija."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove utrka u kojoj vozači voze jedan po jedan na vrijeme, uzbrdo ili po zatvorenoj cesti?",
+  "answers": [
+   "brdska utrka (hillclimb)",
+   "reli kros",
+   "sprint u dvoje"
+  ],
+  "correct": 0,
+  "explanation": "U Hrvatskoj je poznata utrka Buzet."
+ },
+ {
+  "category": "automoto",
+  "question": "Gdje se održava Goodwood Festival of Speed?",
+  "answers": [
+   "u Engleskoj",
+   "u Njemačkoj",
+   "u Italiji"
+  ],
+  "correct": 0,
+  "explanation": "Glavni je događaj vožnja uzbrdo pokraj dvorca."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove automobilistička staza kraj Rijeke?",
+  "answers": [
+   "Automotodrom Grobnik",
+   "Preluk",
+   "Rijeka Ring"
+  ],
+  "correct": 0,
+  "explanation": "Otvorena je 1978."
+ },
+ {
+  "category": "automoto",
+  "question": "Na kojem se reliju vozi poznata dionica „Ouninpohja“?",
+  "answers": [
+   "na Reliju Finska",
+   "na Reliju Monte Carlo",
+   "na Reliju Švedska"
+  ],
+  "correct": 0,
+  "explanation": "Poznata je po desecima skokova pri vrlo velikim brzinama."
+ },
+ {
+  "category": "automoto",
+  "question": "Kako se zove reli disciplina koja se vozi na zatvorenoj stazi s asfaltnim i zemljanim dijelovima, više automobila istodobno?",
+  "answers": [
+   "rallycross",
+   "reli raid",
+   "autocross"
+  ],
+  "correct": 0,
+  "explanation": "Svjetsko prvenstvo vozi se od 2014."
+ },
+ {
+  "category": "automoto",
+  "question": "Koja je marka pobijedila na Le Mansu 1955., na utrci obilježenoj najtežom nesrećom u povijesti motosporta?",
+  "answers": [
+   "Jaguar",
+   "Mercedes-Benz",
+   "Ferrari"
+  ],
+  "correct": 0,
+  "explanation": "Nakon nesreće Mercedes se povukao iz natjecanja."
  }
 ]

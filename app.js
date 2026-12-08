@@ -9,7 +9,7 @@ const API = REMOTE ? String(CFG.url).replace(/\/$/,"") : "";
 const MIX_SIZE = 10, ROUND_MAX = 10;
 const TIMES = {abc:15, upis:25, istina:12, uljez:20, tragovi:40, slike:20, prebroji:25, sat:25, redom:30, spoji:40, zastava:15, karta:20, asocijacija:150, procjena:25, veza:30, vise:12};
 const CLUE_EVERY = 8;                 // sekundi do sljedećeg traga
-const SLOW_CATS = {s12:30, s34:30, hp:22, tolkien:22, nogomet:20, domace:20, marvel:20, starwars:20, pokemon:20, ww2:22, f1:22, kosarka:20, mozgalice:30, rukomet:20, disney:20, got:22, matura:22};   // mlađi razredi i teška fan pitanja imaju više vremena
+const SLOW_CATS = {s12:30, s34:30, hp:22, tolkien:22, nogomet:20, domace:20, marvel:20, starwars:20, pokemon:20, ww2:22, f1:22, kosarka:20, mozgalice:30, rukomet:20, disney:20, got:22, matura:22, automoto:22};   // mlađi razredi i teška fan pitanja imaju više vremena
 const $ = id => document.getElementById(id);
 const POOL = {};
 // Kviz za događaj: index.html?k=KOD
@@ -193,8 +193,8 @@ async function load(){
   }
 }
 function el(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text!=null) e.textContent = text; return e; }
-const NEW_CATS = {matura: "Novo", f1: "Novo", nogomet: "Novo"};
-const HARD_CATS = new Set(["hp","tolkien","domace","marvel","starwars","pokemon","ww2","disney","got","mozgalice"]);
+const NEW_CATS = {automoto: "Novo", f1: "Novo", nogomet: "Novo"};
+const HARD_CATS = new Set(["automoto","hp","tolkien","domace","marvel","starwars","pokemon","ww2","disney","got","mozgalice"]);
 const GROUP_COL = {opce:"#1e2a5e", znanost:"#0f766e", zabava:"#7c3aed", sportfan:"#c2410c", fan:"#9d174d", hr:"#c8102e", jezici:"#0369a1", kraj:"#15803d", blagdani:"#b45309", zivot:"#a16207", skola:"#2563eb", ostalo:"#6b7280"};
 function tile(box,key,c){
   const n = (POOL[key]||[]).length; if(!n) return;
