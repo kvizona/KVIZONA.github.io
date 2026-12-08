@@ -127,6 +127,18 @@ async function loadCached(){
     return Array.isArray(rows) && rows.length ? rows : null;
   }catch(e){ return null; }
 }
+// Mali upit: broj pitanja i vrijeme zadnje izmjene. Sva pitanja preuzimaju se samo kad se nešto promijenilo (i barem jednom dnevno).
+const META_KEY = "kvizona_qmeta";
+async function remoteMeta(){
+  const res = await fetch(API + "/rest/v1/questions?select=updated_at&status=eq.approved&order=updated_at.desc.nullslast&limit=1",
+    {headers: {apikey: CFG.anonKey, Prefer: "count=exact"}, referrerPolicy: "no-referrer", cache: "no-store"});
+  if(!res.ok) throw new Error("Supabase HTTP " + res.status);
+  const rows = await res.json(), total = (res.headers.get("Content-Range") || "").split("/")[1] || "";
+  if(!total) throw new Error("bez broja pitanja");
+  return total + "|" + (rows[0] && rows[0].updated_at || "");
+}
+function readMeta(){ try{ return JSON.parse(localStorage.getItem(META_KEY)) || {}; }catch(e){ return {}; } }
+function writeMeta(m){ try{ localStorage.setItem(META_KEY, JSON.stringify({m, t: Date.now()})); }catch(e){} }
 async function saveCached(rows){
   try{ if(window.caches) await (await caches.open(DATA_CACHE)).put("pitanja-db.json", new Response(JSON.stringify(rows), {headers: {"Content-Type": "application/json"}})); }catch(e){}
 }
@@ -153,10 +165,25 @@ async function load(){
   try{
     let rows = await loadCached(), shown = false;
     if(rows){ usePool(rows); shown = true; }
-    let fresh = null;
-    const remote = REMOTE ? loadRemote().then(r => r.length ? r : null).catch(e => { console.warn("Baza nedostupna", e); return null; }) : Promise.resolve(null);
-    if(!shown){ fresh = await remote; if(fresh) saveCached(fresh); else fresh = await loadLocal(); usePool(fresh); shown = true; }
-    else remote.then(r => { if(r){ usePool(r); saveCached(r); } });
+    let fresh = null, meta = null;
+    const getAll = () => loadRemote().then(r => r.length ? r : null).catch(e => { console.warn("Baza nedostupna", e); return null; });
+    if(!shown){
+      if(REMOTE){ meta = await remoteMeta().catch(() => null); fresh = await getAll(); }
+      if(fresh){ saveCached(fresh); if(meta) writeMeta(meta); } else fresh = await loadLocal();
+      usePool(fresh); shown = true;
+    }else if(REMOTE){
+      (async () => {
+        const old = readMeta();
+        meta = await remoteMeta().catch(() => null);
+        if(meta && meta === old.m && Date.now() - (old.t || 0) < 864e5) return;   // ništa novo
+        const r = await getAll(); if(!r) return;
+        if(meta) writeMeta(meta);
+        if(JSON.stringify(r) === JSON.stringify(rows)) return;                     // ista pitanja: ne crtaj ponovno
+        saveCached(r);
+        const apply = () => usePool(r);
+        if(document.body.classList.contains("scrolling")) setTimeout(apply, 400); else apply();
+      })();
+    }
     $("loading").classList.add("hidden"); $("menu").classList.remove("hidden");
     if(REMOTE) $("weekBtn").classList.remove("hidden");
     if(DUEL) openDuel();
@@ -214,7 +241,7 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word","karta"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
+function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word","karta"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
   document.body.classList.toggle("playing", id==="game" || id==="end");
   if(id==="home") drawRecent();
   if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
@@ -1052,7 +1079,7 @@ async function drawBoard(box, me, keep){
   document.body.classList.add("xmas");
   if(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const snow = el("div","snow"); snow.setAttribute("aria-hidden","true");
-  for(let i = 0; i < 22; i++){
+  for(let i = 0; i < 10; i++){
     const f = el("span", null, i % 3 ? "•" : "❄");
     f.style.left = (Math.random()*100) + "%";
     f.style.animationDuration = (9 + Math.random()*10) + "s";
@@ -1193,7 +1220,30 @@ $("badgeBtn").addEventListener("click", openBadges);
 document.querySelectorAll("[data-home]").forEach(b => b.addEventListener("click", () => { drawDaily(); drawStreak(); show("home"); }));
 
 // Instalacija kao aplikacija (PWA)
-if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
+// Dok se stranica pomiče, tijelo ima klasu "scrolling" (snijeg stoji, ponovno crtanje čeka).
+{ let st = 0; addEventListener("scroll", () => { document.body.classList.add("scrolling"); clearTimeout(st); st = setTimeout(() => document.body.classList.remove("scrolling"), 250); }, {passive: true}); }
+// Karta svijeta (oko 180 KB) učitava se tek kad je igrač otvori.
+function loadScript(src){ return new Promise((ok, fail) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = fail; document.body.append(s); }); }
+{ const btn = $("kartaBtn");
+  const lazy = () => {
+    btn.removeEventListener("click", lazy); btn.disabled = true;
+    loadScript("karta-data.js").then(() => loadScript("karta.js"))
+      .then(() => { btn.disabled = false; btn.click(); })
+      .catch(() => { btn.disabled = false; btn.addEventListener("click", lazy); const sp = btn.querySelector("span"); if(sp) sp.textContent = "Nema veze, pokušaj ponovno"; });
+  };
+  if(btn && !window.KVIZONA_MAP) btn.addEventListener("click", lazy); }
+// Spremljena kopija aplikacije: kad stigne nova verzija, aplikacija se osvježi na početnoj (nikad usred igre).
+if("serviceWorker" in navigator){
+  const hadSW = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.register("sw.js").then(reg => {
+    document.addEventListener("visibilitychange", () => { if(document.visibilityState === "visible") reg.update().catch(()=>{}); });
+  }).catch(()=>{});
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if(!hadSW || window.__swNew) return;
+    window.__swNew = true;
+    if(!$("home").classList.contains("hidden") && !document.body.classList.contains("playing")) location.reload();
+  });
+}
 let installEvt = null;
 window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; $("installBtn").classList.remove("hidden"); });
 $("installBtn").addEventListener("click", async () => { if(!installEvt) return; installEvt.prompt(); await installEvt.userChoice.catch(()=>{}); installEvt = null; $("installBtn").classList.add("hidden"); });

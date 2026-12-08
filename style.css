@@ -585,3 +585,14 @@ body.playing .scene .layer{background-position:center 40%}
 .tplbox .chip.on{color:#fff}
 .tplbox label{display:block;margin-top:10px}
 #tplGo{margin-top:12px}
+/* ===== v48: glatko scrollanje na mobitelima (bez zamućenja pozadine) ===== */
+@media (hover:none),(max-width:760px){
+  .glass,.cat,.card,.grp,.rbtn,.levelbox,h2 span,.scene-cap,.daily{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .glass,.cat,.grp,.rbtn,.levelbox,h2 span,.scene-cap,.daily{background:color-mix(in srgb,var(--card) 95%,transparent)}
+  .card{background:color-mix(in srgb,var(--card) 98%,transparent)}
+}
+.scene{transform:translateZ(0)}
+.snow{contain:strict;transform:translateZ(0)}
+.snow span{text-shadow:none;will-change:transform}
+body.scrolling .snow span{animation-play-state:paused}
+body.playing .snow{display:none}
