@@ -1808,7 +1808,7 @@
  },
  {
   "category": "sport",
-  "question": "Koliko igrača jedne momčadi ragbija (rugby union) je na terenu?",
+  "question": "Koliko igrača jedne ragbijaške momčadi (rugby union) igra na terenu?",
   "answers": [
    "11",
    "13",
@@ -1841,7 +1841,7 @@
  },
  {
   "category": "sport",
-  "question": "Koliko čunjeva ima u bowlingu?",
+  "question": "Koliko je čunjeva u bowlingu?",
   "answers": [
    "9",
    "10",
@@ -1852,7 +1852,7 @@
  },
  {
   "category": "sport",
-  "question": "Koliko bodova vrijedi koš izvan linije od 6,75 m?",
+  "question": "Koliko bodova vrijedi koš postignut iza linije od 6,75 m?",
   "answers": [
    "2",
    "3",
@@ -1885,7 +1885,7 @@
  },
  {
   "category": "sport",
-  "question": "Koja je država 2026. sa Kanadom i Meksikom bila domaćin Svjetskog prvenstva u nogometu?",
+  "question": "Koja je država 2026. s Kanadom i Meksikom bila domaćin Svjetskog prvenstva u nogometu?",
   "answers": [
    "SAD",
    "Brazil",
@@ -6552,14 +6552,14 @@
  },
  {
   "category": "sport",
-  "question": "Prema legendi, glasnik je trčao 40-ak kilometara da javi vijest o grčkoj pobjedi nad Perzijancima, pa je po toj bitci nazvana utrka. Gdje je bila bitka?",
+  "question": "Prema legendi, glasnik je trčao 40-ak kilometara da javi vijest o grčkoj pobjedi nad Perzijancima, pa je po toj bitci nazvana utrka. Gdje se odigrala ta bitka?",
   "answers": [
    "Kod Maratona",
    "Kod Termopila",
    "Kod Salamine"
   ],
   "correct": 0,
-  "explanation": "Bitka je bila 490. pr. Kr.",
+  "explanation": "Bitka se odigrala 490. pr. Kr.",
   "label": "📜 Pitanje s pričom"
  },
  {
@@ -6637,7 +6637,7 @@
    "leđno",
    "leđni"
   ],
-  "explanation": "To je jedini stil u kojem start nije sa skakaonice."
+  "explanation": "To je jedini stil u kojem se starta iz vode."
  },
  {
   "category": "sport",
@@ -7235,7 +7235,7 @@
    "100 °C"
   ],
   "correct": 0,
-  "explanation": "Zato jezera zimi ne smrznu do dna."
+  "explanation": "Zato se jezera zimi ne smrznu do dna."
  },
  {
   "category": "znanost",
@@ -7433,7 +7433,7 @@
    "Herman Dalmatin"
   ],
   "correct": 0,
-  "explanation": "Spilja u kojoj je radio pokuse zove se Betina špilja."
+  "explanation": "Špilja u kojoj je radio pokuse zove se Betina špilja."
  },
  {
   "category": "znanost",
@@ -7532,7 +7532,7 @@
    "Joseph Lister"
   ],
   "correct": 0,
-  "explanation": "Riječ cjepivo na latinskom (vaccina) dolazi od riječi krava.",
+  "explanation": "Latinski naziv vaccina dolazi od riječi vacca, krava.",
   "label": "📜 Pitanje s pričom"
  },
  {
@@ -8599,7 +8599,7 @@
  },
  {
   "category": "hrvatska",
-  "question": "Koje je selo u Zagorju muzej na otvorenom „Staro selo“?",
+  "question": "U kojem se zagorskom selu nalazi muzej na otvorenom „Staro selo“?",
   "answers": [
    "Kumrovec",
    "Marija Bistrica",
@@ -16008,7 +16008,7 @@
    "Minions",
    "minjoni"
   ],
-  "explanation": "Prvi put pojavili su se 2010."
+  "explanation": "Prvi su se put pojavili 2010."
  },
  {
   "category": "film",
@@ -16029,7 +16029,7 @@
  },
  {
   "category": "glazba",
-  "question": "Koliko tonova ima ljestvica od do do si?",
+  "question": "Koliko tonova ima ljestvica od tona do do tona si?",
   "answers": [
    "7",
    "8",
@@ -16102,7 +16102,7 @@
    "Novi fosili"
   ],
   "correct": 0,
-  "explanation": "Pjesmu je napisao Zrinko Tutić."
+  "explanation": "Glazbu je skladao Rajko Dujmić, a tekst napisao Zrinko Tutić."
  },
  {
   "category": "glazba",
@@ -32605,9 +32605,9 @@
   "category": "povijest",
   "question": "U kojoj je bitci 331. pr. Kr. Aleksandar Veliki konačno porazio Darija III.?",
   "answers": [
-   "kod Gaugamele",
-   "kod Isa",
-   "kod Granika"
+   "Kod Gaugamele",
+   "Kod Isa",
+   "Kod Granika"
   ],
   "correct": 0,
   "explanation": "Nakon te bitke Perzijsko Carstvo je palo.",
@@ -32617,9 +32617,9 @@
   "category": "povijest",
   "question": "U kojoj je bitci 216. pr. Kr. Hanibal opkolio i uništio rimsku vojsku?",
   "answers": [
-   "kod Kane",
-   "kod Zame",
-   "kod Trazimenskog jezera"
+   "Kod Kane",
+   "Kod Zame",
+   "Kod Trazimenskog jezera"
   ],
   "correct": 0,
   "explanation": "Kod Zame je 202. pr. Kr. Scipion porazio Hanibala.",
@@ -32858,8 +32858,8 @@
   "question": "Kako se naziva revolucionarna 1848. godina u Europi?",
   "answers": [
    "Proljeće naroda",
-   "zlatno doba",
-   "doba prosvjetiteljstva"
+   "Zlatno doba",
+   "Doba prosvjetiteljstva"
   ],
   "correct": 0,
   "explanation": "Revolucije su izbile u Francuskoj, Njemačkoj, Austriji i Italiji.",
@@ -32881,9 +32881,9 @@
   "category": "povijest",
   "question": "U kojoj je palači 1871. proglašeno Njemačko Carstvo?",
   "answers": [
-   "u Versaillesu",
-   "u Schönbrunnu",
-   "u Sanssouciju"
+   "U Versaillesu",
+   "U Schönbrunnu",
+   "U Sanssouciju"
   ],
   "correct": 0,
   "explanation": "Proglašenje je bilo u Dvorani zrcala.",
@@ -32905,9 +32905,9 @@
   "category": "povijest",
   "question": "U kojoj su bitci Britanci 1916. prvi put upotrijebili tenkove?",
   "answers": [
-   "na Sommi",
-   "kod Verduna",
-   "kod Ypresa"
+   "Na Sommi",
+   "Kod Verduna",
+   "Kod Ypresa"
   ],
   "correct": 0,
   "explanation": "Tenkovi su se pojavili u rujnu 1916.",
@@ -33131,7 +33131,7 @@
   "category": "geografija",
   "question": "Koja je najniža kopnena točka na Zemlji?",
   "answers": [
-   "obala Mrtvog mora",
+   "Obala Mrtvog mora",
    "Death Valley",
    "Turfanska kotlina"
   ],
@@ -33265,7 +33265,7 @@
   "answers": [
    "Rakova obratnica",
    "Jarčeva obratnica",
-   "sjeverni polarnik"
+   "Sjeverni polarnik"
   ],
   "correct": 0,
   "explanation": "Jarčeva obratnica je na južnoj polutki.",
@@ -33538,9 +33538,9 @@
   "category": "umjetnost",
   "question": "Gdje je Van Gogh naslikao „Zvjezdanu noć“?",
   "answers": [
-   "u bolnici u Saint-Rémyju",
-   "u Arlesu",
-   "u Parizu"
+   "U bolnici u Saint-Rémyju",
+   "U Arlesu",
+   "U Parizu"
   ],
   "correct": 0,
   "explanation": "Pogled je naslikao s prozora svoje sobe u lječilištu, 1889.",
@@ -33694,9 +33694,9 @@
   "category": "umjetnost",
   "question": "Kojom je tehnikom Seurat naslikao „Nedjeljno poslijepodne na otoku La Grande Jatte“?",
   "answers": [
-   "pointilizmom",
-   "akvarelom",
-   "freskom"
+   "Pointilizmom",
+   "Akvarelom",
+   "Freskom"
   ],
   "correct": 0,
   "explanation": "Slika je sastavljena od sitnih točkica boje.",
@@ -33814,9 +33814,9 @@
   "category": "umjetnost",
   "question": "Kako se zove Caravaggiova tehnika oštrog kontrasta svjetla i tame?",
   "answers": [
-   "tenebrizam",
-   "sfumato",
-   "impasto"
+   "Tenebrizam",
+   "Sfumato",
+   "Impasto"
   ],
   "correct": 0,
   "explanation": "Sfumato je Leonardova tehnika mekih prijelaza.",
@@ -33910,9 +33910,9 @@
   "category": "umjetnost",
   "question": "Kojom je tehnikom Michelangelo oslikao strop Sikstinske kapele?",
   "answers": [
-   "freskom",
-   "uljem na platnu",
-   "temperom na drvu"
+   "Freskom",
+   "Uljem na platnu",
+   "Temperom na drvu"
   ],
   "correct": 0,
   "explanation": "Radio je od 1508. do 1512.",
@@ -34078,9 +34078,9 @@
   "category": "sport",
   "question": "Gdje su održane prve Zimske olimpijske igre 1924.?",
   "answers": [
-   "u Chamonixu",
-   "u St. Moritzu",
-   "u Oslu"
+   "U Chamonixu",
+   "U St. Moritzu",
+   "U Oslu"
   ],
   "correct": 0,
   "explanation": "Chamonix je u francuskim Alpama.",
@@ -34172,7 +34172,7 @@
  },
  {
   "category": "sport",
-  "question": "Koliko je pobjeda rekord u utrci Tour de France?",
+  "question": "Koliki je rekordni broj pobjeda na Tour de Franceu?",
   "answers": [
    "5",
    "7",
@@ -34196,11 +34196,11 @@
  },
  {
   "category": "sport",
-  "question": "Gdje je 1974. održan meč „Rumble in the Jungle”?",
+  "question": "Gdje je 1974. održan meč „Rumble in the Jungle“?",
   "answers": [
-   "u Kinshasi",
-   "u Lagosu",
-   "u Manili"
+   "U Kinshasi",
+   "U Lagosu",
+   "U Manili"
   ],
   "correct": 0,
   "explanation": "Muhammad Ali pobijedio je Georgea Foremana.",
@@ -34232,7 +34232,7 @@
  },
  {
   "category": "sport",
-  "question": "Što je 2021. dodano olimpijskom geslu „Citius, Altius, Fortius”?",
+  "question": "Što je 2021. dodano olimpijskom geslu „Citius, Altius, Fortius“?",
   "answers": [
    "Communiter (zajedno)",
    "Honestius (poštenije)",
@@ -34294,9 +34294,9 @@
   "category": "sport",
   "question": "Kako se zove najviši naslov u sumu?",
   "answers": [
-   "yokozuna",
-   "ozeki",
-   "sekiwake"
+   "Yokozuna",
+   "Ozeki",
+   "Sekiwake"
   ],
   "correct": 0,
   "explanation": "Yokozunu dobivaju samo najveći prvaci.",
@@ -34318,9 +34318,9 @@
   "category": "sport",
   "question": "Koju je medalju Duje Draganja osvojio na Olimpijskim igrama 2004.?",
   "answers": [
-   "srebro na 50 m slobodno",
-   "zlato na 100 m slobodno",
-   "broncu na 50 m leptir"
+   "Srebro na 50 m slobodno",
+   "Zlato na 100 m slobodno",
+   "Broncu na 50 m leptir"
   ],
   "correct": 0,
   "explanation": "Bila je to prva hrvatska olimpijska medalja u plivanju.",
@@ -34330,9 +34330,9 @@
   "category": "sport",
   "question": "Kako se zvala tehnika skoka u vis koju je proslavio Dick Fosbury 1968.?",
   "answers": [
-   "flop",
-   "škare",
-   "straddle"
+   "Flop",
+   "Škare",
+   "Straddle"
   ],
   "correct": 0,
   "explanation": "Danas gotovo svi skakači skaču leđima preko letvice.",
@@ -34371,7 +34371,7 @@
    "12"
   ],
   "correct": 0,
-  "explanation": "Sedmoboj je ženska verzija s sedam disciplina.",
+  "explanation": "Sedmoboj je ženska verzija sa sedam disciplina.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -34389,7 +34389,7 @@
  {
   "category": "sport",
   "type": "istina",
-  "question": "Teniski izraz „love” znači nula bodova.",
+  "question": "Teniski izraz „love“ znači nula bodova.",
   "correct": true,
   "explanation": "Prema jednoj teoriji, dolazi od francuske riječi l'œuf (jaje), koja podsjeća na nulu.",
   "label": "🧠 Teže pitanje"
@@ -34499,9 +34499,9 @@
   "category": "sport",
   "question": "Gdje su 1984. održane Zimske olimpijske igre?",
   "answers": [
-   "u Sarajevu",
-   "u Calgaryju",
-   "u Lake Placidu"
+   "U Sarajevu",
+   "U Calgaryju",
+   "U Lake Placidu"
   ],
   "correct": 0,
   "explanation": "Bile su to prve zimske igre u socijalističkoj zemlji.",
@@ -34523,9 +34523,9 @@
   "category": "znanost",
   "question": "Koji element ima najveću elektronegativnost?",
   "answers": [
-   "fluor",
-   "kisik",
-   "klor"
+   "Fluor",
+   "Kisik",
+   "Klor"
   ],
   "correct": 0,
   "explanation": "Fluor najjače privlači elektrone u kemijskoj vezi.",
@@ -34547,9 +34547,9 @@
   "category": "znanost",
   "question": "Koji je najrasprostranjeniji element u Zemljinoj kori?",
   "answers": [
-   "kisik",
-   "silicij",
-   "željezo"
+   "Kisik",
+   "Silicij",
+   "Željezo"
   ],
   "correct": 0,
   "explanation": "Kisik čini gotovo polovicu mase kore.",
@@ -34593,7 +34593,7 @@
  },
  {
   "category": "znanost",
-  "question": "Koje je godine Newton objavio „Principiju”?",
+  "question": "Koje je godine Newton objavio „Principiju“?",
   "answers": [
    "1687.",
    "1605.",
@@ -34679,9 +34679,9 @@
   "category": "znanost",
   "question": "Koja se kiselina nalazi u želucu?",
   "answers": [
-   "klorovodična",
-   "sumporna",
-   "octena"
+   "Klorovodična",
+   "Sumporna",
+   "Octena"
   ],
   "correct": 0,
   "explanation": "Pomaže probavi i ubija bakterije.",
@@ -34691,9 +34691,9 @@
   "category": "znanost",
   "question": "Koja je najbrža životinja na svijetu?",
   "answers": [
-   "sivi sokol (u obrušavanju)",
-   "gepard",
-   "sabljarka"
+   "Sivi sokol (u obrušavanju)",
+   "Gepard",
+   "Sabljarka"
   ],
   "correct": 0,
   "explanation": "U obrušavanju postiže više od 300 km/h.",
@@ -34703,9 +34703,9 @@
   "category": "znanost",
   "question": "Što je izumio Slavoljub Penkala?",
   "answers": [
-   "mehaničku olovku",
-   "padobran",
-   "telefon"
+   "Mehaničku olovku",
+   "Padobran",
+   "Telefon"
   ],
   "correct": 0,
   "explanation": "Izumio je i nalivpero s krutom tintom.",
@@ -34715,9 +34715,9 @@
   "category": "znanost",
   "question": "Koju je metodu identifikacije razvio Ivan Vučetić u Argentini?",
   "answers": [
-   "daktiloskopiju (otiske prstiju)",
+   "Daktiloskopiju (otiske prstiju)",
    "DNK analizu",
-   "identifikaciju po zubima"
+   "Identifikaciju po zubima"
   ],
   "correct": 0,
   "explanation": "Prvi je zločin otiskom prsta riješen 1892.",
@@ -34739,9 +34739,9 @@
   "category": "znanost",
   "question": "Koji mineral ima tvrdoću 1 na Mohsovoj ljestvici?",
   "answers": [
-   "talk",
-   "gips",
-   "kvarc"
+   "Talk",
+   "Gips",
+   "Kvarc"
   ],
   "correct": 0,
   "explanation": "Dijamant ima tvrdoću 10.",
@@ -34767,7 +34767,7 @@
    "Higgsov bozon",
    "Higgs"
   ],
-  "explanation": "Mediji su je prozvali „Božja čestica”.",
+  "explanation": "Mediji su je prozvali „Božja čestica“.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -34865,9 +34865,9 @@
   "category": "hrvatska",
   "question": "U kojoj je crkvi 1075. okrunjen kralj Zvonimir?",
   "answers": [
-   "sv. Petra i Mojsija u Solinu",
-   "sv. Stošije u Zadru",
-   "sv. Jakova u Šibeniku"
+   "Sv. Petra i Mojsija u Solinu",
+   "Sv. Stošije u Zadru",
+   "Sv. Jakova u Šibeniku"
   ],
   "correct": 0,
   "explanation": "Krunio ga je legat pape Grgura VII.",
@@ -34875,7 +34875,7 @@
  },
  {
   "category": "hrvatska",
-  "question": "Kojem se kralju pripisuje izraz „naše Dalmatinsko more”?",
+  "question": "Kojem se kralju pripisuje izraz „naše Dalmatinsko more“?",
   "answers": [
    "Petru Krešimiru IV.",
    "Tomislavu",
@@ -34901,9 +34901,9 @@
   "category": "hrvatska",
   "question": "Gdje je 1527. Hrvatski sabor izabrao Ferdinanda Habsburškog za kralja?",
   "answers": [
-   "u Cetingradu",
-   "u Zagrebu",
-   "u Varaždinu"
+   "U Cetinu (kraj Cetingrada)",
+   "U Zagrebu",
+   "U Varaždinu"
   ],
   "correct": 0,
   "explanation": "Izbor je bio nakon katastrofe kod Mohača.",
@@ -34966,7 +34966,7 @@
    "Khuen-Héderváry"
   ],
   "correct": 0,
-  "explanation": "Jelačić je danas na konju na glavnom zagrebačkom trgu.",
+  "explanation": "Njegov konjanički kip stoji na glavnom zagrebačkom trgu.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -35031,7 +35031,7 @@
  },
  {
   "category": "hrvatska",
-  "question": "Tko je autor zbirke pjesama „Kolajna”?",
+  "question": "Tko je autor zbirke pjesama „Kolajna“?",
   "answers": [
    "Tin Ujević",
    "Antun Branko Šimić",
@@ -35069,9 +35069,9 @@
   "category": "hrvatska",
   "question": "Koliko otprilike otoka, otočića i hridi ima Hrvatska?",
   "answers": [
-   "više od 1000",
-   "oko 300",
-   "oko 100"
+   "Više od 1000",
+   "Oko 300",
+   "Oko 100"
   ],
   "correct": 0,
   "explanation": "Prema popisu ima ih oko 1244.",
@@ -35082,8 +35082,8 @@
   "question": "Što je prikazano na hrvatskim kovanicama od 50, 20 i 10 centi?",
   "answers": [
    "Nikola Tesla",
-   "glagoljica",
-   "kuna"
+   "Glagoljica",
+   "Kuna"
   ],
   "correct": 0,
   "explanation": "Na kovanici od 1 eura je kuna, a na 2 eura karta Hrvatske.",
@@ -35093,12 +35093,12 @@
   "category": "hrvatska",
   "question": "Što je prikazano na hrvatskim kovanicama od 1, 2 i 5 centi?",
   "answers": [
-   "glagoljica",
+   "Glagoljica",
    "Nikola Tesla",
-   "šahovnica"
+   "Šahovnica"
   ],
   "correct": 0,
-  "explanation": "Riječ je o glagoljskom natpisu „HR”.",
+  "explanation": "Riječ je o glagoljskom natpisu „HR“.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -35115,11 +35115,11 @@
  },
  {
   "category": "hrvatska",
-  "question": "Koje je narječje Marko Marulić koristio u „Juditi”?",
+  "question": "Koje je narječje Marko Marulić koristio u „Juditi“?",
   "answers": [
-   "čakavsko",
-   "kajkavsko",
-   "štokavsko"
+   "Čakavsko",
+   "Kajkavsko",
+   "Štokavsko"
   ],
   "correct": 0,
   "explanation": "Pisao je splitskim govorom.",
@@ -35129,9 +35129,9 @@
   "category": "hrvatska",
   "question": "Koja je hrvatska pjesnička tradicija 2010. upisana na UNESCO-ov popis za hitnu zaštitu?",
   "answers": [
-   "ojkanje",
-   "klapsko pjevanje",
-   "bećarac"
+   "Ojkanje",
+   "Klapsko pjevanje",
+   "Bećarac"
   ],
   "correct": 0,
   "explanation": "Ojkanje je drevni način pjevanja s potresanjem glasa.",
@@ -35151,7 +35151,7 @@
  },
  {
   "category": "hrvatska",
-  "question": "Tko je skladao himnu „Lijepa naša”?",
+  "question": "Tko je skladao himnu „Lijepa naša“?",
   "answers": [
    "Josip Runjanin",
    "Ivan Zajc",
@@ -35165,9 +35165,9 @@
   "category": "hrvatska",
   "question": "Koja je pasmina konja autohtona u Posavini?",
   "answers": [
-   "posavski konj",
-   "lipicanac",
-   "međimurski konj"
+   "Posavski konj",
+   "Lipicanac",
+   "Međimurski konj"
   ],
   "correct": 0,
   "explanation": "Posavac je otporan i miran radni konj.",
@@ -35175,11 +35175,11 @@
  },
  {
   "category": "hrvatska",
-  "question": "Koje je pismo osmislio sv. Ćiril, a Hrvati ga koristili stoljećima?",
+  "question": "Koje je pismo osmislio sv. Ćiril, a Hrvati su ga koristili stoljećima?",
   "answers": [
-   "glagoljicu",
-   "ćirilicu",
-   "bosančicu"
+   "Glagoljicu",
+   "Ćirilicu",
+   "Bosančicu"
   ],
   "correct": 0,
   "explanation": "Ćirilica je nastala kasnije i nazvana je po Ćirilu.",
@@ -35211,7 +35211,7 @@
  },
  {
   "category": "hrvatska",
-  "question": "Tko je napisao „Ribanje i ribarsko prigovaranje”?",
+  "question": "Tko je napisao „Ribanje i ribarsko prigovaranje“?",
   "answers": [
    "Petar Hektorović",
    "Hanibal Lucić",
@@ -35349,11 +35349,11 @@
  },
  {
   "category": "film",
-  "question": "Što je „Rosebud” u filmu „Građanin Kane”?",
+  "question": "Što je „Rosebud“ u filmu „Građanin Kane“?",
   "answers": [
-   "sanjke iz djetinjstva",
-   "ime njegove žene",
-   "konj"
+   "Sanjke iz djetinjstva",
+   "Ime njegove žene",
+   "Konj"
   ],
   "correct": 0,
   "explanation": "Riječ je izgovorio umirući Kane.",
@@ -35361,7 +35361,7 @@
  },
  {
   "category": "film",
-  "question": "Kako se zove računalo u Kubrickovu filmu „2001: Odiseja u svemiru”?",
+  "question": "Kako se zove računalo u Kubrickovu filmu „2001: Odiseja u svemiru“?",
   "answers": [
    "HAL 9000",
    "Skynet",
@@ -35373,7 +35373,7 @@
  },
  {
   "category": "film",
-  "question": "Tko je 1973. odbio Oscara za ulogu u „Kumu”?",
+  "question": "Tko je 1973. odbio Oscara za ulogu u „Kumu“?",
   "answers": [
    "Marlon Brando",
    "Al Pacino",
@@ -35385,11 +35385,11 @@
  },
  {
   "category": "film",
-  "question": "Koje su boje bile čarobne cipelice u filmu „Čarobnjak iz Oza” (1939.)?",
+  "question": "Koje su boje bile čarobne cipelice u filmu „Čarobnjak iz Oza“ (1939.)?",
   "answers": [
-   "crvene (rubinske)",
-   "srebrne",
-   "zlatne"
+   "Crvene (rubinske)",
+   "Srebrne",
+   "Zlatne"
   ],
   "correct": 0,
   "explanation": "U knjizi su bile srebrne, a u filmu su promijenjene zbog Technicolora.",
@@ -35433,11 +35433,11 @@
  },
  {
   "category": "film",
-  "question": "U kojoj se poznatoj sceni filma „Slatki život” Anita Ekberg kupa?",
+  "question": "U kojoj se poznatoj sceni filma „Slatki život“ Anita Ekberg kupa?",
   "answers": [
-   "u Fontani di Trevi",
-   "u Tiberu",
-   "na Lidu"
+   "U Fontani di Trevi",
+   "U Tiberu",
+   "Na Lidu"
   ],
   "correct": 0,
   "explanation": "Film je režirao Federico Fellini.",
@@ -35445,7 +35445,7 @@
  },
  {
   "category": "film",
-  "question": "Tko je režirao „Sedam samuraja”?",
+  "question": "Tko je režirao „Sedam samuraja“?",
   "answers": [
    "Akira Kurosawa",
    "Yasujirō Ozu",
@@ -35469,7 +35469,7 @@
  },
  {
   "category": "film",
-  "question": "Tko je režirao nijemi film „Metropolis” (1927.)?",
+  "question": "Tko je režirao nijemi film „Metropolis“ (1927.)?",
   "answers": [
    "Fritz Lang",
    "F. W. Murnau",
@@ -35553,11 +35553,11 @@
  },
  {
   "category": "film",
-  "question": "Koje je boje kaput djevojčice u crno-bijelom filmu „Schindlerova lista”?",
+  "question": "Koje je boje kaput djevojčice u crno-bijelom filmu „Schindlerova lista“?",
   "answers": [
-   "crven",
-   "plav",
-   "žut"
+   "Crven",
+   "Plav",
+   "Žut"
   ],
   "correct": 0,
   "explanation": "To je jedini obojeni detalj u većem dijelu filma.",
@@ -35565,11 +35565,11 @@
  },
  {
   "category": "film",
-  "question": "Kako se zove tehnika usporenog snimanja metaka poznata iz „Matrixa”?",
+  "question": "Kako se zove tehnika usporenog snimanja metaka poznata iz „Matrixa“?",
   "answers": [
-   "bullet time",
-   "slow burn",
-   "frozen frame"
+   "Bullet time",
+   "Slow burn",
+   "Frozen frame"
   ],
   "correct": 0,
   "explanation": "Kamere postavljene u krug snimale su istodobno.",
@@ -35577,11 +35577,11 @@
  },
  {
   "category": "film",
-  "question": "Koji je predmet Cobbov totem u filmu „Početak”?",
+  "question": "Koji je predmet Cobbov totem u filmu „Početak“?",
   "answers": [
-   "zvrk",
-   "kocka",
-   "šahovska figura"
+   "Zvrk",
+   "Kocka",
+   "Šahovska figura"
   ],
   "correct": 0,
   "explanation": "Ako se zvrk vrti bez prestanka, on sanja.",
@@ -35613,11 +35613,11 @@
  },
  {
   "category": "film",
-  "question": "Gdje je Walter White iz „Breaking Bada” radio kao profesor kemije?",
+  "question": "Gdje je Walter White iz „Breaking Bada“ radio kao profesor kemije?",
   "answers": [
-   "srednjoj školi u Albuquerqueu",
-   "sveučilištu u Phoenixu",
-   "fakultetu u El Pasu"
+   "Srednjoj školi u Albuquerqueu",
+   "Sveučilištu u Phoenixu",
+   "Fakultetu u El Pasu"
   ],
   "correct": 0,
   "explanation": "Serija se odvija u Novom Meksiku.",
@@ -35625,7 +35625,7 @@
  },
  {
   "category": "film",
-  "question": "Kako se zove tvrtka u seriji „Ured” (američka verzija)?",
+  "question": "Kako se zove tvrtka u seriji „Ured“ (američka verzija)?",
   "answers": [
    "Dunder Mifflin",
    "Wernham Hogg",
@@ -35637,7 +35637,7 @@
  },
  {
   "category": "film",
-  "question": "Čije je ubojstvo glavna misterija serije „Twin Peaks”?",
+  "question": "Čije je ubojstvo glavna misterija serije „Twin Peaks“?",
   "answers": [
    "Laure Palmer",
    "Audrey Horne",
@@ -35649,7 +35649,7 @@
  },
  {
   "category": "film",
-  "question": "Koji je broj leta zrakoplova koji se srušio u seriji „Izgubljeni”?",
+  "question": "Koji je broj leta zrakoplova koji se srušio u seriji „Izgubljeni“?",
   "answers": [
    "Oceanic 815",
    "Oceanic 316",
@@ -35661,19 +35661,19 @@
  },
  {
   "category": "film",
-  "question": "U kojem se izmišljenom gradu odvija serija „Stranger Things”?",
+  "question": "U kojem se izmišljenom gradu odvija serija „Stranger Things“?",
   "answers": [
    "Hawkinsu u Indiani",
    "Derryju u Maineu",
    "Riverdaleu"
   ],
   "correct": 0,
-  "explanation": "Derry je iz Kingova romana „To”.",
+  "explanation": "Derry je iz Kingova romana „To“.",
   "label": "🧠 Teže pitanje"
  },
  {
   "category": "film",
-  "question": "Kako se zove vremeplov iz serije „Doctor Who”?",
+  "question": "Kako se zove vremeplov iz serije „Doctor Who“?",
   "answers": [
    "TARDIS",
    "DeLorean",
@@ -35685,7 +35685,7 @@
  },
  {
   "category": "film",
-  "question": "Tijekom kojeg se rata odvija serija „M*A*S*H”?",
+  "question": "Tijekom kojeg se rata odvija serija „M*A*S*H“?",
   "answers": [
    "Korejskog",
    "Vijetnamskog",
@@ -35697,7 +35697,7 @@
  },
  {
   "category": "film",
-  "question": "Kako se zove kafić u seriji „Prijatelji”?",
+  "question": "Kako se zove kafić u seriji „Prijatelji“?",
   "answers": [
    "Central Perk",
    "Monk's Café",
@@ -35745,7 +35745,7 @@
  },
  {
   "category": "film",
-  "question": "Koja je glumica osvojila Oscara kao prva crnkinja, za „Zameo ih vjetar”?",
+  "question": "Koja je glumica osvojila Oscara kao prva crnkinja, za „Zameo ih vjetar“?",
   "answers": [
    "Hattie McDaniel",
    "Halle Berry",
@@ -35766,7 +35766,7 @@
  {
   "category": "film",
   "type": "istina",
-  "question": "„Simpsoni” su najdugovječnija američka animirana serija.",
+  "question": "„Simpsoni“ su najdugovječnija američka animirana serija.",
   "correct": true,
   "explanation": "Prikazuju se od 1989.",
   "label": "🧠 Teže pitanje"
@@ -35774,7 +35774,7 @@
  {
   "category": "film",
   "type": "istina",
-  "question": "Film „Casablanca” sniman je u Maroku.",
+  "question": "Film „Casablanca“ sniman je u Maroku.",
   "correct": false,
   "explanation": "Sniman je u studiju u Hollywoodu.",
   "label": "🧠 Teže pitanje"
@@ -35793,7 +35793,7 @@
  {
   "category": "film",
   "type": "upis",
-  "question": "Tko je režirao „Titanic”?",
+  "question": "Tko je režirao „Titanic“?",
   "answers": [
    "James Cameron",
    "Cameron"
@@ -35885,7 +35885,7 @@
   "answers": [
    "Tomasovoj crkvi u Leipzigu",
    "Frauenkirche u Dresdenu",
-   "katedrali u Kölnu"
+   "Katedrali u Kölnu"
   ],
   "correct": 0,
   "explanation": "Ondje je i pokopan.",
@@ -35907,9 +35907,9 @@
   "category": "glazba",
   "question": "Gdje je pohranjeno Chopinovo srce?",
   "answers": [
-   "u crkvi Svetog Križa u Varšavi",
-   "na groblju Père-Lachaise",
-   "u Krakovu"
+   "U crkvi Svetog Križa u Varšavi",
+   "Na groblju Père-Lachaise",
+   "U Krakovu"
   ],
   "correct": 0,
   "explanation": "Tijelo mu je pokopano u Parizu.",
@@ -35917,7 +35917,7 @@
  },
  {
   "category": "glazba",
-  "question": "Za otvorenje kojeg je opernog kazališta Verdi napisao „Aidu”?",
+  "question": "Za otvorenje kojeg je opernog kazališta Verdi napisao „Aidu“?",
   "answers": [
    "Kairske opere",
    "Milanske Scale",
@@ -35936,7 +35936,7 @@
    "Madama Butterfly"
   ],
   "correct": 0,
-  "explanation": "Najpoznatija arija iz nje je „Nessun dorma”.",
+  "explanation": "Najpoznatija arija iz nje je „Nessun dorma“.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -35965,7 +35965,7 @@
  },
  {
   "category": "glazba",
-  "question": "Tko je skladao „Rhapsody in Blue”?",
+  "question": "Tko je skladao „Rhapsody in Blue“?",
   "answers": [
    "George Gershwin",
    "Leonard Bernstein",
@@ -35991,9 +35991,9 @@
   "category": "glazba",
   "question": "Koje je mjesto Baby Lasagna osvojio na Euroviziji 2024.?",
   "answers": [
-   "drugo",
-   "prvo",
-   "peto"
+   "Drugo",
+   "Prvo",
+   "Peto"
   ],
   "correct": 0,
   "explanation": "Bio je to najbolji rezultat Hrvatske u povijesti natjecanja.",
@@ -36037,11 +36037,11 @@
  },
  {
   "category": "glazba",
-  "question": "Što je na naslovnici albuma „The Dark Side of the Moon”?",
+  "question": "Što je na naslovnici albuma „The Dark Side of the Moon“?",
   "answers": [
-   "prizma koja lomi svjetlost",
+   "Prizma koja lomi svjetlost",
    "Mjesec",
-   "krava"
+   "Krava"
   ],
   "correct": 0,
   "explanation": "Krava je na naslovnici albuma Atom Heart Mother.",
@@ -36049,7 +36049,7 @@
  },
  {
   "category": "glazba",
-  "question": "Iz kojeg je grada grunge sastav Nirvana?",
+  "question": "Iz kojih je gradova potekao grunge sastav Nirvana?",
   "answers": [
    "Aberdeena i Seattlea",
    "Los Angelesa",
@@ -36097,11 +36097,11 @@
  },
  {
   "category": "glazba",
-  "question": "Što u glazbi znači oznaka „forte”?",
+  "question": "Što u glazbi znači oznaka „forte“?",
   "answers": [
-   "glasno",
-   "brzo",
-   "tiho"
+   "Glasno",
+   "Brzo",
+   "Tiho"
   ],
   "correct": 0,
   "explanation": "Piano znači tiho, a allegro brzo.",
@@ -36145,7 +36145,7 @@
  },
  {
   "category": "glazba",
-  "question": "Koji je hrvatski pjevač proslavio pjesmu „Morgen” u Njemačkoj?",
+  "question": "Koji je hrvatski pjevač proslavio pjesmu „Morgen“ u Njemačkoj?",
   "answers": [
    "Ivo Robić",
    "Oliver Dragojević",
@@ -36157,7 +36157,7 @@
  },
  {
   "category": "glazba",
-  "question": "Tko je skladao glazbu za pjesmu „Moja domovina”, snimljenu 1991. s mnogo hrvatskih glazbenika?",
+  "question": "Tko je skladao glazbu za pjesmu „Moja domovina“, snimljenu 1991. s mnogo hrvatskih glazbenika?",
   "answers": [
    "Rajko Dujmić",
    "Arsen Dedić",
@@ -36183,9 +36183,9 @@
   "category": "glazba",
   "question": "Koja je oznaka za vrlo brz tempo?",
   "answers": [
-   "presto",
-   "largo",
-   "andante"
+   "Presto",
+   "Largo",
+   "Andante"
   ],
   "correct": 0,
   "explanation": "Largo je vrlo spor tempo.",
@@ -36205,7 +36205,7 @@
  },
  {
   "category": "glazba",
-  "question": "Koji je skladatelj napisao „Novi svijet”, Simfoniju br. 9?",
+  "question": "Koji je skladatelj napisao „Novi svijet“, Simfoniju br. 9?",
   "answers": [
    "Antonín Dvořák",
    "Bedřich Smetana",
@@ -36217,7 +36217,7 @@
  },
  {
   "category": "glazba",
-  "question": "Čiju je pjesmu Beethoven uglazbio kao „Odu radosti”?",
+  "question": "Čiju je pjesmu Beethoven uglazbio kao „Odu radosti“?",
   "answers": [
    "Friedricha Schillera",
    "Johanna Wolfganga Goethea",
@@ -36322,7 +36322,7 @@
  },
  {
   "category": "glazba",
-  "question": "Koja je grupa izvela „Stairway to Heaven”?",
+  "question": "Koja je grupa izvela „Stairway to Heaven“?",
   "answers": [
    "Led Zeppelin",
    "Deep Purple",
@@ -36336,9 +36336,9 @@
   "category": "mitologija",
   "question": "Što je Perzefona pojela u podzemlju, pa je morala dio godine ostajati kod Hada?",
   "answers": [
-   "sjemenke nara",
-   "jabuku",
-   "grožđe"
+   "Sjemenke nara",
+   "Jabuku",
+   "Grožđe"
   ],
   "correct": 0,
   "explanation": "Mit objašnjava izmjenu godišnjih doba.",
@@ -36346,7 +36346,7 @@
  },
  {
   "category": "mitologija",
-  "question": "Koja je božica bacila zlatnu jabuku „najljepšoj”?",
+  "question": "Koja je božica bacila zlatnu jabuku „najljepšoj“?",
   "answers": [
    "Erida",
    "Atena",
@@ -36372,9 +36372,9 @@
   "category": "mitologija",
   "question": "Kako je Penelopa odgađala udaju za prosce?",
   "answers": [
-   "noću je parala tkanje koje je danju tkala",
-   "zatvorila se u kulu",
-   "dala im je nemoguće zadatke"
+   "Noću je parala tkanje koje je danju tkala",
+   "Zatvorila se u kulu",
+   "Dala im je nemoguće zadatke"
   ],
   "correct": 0,
   "explanation": "Obećala je da će se udati kad dovrši pokrov za Laerta.",
@@ -36384,9 +36384,9 @@
   "category": "mitologija",
   "question": "Što je Odin žrtvovao za mudrost?",
   "answers": [
-   "jedno oko",
-   "desnu ruku",
-   "svog konja"
+   "Jedno oko",
+   "Desnu ruku",
+   "Svog konja"
   ],
   "correct": 0,
   "explanation": "Oko je dao za gutljaj iz Mimirova izvora.",
@@ -36502,7 +36502,7 @@
  },
  {
   "category": "mitologija",
-  "question": "U kojem se dvorcu odvija Shakespeareov „Hamlet”?",
+  "question": "U kojem se dvorcu odvija Shakespeareov „Hamlet“?",
   "answers": [
    "Elsinore",
    "Dunsinane",
@@ -36526,7 +36526,7 @@
  },
  {
   "category": "mitologija",
-  "question": "Kako se zove glavni junak romana „Zločin i kazna”?",
+  "question": "Kako se zove glavni junak romana „Zločin i kazna“?",
   "answers": [
    "Rodion Raskoljnikov",
    "Ivan Karamazov",
@@ -36538,11 +36538,11 @@
  },
  {
   "category": "mitologija",
-  "question": "U što se Gregor Samsa pretvorio u Kafkinu „Preobražaju”?",
+  "question": "U što se Gregor Samsa pretvorio u Kafkinoj „Preobrazbi“?",
   "answers": [
-   "golemog kukca",
-   "štakora",
-   "pticu"
+   "Golemog kukca",
+   "Štakora",
+   "Pticu"
   ],
   "correct": 0,
   "explanation": "Djelo je objavljeno 1915.",
@@ -36550,7 +36550,7 @@
  },
  {
   "category": "mitologija",
-  "question": "Kako se zove gradić u romanu „Sto godina samoće”?",
+  "question": "Kako se zove gradić u romanu „Sto godina samoće“?",
   "answers": [
    "Macondo",
    "Comala",
@@ -36562,7 +36562,7 @@
  },
  {
   "category": "mitologija",
-  "question": "Kako se zove zvonar u Hugoovu romanu „Zvonar crkve Notre-Dame”?",
+  "question": "Kako se zove zvonar u Hugoovu romanu „Zvonar crkve Notre-Dame“?",
   "answers": [
    "Quasimodo",
    "Jean Valjean",
@@ -36588,9 +36588,9 @@
   "category": "mitologija",
   "question": "Tko je Frankenstein u romanu Mary Shelley?",
   "answers": [
-   "znanstvenik koji je stvorio čudovište",
-   "samo čudovište",
-   "njegov sluga"
+   "Znanstvenik koji je stvorio čudovište",
+   "Samo čudovište",
+   "Njegov sluga"
   ],
   "correct": 0,
   "explanation": "Čudovište u romanu nema ime.",
@@ -36598,7 +36598,7 @@
  },
  {
   "category": "mitologija",
-  "question": "Kojeg se datuma odvija radnja Joyceova „Uliksa”?",
+  "question": "Kojeg se datuma odvija radnja Joyceova „Uliksa“?",
   "answers": [
    "16. lipnja 1904.",
    "1. svibnja 1916.",
@@ -36612,9 +36612,9 @@
   "category": "mitologija",
   "question": "Koji kolačić u Proustovu djelu izaziva navalu sjećanja?",
   "answers": [
-   "madlena",
-   "kroasan",
-   "makaron"
+   "Madlena",
+   "Kroasan",
+   "Makaron"
   ],
   "correct": 0,
   "explanation": "Pripovjedač ga umače u čaj od lipe.",
@@ -36670,7 +36670,7 @@
  },
  {
   "category": "mitologija",
-  "question": "Kako se zvao autor „Alise u zemlji čudesa” pravim imenom?",
+  "question": "Kako se zvao autor „Alise u zemlji čudesa“ pravim imenom?",
   "answers": [
    "Charles Lutwidge Dodgson",
    "Charles Dickens",
@@ -36682,7 +36682,7 @@
  },
  {
   "category": "mitologija",
-  "question": "Kojoj je nacionalnosti detektiv Hercule Poirot?",
+  "question": "Koje je nacionalnosti detektiv Hercule Poirot?",
   "answers": [
    "Belgijac",
    "Francuz",
@@ -36694,7 +36694,7 @@
  },
  {
   "category": "mitologija",
-  "question": "Tko je napisao „Vrli novi svijet”?",
+  "question": "Tko je napisao „Vrli novi svijet“?",
   "answers": [
    "Aldous Huxley",
    "George Orwell",
@@ -37518,9 +37518,9 @@
   "category": "znanost",
   "question": "Koja je čestica nosilac elektromagnetske sile?",
   "answers": [
-   "foton",
-   "gluon",
-   "bozon W"
+   "Foton",
+   "Gluon",
+   "Bozon W"
   ],
   "correct": 0,
   "explanation": "Gluoni prenose jaku nuklearnu silu.",
@@ -37542,9 +37542,9 @@
   "category": "znanost",
   "question": "Kako se naziva promjena stanja iz krutog izravno u plinovito?",
   "answers": [
-   "sublimacija",
-   "kondenzacija",
-   "isparavanje"
+   "Sublimacija",
+   "Kondenzacija",
+   "Isparavanje"
   ],
   "correct": 0,
   "explanation": "Tako se ponaša suhi led.",
@@ -37564,7 +37564,7 @@
  },
  {
   "category": "glazba",
-  "question": "Koliko ima tonova u kromatskoj ljestvici unutar jedne oktave?",
+  "question": "Koliko tonova ima kromatska ljestvica unutar jedne oktave?",
   "answers": [
    "12",
    "8",
@@ -37576,7 +37576,7 @@
  },
  {
   "category": "glazba",
-  "question": "Koji je britanski bend snimio album „The Dark Side of the Moon”?",
+  "question": "Koji je britanski bend snimio album „The Dark Side of the Moon“?",
   "answers": [
    "Pink Floyd",
    "Led Zeppelin",
@@ -37663,7 +37663,7 @@
   "question": "S kojom će se galaksijom Mliječna staza sudariti za nekoliko milijardi godina?",
   "answers": [
    "Andromedom",
-   "Sombrero",
+   "Sombrerom",
    "Vrtlogom"
   ],
   "correct": 0,
@@ -37674,9 +37674,9 @@
   "category": "znanost",
   "question": "Koji hormon luči štitnjača?",
   "answers": [
-   "tiroksin",
-   "inzulin",
-   "adrenalin"
+   "Tiroksin",
+   "Inzulin",
+   "Adrenalin"
   ],
   "correct": 0,
   "explanation": "Tiroksin regulira metabolizam.",
@@ -37708,14 +37708,14 @@
  },
  {
   "category": "glazba",
-  "question": "Tko je skladao kantatu „Carmina Burana”?",
+  "question": "Tko je skladao kantatu „Carmina Burana“?",
   "answers": [
    "Carl Orff",
    "Richard Strauss",
    "Gustav Holst"
   ],
   "correct": 0,
-  "explanation": "Najpoznatiji je njezin uvodni stavak „O Fortuna”.",
+  "explanation": "Najpoznatiji je njezin uvodni stavak „O Fortuna“.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -38757,7 +38757,7 @@
   "answers": [
    "glagoljica"
   ],
-  "explanation": "Bašćanska ploča, Ćiril, misal i Hum vode do rješenja: glagoljica."
+  "explanation": "Baščanska ploča, Ćiril, misal i Hum vode do rješenja: glagoljica."
  },
  {
   "category": "film",
@@ -42860,7 +42860,7 @@
  {
   "category": "sport",
   "type": "procjena",
-  "question": "Koliko je visoka košarkaška koš-ploča od tla do obruča?",
+  "question": "Na kojoj je visini košarkaški obruč (u centimetrima)?",
   "min": 200,
   "max": 400,
   "answer": 305,
@@ -42871,7 +42871,7 @@
  {
   "category": "sport",
   "type": "procjena",
-  "question": "Koliko je dugačak nogometni gol?",
+  "question": "Koliko je širok nogometni gol (u centimetrima)?",
   "min": 500,
   "max": 900,
   "answer": 732,
@@ -43001,7 +43001,7 @@
   "answer": 206,
   "unit": "",
   "step": 1,
-  "explanation": "Beba ih ima oko 300, a neke se kasnije srastu."
+  "explanation": "Beba ih ima oko 300, a neke kasnije srastu."
  },
  {
   "category": "znanost",
@@ -43244,13 +43244,13 @@
  {
   "category": "film",
   "type": "procjena",
-  "question": "Koliko je službenih filmova o Jamesu Bondu snimio Eon Productions do 2021.?",
+  "question": "Koliko je službenih filmova o Jamesu Bondu snimila tvrtka Eon Productions do 2021.?",
   "min": 10,
   "max": 40,
   "answer": 25,
   "unit": "",
   "step": 1,
-  "explanation": "Posljednji je „Nije vrijeme za umiranje” iz 2021."
+  "explanation": "Posljednji je „Nije vrijeme za umiranje“ iz 2021."
  },
  {
   "category": "film",
@@ -43354,7 +43354,7 @@
  {
   "category": "glazba",
   "type": "procjena",
-  "question": "Koliko je Beethoven skladao simfonija?",
+  "question": "Koliko je simfonija skladao Beethoven?",
   "min": 1,
   "max": 20,
   "answer": 9,
@@ -43382,7 +43382,7 @@
   "answer": 1989,
   "unit": "",
   "step": 1,
-  "explanation": "Pobijedila je pjesmom „Rock Me” u Lausanni."
+  "explanation": "Pobijedila je pjesmom „Rock Me“ u Lausanni."
  },
  {
   "category": "glazba",
@@ -43473,7 +43473,7 @@
   "answer": 12,
   "unit": "",
   "step": 1,
-  "explanation": "Dvanaest olimpijaca, s Zeusom na čelu."
+  "explanation": "Dvanaest olimpijaca, sa Zeusom na čelu."
  },
  {
   "category": "mitologija",
@@ -60368,9 +60368,9 @@
   "category": "geografija",
   "question": "Gdje izvire Dunav?",
   "answers": [
-   "u Schwarzwaldu (Njemačka)",
-   "u Alpama (Austrija)",
-   "u Karpatima (Slovačka)"
+   "U Schwarzwaldu (Njemačka)",
+   "U Alpama (Austrija)",
+   "U Karpatima (Slovačka)"
   ],
   "correct": 0,
   "explanation": "Kod Donaueschingena.",
@@ -60587,9 +60587,9 @@
   "category": "povijest",
   "question": "Gdje je u veljači 1573. poražena vojska Seljačke bune?",
   "answers": [
-   "na Stubičkom polju",
-   "kod Siska",
-   "na Krbavskom polju"
+   "Na Stubičkom polju",
+   "Kod Siska",
+   "Na Krbavskom polju"
   ],
   "correct": 0,
   "explanation": "Kod Gornje Stubice, 9. veljače 1573.",
@@ -60917,9 +60917,9 @@
   "category": "umjetnost",
   "question": "Kako se zove Leonardova tehnika mekih prijelaza tonova bez oštrih obrisa?",
   "answers": [
-   "sfumato",
-   "tenebrizam",
-   "pointilizam"
+   "Sfumato",
+   "Tenebrizam",
+   "Pointilizam"
   ],
   "correct": 0,
   "explanation": "Vidi se na Mona Lisi.",
@@ -61124,7 +61124,7 @@
  },
  {
   "category": "sport",
-  "question": "Koja je tenisačica 1988. osvojila „zlatni Grand Slam”, sva četiri turnira i olimpijsko zlato?",
+  "question": "Koja je tenisačica 1988. osvojila „zlatni Grand Slam“, sva četiri turnira i olimpijsko zlato?",
   "answers": [
    "Steffi Graf",
    "Martina Navratilova",
@@ -61137,9 +61137,9 @@
   "category": "sport",
   "question": "U kojem se sportu vozi disciplina keirin?",
   "answers": [
-   "u biciklizmu na stazi",
-   "u brzom klizanju",
-   "u veslanju"
+   "U biciklizmu na stazi",
+   "U brzom klizanju",
+   "U veslanju"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje"
@@ -61159,9 +61159,9 @@
   "category": "sport",
   "question": "U kojem je gradu na Olimpijskim igrama 1972. izvršen teroristički napad na izraelske sportaše?",
   "answers": [
-   "u Münchenu",
-   "u Montrealu",
-   "u Mexico Cityju"
+   "U Münchenu",
+   "U Montrealu",
+   "U Mexico Cityju"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje"
@@ -61217,9 +61217,9 @@
   "category": "sport",
   "question": "Kako se u golfu zove rezultat od jednog udarca ispod para?",
   "answers": [
-   "birdie",
-   "eagle",
-   "bogey"
+   "Birdie",
+   "Eagle",
+   "Bogey"
   ],
   "correct": 0,
   "explanation": "Eagle je dva udarca ispod para, a bogey jedan iznad.",
@@ -61263,9 +61263,9 @@
   "category": "sport",
   "question": "U kojem je sportu Giovanni Cernogoraz 2012. osvojio olimpijsko zlato?",
   "answers": [
-   "u streljaštvu (trap)",
-   "u jedrenju",
-   "u mačevanju"
+   "U streljaštvu (trap)",
+   "U jedrenju",
+   "U mačevanju"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje"
@@ -61362,9 +61362,9 @@
   "question": "Koja disciplina nije dio sedmoboja?",
   "answers": [
    "100 m s preponama",
-   "skok u vis",
-   "bacanje koplja",
-   "skok s motkom"
+   "Skok u vis",
+   "Bacanje koplja",
+   "Skok s motkom"
   ],
   "correct": 3,
   "explanation": "Sedmoboj čine 100 m s preponama, skok u vis, kugla, 200 m, skok u dalj, koplje i 800 m.",
@@ -61412,9 +61412,9 @@
   "category": "znanost",
   "question": "Koja je SI jedinica za količinu tvari?",
   "answers": [
-   "mol",
-   "kilogram",
-   "kandela"
+   "Mol",
+   "Kilogram",
+   "Kandela"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje"
@@ -61423,9 +61423,9 @@
   "category": "znanost",
   "question": "Koji je najlakši metal?",
   "answers": [
-   "litij",
-   "natrij",
-   "aluminij"
+   "Litij",
+   "Natrij",
+   "Aluminij"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje"
@@ -61434,9 +61434,9 @@
   "category": "znanost",
   "question": "Koji je jedini nemetal tekuć pri sobnoj temperaturi?",
   "answers": [
-   "brom",
-   "jod",
-   "klor"
+   "Brom",
+   "Jod",
+   "Klor"
   ],
   "correct": 0,
   "explanation": "Od metala je tekuća živa.",
@@ -61447,8 +61447,8 @@
   "question": "Koji enzim kopira DNK pri diobi stanice?",
   "answers": [
    "DNK-polimeraza",
-   "amilaza",
-   "pepsin"
+   "Amilaza",
+   "Pepsin"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje"
@@ -61457,9 +61457,9 @@
   "category": "znanost",
   "question": "Koji je dio mozga zadužen za ravnotežu i koordinaciju pokreta?",
   "answers": [
-   "mali mozak",
-   "produžena moždina",
-   "hipotalamus"
+   "Mali mozak",
+   "Produžena moždina",
+   "Hipotalamus"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje"
@@ -61468,9 +61468,9 @@
   "category": "znanost",
   "question": "Koja je najveća žlijezda u ljudskom tijelu?",
   "answers": [
-   "jetra",
-   "gušterača",
-   "štitnjača"
+   "Jetra",
+   "Gušterača",
+   "Štitnjača"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje"
@@ -61491,9 +61491,9 @@
   "category": "znanost",
   "question": "Koji je element nazvan po grčkoj riječi za Sunce jer je prvo otkriven u Sunčevu spektru?",
   "answers": [
-   "helij",
-   "neon",
-   "argon"
+   "Helij",
+   "Neon",
+   "Argon"
   ],
   "correct": 0,
   "explanation": "Otkriven je 1868., a na Zemlji tek 1895.",
@@ -61503,9 +61503,9 @@
   "category": "znanost",
   "question": "Kako se zove granica oko crne rupe iz koje ne može pobjeći ni svjetlost?",
   "answers": [
-   "horizont događaja",
-   "singularitet",
-   "akrecijski disk"
+   "Horizont događaja",
+   "Singularitet",
+   "Akrecijski disk"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje"
@@ -61547,9 +61547,9 @@
   "category": "znanost",
   "question": "Protiv koje je bolesti Louis Pasteur 1885. prvi put cijepio čovjeka?",
   "answers": [
-   "bjesnoće",
-   "kolere",
-   "tuberkuloze"
+   "Bjesnoće",
+   "Kolere",
+   "Tuberkuloze"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje"
@@ -61636,10 +61636,10 @@
   "type": "uljez",
   "question": "Koji element nije metal?",
   "answers": [
-   "natrij",
-   "kalcij",
-   "magnezij",
-   "sumpor"
+   "Natrij",
+   "Kalcij",
+   "Magnezij",
+   "Sumpor"
   ],
   "correct": 3,
   "label": "🧠 Teže pitanje"
@@ -61649,10 +61649,10 @@
   "type": "uljez",
   "question": "Koja čestica nije lepton?",
   "answers": [
-   "elektron",
-   "mion",
-   "neutrino",
-   "proton"
+   "Elektron",
+   "Mion",
+   "Neutrino",
+   "Proton"
   ],
   "correct": 3,
   "explanation": "Proton je građen od kvarkova.",
@@ -61663,10 +61663,10 @@
   "type": "uljez",
   "question": "Što od ovoga nije smjesa?",
   "answers": [
-   "zrak",
-   "morska voda",
-   "mlijeko",
-   "destilirana voda"
+   "Zrak",
+   "Morska voda",
+   "Mlijeko",
+   "Destilirana voda"
   ],
   "correct": 3,
   "explanation": "Destilirana voda je čista tvar, kemijski spoj.",
@@ -61742,7 +61742,7 @@
  },
  {
   "category": "hrvatska",
-  "question": "Koji je hrvatski velikaš na hrvatski preveo ep svojega brata kao „Adrijanskoga mora sirenu”?",
+  "question": "Koji je hrvatski velikaš na hrvatski preveo ep svojega brata kao „Adrijanskoga mora sirenu“?",
   "answers": [
    "Petar Zrinski",
    "Fran Krsto Frankopan",
@@ -61754,7 +61754,7 @@
  },
  {
   "category": "hrvatska",
-  "question": "Tko je napisala roman „Grička vještica”?",
+  "question": "Tko je napisao roman „Grička vještica“?",
   "answers": [
    "Marija Jurić Zagorka",
    "Ivana Brlić-Mažuranić",
@@ -61941,7 +61941,7 @@
  },
  {
   "category": "film",
-  "question": "Tko je režirao film „Taksist” (1976.)?",
+  "question": "Tko je režirao film „Taksist“ (1976.)?",
   "answers": [
    "Martin Scorsese",
    "Francis Ford Coppola",
@@ -61964,7 +61964,7 @@
  },
  {
   "category": "film",
-  "question": "Kako se zove narod vanzemaljaca s planeta Pandore u filmu „Avatar”?",
+  "question": "Kako se zove narod vanzemaljaca s planeta Pandore u filmu „Avatar“?",
   "answers": [
    "Na'vi",
    "Klingonci",
@@ -61975,7 +61975,7 @@
  },
  {
   "category": "film",
-  "question": "Koji je redatelj za „Pijanista” (2002.) dobio Oscara za režiju?",
+  "question": "Koji je redatelj za „Pijanista“ (2002.) dobio Oscara za režiju?",
   "answers": [
    "Roman Polanski",
    "Andrzej Wajda",
@@ -61997,7 +61997,7 @@
  },
  {
   "category": "film",
-  "question": "Koji je redatelj osvojio Zlatnu palmu za „Oca na službenom putu” (1985.) i „Underground” (1995.)?",
+  "question": "Koji je redatelj osvojio Zlatnu palmu za „Oca na službenom putu“ (1985.) i „Underground“ (1995.)?",
   "answers": [
    "Emir Kusturica",
    "Lordan Zafranović",
@@ -62019,7 +62019,7 @@
  },
  {
   "category": "film",
-  "question": "Tko je skladao glazbu za film „Gladijator”?",
+  "question": "Tko je skladao glazbu za film „Gladijator“?",
   "answers": [
    "Hans Zimmer",
    "James Horner",
@@ -62038,13 +62038,13 @@
    "John Barry"
   ],
   "correct": 0,
-  "explanation": "Najpoznatija je tema iz „Dobar, loš, zao”.",
+  "explanation": "Najpoznatija je tema iz „Dobar, loš, zao“.",
   "label": "🧠 Teže pitanje"
  },
  {
   "category": "film",
   "type": "upis",
-  "question": "Kako se prezivaju braća redatelji filmova „Fargo” i „Big Lebowski”?",
+  "question": "Kako se prezivaju braća redatelji filmova „Fargo“ i „Big Lebowski“?",
   "answers": [
    "Coen",
    "braća Coen",
@@ -62055,7 +62055,7 @@
  {
   "category": "film",
   "type": "upis",
-  "question": "Kako se zove hotel u filmu „Isijavanje”?",
+  "question": "Kako se zove hotel u filmu „Isijavanje“?",
   "answers": [
    "Overlook",
    "hotel Overlook"
@@ -62065,7 +62065,7 @@
  {
   "category": "film",
   "type": "istina",
-  "question": "Trilogija „Gospodar prstenova” snimljena je na Novom Zelandu.",
+  "question": "Trilogija „Gospodar prstenova“ snimljena je na Novom Zelandu.",
   "correct": true,
   "label": "🧠 Teže pitanje"
  },
@@ -62093,31 +62093,31 @@
  },
  {
   "category": "glazba",
-  "question": "Tko je skladao „Ples sablji”?",
+  "question": "Tko je skladao „Ples sablji“?",
   "answers": [
    "Aram Hačaturjan",
    "Nikolaj Rimski-Korsakov",
    "Dmitrij Šostakovič"
   ],
   "correct": 0,
-  "explanation": "Iz baleta „Gajane”.",
+  "explanation": "Iz baleta „Gajane“.",
   "label": "🧠 Teže pitanje"
  },
  {
   "category": "glazba",
-  "question": "Tko je skladao glazbu za dramu „Peer Gynt”?",
+  "question": "Tko je skladao glazbu za dramu „Peer Gynt“?",
   "answers": [
    "Edvard Grieg",
    "Jean Sibelius",
    "Carl Nielsen"
   ],
   "correct": 0,
-  "explanation": "Najpoznatiji su stavci „Jutro” i „U dvorani planinskog kralja”.",
+  "explanation": "Najpoznatiji su stavci „Jutro“ i „U dvorani planinskog kralja“.",
   "label": "🧠 Teže pitanje"
  },
  {
   "category": "glazba",
-  "question": "Koji je jazz trubač snimio album „Kind of Blue”?",
+  "question": "Koji je jazz trubač snimio album „Kind of Blue“?",
   "answers": [
    "Miles Davis",
    "Louis Armstrong",
@@ -62129,7 +62129,7 @@
  },
  {
   "category": "glazba",
-  "question": "Koju jazz pjevačicu zovu „Lady Day”?",
+  "question": "Koju jazz pjevačicu zovu „Lady Day“?",
   "answers": [
    "Billie Holiday",
    "Ella Fitzgerald",
@@ -62151,7 +62151,7 @@
  },
  {
   "category": "glazba",
-  "question": "Koja je pjevačica 1972. predstavljala Jugoslaviju na Euroviziji pjesmom „Muzika i ti”?",
+  "question": "Koja je pjevačica 1972. predstavljala Jugoslaviju na Euroviziji pjesmom „Muzika i ti“?",
   "answers": [
    "Tereza Kesovija",
    "Josipa Lisac",
@@ -62169,16 +62169,16 @@
    "Sting"
   ],
   "correct": 0,
-  "explanation": "Pjesma je bila „Do They Know It's Christmas?”.",
+  "explanation": "Pjesma je bila „Do They Know It's Christmas?“.",
   "label": "🧠 Teže pitanje"
  },
  {
   "category": "glazba",
   "question": "Kako se zove ključ koji označava ton g1 na drugoj crti crtovlja?",
   "answers": [
-   "violinski ključ",
-   "bas-ključ",
-   "altovski ključ"
+   "Violinski ključ",
+   "Bas-ključ",
+   "Altovski ključ"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje"
@@ -62187,9 +62187,9 @@
   "category": "glazba",
   "question": "Koji je najveći i najdublji limeni puhački instrument u orkestru?",
   "answers": [
-   "tuba",
-   "trombon",
-   "rog"
+   "Tuba",
+   "Trombon",
+   "Rog"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje"
@@ -62343,7 +62343,7 @@
  },
  {
   "category": "mitologija",
-  "question": "Tko je napisao „Metamorfoze”?",
+  "question": "Tko je napisao „Metamorfoze“?",
   "answers": [
    "Ovidije",
    "Vergilije",
@@ -62354,7 +62354,7 @@
  },
  {
   "category": "mitologija",
-  "question": "Tko je napisao „Canterburyjske priče”?",
+  "question": "Tko je napisao „Canterburyjske priče“?",
   "answers": [
    "Geoffrey Chaucer",
    "John Milton",
@@ -62365,7 +62365,7 @@
  },
  {
   "category": "mitologija",
-  "question": "Tko je napisao ep „Izgubljeni raj”?",
+  "question": "Tko je napisao ep „Izgubljeni raj“?",
   "answers": [
    "John Milton",
    "William Blake",
@@ -62376,7 +62376,7 @@
  },
  {
   "category": "mitologija",
-  "question": "Kako se zove glavni junak finskog epa „Kalevala”?",
+  "question": "Kako se zove glavni junak finskog epa „Kalevala“?",
   "answers": [
    "Väinämöinen",
    "Beowulf",
