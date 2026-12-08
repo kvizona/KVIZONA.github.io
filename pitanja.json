@@ -10499,7 +10499,7 @@
    "Šibenik"
   ],
   "correct": 0,
-  "explanation": "Split je drugi grad u Hrvatskoj."
+  "explanation": "Split je drugi najveći grad u Hrvatskoj."
  },
  {
   "category": "s34",
@@ -11314,7 +11314,7 @@
    "4,5"
   ],
   "correct": 0,
-  "explanation": "Potpisujemo decimalnu točku ispod decimalne točke."
+  "explanation": "Potpisujemo decimalni zarez ispod decimalnog zareza."
  },
  {
   "category": "s56",
@@ -12592,7 +12592,7 @@
  },
  {
   "category": "s78",
-  "question": "Kako se od 1929. zvala ta država?",
+  "question": "Kako se od 1929. zvala Kraljevina SHS?",
   "answers": [
    "Kraljevina Jugoslavija",
    "Austro-Ugarska",
@@ -18671,7 +18671,7 @@
    "Svinjska njuška"
   ],
   "correct": 0,
-  "explanation": "„Caput Draconis” je prva lozinka (Kamen mudraca). „Fortuna Major” dolazi u Zatočeniku Azkabana."
+  "explanation": "„Caput Draconis“ je prva lozinka (Kamen mudraca). „Fortuna Major“ dolazi u Zatočeniku Azkabana."
  },
  {
   "category": "hp",
@@ -18759,7 +18759,7 @@
    "Eileen Gaunt"
   ],
   "correct": 0,
-  "explanation": "Odatle nadimak „Princ miješane krvi”."
+  "explanation": "Odatle nadimak „Princ miješane krvi“."
  },
  {
   "category": "hp",
@@ -18858,7 +18858,7 @@
    "Kamen mudraca"
   ],
   "correct": 0,
-  "explanation": "Rekao je da vidi vunene čarape, jer „nikad nema dovoljno čarapa”."
+  "explanation": "Rekao je da vidi vunene čarape, jer „nikad nema dovoljno čarapa“."
  },
  {
   "category": "hp",
@@ -18936,7 +18936,7 @@
  {
   "category": "hp",
   "type": "istina",
-  "question": "I Neville Longbottom mogao je biti „Izabrani” iz proročanstva.",
+  "question": "I Neville Longbottom mogao je biti „Izabrani“ iz proročanstva.",
   "correct": true,
   "explanation": "Rođen je krajem srpnja, a roditelji su mu tri puta prkosili Voldemortu."
  },
@@ -19020,12 +19020,12 @@
  {
   "category": "hp",
   "type": "upis",
-  "question": "Kako je Voldemortovo pravo ime (ime i prezime)?",
+  "question": "Koje je Voldemortovo pravo ime (ime i prezime)?",
   "answers": [
    "Tom Riddle",
    "Tom Marvolo Riddle"
   ],
-  "explanation": "Anagram imena Tom Marvolo Riddle daje „I am Lord Voldemort”."
+  "explanation": "Anagram imena Tom Marvolo Riddle daje „I am Lord Voldemort“."
  },
  {
   "category": "hp",
@@ -19187,10 +19187,10 @@
    "Quirrell",
    "Lockhart",
    "Lupin",
-   "„Moody”",
+   "„Moody“",
    "Umbridge"
   ],
-  "explanation": "„Moody” je zapravo bio Barty Crouch mlađi."
+  "explanation": "„Moody“ je zapravo bio Barty Crouch mlađi."
  },
  {
   "category": "hp",
@@ -19337,7 +19337,7 @@
    "Orcrist"
   ],
   "correct": 0,
-  "explanation": "Andúril, „Plamen Zapada”. Glamdring je Gandalfov, a Orcrist Thorinov mač."
+  "explanation": "Andúril, „Plamen Zapada“. Glamdring je Gandalfov, a Orcrist Thorinov mač."
  },
  {
   "category": "tolkien",
@@ -19385,7 +19385,7 @@
  },
  {
   "category": "tolkien",
-  "question": "Kako se zove ogromna paučica u prolazu Cirith Ungol?",
+  "question": "Kako se zove golemi pauk u prolazu Cirith Ungol?",
   "answers": [
    "Shelob",
    "Ungoliant",
@@ -19414,7 +19414,7 @@
    "Žalac"
   ],
   "correct": 0,
-  "explanation": "Orcrist, „Sjekač orka”, pronađen je u pećini trolova."
+  "explanation": "Orcrist, „Sjekač orka“, pronađen je u pećini trolova."
  },
  {
   "category": "tolkien",
@@ -19447,7 +19447,7 @@
    "Elessar"
   ],
   "correct": 0,
-  "explanation": "Mithrandir znači „Sivi hodočasnik”. Curunír je Saruman, a Elessar Aragorn."
+  "explanation": "Mithrandir znači „Sivi hodočasnik“. Curunír je Saruman, a Elessar Aragorn."
  },
  {
   "category": "tolkien",
@@ -19636,7 +19636,7 @@
   "answers": [
    "Mellon"
   ],
-  "explanation": "„Mellon” znači „prijatelj” na sindarinu."
+  "explanation": "„Mellon“ znači „prijatelj“ na sindarinu."
  },
  {
   "category": "tolkien",
@@ -19663,7 +19663,7 @@
   "answers": [
    "Glamdring"
   ],
-  "explanation": "Glamdring, „Udarač neprijatelja”, pronađen je u pećini trolova."
+  "explanation": "Glamdring, „Udarač neprijatelja“, pronađen je u pećini trolova."
  },
  {
   "category": "tolkien",
@@ -19711,7 +19711,7 @@
    "Ubio sam prijatelja Déagola.",
    "Stoljećima sam živio u špiljama Maglenih planina.",
    "Bilbu sam postavljao zagonetke u mraku.",
-   "Prsten zovem „moje blago”."
+   "Prsten zovem „moje blago“."
   ],
   "answers": [
    "Gollum",
@@ -20273,7 +20273,7 @@
  },
  {
   "category": "nogomet",
-  "question": "Na kojem je stadionu Maradona zabio „Božju ruku”?",
+  "question": "Na kojem je stadionu Maradona zabio „Božju ruku“?",
   "answers": [
    "Estadio Azteca",
    "Maracanã",
@@ -20324,7 +20324,7 @@
    "Juventus"
   ],
   "correct": 0,
-  "explanation": "„Istanbulsko čudo”: Liverpool je izjednačio i dobio Milan na jedanaesterce."
+  "explanation": "„Istanbulsko čudo“: Liverpool je izjednačio i dobio Milan na jedanaesterce."
  },
  {
   "category": "nogomet",
@@ -20423,7 +20423,7 @@
    "2001./02."
   ],
   "correct": 0,
-  "explanation": "„Invincibles”: 26 pobjeda i 12 neriješenih."
+  "explanation": "„Invincibles“: 26 pobjeda i 12 neriješenih."
  },
  {
   "category": "nogomet",
@@ -20460,7 +20460,7 @@
  {
   "category": "nogomet",
   "type": "istina",
-  "question": "Zidane je u finalu SP-a 2006. zabio jedanaesterac „panenkom”.",
+  "question": "Zidane je u finalu SP-a 2006. zabio jedanaesterac „panenkom“.",
   "correct": true,
   "explanation": "Lopta je od prečke ušla u gol."
  },
@@ -20625,8 +20625,8 @@
    "Počeo sam u Argentinos Juniorsu.",
    "Igrao sam za Barcelonu.",
    "Doveo sam Napoli do prvog naslova prvaka Italije.",
-   "Engleskoj sam zabio „gol stoljeća”.",
-   "Moja je „Božja ruka”."
+   "Engleskoj sam zabio „gol stoljeća“.",
+   "Moja je „Božja ruka“."
   ],
   "answers": [
    "Diego Maradona",
@@ -20642,7 +20642,7 @@
    "Tri sam puta osvojio Zlatnu loptu.",
    "S Ajaxom sam osvojio tri Kupa prvaka zaredom.",
    "Po meni je nazvan slavni okret s loptom.",
-   "Simbol sam „totalnog nogometa”."
+   "Simbol sam „totalnog nogometa“."
   ],
   "answers": [
    "Johan Cruyff",
@@ -21243,7 +21243,7 @@
  },
  {
   "category": "nogomet",
-  "question": "Tko je pobijedio Mađarsku u finalu SP-a 1954. („Bernsko čudo”)?",
+  "question": "Tko je pobijedio Mađarsku u finalu SP-a 1954. („Bernsko čudo“)?",
   "answers": [
    "Zapadna Njemačka",
    "Urugvaj",
@@ -21474,7 +21474,7 @@
  },
  {
   "category": "nogomet",
-  "question": "Kojem je stadionu nadimak „Katedrala” i na njemu igra Athletic Bilbao?",
+  "question": "Kojem je stadionu nadimak „Katedrala“ i na njemu igra Athletic Bilbao?",
   "answers": [
    "San Mamés",
    "Anoeta",
@@ -21496,7 +21496,7 @@
  },
  {
   "category": "nogomet",
-  "question": "Koja je momčad poznata kao „Lisabonski lavovi”?",
+  "question": "Koja je momčad poznata kao „Lisabonski lavovi“?",
   "answers": [
    "Celtic 1967.",
    "Benfica 1961.",
@@ -21545,7 +21545,7 @@
   "type": "istina",
   "question": "Benfica od odlaska trenera Béle Guttmanna 1962. nije osvojila nijedno europsko finale.",
   "correct": true,
-  "explanation": "Prema legendi, Guttmann je klub „prokleo”, a Benfica je otad izgubila osam europskih finala."
+  "explanation": "Prema legendi, Guttmann je klub „prokleo“, a Benfica je otad izgubila osam europskih finala."
  },
  {
   "category": "nogomet",
@@ -21645,7 +21645,7 @@
    "Luz",
    "Estadio da Luz"
   ],
-  "explanation": "Ime znači „Stadion svjetla”."
+  "explanation": "Ime znači „Stadion svjetla“."
  },
  {
   "category": "nogomet",
@@ -21723,7 +21723,7 @@
    "Rođen sam u Metkoviću.",
    "Igrao sam za Hajduk.",
    "Više od deset godina bio sam kapetan Šahtara.",
-   "S Šahtarom sam osvojio Kup UEFA 2009.",
+   "Sa Šahtarom sam osvojio Kup UEFA 2009.",
    "Zabio sam Njemačkoj na Euru 2008."
   ],
   "answers": [
@@ -21739,7 +21739,7 @@
    "Igrao sam za Honvéd.",
    "Nastupao sam za Mađarsku i Španjolsku.",
    "U finalu Kupa prvaka 1960. zabio sam četiri gola.",
-   "Bio sam kapetan mađarske „Zlatne momčadi”.",
+   "Bio sam kapetan mađarske „Zlatne momčadi“.",
    "Po meni se zove FIFA-ina nagrada za najljepši gol."
   ],
   "answers": [
@@ -21754,7 +21754,7 @@
   "question": "Tko sam ja?",
   "clues": [
    "Rođen sam u Mozambiku.",
-   "Zvali su me „Crna pantera”.",
+   "Zvali su me „Crna pantera“.",
    "Bio sam najbolji strijelac SP-a 1966.",
    "S Benficom sam 1962. osvojio Kup prvaka.",
    "Najveća sam legenda Benfice."
@@ -21773,7 +21773,7 @@
    "Igrao sam za River Plate i Millonarios.",
    "Barcelona i Real borili su se oko mog transfera 1953.",
    "Zabio sam u svih pet prvih finala Kupa prvaka.",
-   "Legenda sam Real Madrida, zvali su me „Plava strijela”."
+   "Legenda sam Real Madrida, zvali su me „Plava strijela“."
   ],
   "answers": [
    "Alfredo Di Stéfano",
@@ -21789,7 +21789,7 @@
    "Zabio sam 85 golova u kalendarskoj 1972.",
    "Zabio sam pobjednički gol u finalu SP-a 1974.",
    "Na SP-ima sam zabio 14 golova i dugo bio rekorder.",
-   "Zvali su me „Der Bomber”.",
+   "Zvali su me „Der Bomber“.",
    "Legenda sam Bayerna iz Münchena."
   ],
   "answers": [
@@ -22088,7 +22088,7 @@
  },
  {
   "category": "bozic",
-  "question": "Što znači riječ „advent”?",
+  "question": "Što znači riječ „advent“?",
   "answers": [
    "dolazak",
    "svjetlo",
@@ -22110,7 +22110,7 @@
  },
  {
   "category": "bozic",
-  "question": "Tko je skladao melodiju pjesme „Tiha noć”?",
+  "question": "Tko je skladao melodiju pjesme „Tiha noć“?",
   "answers": [
    "Franz Xaver Gruber",
    "Wolfgang Amadeus Mozart",
@@ -22121,7 +22121,7 @@
  },
  {
   "category": "bozic",
-  "question": "U kojoj je državi prvi put izvedena „Tiha noć”?",
+  "question": "U kojoj je državi prvi put izvedena „Tiha noć“?",
   "answers": [
    "Austriji",
    "Njemačkoj",
@@ -22143,7 +22143,7 @@
  },
  {
   "category": "bozic",
-  "question": "U kojem finskom gradu „živi” Djed Božićnjak?",
+  "question": "U kojem finskom gradu „živi“ Djed Božićnjak?",
   "answers": [
    "Rovaniemiju",
    "Helsinkiju",
@@ -22176,7 +22176,7 @@
  },
  {
   "category": "bozic",
-  "question": "Tko je napisao „Božićnu priču” (A Christmas Carol)?",
+  "question": "Tko je napisao „Božićnu priču“ (A Christmas Carol)?",
   "answers": [
    "Charles Dickens",
    "Lewis Carroll",
@@ -22187,7 +22187,7 @@
  },
  {
   "category": "bozic",
-  "question": "Tko je skladao balet „Orašar”?",
+  "question": "Tko je skladao balet „Orašar“?",
   "answers": [
    "Petar Iljič Čajkovski",
    "Sergej Prokofjev",
@@ -22198,7 +22198,7 @@
  },
  {
   "category": "bozic",
-  "question": "Koje je godine snimljen film „Sam u kući”?",
+  "question": "Koje je godine snimljen film „Sam u kući“?",
   "answers": [
    "1990.",
    "1987.",
@@ -22315,7 +22315,7 @@
  {
   "category": "bozic",
   "type": "istina",
-  "question": "„Tiha noć” prvotno je napisana za orgulje.",
+  "question": "„Tiha noć“ prvotno je napisana za orgulje.",
   "correct": false,
   "explanation": "Prvi put je izvedena uz gitaru, jer su prema predaji orgulje bile pokvarene."
  },
@@ -22329,9 +22329,9 @@
  {
   "category": "bozic",
   "type": "istina",
-  "question": "U pjesmi „Dvanaest dana Božića” dvanaest dana počinje na Božić.",
+  "question": "U pjesmi „Dvanaest dana Božića“ dvanaest dana počinje na Božić.",
   "correct": true,
-  "explanation": "Traju od Božića do uoči Bogojavljenja (6. siječnja)."
+  "explanation": "Traju od Božića do dana uoči Bogojavljenja (6. siječnja)."
  },
  {
   "category": "bozic",
@@ -22378,9 +22378,9 @@
   "clues": [
    "Moj kompanjon zove se Jacob Marley.",
    "U Londonu imam posao s kamatama.",
-   "Govorio sam „Humbug!” na sve vezano uz Božić.",
+   "Govorio sam „Humbug!“ na sve vezano uz Božić.",
    "Posjetila su me tri duha.",
-   "Glavni sam lik Dickensove „Božićne priče”."
+   "Glavni sam lik Dickensove „Božićne priče“."
   ],
   "answers": [
    "Scrooge",
@@ -22568,7 +22568,7 @@
  },
  {
   "category": "zagreb",
-  "question": "Po kome je nazvana „Zelena potkova”, niz zagrebačkih trgova i parkova?",
+  "question": "Po kome je nazvana „Zelena potkova“, niz zagrebačkih trgova i parkova?",
   "answers": [
    "Lenucijeva potkova, po Milanu Lenuciju",
    "po banu Jelačiću",
@@ -22579,7 +22579,7 @@
  },
  {
   "category": "zagreb",
-  "question": "Čiji se kip nalazi ispred Hrvatskog narodnog kazališta u Zagrebu?",
+  "question": "Koja se skulptura nalazi ispred Hrvatskog narodnog kazališta u Zagrebu?",
   "answers": [
    "Zdenac života Ivana Meštrovića",
    "Kip bana Jelačića",
@@ -23117,7 +23117,7 @@
  },
  {
   "category": "istra",
-  "question": "Kojem je hrvatskom političaru Brijuni bili ljetna rezidencija?",
+  "question": "Kojem su državniku Brijuni bili ljetna rezidencija?",
   "answers": [
    "Josipu Brozu Titu",
    "Franji Tuđmanu",
@@ -23363,7 +23363,7 @@
  },
  {
   "category": "zagorje",
-  "question": "Koji se gradić naziva „središtem svijeta” (Centrum mundi)?",
+  "question": "Koji se gradić naziva „središtem svijeta“ (Centrum mundi)?",
   "answers": [
    "Ludbreg",
    "Lepoglava",
@@ -23374,7 +23374,7 @@
  },
  {
   "category": "zagorje",
-  "question": "Uz koje je mjesto u Zagorju Antun Mihanović napisao stihove „Lijepe naše”?",
+  "question": "Uz koje je mjesto u Zagorju Antun Mihanović napisao stihove „Lijepe naše“?",
   "answers": [
    "Zelenjak kraj Klanjca",
    "Trakošćan",
@@ -23433,7 +23433,7 @@
  {
   "category": "zagorje",
   "type": "uljez",
-  "question": "Koje mjesto nije u Zagorju i na sjeveru?",
+  "question": "Koje mjesto nije u Zagorju ni na sjeveru Hrvatske?",
   "answers": [
    "Varaždin",
    "Krapina",
@@ -23540,7 +23540,7 @@
    "encijan"
   ],
   "correct": 0,
-  "explanation": "Velebitska degenija prikazana je i na kovanici od 50 lipa."
+  "explanation": "Velebitska degenija bila je prikazana i na kovanici od 50 lipa."
  },
  {
   "category": "lika",
@@ -23603,7 +23603,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je napisao „Naše malo misto”?",
+  "question": "Tko je napisao „Naše malo misto“?",
   "answers": [
    "Miljenko Smoje",
    "Mladen Kerstner",
@@ -23625,7 +23625,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je režirao film „Tko pjeva zlo ne misli” (1970.)?",
+  "question": "Tko je režirao film „Tko pjeva zlo ne misli“ (1970.)?",
   "answers": [
    "Krešo Golik",
    "Branko Bauer",
@@ -23636,7 +23636,7 @@
  },
  {
   "category": "domace",
-  "question": "Kako se zove dječak koji pripovijeda film „Tko pjeva zlo ne misli”?",
+  "question": "Kako se zove dječak koji pripovijeda film „Tko pjeva zlo ne misli“?",
   "answers": [
    "Perica",
    "Ivica",
@@ -23669,14 +23669,14 @@
  },
  {
   "category": "domace",
-  "question": "Tko je režirao film „Maršal” (1999.)?",
+  "question": "Tko je režirao film „Maršal“ (1999.)?",
   "answers": [
    "Vinko Brešan",
    "Dalibor Matanić",
    "Rajko Grlić"
   ],
   "correct": 0,
-  "explanation": "Brešan je režirao i „Kako je počeo rat na mom otoku”."
+  "explanation": "Brešan je režirao i „Kako je počeo rat na mom otoku“."
  },
  {
   "category": "domace",
@@ -23713,7 +23713,7 @@
  },
  {
   "category": "domace",
-  "question": "Koga je Rade Šerbedžija glumio u filmu „Harry Potter i Darovi smrti”?",
+  "question": "Koga je Rade Šerbedžija glumio u filmu „Harry Potter i Darovi smrti“?",
   "answers": [
    "Gregorovitcha",
    "Ollivandera",
@@ -23735,7 +23735,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je režirao crtani film „Čudnovate zgode šegrta Hlapića” (1997.)?",
+  "question": "Tko je režirao crtani film „Čudnovate zgode šegrta Hlapića“ (1997.)?",
   "answers": [
    "Milan Blažeković",
    "Zlatko Grgić",
@@ -23746,7 +23746,7 @@
  },
  {
   "category": "domace",
-  "question": "Koju je seriju o malom mjestu Smoje napisao nakon „Našeg malog mista”?",
+  "question": "Koju je seriju o malom mjestu Smoje napisao nakon „Našeg malog mista“?",
   "answers": [
    "Velo misto",
    "Malo misto 2",
@@ -23757,7 +23757,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je režirao film „H-8” (1958.)?",
+  "question": "Tko je režirao film „H-8“ (1958.)?",
   "answers": [
    "Nikola Tanhofer",
    "Krešo Golik",
@@ -23768,7 +23768,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je režirao film „Ne okreći se, sine” (1956.)?",
+  "question": "Tko je režirao film „Ne okreći se, sine“ (1956.)?",
   "answers": [
    "Branko Bauer",
    "Veljko Bulajić",
@@ -23780,7 +23780,7 @@
  {
   "category": "domace",
   "type": "istina",
-  "question": "Film „Svećenikova djeca” režirao je Vinko Brešan.",
+  "question": "Film „Svećenikova djeca“ režirao je Vinko Brešan.",
   "correct": true,
   "explanation": "Film je snimljen 2013. prema drami Mate Matišića."
  },
@@ -23794,14 +23794,14 @@
  {
   "category": "domace",
   "type": "istina",
-  "question": "Rade Šerbedžija glumio je u filmu „Oči širom zatvorene” Stanleyja Kubricka.",
+  "question": "Rade Šerbedžija glumio je u filmu „Oči širom zatvorene“ Stanleyja Kubricka.",
   "correct": true,
   "explanation": "U filmu je glumio Milicha."
  },
  {
   "category": "domace",
   "type": "istina",
-  "question": "Serija „Naše malo misto” prvi je put prikazana 1970.",
+  "question": "Serija „Naše malo misto“ prvi je put prikazana 1970.",
   "correct": true,
   "explanation": "Točno. Prikazivala se 1970. i 1971."
  },
@@ -23872,10 +23872,10 @@
   "type": "tragovi",
   "question": "Tko sam ja?",
   "clues": [
-   "Režirao sam crtane filmove „Kauboj Jimmy” i „Koncert za mašinsku pušku”.",
+   "Režirao sam crtane filmove „Kauboj Jimmy“ i „Koncert za mašinsku pušku“.",
    "Bio sam dio Zagrebačke škole crtanog filma.",
-   "Snimio sam i igrani film „Akcija stadion”.",
-   "Moj „Surogat” osvojio je Oscara 1962.",
+   "Snimio sam i igrani film „Akcija stadion“.",
+   "Moj „Surogat“ osvojio je Oscara 1962.",
    "Prvi sam neamerički autor s Oscarom za animirani film."
   ],
   "answers": [
@@ -24028,7 +24028,7 @@
  },
  {
   "category": "marvel",
-  "question": "Kako se zove Star-Lordovo pravo ime?",
+  "question": "Koje je Star-Lordovo pravo ime?",
   "answers": [
    "Peter Quill",
    "Peter Parker",
@@ -24073,14 +24073,14 @@
  {
   "category": "marvel",
   "type": "istina",
-  "question": "Film „Osvetnici: Završnica” neko je vrijeme bio najgledaniji film svih vremena.",
+  "question": "Film „Osvetnici: Završnica“ neko je vrijeme bio najgledaniji film svih vremena.",
   "correct": true,
   "explanation": "Nadmašio ga je Avatar nakon ponovnog prikazivanja 2021."
  },
  {
   "category": "marvel",
   "type": "istina",
-  "question": "Groot u svim prilikama govori samo „Ja sam Groot”.",
+  "question": "Groot u svim prilikama govori samo „Ja sam Groot“.",
   "correct": true,
   "explanation": "Njegovi prijatelji ipak razumiju što misli."
  },
@@ -24175,7 +24175,7 @@
    "Moj otac Howard osnovao je tvrtku.",
    "Bio sam zarobljen u špilji u Afganistanu.",
    "Moj umjetni pomoćnik zove se J.A.R.V.I.S.",
-   "Na kraju filma kažem: „Ja sam Iron Man.”",
+   "Na kraju filma kažem: „Ja sam Iron Man.“",
    "Žrtvovao sam se pucnjem prstiju u Završnici."
   ],
   "answers": [
@@ -24201,7 +24201,7 @@
  },
  {
   "category": "starwars",
-  "question": "Koje je godine izašao prvi film „Ratovi zvijezda”?",
+  "question": "Koje je godine izašao prvi film „Ratovi zvijezda“?",
   "answers": [
    "1977.",
    "1980.",
@@ -24300,11 +24300,11 @@
  },
  {
   "category": "starwars",
-  "question": "Kojom je bojom svjetlosni mač Mace Windua?",
+  "question": "Koje je boje svjetlosni mač Mace Windua?",
   "answers": [
-   "ljubičastom",
-   "zelenom",
-   "plavom"
+   "ljubičaste",
+   "zelene",
+   "plave"
   ],
   "correct": 0,
   "explanation": "Ljubičastu boju tražio je sam glumac Samuel L. Jackson."
@@ -24333,7 +24333,7 @@
  },
  {
   "category": "starwars",
-  "question": "Koji je hrvatski grad bio lokacija snimanja za „Posljednje Jedije”?",
+  "question": "Koji je hrvatski grad bio lokacija snimanja za „Posljednje Jedije“?",
   "answers": [
    "Dubrovnik",
    "Split",
@@ -24355,7 +24355,7 @@
  },
  {
   "category": "starwars",
-  "question": "Kako se zove pravo ime Kyla Rena?",
+  "question": "Koje je pravo ime Kyla Rena?",
   "answers": [
    "Ben Solo",
    "Anakin Solo",
@@ -24366,7 +24366,7 @@
  },
  {
   "category": "starwars",
-  "question": "Kako se zove dijete iz serije „Mandalorijanac”?",
+  "question": "Kako se zove dijete iz serije „Mandalorijanac“?",
   "answers": [
    "Grogu",
    "Din",
@@ -24377,7 +24377,7 @@
  },
  {
   "category": "starwars",
-  "question": "Kako se zove Palpatinovo sithsko ime?",
+  "question": "Koje je Palpatinovo sithsko ime?",
   "answers": [
    "Darth Sidious",
    "Darth Plagueis",
@@ -24403,7 +24403,7 @@
  {
   "category": "starwars",
   "type": "istina",
-  "question": "Obi-Wan Kenobi je u Novoj nadi poznat i kao „Ben”.",
+  "question": "Obi-Wan Kenobi je u Novoj nadi poznat i kao „Ben“.",
   "correct": true,
   "explanation": "Pod tim se imenom skrivao na Tatooineu."
  },
@@ -24740,7 +24740,7 @@
    "profesor Oak",
    "Samuel Oak"
   ],
-  "explanation": "Njegov unuk Gary Ashov je suparnik."
+  "explanation": "Njegov je unuk Gary Ashov suparnik."
  },
  {
   "category": "pokemon",
@@ -25520,7 +25520,7 @@
  },
  {
   "category": "ww2",
-  "question": "Koji je most bio „most predaleko” u operaciji Market Garden?",
+  "question": "Koji je most bio „most predaleko“ u operaciji Market Garden?",
   "answers": [
    "most u Arnhemu",
    "most u Nijmegenu",
@@ -25531,7 +25531,7 @@
  },
  {
   "category": "ww2",
-  "question": "Koji je američki general u Bastogneu na njemački zahtjev za predaju odgovorio „Nuts!”?",
+  "question": "Koji je američki general u Bastogneu na njemački zahtjev za predaju odgovorio „Nuts!“?",
   "answers": [
    "Anthony McAuliffe",
    "George Patton",
@@ -25740,7 +25740,7 @@
  },
  {
   "category": "ww2",
-  "question": "Kako se zvala njemačka operacija u kojoj je u bitci na Neretvi 1943. vođena „bitka za ranjenike”?",
+  "question": "Kako se zvala njemačka operacija u kojoj je u bitci na Neretvi 1943. vođena „bitka za ranjenike“?",
   "answers": [
    "Fall Weiss",
    "Fall Schwarz",
@@ -25795,7 +25795,7 @@
  },
  {
   "category": "ww2",
-  "question": "Kako se zvao prvi test atomske bombe, srpnja 1945. u Novom Meksiku?",
+  "question": "Kako se zvao prvi test atomske bombe, izveden u srpnju 1945. u Novom Meksiku?",
   "answers": [
    "Trinity",
    "Manhattan",
@@ -25954,7 +25954,7 @@
   "question": "Tko sam ja?",
   "clues": [
    "Za hrabrost u Prvom svjetskom ratu dobio sam orden Pour le Mérite.",
-   "Godine 1940. zapovijedao sam „divizijom duhova” u Francuskoj.",
+   "Godine 1940. zapovijedao sam „divizijom duhova“ u Francuskoj.",
    "Gradio sam Atlantski bedem.",
    "Zbog veze s urotom 20. srpnja natjeran sam na samoubojstvo.",
    "Zvali su me Pustinjska lisica."
@@ -26158,7 +26158,7 @@
    "Jean-Michel Nicolier"
   ],
   "correct": 0,
-  "explanation": "Njegove „Priče iz Vukovara” objavljene su nakon rata."
+  "explanation": "Njegove „Priče iz Vukovara“ objavljene su nakon rata."
  },
  {
   "category": "domovina",
@@ -26191,7 +26191,7 @@
    "Ivan Mažuranić"
   ],
   "correct": 0,
-  "explanation": "Pjesma „Horvatska domovina” objavljena je 1835."
+  "explanation": "Pjesma „Horvatska domovina“ objavljena je 1835."
  },
  {
   "category": "domovina",
@@ -26217,7 +26217,7 @@
  },
  {
   "category": "domovina",
-  "question": "Kada je donesen Ustav Republike Hrvatske, poznat kao „Božićni ustav”?",
+  "question": "Kada je donesen Ustav Republike Hrvatske, poznat kao „Božićni ustav“?",
   "answers": [
    "22. prosinca 1990.",
    "25. lipnja 1991.",
@@ -26284,14 +26284,14 @@
  {
   "category": "domovina",
   "type": "istina",
-  "question": "Hrvatska je u Schengenski prostor ušla iste godine kad je uvela euro.",
+  "question": "Hrvatska je u schengenski prostor ušla iste godine kad je uvela euro.",
   "correct": true,
   "explanation": "Oboje se dogodilo 1. siječnja 2023."
  },
  {
   "category": "domovina",
   "type": "istina",
-  "question": "Hrvatski Sabor smješten je na Trgu bana Jelačića.",
+  "question": "Hrvatski sabor smješten je na Trgu bana Jelačića.",
   "correct": false,
   "explanation": "Sabor je na Markovu trgu na Gornjem gradu."
  },
@@ -26609,7 +26609,7 @@
  {
   "category": "uskrs",
   "type": "spoji",
-  "question": "Spoji dan i ono čega se spominje.",
+  "question": "Spoji dan i događaj koji se tada spominje.",
   "pairs": [
    [
     "Cvjetnica",
@@ -27921,7 +27921,7 @@
  },
  {
   "category": "slavonija",
-  "question": "Koji je slavonski pisac autor romana „Mrtvi kapitali”?",
+  "question": "Koji je slavonski pisac autor romana „Mrtvi kapitali“?",
   "answers": [
    "Josip Kozarac",
    "Miroslav Krleža",
@@ -27939,11 +27939,11 @@
    "Vladimir Nazor"
   ],
   "correct": 0,
-  "explanation": "Poznat je po pjesmi „Oblak”."
+  "explanation": "Poznat je po pjesmi „Oblak“."
  },
  {
   "category": "slavonija",
-  "question": "Tko je napisao djelo „Satir iliti divji čovik” (1762.)?",
+  "question": "Tko je napisao djelo „Satir iliti divji čovik“ (1762.)?",
   "answers": [
    "Matija Antun Reljković",
    "Ivan Gundulić",
@@ -28164,7 +28164,7 @@
  },
  {
   "category": "istra",
-  "question": "Koja je istarska jama nadahnula Julesa Vernea u romanu „Matijaš Sandorf”?",
+  "question": "Koja je istarska jama nadahnula Julesa Vernea u romanu „Matijaš Sandorf“?",
   "answers": [
    "Pazinska jama",
    "Baredine",
@@ -28259,7 +28259,7 @@
    "kitove"
   ],
   "correct": 0,
-  "explanation": "U Lošinjskom akvatoriju žive dobri dupini."
+  "explanation": "U lošinjskom akvatoriju žive dobri dupini."
  },
  {
   "category": "istra",
@@ -28485,7 +28485,7 @@
  },
  {
   "category": "zagorje",
-  "question": "Što su „Križevački štatuti”?",
+  "question": "Što su „Križevački štatuti“?",
   "answers": [
    "šaljiva pravila pijenja vina",
    "stari gradski zakon",
@@ -28838,7 +28838,7 @@
  },
  {
   "category": "lika",
-  "question": "Tko je „otac domovine”, rođen u Žitniku kraj Gospića?",
+  "question": "Tko je „otac domovine“, rođen u Žitniku kraj Gospića?",
   "answers": [
    "Ante Starčević",
    "Ljudevit Gaj",
@@ -28982,7 +28982,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je napisao „Smogovce”?",
+  "question": "Tko je napisao „Smogovce“?",
   "answers": [
    "Hrvoje Hitrec",
    "Ivan Kušan",
@@ -28993,7 +28993,7 @@
  },
  {
   "category": "domace",
-  "question": "Po čijem je romanu snimljen film „Vlak u snijegu” (1976.)?",
+  "question": "Po čijem je romanu snimljen film „Vlak u snijegu“ (1976.)?",
   "answers": [
    "Mate Lovraka",
    "Ivana Kušana",
@@ -29004,7 +29004,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je napisao „Družbu Pere Kvržice”?",
+  "question": "Tko je napisao „Družbu Pere Kvržice“?",
   "answers": [
    "Mato Lovrak",
    "Ivana Brlić-Mažuranić",
@@ -29022,11 +29022,11 @@
    "Hrvoja Hitreca"
   ],
   "correct": 0,
-  "explanation": "Film „Koko i duhovi” (2011.) režirao je Kušanov sin Daniel."
+  "explanation": "Film „Koko i duhovi“ (2011.) režirao je Kušanov sin Daniel."
  },
  {
   "category": "domace",
-  "question": "Tko je glumio gospona Fulira u filmu „Tko pjeva zlo ne misli”?",
+  "question": "Tko je glumio gospona Fulira u filmu „Tko pjeva zlo ne misli“?",
   "answers": [
    "Relja Bašić",
    "Boris Dvornik",
@@ -29037,7 +29037,7 @@
  },
  {
   "category": "domace",
-  "question": "Po čijem je djelu snimljen film „Gospoda Glembajevi” (1988.)?",
+  "question": "Po čijem je djelu snimljen film „Gospoda Glembajevi“ (1988.)?",
   "answers": [
    "Miroslava Krleže",
    "Augusta Šenoe",
@@ -29059,7 +29059,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je režirao film „Breza” (1967.)?",
+  "question": "Tko je režirao film „Breza“ (1967.)?",
   "answers": [
    "Ante Babaja",
    "Krešo Golik",
@@ -29070,7 +29070,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je režirao film „Rondo” (1966.)?",
+  "question": "Tko je režirao film „Rondo“ (1966.)?",
   "answers": [
    "Zvonimir Berković",
    "Ante Babaja",
@@ -29081,7 +29081,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je režirao film „Što je muškarac bez brkova” (2005.)?",
+  "question": "Tko je režirao film „Što je muškarac bez brkova“ (2005.)?",
   "answers": [
    "Hrvoje Hribar",
    "Dalibor Matanić",
@@ -29092,7 +29092,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je režirao film „Oprosti za kung fu” (2004.)?",
+  "question": "Tko je režirao film „Oprosti za kung fu“ (2004.)?",
   "answers": [
    "Ognjen Sviličić",
    "Branko Schmidt",
@@ -29103,7 +29103,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je režirao film „Metastaze” (2009.)?",
+  "question": "Tko je režirao film „Metastaze“ (2009.)?",
   "answers": [
    "Branko Schmidt",
    "Ognjen Sviličić",
@@ -29114,7 +29114,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je režirao film „Halimin put” (2012.)?",
+  "question": "Tko je režirao film „Halimin put“ (2012.)?",
   "answers": [
    "Arsen Anton Ostojić",
    "Dalibor Matanić",
@@ -29125,7 +29125,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je voditelj „Kviskoteke”, legendarnog TV kviza?",
+  "question": "Tko je vodio „Kviskoteku“, legendarni TV kviz?",
   "answers": [
    "Oliver Mlakar",
    "Tarik Filipović",
@@ -29136,7 +29136,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je vodio hrvatsko izdanje kviza „Tko želi biti milijunaš?”?",
+  "question": "Tko je vodio hrvatsko izdanje kviza „Tko želi biti milijunaš?“?",
   "answers": [
    "Tarik Filipović",
    "Oliver Mlakar",
@@ -29147,7 +29147,7 @@
  },
  {
   "category": "domace",
-  "question": "Na kojoj je televiziji 2004. počeo hrvatski „Big Brother”?",
+  "question": "Na kojoj je televiziji 2004. počeo hrvatski „Big Brother“?",
   "answers": [
    "RTL-u",
    "HRT-u",
@@ -29158,7 +29158,7 @@
  },
  {
   "category": "domace",
-  "question": "Koji je američki glumac glumio u hrvatskom filmu „Gospa” (1995.)?",
+  "question": "Koji je američki glumac glumio u hrvatskom filmu „Gospa“ (1995.)?",
   "answers": [
    "Martin Sheen",
    "Robert De Niro",
@@ -29169,7 +29169,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je režirao film „Vukovar se vraća kući” (1994.)?",
+  "question": "Tko je režirao film „Vukovar se vraća kući“ (1994.)?",
   "answers": [
    "Branko Schmidt",
    "Vinko Brešan",
@@ -29180,7 +29180,7 @@
  },
  {
   "category": "domace",
-  "question": "Tko je glumio tatu Franju u filmu „Tko pjeva zlo ne misli”?",
+  "question": "Tko je glumio tatu Franju u filmu „Tko pjeva zlo ne misli“?",
   "answers": [
    "Franjo Majetić",
    "Relja Bašić",
@@ -29192,7 +29192,7 @@
  {
   "category": "domace",
   "type": "istina",
-  "question": "Film „Šegrt Hlapić” (2013.) igrani je film, a ne crtani.",
+  "question": "Film „Šegrt Hlapić“ (2013.) igrani je film, a ne crtani.",
   "correct": true,
   "explanation": "Režirao ga je Silvije Petranović."
  },
@@ -29206,7 +29206,7 @@
  {
   "category": "domace",
   "type": "istina",
-  "question": "Ivan Kušan napisao je roman „Koko u Parizu”.",
+  "question": "Ivan Kušan napisao je roman „Koko u Parizu“.",
   "correct": true,
   "explanation": "Koko je jedan od najpopularnijih likova hrvatske dječje književnosti."
  },
@@ -29292,7 +29292,7 @@
  },
  {
   "category": "marvel",
-  "question": "Kako se zove sporazum koji je podijelio Osvetnike u filmu „Građanski rat”?",
+  "question": "Kako se zove sporazum koji je podijelio Osvetnike u filmu „Građanski rat“?",
   "answers": [
    "Sokovijski sporazum",
    "Wakandski sporazum",
@@ -29314,7 +29314,7 @@
  },
  {
   "category": "marvel",
-  "question": "Kako se zove Magnetovo pravo ime?",
+  "question": "Koje je Magnetovo pravo ime?",
   "answers": [
    "Erik Lehnsherr",
    "Charles Xavier",
@@ -29325,7 +29325,7 @@
  },
  {
   "category": "marvel",
-  "question": "Kako se zove Deadpoolovo pravo ime?",
+  "question": "Koje je Deadpoolovo pravo ime?",
   "answers": [
    "Wade Wilson",
    "Wade Wayne",
@@ -29369,7 +29369,7 @@
  },
  {
   "category": "marvel",
-  "question": "Koji je div uništio Asgard u „Ragnaroku”?",
+  "question": "Koji je div uništio Asgard u „Ragnaroku“?",
   "answers": [
    "Surtur",
    "Ymir",
@@ -29391,7 +29391,7 @@
  },
  {
   "category": "marvel",
-  "question": "Kako se zove organizacija koja čuva vremensku liniju u seriji „Loki”?",
+  "question": "Kako se zove organizacija koja čuva vremensku liniju u seriji „Loki“?",
   "answers": [
    "TVA",
    "S.H.I.E.L.D.",
@@ -29402,7 +29402,7 @@
  },
  {
   "category": "marvel",
-  "question": "U kojem se gradiću odvija serija „WandaVision”?",
+  "question": "U kojem se gradiću odvija serija „WandaVision“?",
   "answers": [
    "Westview",
    "Smallville",
@@ -29435,7 +29435,7 @@
  },
  {
   "category": "marvel",
-  "question": "Tko je glumio Hulka u filmu „Nevjerojatni Hulk” (2008.)?",
+  "question": "Tko je glumio Hulka u filmu „Nevjerojatni Hulk“ (2008.)?",
   "answers": [
    "Edward Norton",
    "Mark Ruffalo",
@@ -29446,7 +29446,7 @@
  },
  {
   "category": "marvel",
-  "question": "Koje se godine pojavio film „Osvetnici: Rat beskonačnosti”?",
+  "question": "Koje se godine pojavio film „Osvetnici: Rat beskonačnosti“?",
   "answers": [
    "2018.",
    "2016.",
@@ -29537,7 +29537,7 @@
  },
  {
   "category": "starwars",
-  "question": "Na kojem su ledenom planetu pobunjenici imali bazu u „Imperij uzvraća udarac”?",
+  "question": "Na kojem su ledenom planetu pobunjenici imali bazu u „Imperij uzvraća udarac“?",
   "answers": [
    "Hothu",
    "Dagobahu",
@@ -29625,7 +29625,7 @@
  },
  {
   "category": "starwars",
-  "question": "Kako se zove mali okrugli droid iz „Buđenja sile”?",
+  "question": "Kako se zove mali okrugli droid iz „Buđenja sile“?",
   "answers": [
    "BB-8",
    "R2-D2",
@@ -29647,7 +29647,7 @@
  },
  {
   "category": "starwars",
-  "question": "Na kojem je irskom otoku sniman Lukeov skrovište na Ahch-Tou?",
+  "question": "Na kojem je irskom otoku snimano Lukeovo skrovište na Ahch-Tou?",
   "answers": [
    "Skellig Michael",
    "Aran",
@@ -29658,7 +29658,7 @@
  },
  {
   "category": "starwars",
-  "question": "Tko je skladao glazbu za „Ratove zvijezda”?",
+  "question": "Tko je skladao glazbu za „Ratove zvijezda“?",
   "answers": [
    "John Williams",
    "Hans Zimmer",
@@ -29680,7 +29680,7 @@
  },
  {
   "category": "starwars",
-  "question": "Čija je unuka Rey, kako otkriva „Uspon Skywalkera”?",
+  "question": "Čija je unuka Rey, kako otkriva „Uspon Skywalkera“?",
   "answers": [
    "Palpatineova",
    "Obi-Wanova",
@@ -29691,7 +29691,7 @@
  },
  {
   "category": "starwars",
-  "question": "Kako se zove glavni lik serije „Andor”?",
+  "question": "Kako se zove glavni lik serije „Andor“?",
   "answers": [
    "Cassian Andor",
    "Din Djarin",
@@ -29717,12 +29717,12 @@
  {
   "category": "starwars",
   "type": "upis",
-  "question": "Kako glasi slavni pozdrav Jedija: „Neka … bude s tobom”?",
+  "question": "Kako glasi slavni pozdrav Jedija: „Neka … bude s tobom“?",
   "answers": [
    "Sila",
    "sila"
   ],
-  "explanation": "Na engleskom „May the Force be with you”."
+  "explanation": "Na engleskom „May the Force be with you“."
  },
  {
   "category": "starwars",
@@ -37064,7 +37064,7 @@
  },
  {
   "category": "hrana",
-  "question": "Koja je poznata Kraševa praline od nugata s lješnjacima?",
+  "question": "Koja je poznata Kraševa pralina od nugata s lješnjacima?",
   "answers": [
    "Bajadera",
    "Domaćica",
@@ -37220,7 +37220,7 @@
  },
  {
   "category": "hrana",
-  "question": "Što znači talijanski naziv tjestenine „farfalle”?",
+  "question": "Što znači talijanski naziv tjestenine „farfalle“?",
   "answers": [
    "leptirići",
    "školjkice",
@@ -43599,7 +43599,7 @@
  {
   "category": "hrana",
   "type": "procjena",
-  "question": "Koliko je jaja u kutiji „tuceta”?",
+  "question": "Koliko je jaja u kutiji „tuceta“?",
   "min": 6,
   "max": 20,
   "answer": 12,
@@ -43790,7 +43790,7 @@
    "ampere (A)"
   ],
   "correct": 0,
-  "explanation": "Jedan kilovatsat je snaga od 1 kW tijekom jednog sata."
+  "explanation": "Jedan kilovatsat je energija koju uređaj snage 1 kW potroši u jednom satu."
  },
  {
   "category": "majstori",
@@ -44498,7 +44498,7 @@
    "do viđenja"
   ],
   "correct": 0,
-  "explanation": "Kao pozdrav piše se zajedno. Rastavljeno „do viđenja” znači „do ponovnog susreta”."
+  "explanation": "Kao pozdrav piše se zajedno. Rastavljeno „do viđenja“ znači „do ponovnog susreta“."
  },
  {
   "category": "jezik",
@@ -44509,7 +44509,7 @@
    "nezam"
   ],
   "correct": 0,
-  "explanation": "Niječnica ne piše se odvojeno od glagola."
+  "explanation": "Niječnica „ne“ piše se odvojeno od glagola."
  },
  {
   "category": "jezik",
@@ -44531,7 +44531,7 @@
    "sveijedno"
   ],
   "correct": 0,
-  "explanation": "Piše se zajedno kad znači „nije važno”."
+  "explanation": "Piše se zajedno kad znači „nije važno“."
  },
  {
   "category": "jezik",
@@ -44567,14 +44567,14 @@
  },
  {
   "category": "jezik",
-  "question": "Kako se pravilno piše: „Idem …”?",
+  "question": "Kako se pravilno piše: „Idem …“?",
   "answers": [
    "kući",
    "kuči",
    "kućji"
   ],
   "correct": 0,
-  "explanation": "Dativ i lokativ od „kuća” je „kući”."
+  "explanation": "Dativ i lokativ od „kuća“ glase „kući“."
  },
  {
   "category": "jezik",
@@ -44585,32 +44585,32 @@
    "od jedanput"
   ],
   "correct": 0,
-  "explanation": "Prilog „odjednom” piše se zajedno."
+  "explanation": "Prilog „odjednom“ piše se zajedno."
  },
  {
   "category": "jezik",
   "type": "istina",
-  "question": "„Nebi” se piše zajedno.",
+  "question": "„Nebi“ se piše zajedno.",
   "correct": false,
   "explanation": "Netočno. Piše se odvojeno: ne bi."
  },
  {
   "category": "jezik",
   "type": "istina",
-  "question": "„Također” se piše zajedno.",
+  "question": "„Također“ se piše zajedno.",
   "correct": true,
   "explanation": "Točno."
  },
  {
   "category": "jezik",
   "type": "istina",
-  "question": "„Iako” se piše zajedno.",
+  "question": "„Iako“ se piše zajedno.",
   "correct": true,
   "explanation": "Točno. Također: ako, ali, jer."
  },
  {
   "category": "jezik",
-  "question": "Kako se hrvatskom riječju kaže „ekran”?",
+  "question": "Kako se hrvatskom riječju kaže „ekran“?",
   "answers": [
    "zaslon",
    "prozor",
@@ -44620,7 +44620,7 @@
  },
  {
   "category": "jezik",
-  "question": "Kako se hrvatskom riječju kaže „avion”?",
+  "question": "Kako se hrvatskom riječju kaže „avion“?",
   "answers": [
    "zrakoplov",
    "letjelica",
@@ -44631,7 +44631,7 @@
  },
  {
   "category": "jezik",
-  "question": "Što znači riječ „tlapnja”?",
+  "question": "Što znači riječ „tlapnja“?",
   "answers": [
    "iluzija, zabluda",
    "vrsta tla",
@@ -44641,7 +44641,7 @@
  },
  {
   "category": "jezik",
-  "question": "Što znači riječ „zdenac”?",
+  "question": "Što znači riječ „zdenac“?",
   "answers": [
    "bunar",
    "zub",
@@ -44651,7 +44651,7 @@
  },
  {
   "category": "jezik",
-  "question": "Što znači riječ „ubrus”?",
+  "question": "Što znači riječ „ubrus“?",
   "answers": [
    "salveta",
    "ručnik",
@@ -44661,7 +44661,7 @@
  },
  {
   "category": "jezik",
-  "question": "Što znači riječ „pjenušac”?",
+  "question": "Što znači riječ „pjenušac“?",
   "answers": [
    "pjenušavo vino",
    "sapun",
@@ -44710,11 +44710,11 @@
    "lokativ"
   ],
   "correct": 0,
-  "explanation": "Npr. „Ivane, dođi!”"
+  "explanation": "Npr. „Ivane, dođi!“"
  },
  {
   "category": "jezik",
-  "question": "Koja je množina riječi „čovjek”?",
+  "question": "Koja je množina riječi „čovjek“?",
   "answers": [
    "ljudi",
    "čovjeci",
@@ -44724,7 +44724,7 @@
  },
  {
   "category": "jezik",
-  "question": "Kojeg je roda riječ „dijete”?",
+  "question": "Kojeg je roda riječ „dijete“?",
   "answers": [
    "srednjeg",
    "muškog",
@@ -44735,14 +44735,14 @@
  },
  {
   "category": "jezik",
-  "question": "Kako glasi komparativ pridjeva „dobar”?",
+  "question": "Kako glasi komparativ pridjeva „dobar“?",
   "answers": [
    "bolji",
    "dobriji",
    "dobrlji"
   ],
   "correct": 0,
-  "explanation": "Superlativ je „najbolji”."
+  "explanation": "Superlativ je „najbolji“."
  },
  {
   "category": "jezik",
@@ -44782,7 +44782,7 @@
  {
   "category": "jezik",
   "type": "upis",
-  "question": "Dovrši poslovicu: „Tko rano rani, …”",
+  "question": "Dovrši poslovicu: „Tko rano rani, …“",
   "answers": [
    "dvije sreće grabi",
    "dvije srece grabi"
@@ -44791,7 +44791,7 @@
  {
   "category": "jezik",
   "type": "upis",
-  "question": "Dovrši poslovicu: „Bez muke nema …”",
+  "question": "Dovrši poslovicu: „Bez muke nema …“",
   "answers": [
    "nauke"
   ]
@@ -44799,7 +44799,7 @@
  {
   "category": "jezik",
   "type": "upis",
-  "question": "Dovrši poslovicu: „Tko drugome jamu kopa, …”",
+  "question": "Dovrši poslovicu: „Tko drugome jamu kopa, …“",
   "answers": [
    "sam u nju pada",
    "sam u nju upada"
@@ -44808,7 +44808,7 @@
  {
   "category": "jezik",
   "type": "upis",
-  "question": "Dovrši poslovicu: „Gdje ima dima, ima i …”",
+  "question": "Dovrši poslovicu: „Gdje ima dima, ima i …“",
   "answers": [
    "vatre"
   ]
@@ -44816,14 +44816,14 @@
  {
   "category": "jezik",
   "type": "upis",
-  "question": "Dovrši poslovicu: „Bolje vrabac u ruci nego golub na …”",
+  "question": "Dovrši poslovicu: „Bolje vrabac u ruci nego golub na …“",
   "answers": [
    "grani"
   ]
  },
  {
   "category": "jezik",
-  "question": "Što znači frazem „pasti s Marsa”?",
+  "question": "Što znači frazem „pasti s Marsa“?",
   "answers": [
    "ne znati što se događa",
    "biti vrlo umoran",
@@ -44833,7 +44833,7 @@
  },
  {
   "category": "jezik",
-  "question": "Što znači frazem „kupiti mačka u vreći”?",
+  "question": "Što znači frazem „kupiti mačka u vreći“?",
   "answers": [
    "kupiti nešto bez provjere",
    "jeftino kupiti",
@@ -44843,7 +44843,7 @@
  },
  {
   "category": "jezik",
-  "question": "Što znači kad nekome „pukne film”?",
+  "question": "Što znači kad nekome „pukne film“?",
   "answers": [
    "izgubi živce",
    "zaspi",
@@ -44853,7 +44853,7 @@
  },
  {
   "category": "jezik",
-  "question": "Što znači „baciti koplje u trnje”?",
+  "question": "Što znači „baciti koplje u trnje“?",
   "answers": [
    "odustati",
    "pobijediti",
@@ -45600,7 +45600,7 @@
  },
  {
   "category": "svemir",
-  "question": "Koji se planet okreće „na boku”, s osi nagnutom oko 98°?",
+  "question": "Koji se planet okreće „na boku“, s osi nagnutom oko 98°?",
   "answers": [
    "Uran",
    "Neptun",
@@ -46193,7 +46193,7 @@
    "Pile Pile"
   ],
   "correct": 0,
-  "explanation": "Uzrečica mu je „To nije pošteno!”"
+  "explanation": "Uzrečica mu je „To nije pošteno!“"
  },
  {
   "category": "crtici",
@@ -46248,7 +46248,7 @@
    "knjigom čarolija"
   ],
   "correct": 0,
-  "explanation": "Nakon čega kaže: „Problem riješen!”"
+  "explanation": "Nakon čega kaže: „Problem riješen!“"
  },
  {
   "category": "crtici",
@@ -46292,7 +46292,7 @@
    "Šiljo"
   ],
   "correct": 0,
-  "explanation": "Zagorov bojni poklič je „Zagor Te Nej!”"
+  "explanation": "Zagorov bojni poklič je „Zagor Te Nej!“"
  },
  {
   "category": "crtici",
@@ -46325,7 +46325,7 @@
    "lastika"
   ],
   "correct": 0,
-  "explanation": "Negdje se zove i „između dvije vatre”."
+  "explanation": "Negdje se zove i „između dvije vatre“."
  },
  {
   "category": "crtici",
@@ -47308,7 +47308,7 @@
  },
  {
   "category": "tech",
-  "question": "Tko je s Steveom Jobsom osnovao Apple?",
+  "question": "Tko je sa Steveom Jobsom osnovao Apple?",
   "answers": [
    "Steve Wozniak",
    "Bill Gates",
@@ -47383,7 +47383,7 @@
  },
  {
   "category": "tech",
-  "question": "Odakle potječe naziv „spam” za neželjenu poštu?",
+  "question": "Odakle potječe naziv „spam“ za neželjenu poštu?",
   "answers": [
    "iz skeča Monty Pythona",
    "od kratice za zaštitni sustav",
@@ -47455,7 +47455,7 @@
    "uho"
   ],
   "correct": 0,
-  "explanation": "U Talijana je to „chiocciola”, puž."
+  "explanation": "U Talijana je to „chiocciola“, puž."
  },
  {
   "category": "tech",
@@ -47594,7 +47594,7 @@
  {
   "category": "tech",
   "type": "istina",
-  "question": "Prvi računalni „bug” bio je stvarni kukac.",
+  "question": "Prvi računalni „bug“ bio je stvarni kukac.",
   "correct": true,
   "explanation": "Točno. Godine 1947. u računalu Mark II pronađen je moljac."
  },
@@ -47608,7 +47608,7 @@
  {
   "category": "tech",
   "type": "istina",
-  "question": "Wi-Fi je kratica za „Wireless Fidelity”.",
+  "question": "Wi-Fi je kratica za „Wireless Fidelity“.",
   "correct": false,
   "explanation": "Netočno. To je samo zaštitni znak, a ne kratica."
  },
@@ -47809,7 +47809,7 @@
  },
  {
   "category": "dino",
-  "question": "Što znači riječ „dinosaur”?",
+  "question": "Što znači riječ „dinosaur“?",
   "answers": [
    "strašni gušter",
    "drevna ptica",
@@ -47872,14 +47872,14 @@
  },
  {
   "category": "dino",
-  "question": "Po čemu su prednje udove tiranosaura poznate?",
+  "question": "Po čemu su poznati prednji udovi tiranosaura?",
   "answers": [
-   "bile su vrlo kratke",
-   "imale su krila",
-   "bile su dulje od stražnjih"
+   "bili su vrlo kratki",
+   "imali su krila",
+   "bili su dulji od stražnjih"
   ],
   "correct": 0,
-  "explanation": "Ipak su bile vrlo snažne."
+  "explanation": "Ipak su bili vrlo snažni."
  },
  {
   "category": "dino",
@@ -47927,7 +47927,7 @@
  },
  {
   "category": "dino",
-  "question": "Koji je dinosaur imao veliko „jedro” na leđima i jeo ribu?",
+  "question": "Koji je dinosaur imao veliko „jedro“ na leđima i jeo ribu?",
   "answers": [
    "spinosaur",
    "alosaur",
@@ -47990,7 +47990,7 @@
  },
  {
   "category": "dino",
-  "question": "Na kojem je hrvatskom nacionalnom parku pronađeno mnogo dinosaurskih otisaka?",
+  "question": "U kojem je hrvatskom nacionalnom parku pronađeno mnogo dinosaurskih otisaka?",
   "answers": [
    "Brijunima",
    "Plitvicama",
@@ -48088,7 +48088,7 @@
  {
   "category": "dino",
   "type": "upis",
-  "question": "Kako se zove najpoznatiji dinosaur grabežljivac, „kralj gušter”?",
+  "question": "Kako se zove najpoznatiji dinosaur grabežljivac, „kralj gušter“?",
   "answers": [
    "tiranosaur",
    "T. rex",
@@ -48326,7 +48326,7 @@
  },
  {
   "category": "domglazba",
-  "question": "Koji je sastav izveo pjesmu „Don't Ever Cry”, prvi samostalni hrvatski nastup na Euroviziji 1993.?",
+  "question": "Koji je sastav izveo pjesmu „Don't Ever Cry“, prvi samostalni hrvatski nastup na Euroviziji 1993.?",
   "answers": [
    "Put",
    "Magazin",
@@ -48458,7 +48458,7 @@
    "Zagreba"
   ],
   "correct": 0,
-  "explanation": "Na Euroviziji 2023. nastupili su s pjesmom „Mama ŠČ!”"
+  "explanation": "Na Euroviziji 2023. nastupili su s pjesmom „Mama ŠČ!“"
  },
  {
   "category": "domglazba",
@@ -48525,7 +48525,7 @@
  },
  {
   "category": "domglazba",
-  "question": "Tko je otpjevao „Morgen”, veliki hit u Njemačkoj 1959.?",
+  "question": "Tko je otpjevao „Morgen“, veliki hit u Njemačkoj 1959.?",
   "answers": [
    "Ivo Robić",
    "Vice Vukov",
@@ -48538,7 +48538,7 @@
   "type": "istina",
   "question": "Baby Lasagna osvojio je drugo mjesto na Euroviziji 2024.",
   "correct": true,
-  "explanation": "Točno. S pjesmom „Rim Tim Tagi Dim”."
+  "explanation": "Točno. S pjesmom „Rim Tim Tagi Dim“."
  },
  {
   "category": "domglazba",
@@ -48550,7 +48550,7 @@
  {
   "category": "domglazba",
   "type": "istina",
-  "question": "Oliver Dragojević otpjevao je „Cesaricu”.",
+  "question": "Oliver Dragojević otpjevao je „Cesaricu“.",
   "correct": true,
   "explanation": "Točno."
  },
@@ -49010,7 +49010,7 @@
   "type": "istina",
   "question": "Ako neki psi laju, onda svi psi laju.",
   "correct": false,
-  "explanation": "Netočno. Iz „neki” ne slijedi „svi”."
+  "explanation": "Netočno. Iz „neki“ ne slijedi „svi“."
  },
  {
   "category": "mozgalice",
@@ -49297,7 +49297,7 @@
    "Chicagu"
   ],
   "correct": 0,
-  "explanation": "Prvi koševi bile su košare za breskve."
+  "explanation": "Prvi koševi bili su košare za breskve."
  },
  {
   "category": "kosarka",
@@ -49514,7 +49514,7 @@
  },
  {
   "category": "kosarka",
-  "question": "Koliko smije ostati napadač u reketu ispod protivničkog koša?",
+  "question": "Koliko dugo napadač smije ostati u reketu ispod protivničkog koša?",
   "answers": [
    "3 sekunde",
    "5 sekundi",
@@ -50418,7 +50418,7 @@
  },
  {
   "category": "igre",
-  "question": "Kako se zove junak serijala „The Legend of Zelda”?",
+  "question": "Kako se zove junak serijala „The Legend of Zelda“?",
   "answers": [
    "Link",
    "Zelda",
@@ -50449,7 +50449,7 @@
  },
  {
   "category": "igre",
-  "question": "Koji je zagrebački studio stvorio „Serious Sam” i „The Talos Principle”?",
+  "question": "Koji je zagrebački studio stvorio „Serious Sam“ i „The Talos Principle“?",
   "answers": [
    "Croteam",
    "Nanobit",
@@ -50916,7 +50916,7 @@
    "zlatna obala"
   ],
   "correct": 0,
-  "explanation": "Španjolsko ime znači „anđeli”."
+  "explanation": "Španjolsko ime znači „anđeli“."
  },
  {
   "category": "cinjenice",
@@ -51326,7 +51326,7 @@
  },
  {
   "category": "disney",
-  "question": "O kome se, prema poznatoj pjesmi iz Encanta, „ne priča”?",
+  "question": "O kome se, prema poznatoj pjesmi iz Encanta, „ne priča“?",
   "answers": [
    "Brunu",
    "Mirabel",
@@ -51419,7 +51419,7 @@
  },
  {
   "category": "disney",
-  "question": "Koja je Zlatokosina (Tangled) zla „majka”?",
+  "question": "Koja je Zlatokosina (Tangled) zla „majka“?",
   "answers": [
    "Gothel",
    "Ursula",
@@ -51939,7 +51939,7 @@
  {
   "category": "rukomet",
   "type": "upis",
-  "question": "Kako se zove prostor na 6 m oko gola u koji smije samo vratar?",
+  "question": "Kako se zove prostor na 6 m oko gola u koji smije ući samo vratar?",
   "answers": [
    "vratarov prostor",
    "golmanov prostor",
@@ -52161,14 +52161,14 @@
  },
  {
   "category": "zenski",
-  "question": "Koja je dizajnerica 1926. proslavila „malu crnu haljinu”?",
+  "question": "Koja je dizajnerica 1926. proslavila „malu crnu haljinu“?",
   "answers": [
    "Coco Chanel",
    "Elsa Schiaparelli",
    "Mary Quant"
   ],
   "correct": 0,
-  "explanation": "Vogue ju je nazvao „Chanelovim Fordom”, jer ju je svatko mogao nositi.",
+  "explanation": "Vogue ju je nazvao „Chanelovim Fordom“, jer ju je svatko mogao nositi.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -52195,7 +52195,7 @@
  },
  {
   "category": "zenski",
-  "question": "Koji je dizajner 1966. predstavio ženski smoking „Le Smoking”?",
+  "question": "Koji je dizajner 1966. predstavio ženski smoking „Le Smoking“?",
   "answers": [
    "Yves Saint Laurent",
    "Karl Lagerfeld",
@@ -52263,7 +52263,7 @@
  },
  {
   "category": "zenski",
-  "question": "Koja je britanska dizajnerica bila „majka punka”?",
+  "question": "Koja je britanska dizajnerica bila „majka punka“?",
   "answers": [
    "Vivienne Westwood",
    "Stella McCartney",
@@ -52341,7 +52341,7 @@
  },
  {
   "category": "zenski",
-  "question": "Što znači „haute couture”?",
+  "question": "Što znači „haute couture“?",
   "answers": [
    "visoko krojaštvo, odjeća šivana po mjeri",
    "konfekcija",
@@ -52521,7 +52521,7 @@
  },
  {
   "category": "zenski",
-  "question": "Koji je proizvod za lice nastao od „blemish balm”?",
+  "question": "Koji je proizvod za lice nastao od „blemish balm“?",
   "answers": [
    "BB krema",
    "CC krema",
@@ -52602,7 +52602,7 @@
  {
   "category": "zenski",
   "type": "upis",
-  "question": "Kako se zove mjesto gdje modeli hodaju na reviji (engleska riječ)?",
+  "question": "Kako se zove mjesto gdje modeli hodaju na reviji?",
   "answers": [
    "pista",
    "modna pista",
@@ -53522,7 +53522,7 @@
   "type": "istina",
   "question": "Novorođenče ima više kostiju od odrasle osobe.",
   "correct": true,
-  "explanation": "Točno. Beba ima oko 300 kostiju, a neke se kasnije srastu."
+  "explanation": "Točno. Beba ima oko 300 kostiju, a neke kasnije srastu."
  },
  {
   "category": "zdravlje",
@@ -53743,18 +53743,18 @@
  },
  {
   "category": "jezici",
-  "question": "Kako se na njemačkom kaže „hvala”?",
+  "question": "Kako se na njemačkom kaže „hvala“?",
   "answers": [
    "Danke",
    "Bitte",
    "Grazie"
   ],
   "correct": 0,
-  "explanation": "„Bitte” znači „molim”."
+  "explanation": "„Bitte“ znači „molim“."
  },
  {
   "category": "jezici",
-  "question": "Kako se na talijanskom kaže „hvala”?",
+  "question": "Kako se na talijanskom kaže „hvala“?",
   "answers": [
    "Grazie",
    "Gracias",
@@ -53764,29 +53764,29 @@
  },
  {
   "category": "jezici",
-  "question": "Kako se na španjolskom kaže „hvala”?",
+  "question": "Kako se na španjolskom kaže „hvala“?",
   "answers": [
    "Gracias",
    "Grazie",
    "Obrigado"
   ],
   "correct": 0,
-  "explanation": "„Obrigado” je portugalski."
+  "explanation": "„Obrigado“ je portugalski."
  },
  {
   "category": "jezici",
-  "question": "Kako se na francuskom kaže „dobar dan”?",
+  "question": "Kako se na francuskom kaže „dobar dan“?",
   "answers": [
    "Bonjour",
    "Bonsoir",
    "Buongiorno"
   ],
   "correct": 0,
-  "explanation": "„Bonsoir” znači „dobra večer”."
+  "explanation": "„Bonsoir“ znači „dobra večer“."
  },
  {
   "category": "jezici",
-  "question": "Što na talijanskom znači „burro”?",
+  "question": "Što na talijanskom znači „burro“?",
   "answers": [
    "maslac",
    "magarac",
@@ -53797,14 +53797,14 @@
  },
  {
   "category": "jezici",
-  "question": "Što na španjolskom znači „embarazada”?",
+  "question": "Što na španjolskom znači „embarazada“?",
   "answers": [
    "trudna",
    "posramljena",
    "zaručena"
   ],
   "correct": 0,
-  "explanation": "Posramljen se kaže „avergonzado”."
+  "explanation": "Posramljen se kaže „avergonzado“."
  },
  {
   "category": "jezici",
@@ -53881,7 +53881,7 @@
  },
  {
   "category": "jezici",
-  "question": "Iz kojeg je jezika riječ „robot”?",
+  "question": "Iz kojeg je jezika riječ „robot“?",
   "answers": [
    "iz češkog",
    "iz ruskog",
@@ -53892,25 +53892,25 @@
  },
  {
   "category": "jezici",
-  "question": "Iz kojeg je jezika riječ „tsunami”?",
+  "question": "Iz kojeg je jezika riječ „tsunami“?",
   "answers": [
    "iz japanskog",
    "iz havajskog",
    "iz indonezijskog"
   ],
   "correct": 0,
-  "explanation": "Znači „lučki val”."
+  "explanation": "Znači „lučki val“."
  },
  {
   "category": "jezici",
-  "question": "Iz kojeg je jezika riječ „safari”?",
+  "question": "Iz kojeg je jezika riječ „safari“?",
   "answers": [
    "iz svahilija",
    "iz arapskog",
    "iz engleskog"
   ],
   "correct": 0,
-  "explanation": "Znači „putovanje”."
+  "explanation": "Znači „putovanje“."
  },
  {
   "category": "jezici",
@@ -53934,7 +53934,7 @@
  },
  {
   "category": "jezici",
-  "question": "Kako se na njemačkom kaže „ponedjeljak”?",
+  "question": "Kako se na njemačkom kaže „ponedjeljak“?",
   "answers": [
    "Montag",
    "Sonntag",
@@ -53945,7 +53945,7 @@
  },
  {
   "category": "jezici",
-  "question": "Koji je broj „tre” na talijanskom?",
+  "question": "Koji je broj „tre“ na talijanskom?",
   "answers": [
    "3",
    "13",
@@ -53955,7 +53955,7 @@
  },
  {
   "category": "jezici",
-  "question": "Što znači latinska izreka „carpe diem”?",
+  "question": "Što znači latinska izreka „carpe diem“?",
   "answers": [
    "iskoristi dan",
    "znanje je moć",
@@ -53965,7 +53965,7 @@
  },
  {
   "category": "jezici",
-  "question": "Što znači latinski izraz „veni, vidi, vici”?",
+  "question": "Što znači latinski izraz „veni, vidi, vici“?",
   "answers": [
    "dođoh, vidjeh, pobijedih",
    "živio, volio, umro",
@@ -53977,16 +53977,16 @@
  {
   "category": "jezici",
   "type": "istina",
-  "question": "Riječ „Kindergarten” (dječji vrtić) je iz njemačkog.",
+  "question": "Riječ „Kindergarten“ (dječji vrtić) je iz njemačkog.",
   "correct": true,
-  "explanation": "Točno. Doslovno znači „dječji vrt”."
+  "explanation": "Točno. Doslovno znači „dječji vrt“."
  },
  {
   "category": "jezici",
   "type": "istina",
-  "question": "Na portugalskom „obrigado” znači „hvala”.",
+  "question": "Na portugalskom „obrigado“ znači „hvala“.",
   "correct": true,
-  "explanation": "Točno. Žene kažu „obrigada”."
+  "explanation": "Točno. Žene kažu „obrigada“."
  },
  {
   "category": "jezici",
@@ -54000,12 +54000,12 @@
   "type": "istina",
   "question": "Mađarski je srodan finskom.",
   "correct": true,
-  "explanation": "Točno. Oba pripadaju ugro-finskim jezicima."
+  "explanation": "Točno. Oba pripadaju ugrofinskim jezicima."
  },
  {
   "category": "jezici",
   "type": "upis",
-  "question": "Kako se na talijanskom kaže „ljubav”?",
+  "question": "Kako se na talijanskom kaže „ljubav“?",
   "answers": [
    "amore"
   ]
@@ -54013,7 +54013,7 @@
  {
   "category": "jezici",
   "type": "upis",
-  "question": "Kako se na njemačkom kaže „voda”?",
+  "question": "Kako se na njemačkom kaže „voda“?",
   "answers": [
    "Wasser"
   ]
@@ -54021,7 +54021,7 @@
  {
   "category": "jezici",
   "type": "upis",
-  "question": "Kako se na španjolskom kaže „prijatelj”?",
+  "question": "Kako se na španjolskom kaže „prijatelj“?",
   "answers": [
    "amigo"
   ]
@@ -54029,7 +54029,7 @@
  {
   "category": "jezici",
   "type": "uljez",
-  "question": "Koja riječ ne znači „hvala”?",
+  "question": "Koja riječ ne znači „hvala“?",
   "answers": [
    "Danke",
    "Merci",
@@ -54037,7 +54037,7 @@
    "Hola"
   ],
   "correct": 3,
-  "explanation": "Hola znači „bok” na španjolskom."
+  "explanation": "Hola znači „bok“ na španjolskom."
  },
  {
   "category": "jezici",
@@ -54067,7 +54067,7 @@
  {
   "category": "jezici",
   "type": "spoji",
-  "question": "Spoji „dobar dan” i jezik.",
+  "question": "Spoji „dobar dan“ i jezik.",
   "pairs": [
    [
     "Buongiorno",
@@ -54237,29 +54237,29 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači engleska riječ „library”?",
+  "question": "Što znači engleska riječ „library“?",
   "answers": [
    "knjižnica",
    "knjižara",
    "laboratorij"
   ],
   "correct": 0,
-  "explanation": "Knjižara je „bookshop” ili „bookstore”."
+  "explanation": "Knjižara je „bookshop“ ili „bookstore“."
  },
  {
   "category": "engleski",
-  "question": "Što znači engleska riječ „chicken”?",
+  "question": "Što znači engleska riječ „chicken“?",
   "answers": [
    "piletina, kokoš",
    "kuhinja",
    "brada"
   ],
   "correct": 0,
-  "explanation": "Kuhinja je „kitchen”."
+  "explanation": "Kuhinja je „kitchen“."
  },
  {
   "category": "engleski",
-  "question": "Što znači „kitchen”?",
+  "question": "Što znači „kitchen“?",
   "answers": [
    "kuhinja",
    "piletina",
@@ -54269,7 +54269,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači „busy”?",
+  "question": "Što znači „busy“?",
   "answers": [
    "zauzet",
    "autobus",
@@ -54279,7 +54279,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači „lazy”?",
+  "question": "Što znači „lazy“?",
   "answers": [
    "lijen",
    "lagan",
@@ -54289,29 +54289,29 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači „cheap”?",
+  "question": "Što znači „cheap“?",
   "answers": [
    "jeftin",
    "skup",
    "čist"
   ],
   "correct": 0,
-  "explanation": "Skup je „expensive”."
+  "explanation": "Skup je „expensive“."
  },
  {
   "category": "engleski",
-  "question": "Što znači „weather”?",
+  "question": "Što znači „weather“?",
   "answers": [
    "vrijeme (meteorološko)",
    "je li",
    "perje"
   ],
   "correct": 0,
-  "explanation": "„Whether” znači „je li”, a perje je „feathers”."
+  "explanation": "„Whether“ znači „je li“, a perje je „feathers“."
  },
  {
   "category": "engleski",
-  "question": "Što znači „grateful”?",
+  "question": "Što znači „grateful“?",
   "answers": [
    "zahvalan",
    "sjajan",
@@ -54321,18 +54321,18 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači „borrow”?",
+  "question": "Što znači „borrow“?",
   "answers": [
    "posuditi (od nekoga)",
    "posuditi (nekome)",
    "kupiti"
   ],
   "correct": 0,
-  "explanation": "Posuditi nekome je „lend”."
+  "explanation": "Posuditi nekome je „lend“."
  },
  {
   "category": "engleski",
-  "question": "Što znači „lend”?",
+  "question": "Što znači „lend“?",
   "answers": [
    "posuditi nekome",
    "posuditi od nekoga",
@@ -54342,7 +54342,7 @@
  },
  {
   "category": "engleski",
-  "question": "Kako se na engleskom kaže „jučer”?",
+  "question": "Kako se na engleskom kaže „jučer“?",
   "answers": [
    "yesterday",
    "tomorrow",
@@ -54352,7 +54352,7 @@
  },
  {
   "category": "engleski",
-  "question": "Kako se na engleskom kaže „prekosutra”?",
+  "question": "Kako se na engleskom kaže „prekosutra“?",
   "answers": [
    "the day after tomorrow",
    "the day before yesterday",
@@ -54362,7 +54362,7 @@
  },
  {
   "category": "engleski",
-  "question": "Kako se na engleskom kaže „žlica”?",
+  "question": "Kako se na engleskom kaže „žlica“?",
   "answers": [
    "spoon",
    "fork",
@@ -54372,7 +54372,7 @@
  },
  {
   "category": "engleski",
-  "question": "Kako se na engleskom kaže „kišobran”?",
+  "question": "Kako se na engleskom kaže „kišobran“?",
   "answers": [
    "umbrella",
    "raincoat",
@@ -54382,7 +54382,7 @@
  },
  {
   "category": "engleski",
-  "question": "Kako se na engleskom kaže „rođendan”?",
+  "question": "Kako se na engleskom kaže „rođendan“?",
   "answers": [
    "birthday",
    "holiday",
@@ -54392,7 +54392,7 @@
  },
  {
   "category": "engleski",
-  "question": "Kako se na engleskom kaže „zubar”?",
+  "question": "Kako se na engleskom kaže „zubar“?",
   "answers": [
    "dentist",
    "doctor",
@@ -54402,7 +54402,7 @@
  },
  {
   "category": "engleski",
-  "question": "Kako se na engleskom kaže „srijeda”?",
+  "question": "Kako se na engleskom kaže „srijeda“?",
   "answers": [
    "Wednesday",
    "Thursday",
@@ -54412,7 +54412,7 @@
  },
  {
   "category": "engleski",
-  "question": "Kako se na engleskom kaže „veljača”?",
+  "question": "Kako se na engleskom kaže „veljača“?",
   "answers": [
    "February",
    "January",
@@ -54422,51 +54422,51 @@
  },
  {
   "category": "engleski",
-  "question": "Što na engleskom znači „eventually”?",
+  "question": "Što na engleskom znači „eventually“?",
   "answers": [
    "na kraju",
    "eventualno",
    "povremeno"
   ],
   "correct": 0,
-  "explanation": "Eventualno je „possibly”."
+  "explanation": "Eventualno je „possibly“."
  },
  {
   "category": "engleski",
-  "question": "Što na engleskom znači „actually”?",
+  "question": "Što na engleskom znači „actually“?",
   "answers": [
    "zapravo",
    "trenutačno",
    "aktualno"
   ],
   "correct": 0,
-  "explanation": "Trenutačno je „currently”."
+  "explanation": "Trenutačno je „currently“."
  },
  {
   "category": "engleski",
-  "question": "Što na engleskom znači „sympathetic”?",
+  "question": "Što na engleskom znači „sympathetic“?",
   "answers": [
    "suosjećajan",
    "simpatičan",
    "sumnjiv"
   ],
   "correct": 0,
-  "explanation": "Simpatičan je „nice” ili „likeable”."
+  "explanation": "Simpatičan je „nice“ ili „likeable“."
  },
  {
   "category": "engleski",
-  "question": "Što na engleskom znači „gymnasium” (gym)?",
+  "question": "Što na engleskom znači „gymnasium“ (gym)?",
   "answers": [
    "teretana, dvorana",
    "gimnazija",
    "gimnastika"
   ],
   "correct": 0,
-  "explanation": "Gimnazija je „grammar school” ili „high school”."
+  "explanation": "Gimnazija je „grammar school“ ili „high school“."
  },
  {
   "category": "engleski",
-  "question": "Što na engleskom znači „novel”?",
+  "question": "Što na engleskom znači „novel“?",
   "answers": [
    "roman",
    "novela",
@@ -54476,7 +54476,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što na engleskom znači „magazine”?",
+  "question": "Što na engleskom znači „magazine“?",
   "answers": [
    "časopis",
    "trgovina",
@@ -54486,7 +54486,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što na engleskom znači „pathetic”?",
+  "question": "Što na engleskom znači „pathetic“?",
   "answers": [
    "jadan, bijedan",
    "patetičan, ganutljiv",
@@ -54496,18 +54496,18 @@
  },
  {
   "category": "engleski",
-  "question": "Koji je oblik prošlog vremena glagola „think”?",
+  "question": "Koji je oblik prošlog vremena glagola „think“?",
   "answers": [
    "thought",
    "thinked",
    "taught"
   ],
   "correct": 0,
-  "explanation": "„Taught” je od glagola „teach”."
+  "explanation": "„Taught“ je od glagola „teach“."
  },
  {
   "category": "engleski",
-  "question": "Koji je particip glagola „eat”?",
+  "question": "Koji je particip glagola „eat“?",
   "answers": [
    "eaten",
    "ate",
@@ -54518,7 +54518,7 @@
  },
  {
   "category": "engleski",
-  "question": "Koji je particip glagola „swim”?",
+  "question": "Koji je particip glagola „swim“?",
   "answers": [
    "swum",
    "swam",
@@ -54529,7 +54529,7 @@
  },
  {
   "category": "engleski",
-  "question": "Koja je množina riječi „child”?",
+  "question": "Koja je množina riječi „child“?",
   "answers": [
    "children",
    "childs",
@@ -54539,7 +54539,7 @@
  },
  {
   "category": "engleski",
-  "question": "Koja je množina riječi „mouse”?",
+  "question": "Koja je množina riječi „mouse“?",
   "answers": [
    "mice",
    "mouses",
@@ -54549,7 +54549,7 @@
  },
  {
   "category": "engleski",
-  "question": "Koja je množina riječi „tooth”?",
+  "question": "Koja je množina riječi „tooth“?",
   "answers": [
    "teeth",
    "tooths",
@@ -54559,7 +54559,7 @@
  },
  {
   "category": "engleski",
-  "question": "Koja je množina riječi „sheep”?",
+  "question": "Koja je množina riječi „sheep“?",
   "answers": [
    "sheep",
    "sheeps",
@@ -54570,7 +54570,7 @@
  },
  {
   "category": "engleski",
-  "question": "Koja je množina riječi „woman”?",
+  "question": "Koja je množina riječi „woman“?",
   "answers": [
    "women",
    "womans",
@@ -54580,7 +54580,7 @@
  },
  {
   "category": "engleski",
-  "question": "Koji član ide ispred riječi „hour”: „a” ili „an”?",
+  "question": "Koji član ide ispred riječi „hour“: „a“ ili „an“?",
   "answers": [
    "an",
    "a",
@@ -54591,18 +54591,18 @@
  },
  {
   "category": "engleski",
-  "question": "Koji član ide ispred riječi „university”?",
+  "question": "Koji član ide ispred riječi „university“?",
   "answers": [
    "a",
    "an",
    "nijedan"
   ],
   "correct": 0,
-  "explanation": "Izgovara se „ju-”, dakle suglasnikom: a university."
+  "explanation": "Izgovara se „ju-“, dakle suglasnikom: a university."
  },
  {
   "category": "engleski",
-  "question": "Koji je komparativ pridjeva „good”?",
+  "question": "Koji je komparativ pridjeva „good“?",
   "answers": [
    "better",
    "gooder",
@@ -54613,7 +54613,7 @@
  },
  {
   "category": "engleski",
-  "question": "Koji je superlativ pridjeva „bad”?",
+  "question": "Koji je superlativ pridjeva „bad“?",
   "answers": [
    "the worst",
    "the baddest",
@@ -54631,7 +54631,7 @@
    "She not likes coffee."
   ],
   "correct": 0,
-  "explanation": "U 3. licu jednine koristi se „does”."
+  "explanation": "U 3. licu jednine koristi se „does“."
  },
  {
   "category": "engleski",
@@ -54642,22 +54642,22 @@
    "I am living here since 2010."
   ],
   "correct": 0,
-  "explanation": "Uz „since” za radnju koja traje do danas koristi se present perfect."
+  "explanation": "Uz „since“ za radnju koja traje do danas koristi se present perfect."
  },
  {
   "category": "engleski",
-  "question": "Dovrši: „If I ___ you, I would study more.”",
+  "question": "Dovrši: „If I ___ you, I would study more.“",
   "answers": [
    "were",
    "am",
    "will be"
   ],
   "correct": 0,
-  "explanation": "U drugom kondicionalu koristi se „were” za sva lica."
+  "explanation": "U drugom kondicionalu koristi se „were“ za sva lica."
  },
  {
   "category": "engleski",
-  "question": "Dovrši: „I'm interested ___ music.”",
+  "question": "Dovrši: „I'm interested ___ music.“",
   "answers": [
    "in",
    "on",
@@ -54667,7 +54667,7 @@
  },
  {
   "category": "engleski",
-  "question": "Dovrši: „She is good ___ maths.”",
+  "question": "Dovrši: „She is good ___ maths.“",
   "answers": [
    "at",
    "in",
@@ -54677,18 +54677,18 @@
  },
  {
   "category": "engleski",
-  "question": "Dovrši: „We met ___ Monday.”",
+  "question": "Dovrši: „We met ___ Monday.“",
   "answers": [
    "on",
    "in",
    "at"
   ],
   "correct": 0,
-  "explanation": "Uz dane se koristi „on”, uz mjesece „in”, a uz sate „at”."
+  "explanation": "Uz dane se koristi „on“, uz mjesece „in“, a uz sate „at“."
  },
  {
   "category": "engleski",
-  "question": "Dovrši: „The meeting starts ___ 9 o'clock.”",
+  "question": "Dovrši: „The meeting starts ___ 9 o'clock.“",
   "answers": [
    "at",
    "on",
@@ -54698,14 +54698,14 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači „their”?",
+  "question": "Što znači „their“?",
   "answers": [
    "njihov",
    "tamo",
    "oni su"
   ],
   "correct": 0,
-  "explanation": "„There” znači „tamo”, a „they're” je „they are”."
+  "explanation": "„There“ znači „tamo“, a „they're“ je „they are“."
  },
  {
   "category": "engleski",
@@ -54716,11 +54716,11 @@
    "Its' raining."
   ],
   "correct": 0,
-  "explanation": "„It's” je skraćeno od „it is”, a „its” znači „njegov” za stvari."
+  "explanation": "„It's“ je skraćeno od „it is“, a „its“ znači „njegov“ za stvari."
  },
  {
   "category": "engleski",
-  "question": "Što znači frazalni glagol „give up”?",
+  "question": "Što znači frazalni glagol „give up“?",
   "answers": [
    "odustati",
    "pokloniti",
@@ -54730,18 +54730,18 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači „look after”?",
+  "question": "Što znači „look after“?",
   "answers": [
    "brinuti se o nekome",
    "tražiti",
    "gledati unatrag"
   ],
   "correct": 0,
-  "explanation": "Tražiti je „look for”."
+  "explanation": "Tražiti je „look for“."
  },
  {
   "category": "engleski",
-  "question": "Što znači „turn down” (a offer)?",
+  "question": "Što znači „turn down“ (an offer)?",
   "answers": [
    "odbiti",
    "prihvatiti",
@@ -54751,7 +54751,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači „find out”?",
+  "question": "Što znači „find out“?",
   "answers": [
    "saznati",
    "izgubiti",
@@ -54761,7 +54761,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači „run out of” (milk)?",
+  "question": "Što znači „run out of“ (milk)?",
   "answers": [
    "ostati bez",
    "pobjeći s",
@@ -54771,7 +54771,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači idiom „It's raining cats and dogs”?",
+  "question": "Što znači idiom „It's raining cats and dogs“?",
   "answers": [
    "pada jaka kiša",
    "životinje su pobjegle",
@@ -54781,7 +54781,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači idiom „a piece of cake”?",
+  "question": "Što znači idiom „a piece of cake“?",
   "answers": [
    "vrlo lako",
    "komad torte",
@@ -54791,7 +54791,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači idiom „to cost an arm and a leg”?",
+  "question": "Što znači idiom „to cost an arm and a leg“?",
   "answers": [
    "biti jako skupo",
    "biti opasno",
@@ -54801,7 +54801,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači idiom „to hit the books”?",
+  "question": "Što znači idiom „to hit the books“?",
   "answers": [
    "ozbiljno učiti",
    "baciti knjige",
@@ -54811,7 +54811,7 @@
  },
  {
   "category": "engleski",
-  "question": "Kako Amerikanci kažu za britanski „biscuit”?",
+  "question": "Kako Amerikanci kažu za britanski „biscuit“?",
   "answers": [
    "cookie",
    "cracker",
@@ -54821,18 +54821,18 @@
  },
  {
   "category": "engleski",
-  "question": "Što Britanci zovu „chips”, a Amerikanci „French fries”?",
+  "question": "Što Britanci zovu „chips“, a Amerikanci „French fries“?",
   "answers": [
    "pomfrit",
    "čips",
    "kreker"
   ],
   "correct": 0,
-  "explanation": "Čips je u Britaniji „crisps”, a u SAD-u „chips”."
+  "explanation": "Čips je u Britaniji „crisps“, a u SAD-u „chips“."
  },
  {
   "category": "engleski",
-  "question": "Kako se britanski „autumn” kaže na američkom engleskom?",
+  "question": "Kako se britanski „autumn“ kaže na američkom engleskom?",
   "answers": [
    "fall",
    "winter",
@@ -54842,7 +54842,7 @@
  },
  {
   "category": "engleski",
-  "question": "Kako se piše „boja” na britanskom engleskom?",
+  "question": "Kako se piše „boja“ na britanskom engleskom?",
   "answers": [
    "colour",
    "color",
@@ -54854,16 +54854,16 @@
  {
   "category": "engleski",
   "type": "istina",
-  "question": "„Advice” je nebrojiva imenica, pa se ne kaže „an advice”.",
+  "question": "„Advice“ je nebrojiva imenica, pa se ne kaže „an advice“.",
   "correct": true,
-  "explanation": "Točno. Kaže se „a piece of advice”."
+  "explanation": "Točno. Kaže se „a piece of advice“."
  },
  {
   "category": "engleski",
   "type": "istina",
-  "question": "Množina riječi „information” je „informations”.",
+  "question": "Množina riječi „information“ je „informations“.",
   "correct": false,
-  "explanation": "Netočno. „Information” je nebrojiva imenica."
+  "explanation": "Netočno. „Information“ je nebrojiva imenica."
  },
  {
   "category": "engleski",
@@ -54875,21 +54875,21 @@
  {
   "category": "engleski",
   "type": "istina",
-  "question": "„I” (ja) se u engleskom uvijek piše velikim slovom.",
+  "question": "„I“ (ja) se u engleskom uvijek piše velikim slovom.",
   "correct": true,
   "explanation": "Točno, gdje god stajalo u rečenici."
  },
  {
   "category": "engleski",
   "type": "istina",
-  "question": "„Fun” i „funny” znače isto.",
+  "question": "„Fun“ i „funny“ znače isto.",
   "correct": false,
-  "explanation": "Netočno. „Fun” je zabavno, a „funny” smiješno."
+  "explanation": "Netočno. „Fun“ je zabavno, a „funny“ smiješno."
  },
  {
   "category": "engleski",
   "type": "upis",
-  "question": "Napiši množinu riječi „foot”.",
+  "question": "Napiši množinu riječi „foot“.",
   "answers": [
    "feet"
   ]
@@ -54897,7 +54897,7 @@
  {
   "category": "engleski",
   "type": "upis",
-  "question": "Napiši suprotnost riječi „old” (kad govorimo o ljudima).",
+  "question": "Napiši suprotnost riječi „old“ (kad govorimo o ljudima).",
   "answers": [
    "young"
   ]
@@ -55011,7 +55011,7 @@
  {
   "category": "engleski",
   "type": "redom",
-  "question": "Poredaj oblike glagola „write”.",
+  "question": "Poredaj oblike glagola „write“.",
   "items": [
    "write",
    "wrote",
@@ -55021,7 +55021,7 @@
  {
   "category": "engleski",
   "type": "redom",
-  "question": "Poredaj od „najmanje” prema „najviše”.",
+  "question": "Poredaj od „najmanje“ prema „najviše“.",
   "items": [
    "never",
    "sometimes",
@@ -55032,7 +55032,7 @@
  {
   "category": "engleski",
   "type": "vise",
-  "question": "Koja riječ ima više slova: „Wednesday” ili „Thursday”?",
+  "question": "Koja riječ ima više slova: „Wednesday“ ili „Thursday“?",
   "answers": [
    "Wednesday",
    "Thursday"
@@ -55218,7 +55218,7 @@
  },
  {
   "category": "got",
-  "question": "Koja kuća ima geslo „Winter Is Coming”?",
+  "question": "Koja kuća ima geslo „Winter Is Coming“?",
   "answers": [
    "Stark",
    "Lannister",
@@ -55228,7 +55228,7 @@
  },
  {
   "category": "got",
-  "question": "Koja kuća ima geslo „Hear Me Roar”?",
+  "question": "Koja kuća ima geslo „Hear Me Roar“?",
   "answers": [
    "Lannister",
    "Baratheon",
@@ -55238,7 +55238,7 @@
  },
  {
   "category": "got",
-  "question": "Koja kuća ima geslo „Fire and Blood”?",
+  "question": "Koja kuća ima geslo „Fire and Blood“?",
   "answers": [
    "Targaryen",
    "Martell",
@@ -55259,7 +55259,7 @@
  },
  {
   "category": "got",
-  "question": "Kako je pravo ime Jona Snowa?",
+  "question": "Koje je pravo ime Jona Snowa?",
   "answers": [
    "Aegon Targaryen",
    "Rhaegar Targaryen",
@@ -55361,14 +55361,14 @@
  },
  {
   "category": "got",
-  "question": "Što znači „Valar morghulis”?",
+  "question": "Što znači „Valar morghulis“?",
   "answers": [
    "svi ljudi moraju umrijeti",
    "zima dolazi",
    "vatra i krv"
   ],
   "correct": 0,
-  "explanation": "Odgovor je „Valar dohaeris”, svi ljudi moraju služiti."
+  "explanation": "Odgovor je „Valar dohaeris“, svi ljudi moraju služiti."
  },
  {
   "category": "got",
@@ -55393,7 +55393,7 @@
  },
  {
   "category": "got",
-  "question": "Kako se zove nadimak Petyra Baelisha?",
+  "question": "Koji je nadimak Petyra Baelisha?",
   "answers": [
    "Mali prst",
    "Pauk",
@@ -55492,7 +55492,7 @@
  {
   "category": "got",
   "type": "istina",
-  "question": "Tyrion je rekao: „Ja pijem i znam stvari.”",
+  "question": "Tyrion je rekao: „Ja pijem i znam stvari.“",
   "correct": true,
   "explanation": "Točno."
  },
@@ -55904,7 +55904,7 @@
  },
  {
   "category": "gastro",
-  "question": "Kako se zovu sinjske „sarme” od kiselog kupusa i mesa?",
+  "question": "Kako se zovu sinjske „sarme“ od kiselog kupusa i mesa?",
   "answers": [
    "arambašići",
    "ćufte",
@@ -56118,7 +56118,7 @@
  {
   "category": "gastro",
   "type": "redom",
-  "question": "Poredaj od sjevera prema jugu kraj gdje se uzgaja sorta.",
+  "question": "Poredaj sorte prema kraju uzgoja, od sjevera prema jugu.",
   "items": [
    "škrlet (Moslavina)",
    "žlahtina (Krk)",
@@ -56226,7 +56226,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je autor romana „Zlatarovo zlato” (1871.)?",
+  "question": "Tko je autor romana „Zlatarovo zlato“ (1871.)?",
   "answers": [
    "August Šenoa",
    "Eugen Kumičić",
@@ -56238,7 +56238,7 @@
  },
  {
   "category": "matura",
-  "question": "Kojem književnom razdoblju pripada roman „U registraturi” Ante Kovačića?",
+  "question": "Kojem književnom razdoblju pripada roman „U registraturi“ Ante Kovačića?",
   "answers": [
    "realizmu",
    "romantizmu",
@@ -56250,7 +56250,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je napisao zbirku „Lirika” (1912.) i pjesmu „Tajanstvo”?",
+  "question": "Tko je napisao zbirku „Lirika“ (1912.) i pjesmu „Tajanstvo“?",
   "answers": [
    "Antun Gustav Matoš",
    "Tin Ujević",
@@ -56285,7 +56285,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je autor epa „Osman”?",
+  "question": "Tko je autor epa „Osman“?",
   "answers": [
    "Ivan Gundulić",
    "Marin Držić",
@@ -56319,7 +56319,7 @@
  },
  {
   "category": "matura",
-  "question": "Što je „Ribanje i ribarsko prigovaranje” Petra Hektorovića po vrsti?",
+  "question": "Što je „Ribanje i ribarsko prigovaranje“ Petra Hektorovića po vrsti?",
   "answers": [
    "ribarska ekloga (putopisna poslanica)",
    "povijesni ep",
@@ -56330,7 +56330,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je napisao roman „Povratak Filipa Latinovicza” (1932.)?",
+  "question": "Tko je napisao roman „Povratak Filipa Latinovicza“ (1932.)?",
   "answers": [
    "Miroslav Krleža",
    "Ivo Andrić",
@@ -56352,7 +56352,7 @@
  },
  {
   "category": "matura",
-  "question": "Kojem razdoblju pripada roman „Kiklop” Ranka Marinkovića?",
+  "question": "Kojem razdoblju pripada roman „Kiklop“ Ranka Marinkovića?",
   "answers": [
    "modernizmu (poslijeratna proza)",
    "realizmu",
@@ -56364,19 +56364,19 @@
  },
  {
   "category": "matura",
-  "question": "Tko je autor zbirke pjesama „Ognji i rože”?",
+  "question": "Tko je autor zbirke pjesama „Ognji i rože“?",
   "answers": [
    "Ivan Goran Kovačić",
    "Dobriša Cesarić",
    "Dragutin Tadijanović"
   ],
   "correct": 0,
-  "explanation": "Kovačić je napisao i poemu „Jama”.",
+  "explanation": "Kovačić je napisao i poemu „Jama“.",
   "label": "🎓 Matura"
  },
  {
   "category": "matura",
-  "question": "Tko je napisao pjesmu „Mrtvi kapitali”?",
+  "question": "Tko je napisao pjesmu „Mrtvi kapitali“?",
   "answers": [
    "Silvije Strahimir Kranjčević",
    "Antun Branko Šimić",
@@ -56398,7 +56398,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je dovršio Gundulićev „Osman” dopisavši 14. i 15. pjevanje?",
+  "question": "Tko je dovršio Gundulićev „Osman“ dopisavši 14. i 15. pjevanje?",
   "answers": [
    "Ivan Mažuranić",
    "Petar Preradović",
@@ -56409,7 +56409,7 @@
  },
  {
   "category": "matura",
-  "question": "Kojem razdoblju pripada „Smrt Smail-age Čengića”?",
+  "question": "Kojem razdoblju pripada „Smrt Smail-age Čengića“?",
   "answers": [
    "romantizmu (hrvatskom narodnom preporodu)",
    "baroku",
@@ -56421,7 +56421,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je napisao „Hamleta u selu Mrduša Donja”?",
+  "question": "Tko je napisao „Hamleta u selu Mrduša Donja“?",
   "answers": [
    "Ivo Brešan",
    "Slobodan Novak",
@@ -56432,7 +56432,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je autor romana „Zločin i kazna”?",
+  "question": "Tko je autor romana „Zločin i kazna“?",
   "answers": [
    "Fjodor Mihajlovič Dostojevski",
    "Lav Nikolajevič Tolstoj",
@@ -56443,7 +56443,7 @@
  },
  {
   "category": "matura",
-  "question": "Kako se zove glavni lik Flaubertova romana „Gospođa Bovary”?",
+  "question": "Kako se zove glavni lik Flaubertova romana „Gospođa Bovary“?",
   "answers": [
    "Emma",
    "Anna",
@@ -56454,7 +56454,7 @@
  },
  {
   "category": "matura",
-  "question": "Kojem razdoblju pripada Goetheov roman „Patnje mladog Werthera”?",
+  "question": "Kojem razdoblju pripada Goetheov roman „Patnje mladog Werthera“?",
   "answers": [
    "predromantizmu (Sturm und Drang)",
    "klasicizmu",
@@ -56465,7 +56465,7 @@
  },
  {
   "category": "matura",
-  "question": "Koje djelo započinje stihom „Usred puta našeg života”?",
+  "question": "Koje djelo započinje stihom „Usred puta našeg života“?",
   "answers": [
    "Božanstvena komedija",
    "Kanconijer",
@@ -56477,7 +56477,7 @@
  },
  {
   "category": "matura",
-  "question": "Kome je Petrarca posvetio „Kanconijer”?",
+  "question": "Kome je Petrarca posvetio „Kanconijer“?",
   "answers": [
    "Lauri",
    "Beatrice",
@@ -56489,7 +56489,7 @@
  },
  {
   "category": "matura",
-  "question": "Koliko novela sadrži Boccacciov „Dekameron”?",
+  "question": "Koliko novela sadrži Boccacciov „Dekameron“?",
   "answers": [
    "100",
    "10",
@@ -56501,7 +56501,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je napisao „Starac i more”?",
+  "question": "Tko je napisao „Starac i more“?",
   "answers": [
    "Ernest Hemingway",
    "John Steinbeck",
@@ -56534,7 +56534,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je autor drame „Čekajući Godota”?",
+  "question": "Tko je autor drame „Čekajući Godota“?",
   "answers": [
    "Samuel Beckett",
    "Eugène Ionesco",
@@ -56546,7 +56546,7 @@
  },
  {
   "category": "matura",
-  "question": "Kojem razdoblju pripada Molièreov „Škrtac”?",
+  "question": "Kojem razdoblju pripada Molièreov „Škrtac“?",
   "answers": [
    "klasicizmu",
    "renesansi",
@@ -56557,7 +56557,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je napisao roman „Stranac” s glavnim likom Meursaultom?",
+  "question": "Tko je napisao roman „Stranac“ s glavnim likom Meursaultom?",
   "answers": [
    "Albert Camus",
    "Jean-Paul Sartre",
@@ -56568,7 +56568,7 @@
  },
  {
   "category": "matura",
-  "question": "Koji pjesnik je autor zbirke „Cvjetovi zla”?",
+  "question": "Koji pjesnik je autor zbirke „Cvjetovi zla“?",
   "answers": [
    "Charles Baudelaire",
    "Arthur Rimbaud",
@@ -56579,7 +56579,7 @@
  },
  {
   "category": "matura",
-  "question": "Koja stilska figura je „blijedo crvenilo”, spoj suprotnih pojmova?",
+  "question": "Koja stilska figura je „blijedo crvenilo“, spoj suprotnih pojmova?",
   "answers": [
    "oksimoron",
    "metonimija",
@@ -56636,7 +56636,7 @@
  },
  {
   "category": "matura",
-  "question": "U rečenici „Pjevajući, šetao je gradom” riječ „pjevajući” je:",
+  "question": "U rečenici „Pjevajući, šetao je gradom“ riječ „pjevajući“ je:",
   "answers": [
    "glagolski prilog sadašnji",
    "glagolski pridjev radni",
@@ -56647,7 +56647,7 @@
  },
  {
   "category": "matura",
-  "question": "Koji je padež u rečenici „Pišem olovkom”?",
+  "question": "Koji je padež u rečenici „Pišem olovkom“?",
   "answers": [
    "instrumental",
    "lokativ",
@@ -56671,7 +56671,7 @@
  },
  {
   "category": "matura",
-  "question": "Koja je glasovna promjena u riječi „pjesnik” (pjesm + nik → pjesnik)?",
+  "question": "Koja je glasovna promjena u riječi „pjesnik“ (pjesm + nik → pjesnik)?",
   "answers": [
    "ispadanje suglasnika",
    "jednačenje po zvučnosti",
@@ -56683,7 +56683,7 @@
  },
  {
   "category": "matura",
-  "question": "Koja je glasovna promjena u obliku „junače” (vokativ od junak)?",
+  "question": "Koja je glasovna promjena u obliku „junače“ (vokativ od junak)?",
   "answers": [
    "palatalizacija",
    "sibilarizacija",
@@ -56695,7 +56695,7 @@
  },
  {
   "category": "matura",
-  "question": "Koja je glasovna promjena u obliku „junaci” (N mn.)?",
+  "question": "Koja je glasovna promjena u obliku „junaci“ (N mn.)?",
   "answers": [
    "sibilarizacija",
    "palatalizacija",
@@ -56707,7 +56707,7 @@
  },
  {
   "category": "matura",
-  "question": "Koje je hrvatsko narječje dobilo ime po upitnoj zamjenici „kaj”?",
+  "question": "Koje je hrvatsko narječje dobilo ime po upitnoj zamjenici „kaj“?",
   "answers": [
    "kajkavsko",
    "čakavsko",
@@ -56729,7 +56729,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je autor prvog hrvatskog rječnika „Dictionarium quinque nobilissimarum Europae linguarum” (1595.)?",
+  "question": "Tko je autor prvog hrvatskog rječnika „Dictionarium quinque nobilissimarum Europae linguarum“ (1595.)?",
   "answers": [
    "Faust Vrančić",
    "Bartol Kašić",
@@ -56741,7 +56741,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je napisao „Kratku osnovu horvatsko-slavenskoga pravopisanja” (1830.)?",
+  "question": "Tko je napisao „Kratku osnovu horvatsko-slavenskoga pravopisanja“ (1830.)?",
   "answers": [
    "Ljudevit Gaj",
    "Vjekoslav Babukić",
@@ -56762,7 +56762,7 @@
  {
   "category": "matura",
   "type": "upis",
-  "question": "Kako se zove Krležina drama o propasti obitelji kojoj je trostruki naziv „Gospoda...”?",
+  "question": "Kako se zove Krležina drama o propasti obitelji kojoj je trostruki naziv „Gospoda...“?",
   "answers": [
    "Glembajevi",
    "Gospoda Glembajevi"
@@ -56772,7 +56772,7 @@
  {
   "category": "matura",
   "type": "upis",
-  "question": "Tko je napisao roman „Tito Dorčić”?",
+  "question": "Tko je napisao roman „Tito Dorčić“?",
   "answers": [
    "Vjenceslav Novak",
    "Novak"
@@ -56782,21 +56782,21 @@
  {
   "category": "matura",
   "type": "istina",
-  "question": "Eugen Kumičić napisao je roman „Urota zrinsko-frankopanska”.",
+  "question": "Eugen Kumičić napisao je roman „Urota zrinsko-frankopanska“.",
   "correct": true,
   "label": "🎓 Matura"
  },
  {
   "category": "matura",
   "type": "istina",
-  "question": "Gundulićeve „Suze sina razmetnoga” pripadaju baroku.",
+  "question": "Gundulićeve „Suze sina razmetnoga“ pripadaju baroku.",
   "correct": true,
   "label": "🎓 Matura"
  },
  {
   "category": "matura",
   "type": "istina",
-  "question": "Marin Držić napisao je komediju „Skup”.",
+  "question": "Marin Držić napisao je komediju „Skup“.",
   "correct": true,
   "label": "🎓 Matura"
  },
@@ -56810,7 +56810,7 @@
  {
   "category": "matura",
   "type": "istina",
-  "question": "„Judita” je pisana u dvostruko rimovanom dvanaestercu.",
+  "question": "„Judita“ je pisana u dvostruko rimovanom dvanaestercu.",
   "correct": true,
   "explanation": "Marulić je koristio dvostruko rimovani dvanaesterac.",
   "label": "🎓 Matura"
@@ -56818,9 +56818,9 @@
  {
   "category": "matura",
   "type": "istina",
-  "question": "Kajkavsko narječje upitnu zamjenicu izriče kao „ča”.",
+  "question": "Kajkavsko narječje upitnu zamjenicu izriče kao „ča“.",
   "correct": false,
-  "explanation": "„Ča” je čakavsko, a kajkavsko „kaj”.",
+  "explanation": "„Ča“ je čakavsko, a kajkavsko „kaj“.",
   "label": "🎓 Matura"
  },
  {
@@ -57020,7 +57020,7 @@
   "category": "matura",
   "question": "Koji je ban u Hrvatskoj vladao od 1883. do 1903. i provodio mađarizaciju?",
   "answers": [
-   "Karoly Khuen-Héderváry",
+   "Károly Khuen-Héderváry",
    "Ivan Mažuranić",
    "Levin Rauch"
   ],
@@ -57227,7 +57227,7 @@
    "kod Leipziga"
   ],
   "correct": 0,
-  "explanation": "Leipzig 1813. je „Bitka naroda”.",
+  "explanation": "Leipzig 1813. je „Bitka naroda“.",
   "label": "🎓 Matura"
  },
  {
@@ -57334,7 +57334,7 @@
  },
  {
   "category": "matura",
-  "question": "Koji su sumerski klinasti zapisi najpoznatiji ep?",
+  "question": "Koji je najpoznatiji ep zapisan klinastim pismom?",
   "answers": [
    "Ep o Gilgamešu",
    "Ilijada",
@@ -57849,7 +57849,7 @@
  },
  {
   "category": "matura",
-  "question": "Koja krvna grupa je „univerzalni davatelj”?",
+  "question": "Koja krvna grupa je „univerzalni davatelj“?",
   "answers": [
    "0 negativna",
    "AB pozitivna",
@@ -57939,7 +57939,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je autor djela „Postanak vrsta” (1859.)?",
+  "question": "Tko je autor djela „Postanak vrsta“ (1859.)?",
   "answers": [
    "Charles Darwin",
    "Jean-Baptiste Lamarck",
@@ -58194,7 +58194,7 @@
  },
  {
   "category": "matura",
-  "question": "Koji je hrvatski fizičar i astronom autor „Teorije prirodne filozofije” (1758.)?",
+  "question": "Koji je hrvatski fizičar i astronom autor „Teorije prirodne filozofije“ (1758.)?",
   "answers": [
    "Ruđer Bošković",
    "Marin Getaldić",
@@ -58446,14 +58446,14 @@
  },
  {
   "category": "matura",
-  "question": "Tko je autor rečenice „Mislim, dakle jesam”?",
+  "question": "Tko je autor rečenice „Mislim, dakle jesam“?",
   "answers": [
    "René Descartes",
    "Immanuel Kant",
    "John Locke"
   ],
   "correct": 0,
-  "explanation": "Lat. „Cogito, ergo sum”.",
+  "explanation": "Lat. „Cogito, ergo sum“.",
   "label": "🎓 Matura"
  },
  {
@@ -58469,7 +58469,7 @@
  },
  {
   "category": "matura",
-  "question": "Koji je filozof rekao „Bog je mrtav”?",
+  "question": "Koji je filozof rekao „Bog je mrtav“?",
   "answers": [
    "Friedrich Nietzsche",
    "Søren Kierkegaard",
@@ -58480,7 +58480,7 @@
  },
  {
   "category": "matura",
-  "question": "Koji je predsokratovac tvrdio da je pralik svega voda?",
+  "question": "Koji je predsokratovac tvrdio da je pranačelo svega voda?",
   "answers": [
    "Tales",
    "Heraklit",
@@ -58492,7 +58492,7 @@
  },
  {
   "category": "matura",
-  "question": "Koji je filozof rekao „Sve teče” (panta rhei)?",
+  "question": "Koji je filozof rekao „Sve teče“ (panta rhei)?",
   "answers": [
    "Heraklit",
    "Parmenid",
@@ -58503,7 +58503,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je autor djela „Vladar” (Il Principe)?",
+  "question": "Tko je autor djela „Vladar“ (Il Principe)?",
   "answers": [
    "Niccolò Machiavelli",
    "Thomas More",
@@ -58514,7 +58514,7 @@
  },
  {
   "category": "matura",
-  "question": "Koji je hrvatski filozof iz Cresa autor „Nove sveopće filozofije” (1591.)?",
+  "question": "Koji je hrvatski filozof iz Cresa autor „Nove sveopće filozofije“ (1591.)?",
   "answers": [
    "Frane Petrić",
    "Matija Vlačić Ilirik",
@@ -58591,7 +58591,7 @@
  },
  {
   "category": "matura",
-  "question": "Koji je sociolog napisao „Protestantska etika i duh kapitalizma”?",
+  "question": "Koji je sociolog napisao „Protestantska etika i duh kapitalizma“?",
   "answers": [
    "Max Weber",
    "Karl Marx",
@@ -58647,12 +58647,12 @@
    "John Locke"
   ],
   "correct": 0,
-  "explanation": "U djelu „O duhu zakona” (1748.).",
+  "explanation": "U djelu „O duhu zakona“ (1748.).",
   "label": "🎓 Matura"
  },
  {
   "category": "matura",
-  "question": "Koliko zastupnika ima Hrvatski sabor (najviše, prema Ustavu)?",
+  "question": "Koliko zastupnika može imati Hrvatski sabor prema Ustavu?",
   "answers": [
    "najmanje 100, a najviše 160",
    "točno 151",
@@ -58675,7 +58675,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je autor djela „Bogatstvo naroda” (1776.)?",
+  "question": "Tko je autor djela „Bogatstvo naroda“ (1776.)?",
   "answers": [
    "Adam Smith",
    "John Maynard Keynes",
@@ -58686,7 +58686,7 @@
  },
  {
   "category": "matura",
-  "question": "Što znači latinska izreka „Alea iacta est”?",
+  "question": "Što znači latinska izreka „Alea iacta est“?",
   "answers": [
    "Kocka je bačena.",
    "Došao sam, vidio, pobijedio.",
@@ -58698,7 +58698,7 @@
  },
  {
   "category": "matura",
-  "question": "Što znači „Carpe diem”?",
+  "question": "Što znači „Carpe diem“?",
   "answers": [
    "Iskoristi dan.",
    "Sjeti se smrti.",
@@ -58710,7 +58710,7 @@
  },
  {
   "category": "matura",
-  "question": "Što znači „Historia est magistra vitae”?",
+  "question": "Što znači „Historia est magistra vitae“?",
   "answers": [
    "Povijest je učiteljica života.",
    "Život je kratak, umjetnost duga.",
@@ -58722,7 +58722,7 @@
  },
  {
   "category": "matura",
-  "question": "Što znači „Per aspera ad astra”?",
+  "question": "Što znači „Per aspera ad astra“?",
   "answers": [
    "Kroz trnje do zvijezda.",
    "Za domovinu i slobodu.",
@@ -58734,7 +58734,7 @@
  {
   "category": "matura",
   "type": "upis",
-  "question": "Koja latinska izreka znači „Sjeti se da ćeš umrijeti”?",
+  "question": "Koja latinska izreka znači „Sjeti se da ćeš umrijeti“?",
   "answers": [
    "Memento mori"
   ],
@@ -58745,7 +58745,7 @@
   "type": "istina",
   "question": "Hrvatski Ustav donesen je 22. prosinca 1990.",
   "correct": true,
-  "explanation": "Zove se i „Božićni ustav”.",
+  "explanation": "Zove se i „Božićni ustav“.",
   "label": "🎓 Matura"
  },
  {
@@ -58772,7 +58772,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je naslikao „Posljednju večeru” u milanskom samostanu?",
+  "question": "Tko je naslikao „Posljednju večeru“ u milanskom samostanu?",
   "answers": [
    "Leonardo da Vinci",
    "Michelangelo",
@@ -58805,7 +58805,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je naslikao „Guernicu” (1937.)?",
+  "question": "Tko je naslikao „Guernicu“ (1937.)?",
   "answers": [
    "Pablo Picasso",
    "Salvador Dalí",
@@ -58816,7 +58816,7 @@
  },
  {
   "category": "matura",
-  "question": "Koji je slikarski pravac dobio ime po Monetovoj slici „Impresija, izlazak sunca”?",
+  "question": "Koji je slikarski pravac dobio ime po Monetovoj slici „Impresija, izlazak sunca“?",
   "answers": [
    "impresionizam",
    "ekspresionizam",
@@ -58849,7 +58849,7 @@
  },
  {
   "category": "matura",
-  "question": "Koji je hrvatski kipar autor spomenika „Grgur Ninski” u Splitu?",
+  "question": "Koji je hrvatski kipar autor spomenika „Grgur Ninski“ u Splitu?",
   "answers": [
    "Ivan Meštrović",
    "Antun Augustinčić",
@@ -58860,19 +58860,19 @@
  },
  {
   "category": "matura",
-  "question": "Tko je skladao prvu hrvatsku nacionalnu operu „Ljubav i zloba” (1846.)?",
+  "question": "Tko je skladao prvu hrvatsku nacionalnu operu „Ljubav i zloba“ (1846.)?",
   "answers": [
    "Vatroslav Lisinski",
    "Ivan Zajc",
    "Jakov Gotovac"
   ],
   "correct": 0,
-  "explanation": "„Nikola Šubić Zrinjski” je Zajčeva opera.",
+  "explanation": "„Nikola Šubić Zrinjski“ je Zajčeva opera.",
   "label": "🎓 Matura"
  },
  {
   "category": "matura",
-  "question": "Tko je skladao operu „Ero s onoga svijeta”?",
+  "question": "Tko je skladao operu „Ero s onoga svijeta“?",
   "answers": [
    "Jakov Gotovac",
    "Ivan Zajc",
@@ -58883,7 +58883,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je skladao „Četiri godišnja doba”?",
+  "question": "Tko je skladao „Četiri godišnja doba“?",
   "answers": [
    "Antonio Vivaldi",
    "Johann Sebastian Bach",
@@ -58894,7 +58894,7 @@
  },
  {
   "category": "matura",
-  "question": "Koja Beethovenova simfonija završava „Odom radosti”?",
+  "question": "Koja Beethovenova simfonija završava „Odom radosti“?",
   "answers": [
    "Deveta",
    "Peta",
@@ -58905,7 +58905,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je skladao operu „Čarobna frula”?",
+  "question": "Tko je skladao operu „Čarobna frula“?",
   "answers": [
    "Wolfgang Amadeus Mozart",
    "Giuseppe Verdi",
@@ -59905,7 +59905,7 @@
  },
  {
   "category": "nogomet",
-  "question": "Koji je gol poznat kao „Gol stoljeća”?",
+  "question": "Koji je gol poznat kao „Gol stoljeća“?",
   "answers": [
    "Maradonin slalom protiv Engleske 1986.",
    "Van Bastenov volej 1988.",
@@ -62471,7 +62471,7 @@
    "od piletine"
   ],
   "correct": 0,
-  "explanation": "Svinjski se zove „na bečki način”.",
+  "explanation": "Svinjski se zove „na bečki način“.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -62985,7 +62985,7 @@
  },
  {
   "category": "crtici",
-  "question": "Kako se zove pas iz stripa i crtića „Peanuts”?",
+  "question": "Kako se zove pas iz stripa i crtića „Peanuts“?",
   "answers": [
    "Snoopy",
    "Odie",
@@ -63043,7 +63043,7 @@
   "type": "istina",
   "question": "Miki Maus prvi je put progovorio 1929.",
   "correct": true,
-  "explanation": "Prve su mu riječi bile „Hot dogs!”.",
+  "explanation": "Prve su mu riječi bile „Hot dogs!“.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -63134,7 +63134,7 @@
  },
  {
   "category": "domglazba",
-  "question": "Tko je s pjesmom „Romanca” predstavljao Hrvatsku na Euroviziji 2008.?",
+  "question": "Tko je s pjesmom „Romanca“ predstavljao Hrvatsku na Euroviziji 2008.?",
   "answers": [
    "Kraljevi ulice i 75 Cents",
    "Magazin",
@@ -63244,7 +63244,7 @@
    "112221"
   ],
   "correct": 0,
-  "explanation": "Svaki član opisuje prethodni: „jedna jedinica”, „dvije jedinice”… Prethodni je „tri jedinice, dvije dvojke, jedna jedinica”."
+  "explanation": "Svaki član opisuje prethodni: „jedna jedinica“, „dvije jedinice“… Prethodni je „tri jedinice, dvije dvojke, jedna jedinica“."
  },
  {
   "category": "mozgalice",
@@ -64608,7 +64608,7 @@
    "Rođen sam u Parizu.",
    "Igrao sam za Monaco, Juventus i Barcelonu.",
    "Najbolji sam strijelac u povijesti Arsenala.",
-   "Igrao sam u Arsenalovoj momčadi „Nepobjedivih”."
+   "Igrao sam u Arsenalovoj momčadi „Nepobjedivih“."
   ],
   "answers": [
    "Thierry Henry",
@@ -66195,7 +66195,7 @@
  {
   "category": "gastro",
   "type": "upis",
-  "question": "Kako se zove istarska „juha” od crnog vina, maslinova ulja i prepečenog kruha, koja se pije iz bukaleta?",
+  "question": "Kako se zove istarska „juha“ od crnog vina, maslinova ulja i prepečenog kruha, koja se pije iz bukaleta?",
   "answers": [
    "supa",
    "istarska supa"
@@ -66234,7 +66234,7 @@
  },
  {
   "category": "jezik",
-  "question": "Što znači riječ „hrđa”?",
+  "question": "Što znači riječ „hrđa“?",
   "answers": [
    "korozija željeza",
    "vrsta gljive",
@@ -66246,7 +66246,7 @@
  {
   "category": "jezik",
   "type": "upis",
-  "question": "Kako se hrvatskom riječju kaže „lift”?",
+  "question": "Kako se hrvatskom riječju kaže „lift“?",
   "answers": [
    "dizalo"
   ],
@@ -66254,7 +66254,7 @@
  },
  {
   "category": "engleski",
-  "question": "Koji je particip (past participle) glagola „choose”?",
+  "question": "Koji je particip (past participle) glagola „choose“?",
   "answers": [
    "chosen",
    "chose",
@@ -66265,7 +66265,7 @@
  },
  {
   "category": "engleski",
-  "question": "Koji je oblik prošlog vremena glagola „catch”?",
+  "question": "Koji je oblik prošlog vremena glagola „catch“?",
   "answers": [
    "caught",
    "catched",
@@ -66276,7 +66276,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači „to rely on”?",
+  "question": "Što znači „to rely on“?",
   "answers": [
    "osloniti se na",
    "odmoriti se",
@@ -66287,7 +66287,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači idiom „to spill the beans”?",
+  "question": "Što znači idiom „to spill the beans“?",
   "answers": [
    "odati tajnu",
    "prosuti hranu",
@@ -66298,7 +66298,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači idiom „once in a blue moon”?",
+  "question": "Što znači idiom „once in a blue moon“?",
   "answers": [
    "vrlo rijetko",
    "svake noći",
@@ -66309,7 +66309,7 @@
  },
  {
   "category": "engleski",
-  "question": "Dovrši: „I've been waiting ___ two hours.”",
+  "question": "Dovrši: „I've been waiting ___ two hours.“",
   "answers": [
    "for",
    "since",
@@ -66332,7 +66332,7 @@
  },
  {
   "category": "engleski",
-  "question": "Što znači „embarrassed”?",
+  "question": "Što znači „embarrassed“?",
   "answers": [
    "posramljen",
    "trudna",
@@ -66344,7 +66344,7 @@
  {
   "category": "engleski",
   "type": "upis",
-  "question": "Napiši množinu riječi „knife”.",
+  "question": "Napiši množinu riječi „knife“.",
   "answers": [
    "knives"
   ],
@@ -66353,14 +66353,14 @@
  {
   "category": "engleski",
   "type": "istina",
-  "question": "Riječ „news” u engleskom se slaže s glagolom u jednini.",
+  "question": "Riječ „news“ u engleskom se slaže s glagolom u jednini.",
   "correct": true,
-  "explanation": "Kaže se „The news is good.”",
+  "explanation": "Kaže se „The news is good.“",
   "label": "🧠 Teže pitanje"
  },
  {
   "category": "jezici",
-  "question": "Što na talijanskom znači „camera”?",
+  "question": "Što na talijanskom znači „camera“?",
   "answers": [
    "soba",
    "kamera",
@@ -66371,7 +66371,7 @@
  },
  {
   "category": "jezici",
-  "question": "Što na njemačkom znači „Rathaus”?",
+  "question": "Što na njemačkom znači „Rathaus“?",
   "answers": [
    "gradska vijećnica",
    "kuća štakora",
@@ -66393,7 +66393,7 @@
  },
  {
   "category": "jezici",
-  "question": "Iz kojeg je jezika k nama stigla riječ „kiosk”?",
+  "question": "Iz kojeg je jezika k nama stigla riječ „kiosk“?",
   "answers": [
    "iz turskog",
    "iz francuskog",
@@ -66405,7 +66405,7 @@
  {
   "category": "jezici",
   "type": "upis",
-  "question": "Kako se na njemačkom kaže „molim”?",
+  "question": "Kako se na njemačkom kaže „molim“?",
   "answers": [
    "Bitte",
    "bitte"
@@ -66421,7 +66421,7 @@
  },
  {
   "category": "zagreb",
-  "question": "Tko je autor skulpture „Prizemljeno sunce” u Bogovićevoj ulici?",
+  "question": "Tko je autor skulpture „Prizemljeno sunce“ u Bogovićevoj ulici?",
   "answers": [
    "Ivan Kožarić",
    "Vojin Bakić",
@@ -66471,7 +66471,7 @@
  },
  {
   "category": "dalmacija",
-  "question": "Koji je slap na Krki poznat po nizu malih slapova zvanih „ogrlice”?",
+  "question": "Koji je slap na Krki poznat po nizu malih slapova zvanih „ogrlice“?",
   "answers": [
    "Roški slap",
    "Skradinski buk",
@@ -66699,7 +66699,7 @@
  },
  {
   "category": "zagorje",
-  "question": "Tko je napisao zbirku pripovijesti „Pod starimi krovovi”?",
+  "question": "Tko je napisao zbirku pripovijesti „Pod starimi krovovi“?",
   "answers": [
    "Ksaver Šandor Gjalski",
    "Miroslav Krleža",
@@ -66822,7 +66822,7 @@
  },
  {
   "category": "bozic",
-  "question": "Koja je pjevačica otpjevala „All I Want for Christmas Is You”?",
+  "question": "Koja je pjevačica otpjevala „All I Want for Christmas Is You“?",
   "answers": [
    "Mariah Carey",
    "Whitney Houston",
@@ -66833,7 +66833,7 @@
  },
  {
   "category": "bozic",
-  "question": "Koji je sastav otpjevao „Last Christmas”?",
+  "question": "Koji je sastav otpjevao „Last Christmas“?",
   "answers": [
    "Wham!",
    "Queen",
@@ -66867,7 +66867,7 @@
  {
   "category": "bozic",
   "type": "istina",
-  "question": "„Tiha noć” prevedena je na više od 300 jezika.",
+  "question": "„Tiha noć“ prevedena je na više od 300 jezika.",
   "correct": true,
   "label": "🧠 Teže pitanje"
  },
@@ -66942,7 +66942,7 @@
    "zelenoj"
   ],
   "correct": 0,
-  "explanation": "Nijansa se i zove „Valentino crvena”.",
+  "explanation": "Nijansa se i zove „Valentino crvena“.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -66959,7 +66959,7 @@
  {
   "category": "zenski",
   "type": "upis",
-  "question": "Kako se zove tehnika šminkanja kod koje se puder ostavi da „odstoji” na licu pa se otrese?",
+  "question": "Kako se zove tehnika šminkanja kod koje se puder ostavi da „odstoji“ na licu pa se otrese?",
   "answers": [
    "baking",
    "bejking"
@@ -67026,7 +67026,7 @@
  },
  {
   "category": "novac",
-  "question": "Tko je napisao „Opću teoriju zaposlenosti, kamate i novca” (1936.)?",
+  "question": "Tko je napisao „Opću teoriju zaposlenosti, kamate i novca“ (1936.)?",
   "answers": [
    "John Maynard Keynes",
    "Milton Friedman",
@@ -67115,7 +67115,7 @@
    "tiroksin"
   ],
   "correct": 0,
-  "explanation": "Ubrzava rad srca i disanje („bori se ili bježi”).",
+  "explanation": "Ubrzava rad srca i disanje („bori se ili bježi“).",
   "label": "🎓 Matura"
  },
  {
@@ -67156,7 +67156,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je autor romana „Buddenbrookovi” o propasti jedne trgovačke obitelji?",
+  "question": "Tko je autor romana „Buddenbrookovi“ o propasti jedne trgovačke obitelji?",
   "answers": [
    "Thomas Mann",
    "Hermann Hesse",
@@ -67168,7 +67168,7 @@
  },
  {
   "category": "matura",
-  "question": "Tko je autor zbirke pjesama „Ojađeno zvono”?",
+  "question": "Tko je autor zbirke pjesama „Ojađeno zvono“?",
   "answers": [
    "Tin Ujević",
    "Antun Branko Šimić",
@@ -67276,7 +67276,7 @@
  },
  {
   "category": "matura",
-  "question": "Koji je francuski egzistencijalist napisao „Biće i ništo”?",
+  "question": "Koji je francuski egzistencijalist napisao „Biće i ništo“?",
   "answers": [
    "Jean-Paul Sartre",
    "Albert Camus",
