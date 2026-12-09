@@ -49,7 +49,7 @@
   if(!A || !B) return;
   const r = new Uint32Array(1); crypto.getRandomValues(r);
   let i = r[0] % ROT.length, cur = ROT[i], front = A, back = B, timer = null;
-  const still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const still = (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) || document.documentElement.classList.contains("still");
   function paint(layer, key){ layer.style.backgroundImage = 'url("bg/' + SCENES[key][0] + '")'; }
   function go(key){
     if(!SCENES[key] || key === cur) return;

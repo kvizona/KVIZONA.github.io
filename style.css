@@ -636,3 +636,33 @@ body.playing .snow{display:none}
 #turnir .opts.tf{grid-template-columns:1fr 1fr}
 #turnir .opt.picked{outline:2px solid var(--navyt)}
 #turnir #tNext{margin-top:10px}
+
+/* prikaz (dostupnost) */
+html.fs-l{font-size:112.5%}
+html.fs-xl{font-size:125%}
+html.still *,html.still *::before,html.still *::after{animation:none!important;transition:none!important}
+html.still .snow{display:none}
+html.hc .scene{display:none}
+html.hc body{background:var(--bg)}
+html.hc{--muted:var(--text);--line:color-mix(in srgb,var(--text) 45%,transparent)}
+html.hc .glass,html.hc .cat,html.hc .card,html.hc .grp,html.hc .rbtn,html.hc .levelbox,html.hc .daily,html.hc .scene-cap{background:var(--card)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+html.hc .opt,html.hc .cat,html.hc .mode,html.hc .tile,html.hc input,html.hc .ghost{border-width:2px}
+html.hc a{text-decoration:underline}
+#prikaz .pset{display:flex;gap:10px;align-items:flex-start;margin:14px 0;text-align:left}
+#prikaz .pset input{margin-top:5px;width:20px;height:20px;flex:none}
+#prikaz .h3{margin:12px 0 6px;font-size:1rem}
+#prikazBtn{width:auto;display:block;margin:8px auto 0;padding:6px 16px}
+/* uvod za nove igrače */
+.uvod{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(15,20,45,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.uvod.hidden{display:none}
+.ucard{background:var(--card);color:var(--text);border-radius:20px;max-width:420px;width:100%;padding:26px 22px 20px;box-shadow:0 20px 60px rgba(0,0,0,.35);text-align:center}
+.uico{font-size:3rem;line-height:1.1;margin-bottom:6px}
+.ucard h2{justify-content:center;margin:6px 0 10px;text-align:center}
+.ucard h2::before,.ucard h2::after{display:none}
+.ucard p{margin:0 0 6px;line-height:1.55}
+.udots{display:flex;justify-content:center;gap:8px;margin:16px 0 14px}
+.udot{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.udot.on{background:var(--red);width:22px;border-radius:4px}
+.ubtns{display:flex;gap:10px;justify-content:center}
+.ubtns button{flex:1}
+body.modal{overflow:hidden}

@@ -7,12 +7,12 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#1e2a5e">
 <title>Kvizona – kvizovi</title>
-<meta name="description" content="Hrvatski kviz za mobitel i računalo: više od 5300 pitanja u 58 kategorija, dnevni izazov, Riječ dana, Brzalica i Karta svijeta. Besplatno.">
+<meta name="description" content="Hrvatski kviz za mobitel i računalo: više od 6000 pitanja u 59 kategorija, dnevni izazov, tjedni turnir, Državna matura, Riječ dana i Karta svijeta. Besplatno.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kvizona">
 <meta property="og:locale" content="hr_HR">
 <meta property="og:title" content="Kvizona – hrvatski kviz">
-<meta property="og:description" content="Više od 5300 pitanja u 58 kategorija. Dnevni izazov, Riječ dana, Brzalica i Karta svijeta. Besplatno, na mobitelu i računalu.">
+<meta property="og:description" content="Više od 6000 pitanja u 59 kategorija. Dnevni izazov, tjedni turnir, Državna matura, Riječ dana i Karta svijeta. Besplatno, na mobitelu i računalu.">
 <meta property="og:url" content="https://kvizona.github.io/">
 <meta property="og:image" content="https://kvizona.github.io/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -36,6 +36,7 @@
       <p class="sub">Odaberi kategoriju i provjeri što znaš. Čekaju te klasična pitanja, pet tragova, uljezi i pitanja točno ili netočno.</p>
       <p class="streak hidden" id="streak"></p>
       <button class="ghost small hidden" id="accBtn" type="button">👤 Prijava</button>
+      <button class="ghost small" id="prikazBtn" type="button" aria-label="Prikaz: veličina slova, kontrast i animacije">Aa Prikaz</button>
       <button class="ghost small hidden" id="installBtn" type="button">📲 Instaliraj Kvizonu na mobitel</button>
     </header>
     <p class="sub glass pad" id="loading">Učitavam pitanja…</p>
@@ -81,6 +82,8 @@
     </div>
     <footer class="foot glass">
       <a href="privatnost.html">🔒 Pravila privatnosti</a>
+      <span>·</span>
+      <a href="uvjeti.html">📄 Uvjeti korištenja</a>
       <span>·</span>
       <a href="mailto:kvizona.info@gmail.com">✉️ kvizona.info@gmail.com</a>
     </footer>
@@ -176,6 +179,17 @@
       <h3 class="h3" id="tBoardH">Ljestvica ovog tjedna</h3>
       <ol class="lb" id="tBoard2"></ol>
     </div>
+  </section>
+
+  <section id="prikaz" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <h2 class="h0">Aa Prikaz</h2>
+    <p class="sub">Prilagodi Kvizonu svojim očima. Izbor se pamti na ovom uređaju.</p>
+    <h3 class="h3">Veličina slova</h3>
+    <div class="levelbox" id="pFont" role="group" aria-label="Veličina slova"><button type="button" data-f="n">A Obična</button><button type="button" data-f="l">A+ Veća</button><button type="button" data-f="xl">A++ Najveća</button></div>
+    <label class="inline pset"><input type="checkbox" id="pContrast"> <span><b>Jači kontrast</b><br><small>Bez pozadinskih slika, tamniji tekst i jasniji rubovi.</small></span></label>
+    <label class="inline pset"><input type="checkbox" id="pStill"> <span><b>Bez animacija</b><br><small>Bez snijega, bljeskanja i pokretnih prijelaza.</small></span></label>
+    <button class="ghost small" id="pReset" type="button">Vrati zadano</button>
   </section>
 
   <section id="blitz" class="card hidden">
@@ -309,7 +323,7 @@
         <label for="rEmail">E-mail</label><input id="rEmail" type="email" autocomplete="username" required>
         <label for="rPass">Lozinka (najmanje 8 znakova)</label><input id="rPass" type="password" minlength="8" autocomplete="new-password" required>
         <label class="inline"><input type="checkbox" id="rAge" required> Imam 16 ili više godina.</label>
-        <label class="inline"><input type="checkbox" id="rPriv" required> Pročitao/la sam <a href="privatnost.html" target="_blank" rel="noopener">pravila privatnosti</a>.</label>
+        <label class="inline"><input type="checkbox" id="rPriv" required> Prihvaćam <a href="uvjeti.html" target="_blank" rel="noopener">uvjete korištenja</a> i pročitao/la sam <a href="privatnost.html" target="_blank" rel="noopener">pravila privatnosti</a>.</label>
         <button class="primary" type="submit">Napravi račun</button>
         <p class="hidden" id="regMsg"></p>
       </form>
@@ -353,9 +367,19 @@
     <button class="ghost" id="homeBtn" type="button">Početna</button>
   </section>
 </main>
+<div class="uvod hidden" id="uvod" role="dialog" aria-modal="true" aria-labelledby="uTitle">
+  <div class="ucard">
+    <div class="uslide"><div class="uico">🇭🇷</div><h2 id="uTitle">Dobro došao u Kvizonu!</h2><p>Više od <b>6000 pitanja</b> u 59 kategorija: od povijesti i sporta do Harryja Pottera i Državne mature. Izaberi kategoriju i kreni, račun nije potreban.</p></div>
+    <div class="uslide hidden"><div class="uico">📅</div><h2>Svaki dan nešto novo</h2><p><b>Dnevni izazov</b> – istih 10 pitanja za sve.<br><b>Tjedni turnir</b> – nova tema svaki tjedan.<br><b>Riječ dana</b>, <b>Brzalica</b> i <b>Karta svijeta</b> za kratku pauzu.</p></div>
+    <div class="uslide hidden"><div class="uico">🏆</div><h2>Natječi se i prati napredak</h2><p>Uz besplatnu <b>prijavu</b> ulaziš na ljestvice i vidiš svoju statistiku. Kvizonu možeš i <b>instalirati na mobitel</b>, a slova povećati gumbom <b>Aa Prikaz</b>.</p></div>
+    <div class="udots" id="uDots" aria-hidden="true"></div>
+    <div class="ubtns"><button class="ghost" id="uSkip" type="button">Preskoči</button><button class="primary" id="uNext" type="button">Dalje</button></div>
+  </div>
+</div>
 <p class="scene-cap" id="sceneCap" aria-live="off"></p>
 <script src="config.js"></script>
 <script src="js/kv-greske.js"></script>
+<script src="js/kv-prikaz.js"></script>
 <script src="categories.js"></script>
 <script src="scenes.js"></script>
 <script src="account.js"></script>
@@ -372,5 +396,6 @@
 <script src="rijeci-popis.js"></script>
 <script src="turnir.js"></script>
 <script src="games.js"></script>
+<script src="js/kv-uvod.js"></script>
 </body>
 </html>

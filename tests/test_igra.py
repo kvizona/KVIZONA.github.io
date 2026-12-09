@@ -41,6 +41,7 @@ def browser():
 @pytest.fixture
 def page(browser, site):
     ctx = browser.new_context(viewport={"width": 400, "height": 860}, service_workers="block")
+    ctx.add_init_script("try{ localStorage.setItem('kvizona_uvod', '1'); }catch(e){}")   # uvod za nove igrače ima svoj test
     pg = ctx.new_page()
     pg.errors = []
     pg.on("pageerror", lambda e: pg.errors.append(str(e)))
@@ -245,3 +246,37 @@ def test_tjedna_ljestvica_i_blagdani(page):
     d = datetime.date.today()
     if d.month == 12 and d.day <= 26:
         assert page.locator("body.xmas .snow").count() == 1, "Nema blagdanskog snijega"
+
+
+def test_uvod_za_nove_igrace(browser, site):
+    ctx = browser.new_context(viewport={"width": 400, "height": 860}, service_workers="block")
+    ctx.route("**/*.supabase.co/**", lambda route, req: route.abort())
+    pg = ctx.new_page()
+    pg.goto(site)
+    pg.wait_for_selector("#uvod:not(.hidden)", timeout=10000)
+    for _ in range(2):
+        pg.click("#uNext")
+    assert pg.inner_text("#uNext") == "Kreni igrati!"
+    pg.click("#uNext")
+    assert pg.is_hidden("#uvod")
+    pg.reload()
+    pg.wait_for_selector("#menu:not(.hidden)")
+    assert pg.is_hidden("#uvod"), "Uvod se prikazao i drugi put"
+    ctx.close()
+
+
+def test_prikaz_i_uvjeti(page, site):
+    page.click("#prikazBtn")
+    page.wait_for_selector("#prikaz:not(.hidden)")
+    page.click("#pFont button[data-f='xl']")
+    page.check("#pContrast")
+    page.check("#pStill")
+    cls = page.evaluate("document.documentElement.className")
+    assert "fs-xl" in cls and "hc" in cls and "still" in cls
+    page.reload()
+    page.wait_for_selector("#menu:not(.hidden)")
+    assert "fs-xl" in page.evaluate("document.documentElement.className"), "Postavka prikaza se nije zapamtila"
+    page.click("#prikazBtn"); page.click("#pReset")
+    assert "fs-xl" not in page.evaluate("document.documentElement.className")
+    page.goto(site + "uvjeti.html")
+    assert "Uvjeti korištenja" in page.inner_text("h1")
