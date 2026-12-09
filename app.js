@@ -20,7 +20,9 @@ let run, idx, score, locked, curName, lastKey = "mix", lastSubj = null, lastRaz 
 // Zajednički alati iz js/kv-*.js (učitavaju se prije app.js)
 const {shuffle, seeded, ymd, today, yesterday, pretty, store, isStr, strs, valid, validFlag, norm, dist, matches, el, hrN,
        loadRemote, mergeRows, loadCached, remoteMeta, readMeta, writeMeta, saveCached, loadLocal, rpc,
-       clockSvg, svgEl, flagSvg, mapSvg, flagSprite, Snd} = window.KV;
+       clockSvg, svgEl, flagSvg, mapSvg, flagSprite, Snd, SUBJ, RAZ_N, drawMaturaBtn, openMatura, cardImage, openWeek} = window.KV;
+// Dijelovi koje koriste moduli (js/kv-matura.js, js/kv-ljestvica.js…)
+window.KV.app = {POOL, start, show, progLine};
 
 
 function usePool(rows){
@@ -176,55 +178,8 @@ function openProgress(){
 }
 $("progBtn").addEventListener("click", openProgress);
 
-// Državna matura: zaseban ulaz s izborom predmeta (polje "subj" u pitanju).
-const SUBJ = [
-  {k:"mat", n:"Matematika", i:"📐", ob:1}, {k:"hrv", n:"Hrvatski jezik", i:"📖", ob:1}, {k:"eng", n:"Engleski jezik", i:"🇬🇧", ob:1},
-  {k:"pov", n:"Povijest", i:"🏛️"}, {k:"geo", n:"Geografija", i:"🌍"}, {k:"bio", n:"Biologija", i:"🧬"}, {k:"kem", n:"Kemija", i:"⚗️"},
-  {k:"fiz", n:"Fizika", i:"🔭"}, {k:"fil", n:"Filozofija, psihologija i sociologija", i:"🤔"}, {k:"pol", n:"Politika i gospodarstvo", i:"🏛"},
-  {k:"umj", n:"Likovna i glazbena umjetnost", i:"🎨"}, {k:"lat", n:"Latinski jezik", i:"📜"}
-];
-const MIN_SUBJ = 8;
 // Vježba bez štoperice za Maturu (uključena dok je igrač ne isključi; izbor se pamti).
 const noTimerNow = () => lastKey==="matura" && !isDaily && !duelVs && !isEvent && store("kvizona_notimer") !== false;
-$("matNoTimer").addEventListener("change", e => store("kvizona_notimer", e.target.checked));
-function drawMaturaBtn(){
-  const n = (POOL.matura||[]).length;
-  $("maturaBtn").classList.toggle("hidden", !n);
-  if(n) $("maturaSub").textContent = "Vježbaj po predmetima · " + n + " " + hrN(n, "pitanje", "pitanja", "pitanja") + " iz matematike, hrvatskog, engleskog i izbornih predmeta";
-}
-function openMatura(){
-  const all = POOL.matura || [];
-  $("matNoTimer").checked = store("kvizona_notimer") !== false;
-  [["matObv", 1], ["matIzb", 0]].forEach(([id, ob]) => {
-    const box = $(id); box.replaceChildren();
-    SUBJ.filter(s => !!s.ob === !!ob).forEach(s => {
-      const n = all.filter(q => q.subj===s.k).length; if(n < MIN_SUBJ) return;
-      const b = el("button", "cat matcat"); b.type = "button";
-      b.append(el("i", null, s.i), el("b", null, s.n), el("small", "cnt", n + " " + hrN(n, "pitanje", "pitanja", "pitanja")));
-      const pl = progLine("matura:" + s.k); if(pl) b.append(el("small", "prog", pl));
-      const hasRaz = all.some(q => q.subj===s.k && q.raz);
-      b.addEventListener("click", () => hasRaz ? openRazine(s) : start("matura", s.k)); box.append(b);
-    });
-  });
-  $("matSubj").classList.remove("hidden"); $("matLvl").classList.add("hidden");
-  show("matura");
-}
-// Predmeti s dvije razine ispita (npr. matematika): izbor osnovne, više ili obiju.
-const RAZ_N = {osn: "Osnovna razina", vis: "Viša razina"};
-function openRazine(s){
-  const qs = (POOL.matura || []).filter(q => q.subj===s.k), box = $("matLvlBox"); box.replaceChildren();
-  $("matLvlTitle").textContent = s.i + " " + s.n + ": izaberi razinu";
-  [["osn","🟢","Osnovna razina"],["vis","🔴","Viša razina"],[null,"🎯","Obje razine"]].forEach(([r, ic, nm]) => {
-    const n = r ? qs.filter(q => q.raz===r).length : qs.length; if(!n) return;
-    const b = el("button", "cat matcat"); b.type = "button";
-    b.append(el("i", null, ic), el("b", null, nm), el("small", "cnt", n + " " + hrN(n, "pitanje", "pitanja", "pitanja")));
-    b.addEventListener("click", () => start("matura", s.k, r)); box.append(b);
-  });
-  $("matSubj").classList.add("hidden"); $("matLvl").classList.remove("hidden"); window.scrollTo(0, 0);
-}
-$("matLvlBack").addEventListener("click", () => { $("matSubj").classList.remove("hidden"); $("matLvl").classList.add("hidden"); });
-$("maturaBtn").addEventListener("click", openMatura);
-$("matMix").addEventListener("click", () => start("matura"));
 // Početna stranica: kategorije su u sklopivim skupinama (window.KVIZONA_GROUPS u categories.js).
 function groupState(){ return Object.fromEntries([...$("groups").children].map(d => [d.dataset.id, d.open])); }
 function buildMenu(){
@@ -1027,28 +982,6 @@ function next(){
 let lastShare = "", lastCard = null;
 const RANKS = [[0.9,"🏆","Genijalac"],[0.7,"🎓","Profesor"],[0.5,"📚","Znalac"],[0.3,"✏️","Učenik"],[0,"🌱","Početnik"]];
 function rankFor(p){ const r = RANKS.find(x => p >= x[0]); return [r[1], r[2]]; }
-// Kartica rezultata kao slika (1080×1350) za Instagram, WhatsApp…
-function cardImage(c){
-  const W = 1080, H = 1350, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
-  const g = cv.getContext("2d"), serif = "Georgia, 'Times New Roman', serif", sans = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
-  const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, "#1e2a5e"); bg.addColorStop(1, "#2c3d85"); g.fillStyle = bg; g.fillRect(0, 0, W, H);
-  for(let x = 0, k = 0; x < W; x += 40, k++) for(let y = 0; y < 2; y++){ g.fillStyle = (k + y) % 2 ? "#ffffff" : "#c8102e"; g.fillRect(x, y*40, 40, 40); }
-  g.textAlign = "center"; g.fillStyle = "#ffffff";
-  g.font = "800 64px " + serif; g.fillText("Kvizona", W/2, 190);
-  g.font = "500 40px " + sans; g.fillStyle = "#c9cfe8"; g.fillText(c.title.length > 34 ? c.title.slice(0, 33) + "…" : c.title, W/2, 255);
-  g.fillStyle = "#ffffff"; g.beginPath(); g.roundRect(90, 310, W - 180, 700, 40); g.fill();
-  g.font = "150px " + sans; g.fillText(c.rank[0], W/2, 490);
-  g.fillStyle = "#1b2140"; g.font = "800 84px " + serif; g.fillText(c.rank[1], W/2, 600);
-  g.fillStyle = "#c8102e"; g.font = "800 120px " + sans; g.fillText(c.score + " / " + c.max, W/2, 740);
-  const n = c.grid.length, sz = Math.min(64, Math.floor((W - 260) / n) - 10), gap = 10, gw = n*sz + (n-1)*gap;
-  c.grid.forEach((v, i) => { g.fillStyle = ["#d64545", "#e0a800", "#2e8b57"][v]; g.beginPath(); g.roundRect(W/2 - gw/2 + i*(sz+gap), 810, sz, sz, 12); g.fill(); });
-  g.fillStyle = "#4a4f68"; g.font = "500 38px " + sans;
-  g.fillText("Točnih: " + c.correct + "/" + c.total + (c.best >= 2 ? "   ·   🔥 " + c.best + " zaredom" : ""), W/2, 950);
-  g.fillStyle = "#ffffff"; g.font = "700 50px " + serif; g.fillText("Možeš li bolje?", W/2, 1120);
-  g.font = "600 44px " + sans; g.fillStyle = "#ffd36b"; g.fillText(location.host + location.pathname.replace(/index\.html$/, "").replace(/\/$/, ""), W/2, 1195);
-  ["#c8102e", "#ffffff", "#1e2a5e"].forEach((col, i) => { g.fillStyle = col; g.fillRect(i*W/3, H - 24, W/3 + 1, 24); });
-  return new Promise(res => cv.toBlob(res, "image/png"));
-}
 async function shareImage(){
   if(!lastCard) return;
   const msg = $("shareMsg");
@@ -1218,25 +1151,6 @@ async function drawBoard(box, me, keep){
     wrap.append(ref); box.append(wrap);
   }catch(e){ box.append(el("p","err","Ljestvica se trenutačno ne može učitati.")); }
 }
-// ---------- blagdanski izgled (1.–26. prosinca) ----------
-(() => {
-  const d = new Date();
-  if(!(d.getMonth() === 11 && d.getDate() <= 26)) return;
-  document.body.classList.add("xmas");
-  if(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const snow = el("div","snow"); snow.setAttribute("aria-hidden","true");
-  for(let i = 0; i < 10; i++){
-    const f = el("span", null, i % 3 ? "•" : "❄");
-    f.style.left = (Math.random()*100) + "%";
-    f.style.animationDuration = (9 + Math.random()*10) + "s";
-    f.style.animationDelay = (-Math.random()*18) + "s";
-    f.style.fontSize = (i % 3 ? 6 + Math.random()*6 : 10 + Math.random()*8) + "px";
-    f.style.opacity = (0.35 + Math.random()*0.4).toFixed(2);
-    snow.append(f);
-  }
-  document.body.append(snow);
-})();
-
 // ---------- značke ----------
 const STATS_KEY = "kvizona_stats";
 const BADGES = [
@@ -1346,24 +1260,6 @@ $("duelBtn").addEventListener("click", async () => {
   }catch(e){ if(e && e.name === "AbortError") return; m.textContent = link; m.classList.remove("hidden"); }
 });
 
-// ---------- tjedna ljestvica ----------
-async function openWeek(){
-  show("week");
-  const ol = $("weekList"); ol.replaceChildren(el("li","empty","Učitavam…")); $("weekNote").textContent = "";
-  try{
-    const rows = await rpc("weekly_daily_board", {});
-    const me = window.KvizonaAccount && window.KvizonaAccount.nick ? window.KvizonaAccount.nick() : "";
-    ol.replaceChildren();
-    if(!rows || !rows.length){ ol.append(el("li","empty","Ovaj tjedan još nitko nije odigrao dnevni izazov. Budi prvi!")); }
-    else rows.forEach((r, i) => {
-      const li = el("li", r.nickname === me ? "me" : null);
-      li.append(el("span","lbr", ["🥇","🥈","🥉"][i] || (i+1) + "."), el("span","lbn", r.nickname), el("span","lbs", r.points + " b · " + r.played + "×"));
-      ol.append(li);
-    });
-    $("weekNote").textContent = me ? "Tvoji dnevni izazovi automatski ulaze na ljestvicu." : "Prijavi se (👤 Prijava) da i tvoji dnevni izazovi uđu na ljestvicu.";
-  }catch(e){ ol.replaceChildren(el("li","empty","Ljestvica se trenutačno ne može učitati.")); }
-}
-$("weekBtn").addEventListener("click", openWeek);
 $("badgeBtn").addEventListener("click", openBadges);
 document.querySelectorAll("[data-home]").forEach(b => b.addEventListener("click", () => { drawDaily(); drawStreak(); show("home"); }));
 
