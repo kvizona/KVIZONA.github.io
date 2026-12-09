@@ -33,6 +33,7 @@
       <button type="button" data-t="pitanja">📚 Pitanja</button>
       <button type="button" data-t="novo">➕ Novo</button>
       <button type="button" data-t="uvoz">⇅ Uvoz/izvoz</button>
+      <button type="button" data-t="sumnjivo">🕵️ Sumnjivo</button>
       <button type="button" data-t="greske">🐞 Greške <span id="errCount"></span></button>
     </div>
 
@@ -42,6 +43,11 @@
       <div id="repList"></div>
     </div>
 
+    <div id="t-sumnjivo" class="hidden">
+      <p class="sub">Igre u zadnjih 30 dana sa (skoro) svim točnim odgovorima i prosječno manje od 2,5 sekunde po pitanju. To ne znači nužno varanje, ali vrijedi pogledati.</p>
+      <p class="sub" id="susInfo"></p>
+      <div id="susList"></div>
+    </div>
     <div id="t-greske" class="hidden">
       <p class="sub">Greške koje su se dogodile igračima u aplikaciji (bez osobnih podataka). Iste greške se zbrajaju, a zapisi stariji od 30 dana brišu se sami.</p>
       <p class="sub" id="errInfo"></p>

@@ -11,6 +11,7 @@ const el = G.el;
 const ALL = Object.assign({}, ...G.sets);
 const catName = c => ALL[c] ? ALL[c].i + " " + ALL[c].n : c;
 const ERR = {
+  igra_previse: "Trenutačno igra previše igrača bez prijave. Prijavi se ili pokušaj za nekoliko minuta.",
   turnir_vec_odigran: "Ovotjedni turnir već si odigrao. Novi počinje u ponedjeljak!",
   turnir_nema_pitanja: "Turnir ovaj tjedan nema dovoljno pitanja. Javi se organizatoru.",
   turnir_nema_pokusaja: "Pokušaj je završen ili istekao. Otvori turnir ponovno.",
@@ -70,6 +71,7 @@ async function open(){
   else if(anonDone){ msg("Ovaj tjedan već si odigrao bez prijave. Prijavi se da tvoj rezultat uđe na ljestvicu."); }
   else { $("tStart").textContent = INFO.started ? "Nastavi turnir" : "Kreni!"; $("tStart").classList.remove("hidden"); }
   $("tLogin").classList.toggle("hidden", !!INFO.logged);
+  if(!INFO.logged && !INFO.played) $("tWhen").textContent += " · bez prijave igraš vježbu s drugim pitanjima";
   board($("tBoard"));
 }
 async function board(box){
@@ -106,7 +108,7 @@ function finish(){
   }
   drawBtn(); if(G.tourBadge) G.tourBadge("played");
   $("tFinal").textContent = T.score + " bodova";
-  $("tEndMsg").textContent = T.correct + "/" + T.q.n + " točnih odgovora." + (INFO.logged ? "" : " Rezultat bez prijave ne ulazi na ljestvicu.");
+  $("tEndMsg").textContent = T.correct + "/" + T.q.n + " točnih odgovora." + (INFO.logged ? "" : " Ovo je bila vježba s drugim pitanjima. Prijavi se i odigraj pravi turnir!");
   $("tBoardH").textContent = "Ljestvica ovog tjedna"; board($("tBoard2"));
 }
 async function weekBoard(box){

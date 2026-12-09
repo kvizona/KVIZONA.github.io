@@ -253,7 +253,7 @@ async function rpcA(name, body){
   return data;
 }
 function fromPublic(q){
-  const base = {srv:true, type:q.type, cat:q.cat, q:q.question, e:"", label:q.label || "", srvTime:q.time};
+  const base = {srv:true, type:q.type, cat:q.cat, q:q.question, e:"", label:q.label || "", srvTime:q.time, srvLeft:q.tleft};
   switch(q.type){
     case "istina": return base;
     case "upis": return Object.assign(base, {accept: []});
@@ -283,7 +283,7 @@ async function srvAct(cur, a){
   try{ return await rpcA("sq_act", {p: SRV.play, a}); }
   catch(e){
     const vd = $("verdict"); vd.className = "verdict bad";
-    vd.replaceChildren(el("span","vic","⚠"), el("span", null, /igra_nema_pokusaja/.test(e.message) ? "Pokušaj je završen ili je vrijeme isteklo." : "Veza sa serverom je prekinuta. Pokušaj ponovno."));
+    vd.replaceChildren(el("span","vic","⚠"), el("span", null, /igra_nema_pokusaja|igra_pitanje_nije_poslano/.test(e.message) ? "Pokušaj je završen ili je vrijeme isteklo." : "Veza sa serverom je prekinuta. Pokušaj ponovno."));
     return null;
   } finally { cur.pending = false; }
 }
@@ -746,7 +746,8 @@ function render(){
       box.appendChild(b);
     });
   }
-  left = limit; tick(); clearInterval(timer); drawJokers(cur);
+  left = cur.srvLeft != null ? Math.max(1, Math.min(limit, cur.srvLeft)) : limit; delete cur.srvLeft;   // nastavak: vrijeme teče dalje
+  tick(); clearInterval(timer); drawJokers(cur);
   const nt = noTimerNow();   // Matura bez štoperice: nema odbrojavanja ni džokera za vrijeme
   $("tbar").classList.toggle("off", nt); $("jkTime").classList.toggle("hidden", nt);
   if(nt){ if($("jk50").classList.contains("hidden")) $("jokers").classList.add("hidden"); return; }

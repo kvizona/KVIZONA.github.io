@@ -63,7 +63,7 @@ $("logout").addEventListener("click", () => logout());
 // ---------- kartice ----------
 function tab(name){
   [...$("tabs").children].forEach(b => b.classList.toggle("on", b.dataset.t === name));
-  ["prijave","pitanja","novo","uvoz","greske"].forEach(t => $("t-" + t).classList.toggle("hidden", t !== name));
+  ["prijave","pitanja","novo","uvoz","sumnjivo","greske"].forEach(t => $("t-" + t).classList.toggle("hidden", t !== name));
   window.scrollTo(0, 0);
 }
 $("tabs").addEventListener("click", e => {
@@ -72,7 +72,24 @@ $("tabs").addEventListener("click", e => {
   tab(b.dataset.t);
   if(b.dataset.t === "prijave") loadReports();
   if(b.dataset.t === "greske") loadErrors();
+  if(b.dataset.t === "sumnjivo") loadSus();
 });
+
+// ---------- sumnjivo brzi savršeni rezultati ----------
+async function loadSus(){
+  const list = $("susList"); list.replaceChildren(); $("susInfo").textContent = "Učitavam…";
+  try{
+    const rows = await api("/rest/v1/rpc/suspicious_plays", {method: "POST", body: "{}"});
+    $("susInfo").textContent = rows.length ? rows.length + " sumnjivih igara" : "Nema sumnjivih igara. 👍";
+    const nm = {turnir: "🏆 Turnir", dnevni: "📅 Dnevni", event: "🎉 Događaj"};
+    rows.forEach(r => {
+      const it = el("div", "item");
+      it.append(el("small", null, new Date(r.started_at).toLocaleString("hr-HR") + " · " + (nm[r.mode] || r.mode) + " · " + r.ref));
+      it.append(el("p", "qtitle", (r.nickname || "?") + " — " + r.correct + "/" + r.n + " točno, " + r.score + " bodova, prosječno " + r.avg_s + " s po pitanju"));
+      list.append(it);
+    });
+  }catch(ex){ if(quiet(ex)) $("susInfo").textContent = "Ne može se učitati: " + ex.message + " (je li pokrenut SQL 26?)"; }
+}
 
 // ---------- greške u aplikaciji (vlastita dojava grešaka) ----------
 async function loadErrors(){
