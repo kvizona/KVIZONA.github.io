@@ -33,12 +33,20 @@
       <button type="button" data-t="pitanja">📚 Pitanja</button>
       <button type="button" data-t="novo">➕ Novo</button>
       <button type="button" data-t="uvoz">⇅ Uvoz/izvoz</button>
+      <button type="button" data-t="greske">🐞 Greške <span id="errCount"></span></button>
     </div>
 
     <div id="t-prijave">
       <label class="inline"><input type="checkbox" id="showSolved"> Prikaži i riješene</label>
       <p class="sub" id="repInfo"></p>
       <div id="repList"></div>
+    </div>
+
+    <div id="t-greske" class="hidden">
+      <p class="sub">Greške koje su se dogodile igračima u aplikaciji (bez osobnih podataka). Iste greške se zbrajaju, a zapisi stariji od 30 dana brišu se sami.</p>
+      <p class="sub" id="errInfo"></p>
+      <div id="errList"></div>
+      <button class="danger small hidden" type="button" id="errClear">Obriši sve zapise</button>
     </div>
 
     <div id="t-pitanja" class="hidden">

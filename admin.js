@@ -63,7 +63,7 @@ $("logout").addEventListener("click", () => logout());
 // ---------- kartice ----------
 function tab(name){
   [...$("tabs").children].forEach(b => b.classList.toggle("on", b.dataset.t === name));
-  ["prijave","pitanja","novo","uvoz"].forEach(t => $("t-" + t).classList.toggle("hidden", t !== name));
+  ["prijave","pitanja","novo","uvoz","greske"].forEach(t => $("t-" + t).classList.toggle("hidden", t !== name));
   window.scrollTo(0, 0);
 }
 $("tabs").addEventListener("click", e => {
@@ -71,6 +71,34 @@ $("tabs").addEventListener("click", e => {
   if(b.dataset.t === "novo" && !editingId) resetForm();
   tab(b.dataset.t);
   if(b.dataset.t === "prijave") loadReports();
+  if(b.dataset.t === "greske") loadErrors();
+});
+
+// ---------- greške u aplikaciji (vlastita dojava grešaka) ----------
+async function loadErrors(){
+  const list = $("errList"); list.replaceChildren(); $("errInfo").textContent = "Učitavam…";
+  try{
+    const rows = await api("/rest/v1/client_errors?select=*&order=last_at.desc&limit=200");
+    const total = rows.reduce((n, r) => n + r.count, 0);
+    $("errCount").textContent = rows.length ? "(" + rows.length + ")" : "";
+    $("errInfo").textContent = rows.length ? rows.length + " različitih grešaka, ukupno " + total + " puta" : "Nema zabilježenih grešaka. 🎉";
+    $("errClear").classList.toggle("hidden", !rows.length);
+    rows.forEach(r => {
+      const it = el("div", "item");
+      it.append(el("small", null, new Date(r.last_at).toLocaleString("hr-HR") + " · " + r.count + "× · ekran: " + (r.screen || "?") + " · " + (r.ver || "?")));
+      it.append(el("p", "qtitle", "🐞 " + r.msg));
+      it.append(el("p", "rvsmall", (r.src ? "Mjesto: " + r.src + " · " : "") + (r.ua || "")));
+      const row = el("div", "row mt10"), del = el("button", "danger", "Obriši"); del.type = "button";
+      del.addEventListener("click", async () => { try{ await api("/rest/v1/client_errors?id=eq." + r.id, {method: "DELETE", headers: {Prefer: "return=minimal"}}); loadErrors(); }catch(ex){ quiet(ex); } });
+      row.append(del); it.append(row); list.append(it);
+    });
+  }catch(ex){ if(quiet(ex)) $("errInfo").textContent = "Greške se ne mogu učitati: " + ex.message + " (je li pokrenut SQL 25?)"; }
+}
+$("errClear").addEventListener("click", async () => {
+  const b = $("errClear");
+  if(!b.dataset.sure){ b.dataset.sure = "1"; b.textContent = "Sigurno obrisati sve?"; return; }
+  b.dataset.sure = ""; b.textContent = "Obriši sve zapise";
+  try{ await api("/rest/v1/client_errors?id=gt.0", {method: "DELETE", headers: {Prefer: "return=minimal"}}); loadErrors(); }catch(ex){ quiet(ex); }
 });
 
 // ---------- kategorije u izbornicima ----------
