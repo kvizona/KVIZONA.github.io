@@ -1050,7 +1050,7 @@ function next(){
     lastCard = {title, score, max, rank: rk, correct, total: run.length, best: bestCombo, grid: run.map(r => !r.res || !r.res.ok ? 0 : r.res.pts<10 ? 1 : 2)};
     lastShare = "Kvizona 🇭🇷 · " + title + "\n" + score + "/" + max + (streak>1 ? " · 🔥" + streak : "") + "\n" + grid + "\n" + location.origin + location.pathname.replace(/index\.html$/,"");
     if(isDaily) store("kvizona_daily", {date: today(), score, text: lastShare});
-    if(window.KvizonaAccount) window.KvizonaAccount.saveResult({
+    if(window.KvizonaAccount && !isDaily) window.KvizonaAccount.saveResult({
       day: today(), mode: isDaily ? "dnevni" : lastKey==="mix" || lastKey==="review" ? "miks" : "kategorija",
       category: isDaily || lastKey==="mix" || lastKey==="review" ? "mix" : lastKey, score, max,
       correct: run.filter(r => r.res && r.res.ok).length, total: run.length,
@@ -1123,7 +1123,12 @@ async function share(text){
 }
 $("shareBtn").addEventListener("click",()=>share(lastShare));
 $("shareImg").addEventListener("click",shareImage);
-$("dailyBtn").addEventListener("click",startDaily);
+// Dnevni izazov igra se na serveru (bodove računa server); bez interneta igra se lokalna verzija bez ljestvice.
+$("dailyBtn").addEventListener("click",()=>{
+  const done = store("kvizona_daily");
+  if(done && done.date===today()) return share(done.text);
+  if(window.KvizonaDaily) window.KvizonaDaily.start(); else startDaily();
+});
 $("mixBtn").addEventListener("click",()=>start("mix"));
 $("next").addEventListener("click",next);
 $("again").addEventListener("click",()=>start(isDaily ? "mix" : lastKey, isDaily ? null : lastSubj, isDaily ? null : lastRaz));
@@ -1403,12 +1408,21 @@ if("serviceWorker" in navigator){
 let installEvt = null;
 window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; $("installBtn").classList.remove("hidden"); });
 $("installBtn").addEventListener("click", async () => { if(!installEvt) return; installEvt.prompt(); await installEvt.userChoice.catch(()=>{}); installEvt = null; $("installBtn").classList.add("hidden"); });
+// Serverski dnevni izazov javlja kraj: niz dana, statistika i značke.
+function dailyDone(score, correct, total, grid){
+  const streak = bumpStreak();
+  const text = "Kvizona 🇭🇷 · Dnevni izazov " + pretty(today()) + "\n" + score + "/" + (total * 10) + (streak > 1 ? " · 🔥" + streak : "") + "\n" + grid + "\n" + location.origin + location.pathname.replace(/index\.html$/,"");
+  store("kvizona_daily", {date: today(), score, text});
+  const s = loadStats(); s.rounds++; s.daily++; if(correct === total) s.perfect++;
+  evalBadges(s); store(STATS_KEY, s); drawBadgeBtn(); drawDaily(); drawStreak();
+  return text;
+}
 // Tjedni turnir javlja odigrani pokušaj i mjesto na postolju (za značke).
 function tourBadge(kind){
   const s = loadStats();
   if(kind === "played") s.tour = (s.tour || 0) + 1; else if(kind === "podium") s.podium = true;
   evalBadges(s); store(STATS_KEY, s); drawBadgeBtn();
 }
-window.KvizonaGames = {pool: () => POOL, sets: [CATS, FAN, THEME, LOCAL], show, today, share, el, store, tourBadge};
+window.KvizonaGames = {pool: () => POOL, sets: [CATS, FAN, THEME, LOCAL], show, today, share, el, store, tourBadge, dailyDone, localDaily: startDaily};
 load();
 })();

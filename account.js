@@ -53,6 +53,7 @@ function human(e){
   if(/rate limit|too many|over_/i.test(m)) return "Previše pokušaja. Pričekaj malo pa pokušaj ponovno.";
   if(/email.*invalid|invalid.*email|validation/i.test(m)) return "E-mail adresa nije ispravna.";
   if(/signup.*disabled/i.test(m)) return "Registracija je trenutačno isključena.";
+  if(/nadimak_nije_dozvoljen/.test(m)) return "Taj nadimak nije dopušten. Odaberi neki drugi.";
   return m;
 }
 
@@ -99,9 +100,17 @@ $("loginF").addEventListener("submit", async e => {
     await open();
   }catch(ex){ msg(m, human(ex)); }
 });
+// Isti popis kao na serveru (public.nick_bad): uvredljivi i neprimjereni nadimci.
+const BAD = ["jeb","kurac","kurc","picka","picke","picki","picku","sranj","govn","kurv","peder","drolj","supak","fuck","shit","bitch","cunt","nigg","hitler","ustas","cetnik","sieg","penis","vagin","porn","seks","kreten","debil","idiot","smrad","gamad","cigan","svabo","balij","zds","fasis","fascis"];
+function nickBad(n){
+  const map = {"č":"c","ć":"c","ž":"z","š":"s","đ":"d","0":"o","1":"i","3":"e","4":"a","5":"s","7":"t","@":"a","$":"s"};
+  const t = [...n.toLowerCase()].map(ch => map[ch] || ch).join("").replace(/[^a-z]/g, "");
+  return BAD.some(w => t.includes(w));
+}
 function nickError(n){
   if(n.length < 3 || n.length > 20) return "Nadimak mora imati 3 do 20 znakova.";
   if(/[<>"'&\\/]/.test(n)) return "Nadimak ne smije sadržavati znakove < > \" ' & \\ /";
+  if(nickBad(n)) return "Taj nadimak nije dopušten. Odaberi neki drugi.";
   return null;
 }
 async function nickFree(n){ return await call("/rest/v1/rpc/nickname_free", {method: "POST", body: JSON.stringify({n})}); }
