@@ -81,6 +81,9 @@ document.querySelectorAll("#blitz [data-home]").forEach(b => b.addEventListener(
 // ================= RIJEČ DANA =================
 const WORDS = (window.KVIZONA_WORDS || []).filter(w => [...w].length === 5);
 const WINFO = window.KVIZONA_WORD_INFO || {};
+// Prihvaćaju se samo riječi s popisa (ako se popis nije učitao, prihvaća se sve).
+const DICT = new Set((window.KVIZONA_DICT || "").split(" ").filter(Boolean).concat(WORDS));
+const isWord = w => DICT.size <= WORDS.length || DICT.has(w);
 const ROWS = [["e","r","t","z","u","i","o","p","š","đ"], ["a","s","d","f","g","h","j","k","l","č","ć","ž"], ["ENTER","c","v","b","n","m","⌫"]];
 const LETTERS = new Set(ROWS.flat().filter(k => k.length === 1));
 const START = Date.UTC(2026, 11, 7);
@@ -144,6 +147,7 @@ function wKey(key){
   if(key === "⌫" || key === "Backspace"){ W.cur = [...W.cur].slice(0, -1).join(""); msg(""); return wDraw(); }
   if(key === "ENTER" || key === "Enter"){
     if([...W.cur].length < 5){ msg("Riječ mora imati 5 slova."); const row = $("wr" + W.guesses.length); row?.classList.remove("shake"); void row?.offsetWidth; row?.classList.add("shake"); return; }
+    if(!isWord(W.cur)){ msg("Te riječi nema na popisu. Pokušaj drugu – pokušaj se ne broji."); const row = $("wr" + W.guesses.length); row?.classList.remove("shake"); void row?.offsetWidth; row?.classList.add("shake"); return; }
     W.guesses.push(W.cur); W.cur = "";
     if(W.guesses[W.guesses.length - 1] === W.answer){ W.done = true; W.win = true; msg(["Genijalno!", "Odlično!", "Bravo!", "Lijepo!", "Uspjelo je!", "Uf, za dlaku!"][W.guesses.length - 1]); wStats(true); }
     else if(W.guesses.length >= 6){ W.done = true; msg("Riječ je bila: " + W.answer.toUpperCase()); wStats(false); }
