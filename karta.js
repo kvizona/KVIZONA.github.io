@@ -12,6 +12,7 @@ const SITE = location.origin + location.pathname.replace(/index\.html$/, "");
 const shuffle = a => { const r = a.slice(); for(let i = r.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
 
 let svg, gLand, gLabel, view, home, paths = [], st = null;
+let nextT = 0; // zakašnjeli prijelaz na sljedeću državu; poništava se pri izlasku i novom početku
 
 // ---------- crtanje karte ----------
 function build(){
@@ -109,6 +110,7 @@ function targetsFor(reg){
 }
 function drz(n){ const a = n % 10, b = n % 100; return n + (a === 1 && b !== 11 ? " država" : a >= 2 && a <= 4 && (b < 12 || b > 14) ? " države" : " država"); }
 function openMenu(){
+  clearTimeout(nextT); if(st) st.busy = true;
   G.show("karta");
   $("kMenu").classList.remove("hidden"); $("kGame").classList.add("hidden"); $("kEnd").classList.add("hidden");
   const best = G.store("kvizona_karta") || {};
@@ -121,6 +123,7 @@ function openMenu(){
   });
 }
 function start(reg){
+  clearTimeout(nextT);
   if(!svg) build();
   const pool = targetsFor(reg);
   const n = Math.min(ROUNDS, pool.length);
@@ -182,7 +185,9 @@ function showTarget(i){
 }
 function next(ms){
   st.busy = true;
-  setTimeout(() => {
+  const game = st; clearTimeout(nextT);
+  nextT = setTimeout(() => {
+    if(st !== game) return;
     paths[st.list[st.i]].classList.remove("ok", "reveal"); paths[st.list[st.i]].classList.add("found");
     gLabel.replaceChildren();
     st.i++;

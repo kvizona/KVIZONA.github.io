@@ -1323,8 +1323,8 @@ const DUEL = (() => { try{ const d = new URLSearchParams(location.search).get("d
   return {c: String(j.c).slice(0,20), n: String(j.n || "Prijatelj").slice(0,20).replace(/[<>]/g,""), s: Math.max(0, Math.min(500, j.s|0)), q: j.q.map(String).slice(0,20)};
 }catch{ return null; } })();
 function hashKey(str){ let h = 0x811c9dc5; for(let i = 0; i < str.length; i++){ h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }
-function duelPool(c){ return c === "mix" ? Object.keys(CATS).flatMap(k => POOL[k] || []) : (POOL[c] || []); }
-function catLabel(c){ return c === "mix" ? "🎲 Miks" : ALLC[c] ? ALLC[c].i + " " + ALLC[c].n : c; }
+function duelPool(c){ return c === "mix" || c === "review" || !POOL[c] ? Object.values(POOL).flat() : POOL[c]; }
+function catLabel(c){ return c === "mix" ? "🎲 Miks" : c === "review" ? "🔁 Ponovi i zapamti" : ALLC[c] ? ALLC[c].i + " " + ALLC[c].n : c; }
 function openDuel(){
   const pool = duelPool(DUEL.c), map = new Map(pool.map(q => [hashKey(qkey(q)), q]));
   const qs = DUEL.q.map(h => map.get(h)).filter(Boolean);
@@ -1332,7 +1332,7 @@ function openDuel(){
   $("duelTitle").textContent = DUEL.n + " te izaziva!";
   $("duelInfo").textContent = DUEL.n + " je u kategoriji " + catLabel(DUEL.c) + " osvojio/la " + DUEL.s + " bodova na " + qs.length + " pitanja. Igraš ista pitanja. Možeš li bolje?";
   $("duelStart").onclick = () => {
-    isDaily = false; lastKey = DUEL.c; duelVs = DUEL; curName = "⚔️ " + catLabel(DUEL.c);
+    isDaily = false; lastKey = POOL[DUEL.c] ? DUEL.c : "mix"; duelVs = DUEL; curName = "⚔️ " + catLabel(DUEL.c);
     run = qs.map(q => prep(q)); idx = 0; score = 0; show("game"); render();
   };
   show("duel");
