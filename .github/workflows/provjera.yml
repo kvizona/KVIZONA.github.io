@@ -1,0 +1,36 @@
+# KVIZONA · automatska provjera nakon svakog prijenosa datoteka na GitHub.
+# Rezultat: zelena kvačica (sve radi) ili crveni križić (nešto ne valja) u kartici Actions.
+name: Provjera Kvizone
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  provjera:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Sintaksa JavaScript datoteka
+        run: for f in *.js; do node --check "$f" || exit 1; done
+
+      - name: Provjera svih pitanja
+        run: node tests/provjera-pitanja.js
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Priprema preglednika
+        run: |
+          pip install pytest playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Testovi igre u pregledniku
+        run: pytest tests -q
