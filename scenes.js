@@ -14,7 +14,17 @@
     more: ["more.svg", "Jadransko more"],
     svemir: ["svemir.svg", "Noćno nebo"],
     pista: ["pista.svg", "Trkaća staza"],
-    skola: ["skola.svg", "Školska ploča"]
+    skola: ["skola.svg", "Školska ploča"],
+    zagreb: ["zagreb.svg", "Zagreb, Gornji grad"],
+    dvorana: ["dvorana.svg", "Sportska dvorana"],
+    pozornica: ["pozornica.svg", "Pozornica"],
+    advent: ["advent.svg", "Advent"],
+    proljece: ["proljece.svg", "Proljetna livada"],
+    dolac: ["dolac.svg", "Tržnica Dolac"],
+    radionica: ["radionica.svg", "Radionica"],
+    piksel: ["piksel.svg", "Pikselski svijet"],
+    utvrda: ["utvrda.svg", "Stara utvrda"],
+    zastave: ["zastave.svg", "Zastave"]
   };
   // Kategorija → pozadina (ostale kategorije zadrže trenutačnu sliku)
   const BY_CAT = {
@@ -25,9 +35,14 @@
     domovina: "vodotoranj", gastro: "more", jezik: "bascanska", jezici: "skola", engleski: "skola",
     dalmacija: "more", slavonija: "vodotoranj", istra: "arena", zagorje: "dvorac", lika: "velebit",
     cinjenice: "svemir", mozgalice: "skola",
+    zagreb: "zagreb", novac: "zagreb", kosarka: "dvorana", rukomet: "dvorana",
+    film: "pozornica", domace: "pozornica", glazba: "pozornica", domglazba: "pozornica", disney: "pozornica",
+    bozic: "advent", uskrs: "proljece", zdravlje: "proljece", hrana: "dolac", zenski: "dolac",
+    majstori: "radionica", igre: "piksel", crtici: "piksel", pokemon: "piksel",
+    hp: "utvrda", tolkien: "utvrda", got: "utvrda", ww2: "utvrda", marvel: "svemir", starwars: "svemir", zastave: "zastave",
     s12: "skola", s34: "skola", s56: "skola", s78: "skola", ss12: "skola", ss34: "skola", matura: "skola"
   };
-  const ROT = ["vodotoranj", "velebit", "dvorac", "bascanska", "srebrni", "arena", "plitvice", "dubrovnik", "more", "svemir"];
+  const ROT = ["vodotoranj", "velebit", "dvorac", "bascanska", "srebrni", "arena", "plitvice", "dubrovnik", "more", "svemir", "zagreb", "dolac"];
   const A = document.getElementById("bgA"), B = document.getElementById("bgB"), cap = document.getElementById("sceneCap");
   let capT = 0;   // natpis s imenom pozadine pokaže se 5 sekundi pa nestane
   const showCap = t => { cap.textContent = t; cap.classList.remove("fade"); clearTimeout(capT); capT = setTimeout(() => cap.classList.add("fade"), 5000); };
