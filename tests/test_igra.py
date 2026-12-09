@@ -234,3 +234,14 @@ def test_preuzimanje_samo_promjena(browser, site):
     pg.reload(); pg.wait_for_timeout(4000)
     assert any(x.startswith("sve") for x in log), "Nakon brisanja pitanja kopija nije osvježena"
     ctx.close()
+
+
+def test_tjedna_ljestvica_i_blagdani(page):
+    page.click("#weekBtn")
+    page.wait_for_selector("#week:not(.hidden)")
+    page.wait_for_timeout(500)
+    assert page.locator("#weekList li").count() >= 1   # bez baze: poruka da se ne može učitati
+    import datetime
+    d = datetime.date.today()
+    if d.month == 12 and d.day <= 26:
+        assert page.locator("body.xmas .snow").count() == 1, "Nema blagdanskog snijega"
