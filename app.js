@@ -98,8 +98,9 @@ function matches(input, accepted){
   return accepted.some(a => { const y = norm(a); return x===y || (y.length>=5 && !/^\d+$/.test(y) && dist(x,y)<=1); });
 }
 
-async function loadRemote(){
-  const url = from => API + "/rest/v1/questions?select=category,data&status=eq.approved&order=id&offset=" + from + "&limit=1000";
+// since = ISO vrijeme: preuzmi samo pitanja izmijenjena ili dodana nakon toga (inače sva).
+async function loadRemote(since){
+  const url = from => API + "/rest/v1/questions?select=id,category,data,updated_at&status=eq.approved" + (since ? "&updated_at=gt." + encodeURIComponent(since) : "") + "&order=id&offset=" + from + "&limit=1000";
   const get = async (from, count) => {
     const res = await fetch(url(from), {headers: Object.assign({apikey: CFG.anonKey}, count ? {Prefer: "count=exact"} : {}), referrerPolicy:"no-referrer", cache:"no-store"});
     if(!res.ok) throw new Error("Supabase HTTP " + res.status);
@@ -113,7 +114,18 @@ async function loadRemote(){
     for(let f = 1000; f < 50000; f += 1000){ const p = await get(f); pages.push(p.rows); if(p.rows.length < 1000) break; }
   }
   const out = [];
-  pages.flat().forEach(r => { if(r && r.data && typeof r.data==="object") out.push(Object.assign({}, r.data, {category: r.category})); });
+  let last = since || "";
+  pages.flat().forEach(r => {
+    if(r && r.data && typeof r.data==="object") out.push(Object.assign({}, r.data, {category: r.category, _id: String(r.id)}));
+    if(r && r.updated_at && r.updated_at > last) last = r.updated_at;
+  });
+  out.last = last;   // vrijeme zadnje izmjene među preuzetim pitanjima
+  return out;
+}
+// Spajanje promjena u spremljenu kopiju: izmijenjena pitanja zamijene stara (po id-u), nova se dodaju.
+function mergeRows(rows, delta){
+  const at = new Map(rows.map((q, i) => [q._id, i])), out = rows.slice();
+  delta.forEach(q => { const i = at.get(q._id); if(i === undefined) out.push(q); else out[i] = q; });
   return out;
 }
 // Spremljena kopija pitanja u pregledniku: početna se otvara odmah, a svježa pitanja stižu u pozadini.
@@ -138,7 +150,10 @@ async function remoteMeta(){
   return total + "|" + (rows[0] && rows[0].updated_at || "");
 }
 function readMeta(){ try{ return JSON.parse(localStorage.getItem(META_KEY)) || {}; }catch(e){ return {}; } }
-function writeMeta(m){ try{ localStorage.setItem(META_KEY, JSON.stringify({m, t: Date.now()})); }catch(e){} }
+function writeMeta(m, sync, full){
+  const o = readMeta();
+  try{ localStorage.setItem(META_KEY, JSON.stringify({m, t: Date.now(), sync: sync || o.sync || "", full: full ? Date.now() : (o.full || 0)})); }catch(e){}
+}
 async function saveCached(rows){
   try{ if(window.caches) await (await caches.open(DATA_CACHE)).put("pitanja-db.json", new Response(JSON.stringify(rows), {headers: {"Content-Type": "application/json"}})); }catch(e){}
 }
@@ -169,15 +184,25 @@ async function load(){
     const getAll = () => loadRemote().then(r => r.length ? r : null).catch(e => { console.warn("Baza nedostupna", e); return null; });
     if(!shown){
       if(REMOTE){ meta = await remoteMeta().catch(() => null); fresh = await getAll(); }
-      if(fresh){ saveCached(fresh); if(meta) writeMeta(meta); } else fresh = await loadLocal();
+      if(fresh){ saveCached(fresh); if(meta) writeMeta(meta, fresh.last, true); } else fresh = await loadLocal();
       usePool(fresh); shown = true;
     }else if(REMOTE){
       (async () => {
         const old = readMeta();
         meta = await remoteMeta().catch(() => null);
-        if(meta && meta === old.m && Date.now() - (old.t || 0) < 864e5) return;   // ništa novo
-        const r = await getAll(); if(!r) return;
-        if(meta) writeMeta(meta);
+        if(!meta) return;
+        if(meta === old.m && Date.now() - (old.t || 0) < 864e5) return;            // ništa novo
+        const total = +meta.split("|")[0];
+        let r = null;
+        // Samo promjene: kad kopija ima id-ove pitanja, a potpuno preuzimanje nije starije od 7 dana.
+        if(old.sync && rows.every(q => q._id) && Date.now() - (old.full || 0) < 7 * 864e5){
+          const delta = await loadRemote(old.sync).catch(() => null);
+          if(delta){
+            const merged = mergeRows(rows, delta);
+            if(merged.length === total){ r = merged; writeMeta(meta, delta.last); if(!delta.length) return; }
+          }
+        }
+        if(!r){ r = await getAll(); if(!r) return; writeMeta(meta, r.last, true); }   // npr. pitanje je obrisano: sve ispočetka
         if(JSON.stringify(r) === JSON.stringify(rows)) return;                     // ista pitanja: ne crtaj ponovno
         saveCached(r);
         const apply = () => usePool(r);
