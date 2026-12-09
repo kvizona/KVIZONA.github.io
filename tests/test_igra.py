@@ -184,3 +184,53 @@ def test_napredak_i_znacke(page):
     page.click("#badgeBtn")
     page.wait_for_selector("#badges:not(.hidden)")
     assert page.locator("#badgeList .badge").count() >= 10
+
+
+# ---------------- preuzimanje samo promjena (lažni Supabase) ----------------
+def test_preuzimanje_samo_promjena(browser, site):
+    import json
+    import urllib.parse
+    qs = json.loads((ROOT / "pitanja.json").read_text(encoding="utf-8"))
+    db = [{"id": i + 1, "category": q["category"], "data": {k: v for k, v in q.items() if k != "category"},
+           "updated_at": "2026-12-01T10:00:00+00:00", "status": "approved"} for i, q in enumerate(qs)]
+    log = []
+    cors = {"Content-Type": "application/json", "Access-Control-Expose-Headers": "Content-Range", "Access-Control-Allow-Origin": "*"}
+
+    def handle(route, req):
+        p = urllib.parse.parse_qs(urllib.parse.urlparse(req.url).query)
+        rows = [r for r in db if r["status"] == "approved"]
+        total = len(rows)
+        if "updated_at" in p and p["updated_at"][0].startswith("gt."):
+            rows = [r for r in rows if r["updated_at"] > p["updated_at"][0][3:]]
+        if p.get("select", [""])[0] == "updated_at":
+            log.append("meta")
+            top = max(rows, key=lambda r: r["updated_at"]) if rows else None
+            return route.fulfill(status=200, headers=dict(cors, **{"Content-Range": f"0-0/{total}"}),
+                                 body=json.dumps([{"updated_at": top["updated_at"]}] if top else []))
+        off, lim = int(p.get("offset", ["0"])[0]), int(p.get("limit", ["1000"])[0])
+        page = rows[off:off + lim]
+        log.append(("promjene" if "updated_at" in p else "sve") + ":" + str(len(page)))
+        body = [{k: r[k] for k in ("id", "category", "data", "updated_at")} for r in page]
+        route.fulfill(status=200, headers=dict(cors, **{"Content-Range": f"{off}-{off + len(page) - 1}/{len(rows)}"}),
+                      body=json.dumps(body, ensure_ascii=False))
+
+    ctx = browser.new_context(service_workers="block")
+    ctx.route("**/rest/v1/questions*", handle)
+    ctx.route("**/rest/v1/rpc/*", lambda route, req: route.abort())
+    pg = ctx.new_page()
+    cached = lambda text: pg.evaluate("t => caches.open('kvizona-data').then(c => c.match('pitanja-db.json')).then(r => r.json())"
+                                      ".then(a => a.filter(q => q.question === t).length)", text)
+    pg.goto(site); pg.wait_for_timeout(4000)
+    assert any(x.startswith("sve") for x in log), "Prvi posjet nije preuzeo pitanja"
+    log.clear()
+    db[0]["data"] = dict(db[0]["data"], question="IZMIJENJENO A"); db[0]["updated_at"] = "2026-12-09T10:00:00+00:00"
+    db.append({"id": 999999, "category": "povijest", "data": {"question": "NOVO B", "answers": ["a1", "b2", "c3"], "correct": 0},
+               "updated_at": "2026-12-09T10:00:01+00:00", "status": "approved"})
+    pg.reload(); pg.wait_for_timeout(4000)
+    assert log == ["meta", "promjene:2"], "Trebalo je preuzeti samo 2 promjene, a bilo je: " + str(log)
+    assert cached("IZMIJENJENO A") == 1 and cached("NOVO B") == 1
+    log.clear()
+    db[10]["status"] = "draft"   # pitanje maknuto: kopija se mora preuzeti ispočetka
+    pg.reload(); pg.wait_for_timeout(4000)
+    assert any(x.startswith("sve") for x in log), "Nakon brisanja pitanja kopija nije osvježena"
+    ctx.close()
