@@ -1,8 +1,8 @@
 // Kvizona service worker: datoteke aplikacije otvaraju se odmah iz spremljene kopije.
 // Nova verzija (nov naziv CACHE) preuzima se u pozadini, a aplikacija se osvježi kad je igrač na početnoj.
 // VAŽNO: kod svake nove verzije promijeni broj u CACHE, inače se izmjene neće pojaviti.
-const CACHE = "kvizona-v60";
-const CORE = ["./","index.html","style.css","app.js","scenes.js","categories.js","config.js","account.js","dogadjaj.html","dogadjaj.js","qr.js","privatnost.html","pitanja.json","manifest.json","icon-192.png","icon-512.png","zastave.png","games.js","rijeci.js", "rijeci-popis.js", "karta-data.js", "karta.js", "predlosci.js",
+const CACHE = "kvizona-v61";
+const CORE = ["./","index.html","style.css","app.js","scenes.js","categories.js","config.js","account.js","dogadjaj.html","dogadjaj.js","qr.js","privatnost.html","pitanja.json","manifest.json","icon-192.png","icon-512.png","zastave.png","games.js","rijeci.js", "rijeci-popis.js", "turnir.js", "karta-data.js", "karta.js", "predlosci.js",
   "bg/vodotoranj.svg","bg/velebit.svg","bg/dvorac.svg","bg/bascanska.svg","bg/srebrni.svg","bg/arena.svg","bg/plitvice.svg","bg/dubrovnik.svg","bg/more.svg","bg/svemir.svg","bg/pista.svg","bg/skola.svg","bg/zagreb.svg","bg/dvorana.svg","bg/pozornica.svg","bg/advent.svg","bg/proljece.svg","bg/dolac.svg","bg/radionica.svg","bg/piksel.svg","bg/utvrda.svg","bg/zastave.svg","og.jpg"];
 const CORE_URLS = new Set(CORE.map(u => new URL(u, self.location).href));
 self.addEventListener("install", e => {

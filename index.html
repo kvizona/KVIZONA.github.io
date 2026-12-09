@@ -54,6 +54,7 @@
         <button class="mode" id="wordBtn" type="button"><b>🔤 Riječ dana</b><span>Riječ od 5 slova</span></button>
         <button class="mode" id="kartaBtn" type="button"><b>🗺️ Karta</b><span>Pronađi državu</span></button>
       </div>
+      <button class="hero turbtn hidden" id="turBtn" type="button"><b>🏆 Tjedni turnir</b><span id="turSub">Ista pitanja za sve, jedan pokušaj tjedno</span></button>
       <button class="hero matbtn hidden" id="maturaBtn" type="button"><b>🎓 Državna matura</b><span id="maturaSub">Vježbaj po predmetima: matematika, hrvatski, engleski i izborni predmeti</span></button>
       <div class="recent hidden" id="recent"></div>
       <div class="levelbox" id="levelBox" role="group" aria-label="Težina pitanja"><span>Težina:</span><button type="button" data-l="easy">🌱 Lagano</button><button type="button" data-l="mix">🎯 Mješovito</button><button type="button" data-l="hard">🧠 Teško</button></div>
@@ -151,6 +152,38 @@
     <p class="sub" id="duelInfo"></p>
     <button class="primary" type="button" id="duelStart">Prihvaćam izazov!</button>
     <p class="sub"><a href="./">Kvizona · početna</a></p>
+  </section>
+
+  <section id="turnir" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <h2 class="h0">🏆 Tjedni turnir</h2>
+    <div id="tIntro">
+      <p class="sub" id="tTheme"></p>
+      <p class="hint" id="tWhen"></p>
+      <p class="sub">Svi igraju ista pitanja, a svatko ima <b>jedan pokušaj tjedno</b>. Točan odgovor nosi do 10 bodova (brži odgovor, više bodova). Kod istog broja bodova bolji je brži igrač.</p>
+      <p class="hint" id="tPrev"></p>
+      <p class="okmsg hidden" id="tMsg"></p>
+      <button class="primary hidden" id="tStart" type="button">Kreni!</button>
+      <p class="hint hidden" id="tLogin">Igrati može svatko, ali na ljestvicu ulaze samo prijavljeni igrači. <button class="linkbtn" id="tLoginBtn" type="button">👤 Prijavi se</button></p>
+      <h3 class="h3">Ljestvica ovog tjedna</h3>
+      <ol class="lb" id="tBoard"></ol>
+    </div>
+    <div id="tGame" class="hidden">
+      <div class="bar" id="tBar"><div></div></div>
+      <div class="meta"><span id="tProg"></span><span id="tTime"></span><span id="tScore"></span></div>
+      <p class="q" id="tQ"></p>
+      <div class="opts" id="tOpts"></div>
+      <p class="expl hidden" id="tExpl"></p>
+      <button class="primary hidden" id="tNext" type="button">Sljedeće pitanje</button>
+    </div>
+    <div id="tEnd" class="hidden center">
+      <div class="big" id="tFinal"></div>
+      <p id="tEndMsg"></p>
+      <button class="primary" id="tShare" type="button">📤 Podijeli rezultat</button>
+      <p class="okmsg hidden" id="tShareMsg"></p>
+      <h3 class="h3">Ljestvica ovog tjedna</h3>
+      <ol class="lb" id="tBoard2"></ol>
+    </div>
   </section>
 
   <section id="blitz" class="card hidden">
@@ -336,6 +369,7 @@
 <script src="app.js"></script>
 <script src="rijeci.js"></script>
 <script src="rijeci-popis.js"></script>
+<script src="turnir.js"></script>
 <script src="games.js"></script>
 </body>
 </html>

@@ -627,3 +627,12 @@ body.playing .snow{display:none}
 .scene-cap{transition:opacity .8s ease}
 .scene-cap.fade{opacity:0}
 @media (max-width:600px){.quick{display:grid;grid-template-columns:1fr 1fr;gap:8px}.quick .ghost.small{width:100%;margin:0}}
+
+/* tjedni turnir */
+.turbtn{margin:2px 0 10px;background:linear-gradient(135deg,#7a4b00,#c48a12)}
+.turbtn b{font-size:1.2rem}
+#turnir .h3{margin:18px 0 4px;font-size:1rem}
+#turnir .opts{display:grid;gap:8px}
+#turnir .opts.tf{grid-template-columns:1fr 1fr}
+#turnir .opt.picked{outline:2px solid var(--navyt)}
+#turnir #tNext{margin-top:10px}

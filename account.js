@@ -254,7 +254,8 @@ $("resetF").addEventListener("submit", async e => {
   }catch(ex){ msg(m, human(ex)); }
 });
 
-window.KvizonaAccount = {saveResult, nick: () => S ? nickname : ""};
+async function token(){ if(!ON || !S) return null; try{ if(S.exp - Date.now()/1000 < 60) await refresh(); return S ? S.access : null; }catch{ return null; } }
+window.KvizonaAccount = {saveResult, token, open, nick: () => S ? nickname : ""};
 drawBtn();
 if(ON && S) loadNick().catch(() => {});
 })();

@@ -384,7 +384,7 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
+function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
   document.body.classList.toggle("playing", id==="game" || id==="end");
   if(id==="home"){ drawRecent(); drawReviewBtn(); refreshProgTiles(); }
   if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
@@ -1263,7 +1263,9 @@ const BADGES = [
   ["fan","🔮","Pravi fan","Imaj savršen krug u fan kategoriji.", s => Object.keys(FAN).some(k => s.fanPerfect[k])],
   ["dvoboj","⚔️","Pobjednik dvoboja","Pobijedi prijatelja u dvoboju.", s => s.duelWins >= 1],
   ["blagdan","🎄","Blagdanski duh","Odigraj tematski kviz.", s => Object.keys(THEME).some(k => s.cats[k])],
-  ["kraj","🗺️","Lokalpatriot","Odigraj kviz o nekom kraju.", s => Object.keys(LOCAL).some(k => s.cats[k])]
+  ["kraj","🗺️","Lokalpatriot","Odigraj kviz o nekom kraju.", s => Object.keys(LOCAL).some(k => s.cats[k])],
+  ["turnir","🏆","Turnirski borac","Odigraj tjedni turnir.", s => (s.tour || 0) >= 1],
+  ["postolje","🥇","Na postolju","Budi među prva tri na tjednom turniru.", s => !!s.podium]
 ];
 function loadStats(){
   const s = store(STATS_KEY) || {};
@@ -1401,6 +1403,12 @@ if("serviceWorker" in navigator){
 let installEvt = null;
 window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; $("installBtn").classList.remove("hidden"); });
 $("installBtn").addEventListener("click", async () => { if(!installEvt) return; installEvt.prompt(); await installEvt.userChoice.catch(()=>{}); installEvt = null; $("installBtn").classList.add("hidden"); });
-window.KvizonaGames = {pool: () => POOL, sets: [CATS, FAN, THEME, LOCAL], show, today, share, el, store};
+// Tjedni turnir javlja odigrani pokušaj i mjesto na postolju (za značke).
+function tourBadge(kind){
+  const s = loadStats();
+  if(kind === "played") s.tour = (s.tour || 0) + 1; else if(kind === "podium") s.podium = true;
+  evalBadges(s); store(STATS_KEY, s); drawBadgeBtn();
+}
+window.KvizonaGames = {pool: () => POOL, sets: [CATS, FAN, THEME, LOCAL], show, today, share, el, store, tourBadge};
 load();
 })();
