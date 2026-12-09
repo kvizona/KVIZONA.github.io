@@ -384,7 +384,7 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
+function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
   document.body.classList.toggle("playing", id==="game" || id==="end");
   if(id==="home"){ drawRecent(); drawReviewBtn(); refreshProgTiles(); }
   if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
@@ -408,6 +408,96 @@ function pick(set,size){
   chosen.slice(0,fresh.length).forEach(q=>seen.add(qkey(q)));
   saveSeen(seen);
   return chosen;
+}
+// ===== Serverski način: pitanja bez rješenja, svaki potez provjerava server (turnir, dnevni izazov, događaji) =====
+let SRV = null;   // {mode, play, n, onDone, grid, last}
+async function rpcA(name, body){
+  const acc = window.KvizonaAccount, tok = acc && acc.token ? await acc.token() : null;
+  const res = await fetch(API + "/rest/v1/rpc/" + name, {method:"POST", referrerPolicy:"no-referrer", cache:"no-store",
+    headers:{apikey: CFG.anonKey, Authorization: "Bearer " + (tok || CFG.anonKey), "Content-Type":"application/json"}, body: JSON.stringify(body || {})});
+  const text = await res.text(); let data = null; try{ data = text ? JSON.parse(text) : null; }catch{}
+  if(!res.ok){ const e = new Error(String(data && data.message || "HTTP " + res.status)); e.status = res.status; throw e; }
+  return data;
+}
+function fromPublic(q){
+  const base = {srv:true, type:q.type, cat:q.cat, q:q.question, e:"", label:q.label || "", srvTime:q.time};
+  switch(q.type){
+    case "istina": return base;
+    case "upis": return Object.assign(base, {accept: []});
+    case "veza": return Object.assign(base, {words: q.words, accept: []});
+    case "tragovi": return Object.assign(base, {clues: q.clues.slice(), total: q.total, shown: q.clues.length, accept: []});
+    case "redom": return Object.assign(base, {mixed: q.mixed, items: [], pos: 0, miss: 0});
+    case "spoji": return Object.assign(base, {left: q.left, right: q.right, pairs: [], done: 0, miss: 0});
+    case "asocijacija": return Object.assign(base, {cols: Array.from({length: q.ncols}, () => ({clues: Array(q.nclues).fill(""), answers: []})), accept: [],
+      open: Array.from({length: q.ncols}, () => Array(q.nclues).fill(0)), solved: Array(q.ncols).fill(0), opened: 0, miss: 0});
+    case "procjena": return Object.assign(base, {min: q.min, max: q.max, step: q.step || 1, unit: q.unit || ""});
+    case "vise": return Object.assign(base, {opts: q.opts.map(t => ({t, ok:false, v:""}))});
+    default: return Object.assign(base, {opts: q.opts.map(t => ({t, ok:false})), show:q.show, sjena:!!q.sjena, h:q.h, m:q.m, flag:q.flag, img:q.img, mark:q.mark,
+      pics: q.items ? shuffle(q.items.flatMap(([e,n]) => Array(n).fill(e))) : null});
+  }
+}
+// Pokreće serversku igru u glavnom ekranu. r = odgovor *_start, opts = {mode, title, onDone(sažetak)}
+function playServer(r, opts){
+  SRV = {mode: opts.mode, play: r.play, n: r.n, onDone: opts.onDone, grid: [], last: null};
+  isDaily = false; isEvent = opts.mode === "event"; duelVs = null; lastKey = "srv"; curName = opts.title;
+  run = Array(r.n); idx = r.q.i; run[idx] = fromPublic(r.q); score = r.score || 0;
+  for(let k = 0; k < idx; k++) run[k] = {type:"abc", q:"", res:{ok:false, pts:0, your:"—"}};
+  show("game"); render();
+}
+// Potez prema serveru; kod prekida veze javlja grešku i vraća null.
+async function srvAct(cur, a){
+  if(cur.pending) return null; cur.pending = true;
+  try{ return await rpcA("sq_act", {p: SRV.play, a}); }
+  catch(e){
+    const vd = $("verdict"); vd.className = "verdict bad";
+    vd.replaceChildren(el("span","vic","⚠"), el("span", null, /igra_nema_pokusaja/.test(e.message) ? "Pokušaj je završen ili je vrijeme isteklo." : "Veza sa serverom je prekinuta. Pokušaj ponovno."));
+    return null;
+  } finally { cur.pending = false; }
+}
+// Konačan odgovor servera: prepiši rješenje u pitanje i bodove iz servera.
+function srvApply(cur, r){
+  const v = r.rv || {};
+  if(cur.opts && v.right !== undefined) cur.opts.forEach((o, k) => { o.ok = k === v.right; if(v.vals) o.v = v.vals[k]; });
+  if(v.truth !== undefined) cur.truth = v.truth;
+  if(v.accept) cur.accept = v.accept;
+  if(v.clues) cur.clues = v.clues;
+  if(v.items) cur.items = v.items;
+  if(v.pairs) cur.pairs = v.pairs;
+  if(v.cols) cur.cols = v.cols;
+  if(v.answer !== undefined) cur.answer = v.answer;
+  cur.e = r.explanation || "";
+  locked = true; clearInterval(timer);
+  score = r.score; cur.res = {ok: r.ok, pts: r.pts, your: r.your};
+  SRV.last = r; SRV.grid.push(!r.ok ? "🟥" : r.pts >= 10 ? "🟩" : "🟨");
+}
+async function srvChoose(cur, a, btn){
+  if(locked || cur.pending) return;
+  const r = await srvAct(cur, a); if(!r || locked) return;
+  srvApply(cur, r);
+  lockButtons(cur.type === "istina" ? (bb => bb.textContent === (cur.truth ? "Točno" : "Netočno")) : ((bb, k) => cur.opts[k] && cur.opts[k].ok));
+  if(!r.ok && btn) btn.classList.add("bad");
+  if(cur.type === "vise") showVals(cur);
+  finish("", cur);
+}
+async function srvTimeUp(cur){
+  if(locked || cur.pending) return;
+  const r = await srvAct(cur, {k:"timeout"}); if(!r || locked) return;
+  srvApply(cur, r); srvReveal(cur);
+  finish("Vrijeme je isteklo. ", cur);
+}
+// Prikaz rješenja nakon isteka vremena ili neuspjeha (za interaktivne vrste).
+function srvReveal(cur){
+  const t = cur.type;
+  if(t === "istina") lockButtons(bb => bb.textContent === (cur.truth ? "Točno" : "Netočno"));
+  else if(cur.opts){ lockButtons((bb, k) => cur.opts[k] && cur.opts[k].ok); if(t === "vise") showVals(cur); }
+  else if(t === "redom") revealRedom(cur);
+  else if(t === "asocijacija") revealAsoc(cur);
+  else if(t === "procjena"){ const r = $("pjRange"); if(r) r.disabled = true; }
+  else if(t === "upis" || t === "veza" || t === "tragovi"){
+    const inp = $("upisInput"); if(inp){ inp.disabled = true; inp.parentElement.querySelector("button").disabled = true; inp.classList.add("bad"); }
+    if(t === "tragovi"){ $("moreBtn")?.remove(); cur.shown = cur.clues.length; drawClues(cur); $("cluePts")?.remove(); }
+  }
+  $("options").querySelectorAll("button").forEach(b => b.disabled = true);
 }
 function prep(q, rnd){
   const base = {src:q, type:q.type||"abc", cat:q.category, q:q.question, e:q.explanation||"", label:q.label||""};
@@ -609,8 +699,20 @@ function renderRedom(cur, box){
   box.className = "tiles";
   cur.mixed.forEach(t => {
     const b = el("button", "tile" + (PICTURE(t) ? " pic" : ""), t); b.type = "button";
-    b.addEventListener("click", () => {
+    b.addEventListener("click", async () => {
       if(locked || b.classList.contains("ok")) return;
+      if(SRV){
+        const r = await srvAct(cur, {k:"tile", t}); if(!r || locked) return;
+        if(r.final){
+          srvApply(cur, r);
+          if(r.ok){ cur.pos++; b.classList.add("ok"); b.dataset.n = cur.pos; } else revealRedom(cur);
+          $("options").querySelectorAll("button").forEach(x => x.disabled = true);
+          return finish(r.ok ? (cur.miss ? "Točno, uz jednu grešku! " : "Bravo, sve redom! ") : "Ups, dvije greške. Pravi redoslijed je označen brojevima. ", cur);
+        }
+        if(r.ok){ cur.pos = r.pos; b.classList.add("ok"); b.dataset.n = cur.pos; b.disabled = true; }
+        else { cur.miss = r.miss; b.classList.remove("shake"); void b.offsetWidth; b.classList.add("shake", "bad"); setTimeout(() => b.classList.remove("bad", "shake"), 500); }
+        return;
+      }
       if(t === cur.items[cur.pos]){
         cur.pos++; b.classList.add("ok"); b.dataset.n = cur.pos; b.disabled = true;
         if(cur.pos === cur.items.length) settle(cur, true, cur.miss ? 5 : 10, cur.items.join(" → "), cur.miss ? "Točno, uz jednu grešku! " : "Bravo, sve redom! ");
@@ -637,6 +739,20 @@ function renderSpoji(cur, box){
     if(locked || b.classList.contains("ok")) return;
     if(!sel || sel.dataset.side === b.dataset.side){ if(sel) sel.classList.remove("sel"); sel = b; b.classList.add("sel"); return; }
     const a = sel; sel = null; a.classList.remove("sel");
+    if(SRV){
+      srvAct(cur, {k:"pair", a:a.textContent, b:b.textContent}).then(r => {
+        if(!r || locked) return;
+        const good = () => { const c = "p" + (cur.done % PAIR_COLORS); cur.done++; [a, b].forEach(x => { x.classList.add("ok", c); x.disabled = true; }); };
+        const bad = () => [a, b].forEach(x => { x.classList.remove("shake"); void x.offsetWidth; x.classList.add("shake", "bad"); setTimeout(() => x.classList.remove("bad", "shake"), 500); });
+        if(r.final){
+          srvApply(cur, r); if(r.ok) good(); else bad();
+          $("options").querySelectorAll("button").forEach(x => x.disabled = true);
+          return finish(r.ok ? (cur.miss ? "Spojeno! Broj grešaka: " + cur.miss + ". " : "Bravo, sve je spojeno bez greške! ") : "Tri greške. Točni parovi: " + cur.pairs.map(p => p[0] + " = " + p[1]).join(", ") + ". ", cur);
+        }
+        if(r.ok) good(); else { cur.miss = r.miss; bad(); }
+      });
+      return;
+    }
     const p = pairOf(a.textContent);
     if(p && (p[0] === b.textContent || p[1] === b.textContent)){
       const c = "p" + (cur.done % PAIR_COLORS); cur.done++;
@@ -679,8 +795,15 @@ function renderProcjena(cur, box){
   row.append(minus, r, plus);
   const ends = el("div","pjends"); ends.append(el("span",null,fmtNum(cur.min)), el("span",null,fmtNum(cur.max)));
   const ok = el("button","primary","Potvrdi procjenu"); ok.type = "button";
-  ok.addEventListener("click", () => {
+  ok.addEventListener("click", async () => {
     if(locked) return;
+    if(SRV){
+      const x = Number(r.value), res = await srvAct(cur, {k:"num", v:x}); if(!res || locked) return;
+      srvApply(cur, res); r.disabled = true;
+      const mark = el("div","pjans"); mark.style.left = "calc(48px + " + ((cur.answer - cur.min) / (cur.max - cur.min)).toFixed(4) + " * (100% - 96px))"; row.append(mark);
+      $("options").querySelectorAll("button").forEach(b => b.disabled = true);
+      return finish((res.pts >= 10 ? "Pogodak! " : res.ok ? "Blizu! " : "Promašaj. ") + "Točno: " + fmtNum(cur.answer) + " " + cur.unit + ", tvoja procjena: " + fmtNum(x) + ". ", cur);
+    }
     const x = Number(r.value), pts = procjenaPts(cur, x);
     r.disabled = true;
     const mark = el("div","pjans"); mark.style.left = "calc(48px + " + ((cur.answer - cur.min) / (cur.max - cur.min)).toFixed(4) + " * (100% - 96px))"; row.append(mark);
@@ -717,24 +840,43 @@ function renderAsoc(cur, box){
     const col = el("div", "acol"); col.id = "acol" + ci;
     c.clues.forEach((t, hi) => {
       const b = el("button", "acell", LET[ci] + (hi + 1)); b.type = "button";
-      b.addEventListener("click", () => {
+      b.addEventListener("click", async () => {
         if(locked || cur.open[ci][hi] || cur.solved[ci]) return;
+        if(SRV){
+          const r = await srvAct(cur, {k:"cell", c:ci, h:hi}); if(!r || locked) return;
+          if(r.final){ srvApply(cur, r); srvReveal(cur); return finish("Vrijeme je isteklo. ", cur); }
+          cur.cols[ci].clues[hi] = r.text; cur.open[ci][hi] = 1; cur.opened++; b.textContent = r.text; b.classList.add("open"); b.disabled = true; drawAsocPts(cur);
+          return;
+        }
         cur.open[ci][hi] = 1; cur.opened++; b.textContent = t; b.classList.add("open"); b.disabled = true; drawAsocPts(cur);
       });
       col.append(b);
     });
-    col.append(asocForm(LET[ci] + " = ?", "Rješenje stupca " + LET[ci], v => { if(!matches(v, c.answers)) return false; solveCol(cur, ci); return true; }));
+    col.append(asocForm(LET[ci] + " = ?", "Rješenje stupca " + LET[ci], v => {
+      if(SRV){ srvAct(cur, {k:"col", c:ci, v}).then(r => { if(!r || locked) return; if(r.final){ srvApply(cur, r); srvReveal(cur); return finish("Vrijeme je isteklo. ", cur); }
+        if(r.ok){ cur.cols[ci] = r.col; solveCol(cur, ci); } else { const i = col.querySelector("input"); if(i){ i.classList.remove("shake"); void i.offsetWidth; i.classList.add("shake"); i.value = ""; } } }); return true; }
+      if(!matches(v, c.answers)) return false; solveCol(cur, ci); return true; }));
     grid.append(col);
   });
   box.append(grid);
   const fin = el("div", "afinal");
   fin.append(asocForm("Konačno rješenje…", "Konačno rješenje", v => {
+    if(SRV){
+      srvAct(cur, {k:"final", v}).then(r => {
+        if(!r || locked) return;
+        if(r.final){ srvApply(cur, r); revealAsoc(cur); $("options").querySelectorAll("button").forEach(b => b.disabled = true); return finish(r.ok ? "Točno! +" + r.pts + " bodova. " : "Vrijeme je isteklo. Rješenje: " + cur.accept[0] + ". ", cur); }
+        cur.miss++; drawAsocPts(cur); const i = fin.querySelector("input"); if(i){ i.classList.remove("shake"); void i.offsetWidth; i.classList.add("shake"); i.value = ""; }
+      });
+      return true;
+    }
     if(matches(v, cur.accept)){ const pts = asocPts(cur); revealAsoc(cur); settle(cur, true, pts, v, "Točno! +" + pts + " bodova. "); return true; }
     cur.miss++; drawAsocPts(cur); return false;
   }));
   const p = el("p", "hint"); p.id = "asocPts"; fin.append(p);
   const give = el("button", "ghost small", "Odustajem, prikaži rješenje"); give.type = "button";
-  give.addEventListener("click", () => { if(locked) return; revealAsoc(cur); settle(cur, false, 0, "odustao", "Rješenje: " + cur.accept[0] + ". "); });
+  give.addEventListener("click", async () => { if(locked) return;
+    if(SRV){ const r = await srvAct(cur, {k:"give"}); if(!r || locked) return; srvApply(cur, r); revealAsoc(cur); $("options").querySelectorAll("button").forEach(b => b.disabled = true); return finish("Rješenje: " + cur.accept[0] + ". ", cur); }
+    revealAsoc(cur); settle(cur, false, 0, "odustao", "Rješenje: " + cur.accept[0] + ". "); });
   fin.append(give);
   box.append(fin); drawAsocPts(cur);
 }
@@ -749,7 +891,7 @@ let combo = 0, bestCombo = 0, jk = {half: false, time: false};
 const HALF_TYPES = ["abc","uljez","slike","zastava","karta","prebroji","sat"];
 function drawJokers(cur){
   const box = $("jokers"), canHalf = HALF_TYPES.includes(cur.type) && cur.opts && cur.opts.length >= 3;
-  box.classList.toggle("hidden", isEvent || locked || (!canHalf && jk.time) || (jk.half && jk.time));
+  box.classList.toggle("hidden", isEvent || !!SRV || locked || (!canHalf && jk.time) || (jk.half && jk.time));
   $("jk50").classList.toggle("hidden", !canHalf); $("jk50").disabled = jk.half || locked;
   $("jkTime").disabled = jk.time || locked;
   $("jk50").textContent = jk.half ? "½ 50:50 ✓" : "½ 50:50"; $("jkTime").textContent = jk.time ? "⏱ +10 s ✓" : "⏱ +10 s";
@@ -783,7 +925,7 @@ function render(){
   $("expl").classList.add("hidden"); $("next").classList.add("hidden"); $("reportBox").classList.add("hidden");
   $("visual")?.remove();
   const box = $("options"); box.replaceChildren(); box.className = "";
-  limit = Math.max(TIMES[cur.type] || TIMES.abc, SLOW_CATS[cur.cat] || 0);
+  limit = cur.srvTime || Math.max(TIMES[cur.type] || TIMES.abc, SLOW_CATS[cur.cat] || 0);
 
   if(cur.type==="upis" || cur.type==="tragovi" || cur.type==="veza"){
     if(cur.type==="veza"){ const w = el("div","veza"); cur.words.forEach(t => w.append(el("span",null,t))); box.append(w); }
@@ -814,14 +956,14 @@ function render(){
     cur.opts.forEach((o, i) => {
       if(i===1) box.append(el("span","ili","ili"));
       const b = el("button","opt visebtn"); b.type = "button"; b.append(el("b",null,o.t));
-      b.addEventListener("click", () => { if(locked) return; choose(o.ok, b, (bb,k)=>cur.opts[k].ok, o.t); showVals(cur); });
+      b.addEventListener("click", () => { if(locked) return; if(SRV) return srvChoose(cur, {k:"pick", i}, b); choose(o.ok, b, (bb,k)=>cur.opts[k].ok, o.t); showVals(cur); });
       box.append(b);
     });
   } else if(cur.type==="istina"){
     box.className = "tf";
     [["Točno",true],["Netočno",false]].forEach(([t,v]) => {
       const b = el("button","opt tfbtn",t); b.type = "button";
-      b.addEventListener("click", () => choose(v===cur.truth, b, bb => bb.textContent===(cur.truth?"Točno":"Netočno"), t));
+      b.addEventListener("click", () => SRV ? srvChoose(cur, {k:"tf", v}, b) : choose(v===cur.truth, b, bb => bb.textContent===(cur.truth?"Točno":"Netočno"), t));
       box.append(b);
     });
   } else {
@@ -833,7 +975,7 @@ function render(){
     cur.opts.forEach((o,i)=>{
       const b = el("button", pic ? "opt big" + (PICTURE(o.t) ? " emo" : "") : "opt", pic ? o.t : null); b.type = "button";
       if(!pic){ b.append(el("span","ltr",letters[i]), el("span","otx",o.t)); }
-      b.addEventListener("click",()=>choose(o.ok, b, (bb,k)=>cur.opts[k].ok, o.t));
+      b.addEventListener("click",()=> SRV ? srvChoose(cur, {k:"pick", i}, b) : choose(o.ok, b, (bb,k)=>cur.opts[k].ok, o.t));
       box.appendChild(b);
     });
   }
@@ -845,7 +987,7 @@ function render(){
     const before = Math.ceil(left);
     left = Math.max(0,left-0.1); tick();
     if(Math.ceil(left) < before && before <= 5 && left > 0) Snd.tick();
-    if(cur.type==="tragovi" && cur.shown<cur.clues.length && (limit-left) >= cur.shown*CLUE_EVERY) revealClue(cur);
+    if(cur.type==="tragovi" && cur.shown<(cur.total || cur.clues.length) && (limit-left) >= cur.shown*CLUE_EVERY) revealClue(cur, true);
     if(left<=0) timeUp(cur);
   },100);
 }
@@ -856,11 +998,16 @@ function drawClues(cur){
   pts.id = "cluePts";
   const old = $("cluePts"); if(old) old.remove();
   ol.insertAdjacentElement("afterend", pts);
-  const more = $("moreBtn"); if(more) more.disabled = cur.shown>=cur.clues.length;
+  const more = $("moreBtn"); if(more) more.disabled = cur.shown>=(cur.total || cur.clues.length);
 }
 const cluePoints = cur => Math.max(2, 10 - 2*(cur.shown-1));
-function revealClue(cur){
-  if(locked || cur.shown>=cur.clues.length) return;
+function revealClue(cur, auto){
+  if(locked || cur.shown>=(cur.total || cur.clues.length)) return;
+  if(SRV){
+    srvAct(cur, {k:"clue", auto: !!auto}).then(r => { if(!r || locked) return; if(r.final){ srvApply(cur, r); srvReveal(cur); return finish("", cur); }
+      cur.clues = r.clues; cur.shown = r.clues.length; drawClues(cur); });
+    return;
+  }
   cur.shown++; drawClues(cur);
 }
 function tick(){
@@ -875,7 +1022,7 @@ const reported = new Set();
 function reportsToday(){ const r = store("kvizona_reports"); return r && r.date===today() ? r.n : 0; }
 function drawReport(cur){
   const box = $("reportBox"); box.replaceChildren(); box.classList.remove("open");
-  if(!REMOTE || isEvent){ box.classList.add("hidden"); return; }
+  if(!REMOTE || isEvent || SRV){ box.classList.add("hidden"); return; }
   box.classList.remove("hidden");
   const key = qkey(cur.src);
   if(reported.has(key)){ box.append(el("p","okmsg","Hvala, prijava za ovo pitanje je poslana.")); return; }
@@ -990,8 +1137,18 @@ function choose(ok, btn, isRight, your){
   score += pts; if(!ok) btn.classList.add("bad");
   finish("", run[idx]);
 }
+async function srvTyped(cur, value){
+  const inp = $("upisInput");
+  const r = await srvAct(cur, {k:"text", v:value}); if(!r || locked) return;
+  if(!r.final){ inp.classList.remove("shake"); void inp.offsetWidth; inp.classList.add("shake"); inp.value = ""; cur.clues = r.clues; cur.shown = r.clues.length; drawClues(cur); return; }
+  srvApply(cur, r);
+  inp.disabled = true; inp.parentElement.querySelector("button").disabled = true; inp.classList.add(r.ok ? "ok" : "bad");
+  if(cur.type==="tragovi"){ $("moreBtn")?.remove(); cur.shown = cur.clues.length; drawClues(cur); $("cluePts")?.remove(); }
+  finish((r.ok ? "Točno! " + (cur.type==="tragovi" ? "+" + r.pts + " bodova. " : "") : "Netočno. Točan odgovor: " + cur.accept[0] + ". "), cur);
+}
 function typed(value){
   const cur = run[idx], inp = $("upisInput");
+  if(SRV) return srvTyped(cur, value);
   const ok = matches(value, cur.accept);
   if(cur.type==="tragovi" && !ok && cur.shown<cur.clues.length){
     inp.classList.remove("shake"); void inp.offsetWidth; inp.classList.add("shake");
@@ -1016,6 +1173,7 @@ function endTyped(ok, value, cur){
   finish(note, cur);
 }
 function timeUp(cur){
+  if(SRV) return srvTimeUp(cur);
   if(cur.type==="upis" || cur.type==="tragovi" || cur.type==="veza") return endTyped(false, null, cur);
   if(cur.type==="procjena"){ const r = $("pjRange"); if(r) r.disabled = true; return settle(cur, false, 0, "—", "Vrijeme je isteklo. Točno: " + fmtNum(cur.answer) + " " + cur.unit + ". "); }
   if(cur.type==="vise"){ if(locked) return; locked = true; clearInterval(timer); cur.res = {ok:false, pts:0, your:"—"}; lockButtons((bb,k)=>cur.opts[k].ok); showVals(cur); return finish("Vrijeme je isteklo. ", cur); }
@@ -1030,7 +1188,19 @@ function timeUp(cur){
 }
 // U kvizu za događaj brži odgovor donosi do 5 bodova više (za poredak na ljestvici).
 const speedBonus = () => isEvent ? Math.round(Math.max(0, left) / limit * 5) : 0;
+async function srvNext(){
+  const nb = $("next");
+  if(SRV.last && SRV.last.done){
+    const sum = {score, correct: SRV.last.correct, n: SRV.n, grid: SRV.grid.join(""), mode: SRV.mode};
+    const done = SRV.onDone; SRV = null; lastKey = "mix"; return done(sum);
+  }
+  nb.disabled = true;
+  try{ const q = await rpcA("sq_next", {p: SRV.play}); idx = q.i; run[idx] = fromPublic(q); render(); }
+  catch(e){ const vd = $("verdict"); vd.className = "verdict bad"; vd.replaceChildren(el("span","vic","⚠"), el("span", null, "Veza sa serverom je prekinuta. Pokušaj ponovno.")); }
+  finally{ nb.disabled = false; }
+}
 function next(){
+  if(SRV) return srvNext();
   idx++;
   if(idx >= run.length && isEvent) return endEvent();
   if(idx >= run.length){
@@ -1144,11 +1314,9 @@ async function loadEvent(){
   try{
     evtData = await rpc("get_event", {c: EVT});
     $("loading").classList.add("hidden");
-    if(!evtData || !Array.isArray(evtData.questions)){ $("loadErr").textContent = "Kviz s kodom " + EVT + " ne postoji ili je istekao. Provjeri link kod organizatora."; $("loadErr").classList.remove("hidden"); return; }
-    const qs = evtData.questions.filter(q => valid(q, true));
-    evtData.list = qs;
+    if(!evtData || !evtData.n){ $("loadErr").textContent = "Kviz s kodom " + EVT + " ne postoji ili je istekao. Provjeri link kod organizatora."; $("loadErr").classList.remove("hidden"); return; }
     $("evtTitle").textContent = evtData.title;
-    $("evtInfo").textContent = qs.length + " pitanja · točan odgovor 10 bodova + do 5 bodova za brzinu";
+    $("evtInfo").textContent = evtData.n + " pitanja · točan odgovor 10 bodova + do 5 bodova za brzinu";
     document.title = evtData.title + " · Kvizona";
     const played = store(EVT_KEY);
     if(played){
@@ -1158,7 +1326,7 @@ async function loadEvent(){
     } else if(evtData.full){
       $("evtForm").classList.add("hidden"); evtNote("Kviz je popunjen. Javi se organizatoru.");
       drawBoard($("evtBoard0"), "");
-    } else if(!qs.length){ $("evtForm").classList.add("hidden"); evtNote("Ovaj kviz još nema pitanja."); }
+    }
     show("evt");
   }catch(e){
     console.error(e); $("loading").classList.add("hidden"); $("loadErr").classList.remove("hidden");
@@ -1174,10 +1342,38 @@ $("evtForm").addEventListener("submit", e => {
   e.preventDefault();
   const n = $("evtName").value.trim().replace(/\s+/g, " "), bad = nameError(n);
   if(bad) return evtNote(bad);
-  evtName = n; isEvent = true; isDaily = false; curName = "🎉 " + evtData.title;
-  run = evtData.list.map(q => prep(q));
-  idx = 0; score = 0; $("evtMsg").className = "hidden"; show("game"); render();
+  evtName = n; $("evtMsg").className = "hidden";
+  const btn = $("evtForm").querySelector("button"); if(btn) btn.disabled = true;
+  rpcA("event_start", {c: EVT, n}).then(r => {
+    G_EVT_NAME = n;
+    playServer(r, {mode: "event", title: "🎉 " + evtData.title, onDone: endEventSrv});
+  }).catch(err => {
+    const m = String(err.message);
+    evtNote(/IME_ZAUZETO/.test(m) ? "Ime „" + n + "“ već je zauzeto. Upiši drugo ime." : /POPUNJENO/.test(m) ? "Kviz je popunjen. Javi se organizatoru." :
+      /NEMA_KVIZA/.test(m) ? "Kviz je istekao." : /IME_NEDOZVOLJENO/.test(m) ? "To ime nije dopušteno. Upiši neko drugo." :
+      /igra_vec_odigrana/.test(m) ? "Pod tim imenom kviz je već odigran." : "Kviz se trenutačno ne može pokrenuti. Provjeri internet.");
+  }).finally(() => { if(btn) btn.disabled = false; });
 });
+let G_EVT_NAME = "";
+// Kraj kviza za događaj: bodove je izračunao i spremio server.
+async function endEventSrv(sum){
+  const name = G_EVT_NAME, max = sum.n * 15;
+  isEvent = true;
+  $("endCat").textContent = "🎉 " + evtData.title;
+  $("final").textContent = sum.score + " / " + max;
+  $("msg").textContent = "✅ " + sum.correct + " od " + sum.n + " točnih odgovora";
+  ["shareBtn","shareImg","rankBox","endStats","again","saveNote","shareMsg","duelBtn"].forEach(id => $(id)?.classList.add("hidden"));
+  $("homeBtn").textContent = "Kvizona · početna";
+  drawReview(); show("end");
+  store(EVT_KEY, {name, score: sum.score});
+  const box = $("evtBoard"); box.classList.remove("hidden"); box.replaceChildren();
+  try{
+    const rows = await rpc("event_leaderboard", {c: EVT});
+    const rank = (rows || []).findIndex(r => r.name.toLowerCase() === name.toLowerCase()) + 1;
+    if(rank) box.append(el("p","okmsg","🏆 " + name + ", trenutačno si " + rank + ". na ljestvici!"));
+  }catch(e){}
+  drawBoard(box, name, true);
+}
 async function endEvent(){
   const max = run.length * 15, correct = run.filter(r => r.res && r.res.ok).length;
   $("endCat").textContent = curName;
@@ -1423,6 +1619,6 @@ function tourBadge(kind){
   if(kind === "played") s.tour = (s.tour || 0) + 1; else if(kind === "podium") s.podium = true;
   evalBadges(s); store(STATS_KEY, s); drawBadgeBtn();
 }
-window.KvizonaGames = {pool: () => POOL, sets: [CATS, FAN, THEME, LOCAL], show, today, share, el, store, tourBadge, dailyDone, localDaily: startDaily};
+window.KvizonaGames = {pool: () => POOL, sets: [CATS, FAN, THEME, LOCAL], show, today, share, el, store, tourBadge, dailyDone, localDaily: startDaily, playServer, rpcA};
 load();
 })();
