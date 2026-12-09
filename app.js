@@ -17,158 +17,12 @@ const EVT = (new URLSearchParams(location.search).get("k") || "").toUpperCase().
 const EVT_ON = REMOTE && /^[A-HJ-NP-Z2-9]{6}$/.test(EVT);
 let isEvent = false, evtData = null, evtName = "";
 let run, idx, score, locked, curName, lastKey = "mix", lastSubj = null, lastRaz = null, timer, left, limit;
+// Zajednički alati iz js/kv-*.js (učitavaju se prije app.js)
+const {shuffle, seeded, ymd, today, yesterday, pretty, store, isStr, strs, valid, validFlag, norm, dist, matches, el, hrN,
+       loadRemote, mergeRows, loadCached, remoteMeta, readMeta, writeMeta, saveCached, loadLocal, rpc,
+       clockSvg, svgEl, flagSvg, mapSvg, flagSprite, Snd} = window.KV;
 
-function shuffle(arr, rnd){
-  const a = arr.slice(), r = new Uint32Array(a.length);
-  if(!rnd) crypto.getRandomValues(r);
-  for(let i=a.length-1;i>0;i--){const j=rnd ? Math.floor(rnd()*(i+1)) : r[i]%(i+1);[a[i],a[j]]=[a[j],a[i]];}
-  return a;
-}
-// Ponovljiv slučajni niz iz teksta (isti datum = ista pitanja za sve igrače).
-function seeded(str){
-  let h = 1779033703 ^ str.length;
-  for(let i=0;i<str.length;i++){ h = Math.imul(h ^ str.charCodeAt(i), 3432918353); h = h<<13 | h>>>19; }
-  return () => { h = Math.imul(h ^ h>>>16, 2246822507); h = Math.imul(h ^ h>>>13, 3266489909); h ^= h>>>16; return (h>>>0) / 4294967296; };
-}
-const ymd = d => d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
-const today = () => ymd(new Date());
-const yesterday = () => { const d = new Date(); d.setDate(d.getDate()-1); return ymd(d); };
-const pretty = s => { const [y,m,d] = s.split("-"); return (+d) + ". " + (+m) + ". " + y + "."; };
-function store(k, v){ try{ if(v===undefined) return JSON.parse(localStorage.getItem(k) || "null"); localStorage.setItem(k, JSON.stringify(v)); }catch{ return null; } }
-const isStr = a => typeof a==="string" && a.trim().length>0;
-const strs = (a,min,max) => Array.isArray(a) && a.length>=min && a.length<=max && a.every(isStr);
-function valid(q, anyCat){
-  if(!q || !isStr(q.question) || !(anyCat || ALLC[q.category])) return false;
-  switch(q.type){
-    case "upis":    return strs(q.answers,1,10);
-    case "istina":  return typeof q.correct==="boolean";
-    case "uljez":   return strs(q.answers,4,4) && Number.isInteger(q.correct) && q.correct>=0 && q.correct<=3;
-    case "tragovi": return strs(q.clues,3,6) && strs(q.answers,1,10);
-    case "slike":
-    case "sat":
-    case "zastava":
-    case "karta":
-    case "prebroji": {
-      if(!strs(q.answers,2,4) || !Number.isInteger(q.correct) || q.correct<0 || q.correct>=q.answers.length) return false;
-      if(q.type==="sat") return Number.isInteger(q.h) && q.h>=1 && q.h<=12 && Number.isInteger(q.m) && q.m>=0 && q.m<60;
-      if(q.type==="zastava") return q.img ? /^[a-z]{2}$/.test(q.img) : validFlag(q.flag);
-      if(q.type==="karta") return Array.isArray(q.mark) && q.mark.length===2 && q.mark.every(Number.isFinite);
-      if(q.type==="prebroji") return Array.isArray(q.items) && q.items.length>=1 && q.items.length<=4 &&
-        q.items.every(x => Array.isArray(x) && isStr(x[0]) && Number.isInteger(x[1]) && x[1]>=1 && x[1]<=15);
-      return q.show===undefined || isStr(q.show);
-    }
-    case "redom":   return strs(q.items,3,5);
-    case "spoji":   return Array.isArray(q.pairs) && q.pairs.length>=2 && q.pairs.length<=4 && q.pairs.every(x => strs(x,2,2));
-    case "procjena": return [q.min,q.max,q.answer].every(Number.isFinite) && q.min < q.max && q.answer >= q.min && q.answer <= q.max && (q.step===undefined || q.step > 0);
-    case "veza":    return strs(q.clues,3,3) && strs(q.answers,1,10);
-    case "vise":    return strs(q.answers,2,2) && (q.correct===0 || q.correct===1) && (q.vals===undefined || strs(q.vals,2,2));
-    case "asocijacija": return strs(q.answers,1,10) && Array.isArray(q.cols) && q.cols.length===4 && q.cols.every(c => c && strs(c.clues,4,4) && strs(c.answers,1,10));
-    case undefined: case "abc": { const n = anyCat ? 2 : 3;
-      return strs(q.answers,n,anyCat ? 4 : 3) && Number.isInteger(q.correct) && q.correct>=0 && q.correct<q.answers.length; }
-    default: return false;
-  }
-}
 
-const HEX = /^#[0-9a-f]{3,6}$/i;
-function validFlag(f){
-  if(!f || !Array.isArray(f.stripes) || f.stripes.length<1 || f.stripes.length>5 || !f.stripes.every(c => HEX.test(c))) return false;
-  if(f.dir && f.dir!=="h" && f.dir!=="v") return false;
-  if(f.circle && !(HEX.test(f.circle.c) && Number.isFinite(f.circle.r))) return false;
-  if(f.cross && !HEX.test(f.cross)) return false;
-  if(f.cross2 && !HEX.test(f.cross2)) return false;
-  return true;
-}
-// Usporedba upisanog odgovora: zanemaruje velika/mala slova, kvačice, interpunkciju i jednu tipfelericu.
-function norm(s){
-  return String(s).toLowerCase().replace(/đ/g,"d").normalize("NFD").replace(/[̀-ͯ]/g,"")
-    .replace(/[₀-₉]/g,c=>String(c.charCodeAt(0)-0x2080)).replace(/[^a-z0-9]+/g," ").trim()
-    .replace(/\b(dr|doctor)\b/g,"doktor").replace(/\bsv\b/g,"sveti").replace(/\bst\b/g,"saint");
-}
-function dist(a,b){
-  if(Math.abs(a.length-b.length)>1) return 2;
-  const d = Array.from({length:a.length+1},(_,i)=>Array.from({length:b.length+1},(_,j)=>i?(j?0:i):j));
-  for(let i=1;i<=a.length;i++) for(let j=1;j<=b.length;j++){
-    d[i][j] = Math.min(d[i-1][j]+1, d[i][j-1]+1, d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
-    if(i>1 && j>1 && a[i-1]===b[j-2] && a[i-2]===b[j-1]) d[i][j] = Math.min(d[i][j], d[i-2][j-2]+1);
-  }
-  return d[a.length][b.length];
-}
-function matches(input, accepted){
-  const x = norm(input); if(!x) return false;
-  return accepted.some(a => { const y = norm(a); return x===y || (y.length>=5 && !/^\d+$/.test(y) && dist(x,y)<=1); });
-}
-
-// since = ISO vrijeme: preuzmi samo pitanja izmijenjena ili dodana nakon toga (inače sva).
-async function loadRemote(since){
-  const url = from => API + "/rest/v1/questions?select=id,category,data,updated_at&status=eq.approved" + (since ? "&updated_at=gt." + encodeURIComponent(since) : "") + "&order=id&offset=" + from + "&limit=1000";
-  const get = async (from, count) => {
-    const res = await fetch(url(from), {headers: Object.assign({apikey: CFG.anonKey}, count ? {Prefer: "count=exact"} : {}), referrerPolicy:"no-referrer", cache:"no-store"});
-    if(!res.ok) throw new Error("Supabase HTTP " + res.status);
-    return {rows: await res.json(), total: count ? +((res.headers.get("Content-Range") || "").split("/")[1]) : 0};
-  };
-  const first = await get(0, true), pages = [first.rows];
-  if(first.total > 1000){                       // ostale stranice preuzmi istodobno
-    const froms = []; for(let f = 1000; f < first.total && f < 50000; f += 1000) froms.push(f);
-    (await Promise.all(froms.map(f => get(f)))).forEach(p => pages.push(p.rows));
-  } else if(!first.total && first.rows.length === 1000){   // bez ukupnog broja: stranicu po stranicu
-    for(let f = 1000; f < 50000; f += 1000){ const p = await get(f); pages.push(p.rows); if(p.rows.length < 1000) break; }
-  }
-  const out = [];
-  let last = since || "";
-  pages.flat().forEach(r => {
-    if(r && r.data && typeof r.data==="object") out.push(Object.assign({}, r.data, {category: r.category, _id: String(r.id)}));
-    if(r && r.updated_at && r.updated_at > last) last = r.updated_at;
-  });
-  out.last = last;   // vrijeme zadnje izmjene među preuzetim pitanjima
-  return out;
-}
-// Spajanje promjena u spremljenu kopiju: izmijenjena pitanja zamijene stara (po id-u), nova se dodaju.
-function mergeRows(rows, delta){
-  const at = new Map(rows.map((q, i) => [q._id, i])), out = rows.slice();
-  delta.forEach(q => { const i = at.get(q._id); if(i === undefined) out.push(q); else out[i] = q; });
-  return out;
-}
-// Spremljena kopija pitanja u pregledniku: početna se otvara odmah, a svježa pitanja stižu u pozadini.
-const DATA_CACHE = "kvizona-data";
-async function loadCached(){
-  try{
-    if(!window.caches) return null;
-    const r = await caches.match("pitanja-db.json", {cacheName: DATA_CACHE}) || await caches.match("pitanja.json", {ignoreSearch: true});
-    if(!r) return null;
-    const rows = await r.json();
-    return Array.isArray(rows) && rows.length ? rows : null;
-  }catch(e){ return null; }
-}
-// Mali upit: broj pitanja i vrijeme zadnje izmjene. Sva pitanja preuzimaju se samo kad se nešto promijenilo (i barem jednom dnevno).
-const META_KEY = "kvizona_qmeta";
-async function remoteMeta(){
-  const res = await fetch(API + "/rest/v1/questions?select=updated_at&status=eq.approved&order=updated_at.desc.nullslast&limit=1",
-    {headers: {apikey: CFG.anonKey, Prefer: "count=exact"}, referrerPolicy: "no-referrer", cache: "no-store"});
-  if(!res.ok) throw new Error("Supabase HTTP " + res.status);
-  const rows = await res.json(), total = (res.headers.get("Content-Range") || "").split("/")[1] || "";
-  if(!total) throw new Error("bez broja pitanja");
-  return total + "|" + (rows[0] && rows[0].updated_at || "");
-}
-function readMeta(){ try{ return JSON.parse(localStorage.getItem(META_KEY)) || {}; }catch(e){ return {}; } }
-function writeMeta(m, sync, full){
-  const o = readMeta();
-  try{ localStorage.setItem(META_KEY, JSON.stringify({m, t: Date.now(), sync: sync || o.sync || "", full: full ? Date.now() : (o.full || 0)})); }catch(e){}
-}
-async function saveCached(rows){
-  try{ if(window.caches) await (await caches.open(DATA_CACHE)).put("pitanja-db.json", new Response(JSON.stringify(rows), {headers: {"Content-Type": "application/json"}})); }catch(e){}
-}
-async function loadLocal(){
-  const res = await fetch("pitanja.json",{cache:"no-cache"});
-  if(!res.ok) throw new Error("HTTP "+res.status);
-  return res.json();
-}
-async function rpc(name, body){
-  const res = await fetch(API + "/rest/v1/rpc/" + name, {method:"POST", referrerPolicy:"no-referrer", cache:"no-store",
-    headers:{apikey: CFG.anonKey, "Content-Type":"application/json"}, body: JSON.stringify(body)});
-  const text = await res.text(); let data = null; try{ data = text ? JSON.parse(text) : null; }catch{}
-  if(!res.ok){ const e = new Error(String(data && data.message || "HTTP " + res.status)); e.status = res.status; throw e; }
-  return data;
-}
 function usePool(rows){
   Object.keys(POOL).forEach(k => delete POOL[k]);
   rows.filter(valid).forEach(q=>(POOL[q.category] ||= []).push(q));
@@ -217,7 +71,7 @@ async function load(){
     $("loading").classList.add("hidden"); $("loadErr").classList.remove("hidden");
   }
 }
-function el(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text!=null) e.textContent = text; return e; }
+
 const NEW_CATS = {automoto: "Novo", f1: "Novo", nogomet: "Novo"};
 const HARD_CATS = new Set(["automoto","hp","tolkien","domace","marvel","starwars","pokemon","ww2","disney","got","mozgalice"]);
 const GROUP_COL = {opce:"#1e2a5e", znanost:"#0f766e", zabava:"#7c3aed", sportfan:"#c2410c", fan:"#9d174d", hr:"#c8102e", jezici:"#0369a1", kraj:"#15803d", blagdani:"#b45309", zivot:"#a16207", skola:"#2563eb", ostalo:"#6b7280"};
@@ -290,8 +144,7 @@ function progName(k){
   if(c === "matura" && sub){ const s = SUBJ.find(x => x.k === sub); return "🎓 Matura · " + (s ? s.n : sub); }
   return ALLC[c] ? ALLC[c].i + " " + ALLC[c].n : null;
 }
-// hrvatski oblik uz broj: 1 partiju, 2 partije, 5 partija (11–14 uvijek treći oblik)
-const hrN = (n, one, few, many) => { const t = n % 100, u = n % 10; return t >= 11 && t <= 14 ? many : u === 1 ? one : u >= 2 && u <= 4 ? few : many; };
+
 function openProgress(){
   const p = store(PROG_KEY) || {}, rows = Object.entries(p).filter(([k]) => progName(k)).map(([k, s]) => ({k, s, acc: s.a ? s.c / s.a : 0}));
   const games = rows.reduce((x, r) => x + r.s.n, 0), corr = rows.reduce((x, r) => x + r.s.c, 0), ans = rows.reduce((x, r) => x + r.s.a, 0);
@@ -637,72 +490,6 @@ const HINTS = {
   vise:"⚖️ Više ili manje?"
 };
 const PICTURE = t => !/\p{L}{2,}/u.test(t) && [...t].length <= 6;   // kratko i bez riječi = sličica
-function clockSvg(h, m){
-  const NS = "http://www.w3.org/2000/svg", s = document.createElementNS(NS, "svg");
-  const add = (tag, attrs, text) => { const e = document.createElementNS(NS, tag); Object.entries(attrs).forEach(([k,v]) => e.setAttribute(k, v)); if(text) e.textContent = text; s.append(e); return e; };
-  s.setAttribute("viewBox", "0 0 200 200"); s.setAttribute("class", "clock"); s.setAttribute("role", "img"); s.setAttribute("aria-label", "Sat");
-  add("circle", {cx:100, cy:100, r:94, fill:"#fff", stroke:"#1e2a5e", "stroke-width":6});
-  for(let i = 0; i < 60; i++){
-    const a = i * Math.PI / 30, big = i % 5 === 0, r1 = big ? 78 : 84;
-    add("line", {x1:100 + r1*Math.sin(a), y1:100 - r1*Math.cos(a), x2:100 + 89*Math.sin(a), y2:100 - 89*Math.cos(a), stroke:"#1e2a5e", "stroke-width": big ? 3 : 1});
-  }
-  for(let n = 1; n <= 12; n++){
-    const a = n * Math.PI / 6;
-    add("text", {x:100 + 64*Math.sin(a), y:100 - 64*Math.cos(a) + 7, "text-anchor":"middle", "font-size":20, "font-weight":700, fill:"#1e2a5e", "font-family":"system-ui,sans-serif"}, String(n));
-  }
-  const hand = (deg, len, w, col) => { const a = deg * Math.PI / 180; add("line", {x1:100, y1:100, x2:100 + len*Math.sin(a), y2:100 - len*Math.cos(a), stroke:col, "stroke-width":w, "stroke-linecap":"round"}); };
-  hand(((h % 12) + m/60) * 30, 42, 8, "#1e2a5e");
-  hand(m * 6, 66, 5, "#c8102e");
-  add("circle", {cx:100, cy:100, r:6, fill:"#c8102e"});
-  return s;
-}
-const SVGNS = "http://www.w3.org/2000/svg";
-function svgEl(tag, attrs, text){ const e = document.createElementNS(SVGNS, tag); Object.entries(attrs).forEach(([k,v]) => e.setAttribute(k, v)); if(text) e.textContent = text; return e; }
-function flagSvg(f){
-  const W = 300, H = Math.round(W * (f.ratio || 2/3)), s = svgEl("svg", {viewBox:"0 0 "+W+" "+H, class:"flag", role:"img", "aria-label":"Zastava"});
-  const n = f.stripes.length;
-  f.stripes.forEach((c, i) => s.append(f.dir === "v"
-    ? svgEl("rect", {x: i*W/n, y:0, width: W/n + 0.5, height: H, fill: c})
-    : svgEl("rect", {x:0, y: i*H/n, width: W, height: H/n + 0.5, fill: c})));
-  if(f.cross){ const cx = W*0.36, t = H*0.2;
-    s.append(svgEl("rect", {x: cx - t/2, y:0, width:t, height:H, fill:f.cross}), svgEl("rect", {x:0, y: H/2 - t/2, width:W, height:t, fill:f.cross}));
-    if(f.cross2){ const t2 = t*0.5; s.append(svgEl("rect", {x: cx - t2/2, y:0, width:t2, height:H, fill:f.cross2}), svgEl("rect", {x:0, y: H/2 - t2/2, width:W, height:t2, fill:f.cross2})); } }
-  if(f.circle) s.append(svgEl("circle", {cx: W*(f.circle.x || 0.5), cy: H/2, r: H*f.circle.r, fill: f.circle.c}));
-  s.append(svgEl("rect", {x:0.5, y:0.5, width:W-1, height:H-1, fill:"none", stroke:"#0002"}));
-  return s;
-}
-// Skica Hrvatske: stvarni položaji gradova (geografske koordinate), Zagreb označen kao orijentir.
-const MAP_CITIES = [["Zagreb",45.81,15.98],["Split",43.51,16.44],["Rijeka",45.33,14.44],["Osijek",45.55,18.69],["Zadar",44.12,15.23],["Dubrovnik",42.65,18.09],["Pula",44.87,13.85],["Varaždin",46.30,16.34],["Slavonski Brod",45.16,18.02],["Gospić",44.55,15.37],["Šibenik",43.73,15.90],["Karlovac",45.49,15.55],["Vukovar",45.35,19.00],["Čakovec",46.38,16.43],["Sisak",45.47,16.37],["Bjelovar",45.90,16.84],["Koprivnica",46.16,16.83],["Požega",45.34,17.68],["Makarska",43.30,17.02],["Poreč",45.23,13.59],["Knin",44.04,16.20]];
-const MAP_LABELS = ["Zagreb","Split","Rijeka","Osijek","Zadar","Dubrovnik","Pula","Varaždin","Vukovar","Gospić"];
-function mapSvg(mark, answers){
-  const W = 360, H = 300, k = 62, cosl = Math.cos(44.5*Math.PI/180);
-  const px = lon => 12 + (lon - 13.5) * k * cosl, py = lat => 16 + (46.5 - lat) * k;
-  const hide = new Set(answers || []);
-  const s = svgEl("svg", {viewBox:"0 0 "+W+" "+H, class:"map", role:"img", "aria-label":"Karta Hrvatske s označenim mjestom"});
-  s.append(svgEl("rect", {x:0, y:0, width:W, height:H, rx:14, fill:"#eef4fa"}));
-  s.append(svgEl("text", {x:30, y:H-30, "font-size":13, fill:"#7a96b3", "font-style":"italic", "font-family":"system-ui,sans-serif"}, "Jadransko more"));
-  MAP_CITIES.forEach(([n, la, lo]) => {
-    const x = px(lo), y = py(la), cap = n === "Zagreb";
-    s.append(cap ? svgEl("rect", {x:x-4.5, y:y-4.5, width:9, height:9, fill:"#1e2a5e"}) : svgEl("circle", {cx:x, cy:y, r:3.5, fill:"#8f9bb5"}));
-    if(MAP_LABELS.includes(n) && !hide.has(n) && Math.hypot(x - px(mark[1]), y - py(mark[0])) > 6)
-      s.append(svgEl("text", {x: x + (lo > 18.3 ? -6 : 6), y: y + 4, "text-anchor": lo > 18.3 ? "end" : "start", "font-size": cap ? 12.5 : 11, "font-weight": cap ? 700 : 500, fill: cap ? "#1e2a5e" : "#5b6078", "font-family":"system-ui,sans-serif"}, n));
-  });
-  const mx = px(mark[1]), my = py(mark[0]);
-  s.append(svgEl("circle", {cx:mx, cy:my, r:14, fill:"#c8102e", opacity:0.18, class:"pulse"}), svgEl("circle", {cx:mx, cy:my, r:7, fill:"#c8102e", stroke:"#fff", "stroke-width":2}));
-  s.append(svgEl("text", {x:W-24, y:28, "font-size":13, "font-weight":700, fill:"#1e2a5e", "font-family":"system-ui,sans-serif"}, "S"), svgEl("path", {d:"M"+(W-20)+" 34 l-6 14 h12 z", fill:"#1e2a5e"}));
-  return s;
-}
-// Sve zastave su u jednoj slici (zastave.png), 16 u retku, polje 128×96.
-const FLAG_CODES = "ad,ae,af,ag,al,am,ao,ar,at,au,az,ba,bb,bd,be,bf,bg,bh,bi,bj,bn,bo,br,bs,bt,bw,by,bz,ca,cd,cf,cg,ch,ci,cl,cm,cn,co,cr,cu,cv,cy,cz,de,dj,dk,dm,do,dz,ec,ee,eg,er,es,et,fi,fj,fm,fr,ga,gb,gd,ge,gh,gm,gn,gq,gr,gt,gw,gy,hn,hr,ht,hu,id,ie,il,in,iq,ir,is,it,jm,jo,jp,ke,kg,kh,ki,km,kn,kp,kr,kw,kz,la,lb,lc,li,lk,lr,ls,lt,lu,lv,ly,ma,mc,md,me,mg,mh,mk,ml,mm,mn,mr,mt,mu,mv,mw,mx,my,mz,na,ne,ng,ni,nl,no,np,nr,nz,om,pa,pe,pg,ph,pk,pl,ps,pt,pw,py,qa,ro,rs,ru,rw,sa,sb,sc,sd,se,sg,si,sk,sl,sm,sn,so,sr,ss,st,sv,sy,sz,td,tg,th,tj,tl,tm,tn,to,tr,tt,tv,tw,tz,ua,ug,us,uy,uz,va,vc,ve,vn,vu,ws,xk,ye,za,zm,zw".split(",");
-function flagSprite(code){
-  const i = FLAG_CODES.indexOf(code), d = el("div","flagsprite");
-  d.setAttribute("role","img"); d.setAttribute("aria-label","Zastava");
-  if(i < 0) return d;
-  const k = 1.6;
-  d.style.backgroundSize = (16*128*k) + "px auto";
-  d.style.backgroundPosition = (-(i%16)*128*k) + "px " + (-Math.floor(i/16)*96*k) + "px";
-  return d;
-}
 function visual(cur){
   if(cur.type==="sat") return clockSvg(cur.h, cur.m);
   if(cur.type==="zastava"){ if(cur.img) return flagSprite(cur.img); return flagSvg(cur.flag); }
@@ -1101,27 +888,6 @@ function finish(note, cur){
   $("next").textContent = idx === run.length-1 ? "Prikaži rezultat" : "Dalje";
   $("next").classList.remove("hidden"); $("next").focus();
 }
-// ---------- zvukovi i vibracija (bez datoteka, Web Audio) ----------
-const Snd = (() => {
-  let ctx = null, on = store("kvizona_sound"); if(on === null || on === undefined) on = true;
-  const ready = () => { if(!on || document.hidden) return null; try{ ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); if(ctx.state === "suspended") ctx.resume(); }catch(e){ return null; } return ctx; };
-  function tone(f, t0, dur, type, vol, f2){
-    const c = ready(); if(!c) return;
-    const o = c.createOscillator(), g = c.createGain(), t = c.currentTime + t0;
-    o.type = type || "sine"; o.frequency.setValueAtTime(f, t); if(f2) o.frequency.exponentialRampToValueAtTime(f2, t + dur);
-    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol || .18, t + .012); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-    o.connect(g).connect(c.destination); o.start(t); o.stop(t + dur + .02);
-  }
-  const buzz = ms => { if(on && navigator.vibrate) try{ navigator.vibrate(ms); }catch(e){} };
-  return {
-    get on(){ return on; },
-    toggle(){ on = !on; store("kvizona_sound", on); if(on) tone(880, 0, .12, "sine", .12); return on; },
-    ok(){ tone(660, 0, .13, "sine", .16); tone(990, .1, .2, "sine", .16); buzz(25); },
-    bad(){ tone(240, 0, .32, "triangle", .2, 140); buzz([60, 40, 60]); },
-    tick(){ tone(1100, 0, .05, "square", .035); },
-    end(good){ (good ? [523, 659, 784, 1047] : [440, 392]).forEach((f, i) => tone(f, i*.12, .22, "sine", .14)); }
-  };
-})();
 function drawSnd(){ const b = $("sndBtn"); if(!b) return; b.textContent = Snd.on ? "🔊" : "🔇"; b.setAttribute("aria-label", Snd.on ? "Isključi zvuk" : "Uključi zvuk"); b.setAttribute("aria-pressed", String(Snd.on)); }
 $("sndBtn").addEventListener("click", () => { Snd.toggle(); drawSnd(); });
 $("jk50").addEventListener("click", useHalf);
