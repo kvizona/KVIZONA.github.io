@@ -18,7 +18,7 @@ jobs:
           node-version: 20
 
       - name: Sintaksa JavaScript datoteka
-        run: for f in *.js; do node --check "$f" || exit 1; done
+        run: for f in *.js js/*.js; do node --check "$f" || exit 1; done
 
       - name: Provjera svih pitanja
         run: node tests/provjera-pitanja.js
