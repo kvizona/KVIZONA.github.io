@@ -666,3 +666,56 @@ html.hc a{text-decoration:underline}
 .ubtns{display:flex;gap:10px;justify-content:center}
 .ubtns button{flex:1}
 body.modal{overflow:hidden}
+
+/* ===== Način voditelja (projektor) ===== */
+.vodbtn{margin:2px 0 10px;background:linear-gradient(135deg,#1d5e4a,#2f8a6c)}
+.vodbtn b{font-size:1.2rem}
+.vteam{display:flex;gap:8px;margin-top:8px}
+.vteam input{flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:1rem;background:var(--bg);color:var(--text)}
+.vteam .ghost{width:auto;margin:0;padding:8px 14px}
+.vlab{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px;font-weight:600}
+.vlab select{flex:0 1 60%;padding:10px;border:1px solid var(--line);border-radius:10px;font-size:1rem;background:var(--bg);color:var(--text)}
+.vodon main{max-width:1180px}
+.vodon #voditelj{padding:28px 34px}
+.vtop{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:1.1rem;opacity:.9}
+.vtools{display:flex;gap:8px}
+.vtools .ghost{width:auto;margin:0;padding:6px 12px}
+.vtime{font-family:var(--serif);font-size:2rem;font-weight:700;min-width:5ch;text-align:center}
+.vtime.late{color:var(--red)}
+.vhint{margin:14px 0 0;font-size:1.15rem;opacity:.75}
+.vq{font-family:var(--serif);font-size:clamp(1.6rem,3.6vw,3rem);line-height:1.2;margin:8px 0 18px}
+.vbody{font-size:clamp(1.15rem,2.2vw,1.9rem)}
+.vopts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vopt{display:flex;align-items:center;gap:16px;padding:16px 20px;border:2px solid var(--line);border-radius:14px;background:var(--bg);transition:opacity .2s}
+.vtf .vopt{justify-content:center;font-weight:700}
+.vlet{display:inline-flex;align-items:center;justify-content:center;min-width:1.8em;height:1.8em;border-radius:50%;background:var(--navy);color:#fff}
+.vopt.ok{border-color:#1f8a4c;background:rgba(31,138,76,.14);font-weight:700}
+.vopt.ok .vlet{background:#1f8a4c}
+.vopt.dim{opacity:.35}
+.vval{margin-left:auto;opacity:.8}
+.vclues li,.vlist li{margin:6px 0}
+.vabc{list-style:upper-alpha}
+.vwords{display:flex;flex-wrap:wrap;gap:12px}
+.vwords span{padding:10px 18px;border-radius:12px;background:var(--bg);border:2px solid var(--line);font-weight:600}
+.vans{margin-top:16px;padding:14px 20px;border-radius:14px;background:rgba(31,138,76,.14);border:2px solid #1f8a4c;font-weight:700;font-size:1.2em}
+.vsmall{font-size:1rem;opacity:.8;margin:10px 0 0}
+.vpairs{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px}
+.vpair{grid-column:1/-1;padding:6px 0;font-weight:600}
+.vexpl{font-size:1.2rem;margin:16px 0 0;opacity:.9}
+.vctl{display:flex;gap:12px}
+.vctl button{flex:1}
+.vctl #vClue{margin-top:20px}
+.vwhobox{margin-top:16px}
+.vwhos{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.vwho{padding:12px 20px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-size:1.1rem;font-weight:600;color:var(--text)}
+.vwho.on{border-color:#1f8a4c;background:rgba(31,138,76,.18)}
+.vscores{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+.vsc{flex:1 1 140px;display:flex;justify-content:space-between;gap:10px;padding:10px 16px;border-radius:12px;background:var(--bg);font-size:1.15rem}
+.vsc b{font-family:var(--serif);font-size:1.4rem}
+.vsc.lead{outline:2px solid #c48a12}
+.vwin{font-family:var(--serif);font-size:1.8rem;margin:10px 0}
+.vrank{list-style:none;padding:0;font-size:1.4rem}
+.vrk{display:flex;gap:16px;align-items:center;padding:12px 16px;margin:8px 0;border-radius:12px;background:var(--bg)}
+.vrk b{margin-left:auto}
+.vrk.win{outline:2px solid #c48a12}
+@media (max-width:640px){.vopts{grid-template-columns:1fr}}

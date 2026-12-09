@@ -280,3 +280,18 @@ def test_prikaz_i_uvjeti(page, site):
     assert "fs-xl" not in page.evaluate("document.documentElement.className")
     page.goto(site + "uvjeti.html")
     assert "Uvjeti korištenja" in page.inner_text("h1")
+
+
+def test_nacin_voditelja(page):
+    """Način voditelja: ekipe, otkrivanje rješenja, bodovi i konačni rezultat."""
+    page.click("#vodBtn")
+    page.select_option("#vNum", "10")
+    page.click("#vStart")
+    for i in range(10):
+        assert page.is_visible("#vReveal"), "nema gumba za otkrivanje rješenja"
+        page.click("#vReveal")
+        page.locator("#vWhoBtns button").nth(i % 3).click()
+        page.click("#vNext")
+    assert page.is_visible("#vEnd"), "nema konačnog rezultata"
+    total = sum(int(t.split()[0]) for t in page.locator("#vRank b").all_inner_texts())
+    assert total == 100, "zbroj bodova ekipa trebao bi biti 100"

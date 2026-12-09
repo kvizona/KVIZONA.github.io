@@ -57,6 +57,7 @@
       </div>
       <button class="hero turbtn hidden" id="turBtn" type="button"><b>🏆 Tjedni turnir</b><span id="turSub">Ista pitanja za sve, jedan pokušaj tjedno</span></button>
       <button class="hero matbtn hidden" id="maturaBtn" type="button"><b>🎓 Državna matura</b><span id="maturaSub">Vježbaj po predmetima: matematika, hrvatski, engleski i izborni predmeti</span></button>
+      <button class="hero vodbtn" id="vodBtn" type="button"><b>👩‍🏫 Način voditelja</b><span>Kviz za razred ili društvo na projektoru: ekipe i bodovi, bez mobitela</span></button>
       <div class="recent hidden" id="recent"></div>
       <div class="levelbox" id="levelBox" role="group" aria-label="Težina pitanja"><span>Težina:</span><button type="button" data-l="easy">🌱 Lagano</button><button type="button" data-l="mix">🎯 Mješovito</button><button type="button" data-l="hard">🧠 Teško</button></div>
       <div class="catsearch">
@@ -190,6 +191,44 @@
     <label class="inline pset"><input type="checkbox" id="pContrast"> <span><b>Jači kontrast</b><br><small>Bez pozadinskih slika, tamniji tekst i jasniji rubovi.</small></span></label>
     <label class="inline pset"><input type="checkbox" id="pStill"> <span><b>Bez animacija</b><br><small>Bez snijega, bljeskanja i pokretnih prijelaza.</small></span></label>
     <button class="ghost small" id="pReset" type="button">Vrati zadano</button>
+  </section>
+
+  <section id="voditelj" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <div id="vSet">
+      <h2 class="h0">👩‍🏫 Način voditelja</h2>
+      <p class="sub">Spoji računalo na projektor ili TV. Ti čitaš pitanja i otkrivaš rješenja, a ekipe odgovaraju na papir ili naglas. Igračima ne treba mobitel.</p>
+      <h3 class="h3">Ekipe</h3>
+      <div id="vTeams"></div>
+      <button class="ghost small" id="vAdd" type="button">+ Dodaj ekipu</button>
+      <h3 class="h3">Pitanja</h3>
+      <label class="vlab">Kategorija <select id="vCat"></select></label>
+      <label class="vlab">Broj pitanja <select id="vNum"><option value="10">10</option><option value="15">15</option><option value="20">20</option><option value="30">30</option></select></label>
+      <p class="err" id="vMsg" role="alert"></p>
+      <button class="primary" id="vStart" type="button">Kreni</button>
+      <p class="hint">Tipkovnica: <b>razmaknica</b> otkriva rješenje, <b>Enter</b> ide na sljedeće pitanje (kod tragova otkriva sljedeći trag).</p>
+    </div>
+    <div id="vPlay" class="hidden">
+      <div class="vtop"><span id="vInfo"></span><span class="vtime" id="vTime"></span>
+        <span class="vtools"><button class="ghost small" id="vFull" type="button" aria-label="Cijeli zaslon">⛶</button><button class="ghost small" id="vStop" type="button">Završi</button></span></div>
+      <p class="vhint" id="vHint"></p>
+      <h2 class="vq" id="vQ"></h2>
+      <div id="vBody" class="vbody"></div>
+      <p class="vexpl hidden" id="vExpl"></p>
+      <div class="vctl">
+        <button class="ghost" id="vClue" type="button">Sljedeći trag</button>
+        <button class="primary" id="vReveal" type="button">Otkrij rješenje</button>
+      </div>
+      <div class="vwhobox hidden" id="vWho"><p class="vsmall">Koje su ekipe točno odgovorile? (+10 bodova)</p><div id="vWhoBtns" class="vwhos"></div></div>
+      <button class="primary hidden" id="vNext" type="button">Sljedeće pitanje →</button>
+      <div class="vscores" id="vScores"></div>
+    </div>
+    <div id="vEnd" class="hidden">
+      <h2 class="h0">🏁 Konačni rezultat</h2>
+      <p class="vwin" id="vWin"></p>
+      <ol class="vrank" id="vRank"></ol>
+      <button class="primary" id="vAgain" type="button">Nova igra</button>
+    </div>
   </section>
 
   <section id="blitz" class="card hidden">
@@ -397,5 +436,6 @@
 <script src="turnir.js"></script>
 <script src="games.js"></script>
 <script src="js/kv-uvod.js"></script>
+<script src="js/kv-voditelj.js"></script>
 </body>
 </html>
