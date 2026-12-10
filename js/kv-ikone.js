@@ -195,7 +195,7 @@ function scan(root){
   list.forEach(fixText);
 }
 let pending = new Set(), raf = 0;
-function flush(){ raf = 0; const roots = [...pending]; pending.clear(); roots.forEach(r => { if(r.isConnected) scan(r); }); }
+function flush(){ raf = 0; const roots = [...pending]; pending.clear(); roots.forEach(r => { if(r && r.isConnected) scan(r); }); }
 function queue(n){ pending.add(n.nodeType === 3 ? n.parentElement : n); if(!raf) raf = requestAnimationFrame(flush); }
 document.addEventListener("DOMContentLoaded", () => {
   scan(document.body);

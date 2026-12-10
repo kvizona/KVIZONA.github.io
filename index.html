@@ -60,6 +60,7 @@
       <button class="hero turbtn hidden" id="turBtn" type="button"><b>🏆 Tjedni turnir</b><span id="turSub">Ista pitanja za sve, jedan pokušaj tjedno</span></button>
       <button class="hero matbtn hidden" id="maturaBtn" type="button"><b>🎓 Državna matura</b><span id="maturaSub">Vježbaj po predmetima: matematika, hrvatski, engleski i izborni predmeti</span></button>
       <button class="hero kalbtn" id="kalBtn" type="button"><b>🔗 Kaladont</b><span>Lanac od 5 ili 10 pitanja: svaki odgovor počinje sa zadnja dva slova prethodnog</span></button>
+      <button class="hero dvubtn hidden" id="dvuBtn" type="button"><b>⚔️ Dvoboj uživo</b><span>Ti protiv prijatelja, istodobno: 10 pitanja, brži i točniji pobjeđuje</span></button>
       <button class="hero vodbtn" id="vodBtn" type="button"><b>👩‍🏫 Način voditelja</b><span>Kviz za razred ili društvo na projektoru: ekipe i bodovi, bez mobitela</span></button>
       <div class="recent hidden" id="recent"></div>
       <div class="levelbox" id="levelBox" role="group" aria-label="Težina pitanja"><span>Težina:</span><button type="button" data-l="easy">🌱 Lagano</button><button type="button" data-l="mix">🎯 Mješovito</button><button type="button" data-l="hard">🧠 Teško</button></div>
@@ -159,6 +160,32 @@
     <p class="sub" id="duelInfo"></p>
     <button class="primary" type="button" id="duelStart">Prihvaćam izazov!</button>
     <p class="sub"><a href="./">Kvizona · početna</a></p>
+  </section>
+
+  <section id="dvu" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <h2 class="h0">⚔️ Dvoboj uživo</h2>
+    <div id="duIntro">
+      <p class="sub">Ti i prijatelj istodobno igrate istih 10 pitanja (Miks). Točan odgovor nosi 10 bodova i do 5 bodova više za brzinu. Sljedeće pitanje stiže kad oboje odgovorite.</p>
+      <label class="dulbl" id="duNameRow">Tvoje ime ili nadimak <input id="duName" maxlength="20" autocomplete="nickname"></label>
+      <button class="primary" id="duCreate" type="button">Napravi sobu i pozovi prijatelja</button>
+      <p class="hint">ili uđi u sobu s kodom koji si dobio:</p>
+      <div class="durow"><input id="duCode" maxlength="4" placeholder="KOD" autocomplete="off" autocapitalize="characters" aria-label="Kod sobe"><button class="ghost" id="duJoin" type="button">Uđi</button></div>
+    </div>
+    <div id="duWait" class="hidden">
+      <p class="sub">Kod sobe:</p>
+      <p class="ducode" id="duShowCode"></p>
+      <button class="ghost" id="duShare" type="button">📤 Pošalji poziv</button>
+      <p class="okmsg hidden" id="duShareMsg"></p>
+      <p class="sub" id="duStatus">Čekam protivnika…</p>
+    </div>
+    <div id="duEnd" class="hidden">
+      <p class="dures" id="duRes"></p>
+      <p class="sub" id="duScore"></p>
+      <button class="primary hidden" id="duRematch" type="button">🔁 Revanš</button>
+      <button class="primary hidden" id="duAccept" type="button"></button>
+    </div>
+    <p class="okmsg hidden" id="duMsg"></p>
   </section>
 
   <section id="turnir" class="card hidden">
@@ -377,6 +404,7 @@
     <div class="bar"><div id="prog"></div></div>
     <div class="bar" id="tbar"><div></div></div>
     <div class="meta"><span id="count"></span><span class="combo hidden" id="combo"></span><span id="score"></span></div>
+    <p class="dubar hidden" id="duBar"></p>
     <p class="qhint hidden" id="qhint"></p>
     <p class="q" id="question"></p>
     <div class="jokers hidden" id="jokers"><button class="joker" id="jk50" type="button">½ 50:50</button><button class="joker" id="jkTime" type="button">⏱ +10 s</button><span class="jkhint">Džoker smanjuje bodove za to pitanje.</span></div>
@@ -499,5 +527,6 @@
 <script src="js/kv-kaladont.js"></script>
 <script src="js/kv-hrkarta-mjesta.js"></script>
 <script src="js/kv-hrkarta.js"></script>
+<script src="js/kv-dvoboj.js"></script>
 </body>
 </html>

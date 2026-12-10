@@ -217,7 +217,7 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj","kaladont","hrkarta"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
+function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj","kaladont","hrkarta","dvu"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
   document.body.classList.toggle("playing", id==="game" || id==="end");
   if(id==="home"){ drawRecent(); drawReviewBtn(); refreshProgTiles(); }
   if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
@@ -271,7 +271,7 @@ function fromPublic(q){
 }
 // Pokreće serversku igru u glavnom ekranu. r = odgovor *_start, opts = {mode, title, onDone(sažetak)}
 function playServer(r, opts){
-  SRV = {mode: opts.mode, play: r.play, n: r.n, onDone: opts.onDone, grid: [], last: null};
+  SRV = {mode: opts.mode, play: r.play, n: r.n, onDone: opts.onDone, next: opts.next, grid: [], last: null};
   isDaily = false; isEvent = opts.mode === "event"; duelVs = null; lastKey = "srv"; curName = opts.title;
   run = Array(r.n); idx = r.q.i; run[idx] = fromPublic(r.q); score = r.score || 0;
   for(let k = 0; k < idx; k++) run[k] = {type:"abc", q:"", res:{ok:false, pts:0, your:"—"}};
@@ -941,7 +941,7 @@ async function srvNext(){
     const done = SRV.onDone; SRV = null; lastKey = "mix"; return done(sum);
   }
   nb.disabled = true;
-  try{ const q = await rpcA("sq_next", {p: SRV.play}); idx = q.i; run[idx] = fromPublic(q); render(); }
+  try{ const q = SRV.next ? await SRV.next() : await rpcA("sq_next", {p: SRV.play}); if(!q || !SRV) return; idx = q.i; run[idx] = fromPublic(q); render(); }
   catch(e){ const vd = $("verdict"); vd.className = "verdict bad"; vd.replaceChildren(el("span","vic","⚠"), el("span", null, "Veza sa serverom je prekinuta. Pokušaj ponovno.")); }
   finally{ nb.disabled = false; }
 }

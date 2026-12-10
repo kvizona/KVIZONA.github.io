@@ -831,7 +831,7 @@ a{color:var(--gold)}
 .mode b,.mode.mix b{font-family:var(--serif);font-weight:500;color:var(--text)!important}
 .mode span,.mode.mix span{color:var(--muted)!important}
 /* istaknuti gumbi (turnir, matura, kaladont, voditelj): numerirani popis */
-.hero,.hero.turbtn,.hero.matbtn,.hero.kalbtn,.hero.vodbtn{background:transparent!important;color:var(--text);border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0;padding:16px 4px}
+.hero,.hero.turbtn,.hero.matbtn,.hero.kalbtn,.hero.vodbtn,.hero.dvubtn{background:transparent!important;color:var(--text);border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0;padding:16px 4px}
 .hero::after{display:none}
 .hero b{font-family:var(--serif);font-weight:500;color:var(--text)}
 .hero span{color:var(--muted);opacity:1}
@@ -920,3 +920,13 @@ html.t-dark{color-scheme:dark}
 .themebtn:hover{border-color:var(--gold)}
 .themebtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 body.xmas .top::after{right:60px}
+/* dvoboj uživo */
+.dulbl{display:block;margin:12px 0;color:var(--muted)}
+.dulbl input,.durow input{display:block;width:100%;margin-top:6px;padding:10px 12px;border:1px solid var(--line2);border-radius:6px;background:var(--card);color:var(--text);font:inherit}
+.durow{display:flex;gap:8px;align-items:stretch}
+.durow input{margin:0;text-transform:uppercase;letter-spacing:.2em;font-weight:600;max-width:9em}
+.ducode{font-family:var(--serif);font-size:3rem;letter-spacing:.25em;color:var(--gold);margin:4px 0 12px}
+.dures{font-family:var(--serif);font-size:1.8rem;margin:8px 0}
+.dubar{display:flex;justify-content:space-between;gap:10px;padding:8px 12px;margin:8px 0;border:1px solid var(--line);border-radius:6px;font-weight:600}
+.dubar.hidden{display:none}
+.dubar em{font-style:normal;font-weight:400;color:var(--muted)}

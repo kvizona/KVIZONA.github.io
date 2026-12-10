@@ -367,3 +367,16 @@ def test_gumb_za_temu(page):
     assert page.get_attribute("#themeBtn", "aria-label") != first
     page.reload(); page.wait_for_selector("#menu:not(.hidden)")
     assert page.evaluate("document.documentElement.className") == cls
+
+
+def test_dvoboj_uzivo_ekran(page):
+    page.click("#dvuBtn")
+    assert page.is_visible("#duIntro")
+    page.click("#duCreate")                                   # bez imena
+    assert "ime" in page.inner_text("#duMsg")
+    page.fill("#duName", "Ana"); page.click("#duCreate")      # bez veze sa serverom: jasna poruka, bez rušenja
+    page.wait_for_selector("#duMsg:has-text('veze')")
+    page.fill("#duCode", "AB"); page.click("#duJoin")
+    assert "4 znaka" in page.inner_text("#duMsg")
+    page.click("#dvu [data-home]")
+    assert page.is_visible("#menu")

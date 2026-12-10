@@ -234,3 +234,47 @@ def test_brojevi_tocno():
     assert m("-8", ["−8"]) and m("2.5", ["2,5"]) and m("3x^2", ["3x²"]) and m("1914", ["1914."])
     assert m("12 pi", ["12π"]) and m("90", ["90 €"]) and m("(2,-3)", ["(2, −3)"])
     assert int(su("select count(*) from public.questions where category = 'matura' and data->>'type' = 'upis'")) >= 500
+
+
+def _tocan_potez(play):
+    d = j(su(f"select qs->idx from public.sq_plays where id = '{play}'"))
+    t = d.get("type", "abc")
+    if t == "istina":
+        return {"k": "tf", "v": d["correct"]}
+    if t == "upis":
+        return {"k": "text", "v": d["answers"][0]}
+    right = su(f"select public.sq_reveal(qs->idx, id::text || idx)->>'right' from public.sq_plays where id = '{play}'")
+    return {"k": "pick", "i": int(right)}
+
+
+def test_dvoboj_uzivo():
+    a = j(anon("select public.duel_create('Ana')"))
+    p1, code = a["play"], a["code"]
+    assert a["n"] == 10 and len(code) == 4
+    assert j(anon(f"select public.duel_next('{p1}')"))["wait"]                     # nema protivnika
+    b = j(user(f"select public.duel_join('{code.lower()}', 'Ivo')"))
+    p2 = b["play"]                                                                # prijavljeni igrač igra pod nadimkom
+    assert "dvoboj_pun" in anon(f"select public.duel_join('{code}', 'Treći')")
+    assert j(anon(f"select public.duel_next('{p1}')"))["wait"]                     # odbrojavanje
+    su(f"update public.duel_rooms set start_at = now() where code = '{code}'")
+    q1 = j(anon(f"select public.duel_next('{p1}')")); q2 = j(user(f"select public.duel_next('{p2}')"))
+    assert q1["i"] == 0 and q2["i"] == 0 and q1["question"] == q2["question"]
+    assert "right" not in json.dumps(q1) and "answers" not in q1                  # bez rješenja
+    j(anon(f"select public.sq_act('{p1}', '{{\"k\":\"timeout\"}}')"))
+    assert j(anon(f"select public.duel_next('{p1}')"))["wait"]                     # čeka protivnika
+    assert j(user(f"select public.duel_state('{p2}')"))["op_answered"]
+    time.sleep(0.4)
+    r = j(user(f"select public.sq_act('{p2}', $k${json.dumps(_tocan_potez(p2))}$k$)"))
+    assert r["ok"] and r["pts"] > 10                                              # točno + bonus za brzinu
+    assert j(anon(f"select public.duel_next('{p1}')"))["i"] == 1
+    s = j(anon(f"select public.duel_state('{p1}')"))
+    assert s["op_name"] == "Testni" and s["op_score"] == r["pts"] and s["my_score"] == 0 and s["op_last"]["ok"]
+    # tuđi pokušaj i tablica soba nisu dostupni
+    assert "ERR" in user(f"select public.sq_act('{p1}', '{{\"k\":\"timeout\"}}')")
+    assert "ERR" in anon("select * from public.duel_rooms")
+    # protivnik nestane: dvoboj se ne zaglavi
+    su(f"update public.duel_rooms set seen2 = now() - interval '1 minute' where code = '{code}'")
+    assert j(anon(f"select public.duel_state('{p1}')"))["left"] == "on"
+    rv = j(anon(f"select public.duel_rematch('{p1}')"))
+    assert j(user(f"select public.duel_state('{p2}')"))["rematch"] == rv["code"]
+    assert "dvoboj_nema" in anon("select public.duel_join('ZZZZ', 'X')")
