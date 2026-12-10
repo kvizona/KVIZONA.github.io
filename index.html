@@ -57,6 +57,7 @@
         <button class="mode" id="kartaBtn" type="button"><b>🗺️ Karta</b><span>Pronađi državu</span></button>
         <button class="mode" id="hrkBtn" type="button"><b>🇭🇷 Karta HR</b><span>Pronađi mjesto</span></button>
       </div>
+      <button class="hero advbtn hidden" id="advBtn" type="button"><b>🎄 Adventski kalendar</b><span id="advSub">Svaki dan do Božića otvori jedno prozorče s blagdanskim pitanjem</span></button>
       <button class="hero turbtn hidden" id="turBtn" type="button"><b>🏆 Tjedni turnir</b><span id="turSub">Ista pitanja za sve, jedan pokušaj tjedno</span></button>
       <button class="hero matbtn hidden" id="maturaBtn" type="button"><b>🎓 Državna matura</b><span id="maturaSub">Vježbaj po predmetima: matematika, hrvatski, engleski i izborni predmeti</span></button>
       <button class="hero matbtn osbtn hidden" id="osnovnaBtn" type="button"><b>🏫 Osnovna škola</b><span id="osnovnaSub">Od 5. do 8. razreda, po predmetima · priprema za nacionalne ispite</span></button>
@@ -155,6 +156,21 @@
       <div class="matgrid" id="matLvlBox"></div>
       <button class="ghost matmix" id="matLvlBack" type="button">← Svi predmeti</button>
     </div>
+  </section>
+
+  <section id="advent" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <h2 class="h0">🎄 Adventski kalendar</h2>
+    <p class="sub">Od 1. do 24. prosinca svaki se dan otvara jedno prozorče s blagdanskim pitanjem. Propuštena prozorčića možeš otvoriti i kasnije, a na svako pitanje odgovaraš jednom. Otvori svih 24 i osvoji značku!</p>
+    <div class="advq hidden" id="advQ">
+      <p class="advday" id="advDay"></p>
+      <p class="q" id="advText"></p>
+      <div class="upis"><input id="advInput" autocomplete="off" placeholder="Upiši odgovor…" aria-label="Odgovor"><button class="primary" id="advGo" type="button">Odgovori</button></div>
+      <p class="advres hidden" id="advRes"></p>
+      <button class="ghost small" id="advClose" type="button">Zatvori</button>
+    </div>
+    <div class="advgrid" id="advGrid"></div>
+    <p class="hint" id="advInfo"></p>
   </section>
 
   <section id="osnovna" class="card hidden">
@@ -550,5 +566,6 @@
 <script src="js/kv-hrkarta-mjesta.js"></script>
 <script src="js/kv-hrkarta.js"></script>
 <script src="js/kv-dvoboj.js"></script>
+<script src="js/kv-advent.js"></script>
 </body>
 </html>

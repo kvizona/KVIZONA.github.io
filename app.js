@@ -218,7 +218,7 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj","kaladont","hrkarta","dvu","osnovna"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
+function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj","kaladont","hrkarta","dvu","osnovna","advent"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
   document.body.classList.toggle("playing", id==="game" || id==="end");
   if(id==="home"){ drawRecent(); drawReviewBtn(); refreshProgTiles(); }
   if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
@@ -1190,7 +1190,8 @@ const BADGES = [
   ["vod","👩‍🏫","Voditelj","Vodi kviz do kraja u Načinu voditelja.", s => (s.vod || 0) >= 1, s => [s.vod || 0, 1]],
   ["turnir","🏆","Turnirski borac","Odigraj tjedni turnir.", s => (s.tour || 0) >= 1, s => [s.tour || 0, 1]],
   ["turnir10","🎖️","Stalni natjecatelj","Odigraj 10 tjednih turnira.", s => (s.tour || 0) >= 10, s => [s.tour || 0, 10]],
-  ["postolje","🥇","Na postolju","Budi među prva tri na tjednom turniru.", s => !!s.podium, null]
+  ["postolje","🥇","Na postolju","Budi među prva tri na tjednom turniru.", s => !!s.podium, null],
+  ["advent","🎁","Adventski kalendar","Otvori sva 24 prozorčića adventskog kalendara.", s => (s.advent || 0) >= 24, s => [s.advent || 0, 24]]
 ];
 function loadStats(){
   const s = store(STATS_KEY) || {};

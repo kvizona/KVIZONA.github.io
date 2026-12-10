@@ -831,7 +831,7 @@ a{color:var(--gold)}
 .mode b,.mode.mix b{font-family:var(--serif);font-weight:500;color:var(--text)!important}
 .mode span,.mode.mix span{color:var(--muted)!important}
 /* istaknuti gumbi (turnir, matura, kaladont, voditelj): numerirani popis */
-.hero,.hero.turbtn,.hero.matbtn,.hero.kalbtn,.hero.vodbtn,.hero.dvubtn{background:transparent!important;color:var(--text);border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0;padding:16px 4px}
+.hero,.hero.turbtn,.hero.matbtn,.hero.kalbtn,.hero.vodbtn,.hero.dvubtn,.hero.advbtn{background:transparent!important;color:var(--text);border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0;padding:16px 4px}
 .hero::after{display:none}
 .hero b{font-family:var(--serif);font-weight:500;color:var(--text)}
 .hero span{color:var(--muted);opacity:1}
@@ -949,3 +949,19 @@ body.xmas .top::after{right:60px}
 .rqs li{border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:grid;gap:2px}
 .rqs li.hard{border-color:var(--red)}
 .rqs li b{font-size:.9rem}.rqs .rq{font-weight:600}.rqs .ra{font-size:.86rem;color:var(--muted)}
+/* adventski kalendar */
+.advgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px 0}
+@media(min-width:560px){.advgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.advwin{aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:1px solid var(--line2,var(--line));border-radius:8px;background:var(--card);color:var(--text);font:inherit;cursor:pointer;padding:4px}
+.advwin b{font-family:var(--serif);font-size:1.5rem;font-weight:500;line-height:1}
+.advwin small{font-size:.72rem;color:var(--muted)}
+.advwin.ready{border-color:var(--gold,#c9a227);box-shadow:inset 0 0 0 1px var(--gold,#c9a227)}
+.advwin.ready small{color:var(--text);font-weight:600}
+.advwin.ok{background:color-mix(in srgb,var(--ok) 12%,var(--card))}.advwin.ok small{color:var(--ok)}
+.advwin.miss{background:color-mix(in srgb,var(--red) 8%,var(--card))}.advwin.miss small{color:var(--red)}
+.advwin.shut{opacity:.55;cursor:default}
+.advq{border:1px solid var(--gold,#c9a227);border-radius:10px;padding:14px;margin:12px 0}
+.advday{margin:0;font-size:.85rem;color:var(--muted)}
+.advres{margin:10px 0}.advres.ok{color:var(--ok)}.advres.bad{color:var(--red)}
+.advq .upis input{flex:1 1 auto;width:auto;min-width:0}
+.advq .upis button{flex:none;width:auto;padding-inline:18px}

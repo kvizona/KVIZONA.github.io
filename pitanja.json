@@ -88956,13 +88956,16 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove pripovjedač koji je ujedno lik u priči i govori u prvom licu?",
+  "question": "U kojem licu pripovijeda pripovjedač koji je ujedno lik u priči?",
   "answers": [
-   "pripovjedač u prvom licu",
-   "ja-pripovjedač",
-   "prvo lice"
+   "u prvom licu",
+   "prvom licu",
+   "prvom",
+   "prvo lice",
+   "1. lice",
+   "ja-pripovjedač"
   ],
-  "explanation": "Npr. u dnevniku.",
+  "explanation": "To je pripovjedač u prvom licu (ja-pripovjedač), npr. u dnevniku ili autobiografiji.",
   "label": "🏫 Osnovna škola",
   "subj": "hrv",
   "raz": "8"

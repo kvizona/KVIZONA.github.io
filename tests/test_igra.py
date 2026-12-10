@@ -411,3 +411,24 @@ def test_nastavnik_zadaca_ekran(page, site):
     assert "osnovna|8|ni" in values and "matura||mat" in values and any(v.startswith("kat|") for v in values)
     page.click("#tGo")                                         # bez veze sa serverom: poruka, bez rušenja
     page.wait_for_selector("#tMsg.err")
+
+
+def test_adventski_kalendar(browser, site):
+    ctx = browser.new_context(viewport={"width": 400, "height": 860}, service_workers="block")
+    ctx.add_init_script("try{ localStorage.setItem('kvizona_uvod', '1'); }catch(e){}")
+    pg = ctx.new_page(); errs = []
+    pg.on("pageerror", lambda e: errs.append(str(e)))
+    pg.clock.install(time="2026-12-10T10:00:00")                 # 10. prosinca: otvoreno je prvih 10 prozorčića
+    pg.route("**/*.supabase.co/**", lambda route, req: route.abort())
+    pg.goto(site); pg.wait_for_selector("#menu:not(.hidden)", timeout=15000)
+    pg.click("#advBtn"); pg.wait_for_selector("#advent:not(.hidden)")
+    assert pg.locator(".advwin.ready").count() == 10 and pg.locator(".advwin.shut").count() == 14
+    pg.locator(".advwin").nth(5).click()                          # 6. prosinca: sveti Nikola
+    pg.fill("#advInput", "sv nikola"); pg.press("#advInput", "Enter")
+    assert "Točno" in pg.inner_text("#advRes") and pg.locator(".advwin.ok").count() == 1
+    pg.locator(".advwin").nth(0).click(); pg.fill("#advInput", "krivo"); pg.click("#advGo")
+    assert "advent" in pg.inner_text("#advRes") and pg.locator(".advwin.miss").count() == 1
+    pg.reload(); pg.wait_for_selector("#menu:not(.hidden)")
+    assert "otvoreno 2/24" in pg.inner_text("#advSub")
+    assert not errs, errs
+    ctx.close()
