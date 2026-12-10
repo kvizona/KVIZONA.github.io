@@ -259,7 +259,7 @@ def test_dvoboj_uzivo():
     su(f"update public.duel_rooms set start_at = now() where code = '{code}'")
     q1 = j(anon(f"select public.duel_next('{p1}')")); q2 = j(user(f"select public.duel_next('{p2}')"))
     assert q1["i"] == 0 and q2["i"] == 0 and q1["question"] == q2["question"]
-    assert "right" not in json.dumps(q1) and "answers" not in q1                  # bez rješenja
+    assert not {"right", "answers", "correct", "accept"} & set(q1)               # bez rješenja (ključevi, ne tekst ponuđenih odgovora)
     j(anon(f"select public.sq_act('{p1}', '{{\"k\":\"timeout\"}}')"))
     assert j(anon(f"select public.duel_next('{p1}')"))["wait"]                     # čeka protivnika
     assert j(user(f"select public.duel_state('{p2}')"))["op_answered"]
