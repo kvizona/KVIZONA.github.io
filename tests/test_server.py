@@ -1,0 +1,228 @@
+"""KVIZONA · testovi zaštićene igre na serveru (Postgres).
+
+Testovi sastave praznu bazu od svih datoteka iz mape sql/ (redom), napune je pitanjima iz pitanja.json
+i provjere da se igra ne može prevariti. Pokreću se kad je postavljena varijabla KV_PG=1
+(na GitHubu automatski, uz bazu Postgres), a inače se preskaču.
+"""
+import json, os, re, subprocess, time, uuid
+from pathlib import Path
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+pytestmark = pytest.mark.skipif(os.environ.get("KV_PG") != "1", reason="nema testne baze (KV_PG=1)")
+DB = "kvci"
+USER = "55555555-5555-5555-5555-555555555555"
+ADMIN = "66666666-6666-6666-6666-666666666666"
+
+
+def psql(sql, db=DB, uid=None, role=None, check=False):
+    pre = ""
+    if role:
+        pre = (f"set request.uid='{uid}';" if uid else "") + f"set role {role};"
+    r = subprocess.run(["psql", "-d", db, "-tAq", "-v", "ON_ERROR_STOP=1", "-c", pre + sql], capture_output=True, text=True)
+    if r.returncode:
+        if check:
+            raise AssertionError(r.stderr)
+        return "ERR:" + r.stderr.strip()
+    return r.stdout.strip()
+
+
+def psql_file(path, db=DB):
+    r = subprocess.run(["psql", "-d", db, "-q", "-v", "ON_ERROR_STOP=1", "-f", str(path)], capture_output=True, text=True)
+    assert r.returncode == 0, f"{path}: {r.stderr}"
+
+
+def anon(sql):
+    return psql(sql, role="anon")
+
+
+def user(sql, uid=USER):
+    return psql(sql, uid=uid, role="authenticated")
+
+
+def su(sql):
+    return psql(sql, check=True)
+
+
+@pytest.fixture(scope="session", autouse=True)
+def baza(tmp_path_factory):
+    psql(f"drop database if exists {DB}", db="postgres")
+    psql(f"create database {DB} encoding 'UTF8' template template0", db="postgres", check=True)
+    psql("do $$ begin create role anon nologin; exception when duplicate_object then null; end $$;"
+         "do $$ begin create role authenticated nologin; exception when duplicate_object then null; end $$;", db="postgres", check=True)
+    su("create schema auth; create table auth.users (id uuid primary key, email text);"
+       "create function auth.uid() returns uuid language sql stable as $$ select nullif(current_setting('request.uid', true), '')::uuid $$;"
+       "grant usage on schema auth to anon, authenticated; grant execute on function auth.uid() to anon, authenticated;"
+       "grant usage on schema public to anon, authenticated;")
+    files = sorted((ROOT / "sql").glob("*.sql"), key=lambda p: int(p.name.split("-")[0]))
+    for f in files:
+        if f.name != "2-admin.sql":          # 2-admin traži pravu e-adresu
+            psql_file(f)
+    # pitanja iz pitanja.json
+    qs = json.loads((ROOT / "pitanja.json").read_text(encoding="utf-8"))
+    tmp = tmp_path_factory.mktemp("sql") / "pitanja.sql"
+    with open(tmp, "w", encoding="utf-8") as out:
+        out.write("delete from public.questions;\n")
+        for q in qs:
+            body = json.dumps({k: v for k, v in q.items() if k != "category"}, ensure_ascii=False)
+            assert "$k$" not in body
+            out.write(f"insert into public.questions (category, data) values ('{q['category']}', $k${body}$k$);\n")
+    psql_file(tmp)
+    su(f"insert into auth.users values ('{USER}', 'igrac@test.hr'), ('{ADMIN}', 'admin@test.hr');"
+       f"insert into public.profiles (user_id, nickname, adult) values ('{USER}', 'Testni', true), ('{ADMIN}', 'Admin', true);"
+       f"insert into public.admins (user_id) values ('{ADMIN}');")
+    # kviz za događaj s po jednim pitanjem svake vrste
+    seen, ev = set(), []
+    for q in qs:
+        t = q.get("type", "abc")
+        if t not in seen and t not in ("karta",):
+            seen.add(t); ev.append({k: v for k, v in q.items() if k != "category"})
+    tmp2 = tmp.parent / "event.sql"
+    tmp2.write_text(f"insert into public.events (code, owner_id, title, questions, max_players) values "
+                    f"('TESTAB', '{ADMIN}', 'Testni kviz', $k${json.dumps(ev, ensure_ascii=False)}$k$::jsonb, 50);", encoding="utf-8")
+    psql_file(tmp2)
+    yield
+
+
+def j(s):
+    assert not s.startswith("ERR"), s
+    return json.loads(s)
+
+
+def correct_move(play):
+    """Potez s točnim odgovorom za trenutačno pitanje (čita se iz baze kao administrator baze)."""
+    pl = j(su(f"select row_to_json(p) from public.sq_plays p where id = '{play}'"))
+    d = pl["qs"][pl["idx"]]; t = d.get("type", "abc"); seed = f"{play}{pl['idx']}"
+    if t in ("abc", "uljez", "slike", "sat", "prebroji", "zastava", "karta", "vise"):
+        r = j(su(f"select public.sq_reveal($k${json.dumps(d)}$k$::jsonb, '{seed}')"))
+        return [{"k": "pick", "i": int(r["right"])}]
+    if t == "istina":
+        return [{"k": "tf", "v": d["correct"]}]
+    if t in ("upis", "veza", "tragovi"):
+        return [{"k": "text", "v": d["answers"][0]}]
+    if t == "redom":
+        return [{"k": "tile", "t": x} for x in d["items"]]
+    if t == "spoji":
+        return [{"k": "pair", "a": a, "b": b} for a, b in d["pairs"]]
+    return [{"k": "timeout"}]
+
+
+def play_all(start, who=user, perfect=True):
+    r = j(start)
+    play = r["play"]
+    for _ in range(r["n"]):
+        time.sleep(0.35)                      # brže od 0,3 s server ne priznaje
+        moves = correct_move(play) if perfect else [{"k": "timeout"}]
+        for m in moves:
+            res = j(who(f"select public.sq_act('{play}', $k${json.dumps(m)}$k$::jsonb)"))
+        if not res.get("done"):
+            j(who(f"select public.sq_next('{play}')"))
+    return play, res
+
+
+# ---------- igra radi ----------
+def test_turnir_savrsena_igra():
+    play, res = play_all("" + user("select public.tournament_start()"))
+    pl = j(su(f"select row_to_json(p) from public.sq_plays p where id = '{play}'"))
+    assert pl["finished"] and res["done"]
+    assert pl["correct"] >= pl["n"] - 2, f"točnih {pl['correct']} od {pl['n']}"
+    assert "igra_vec_odigrana" in user("select public.tournament_start()") or "turnir_vec_odigran" in user("select public.tournament_start()")
+
+
+def test_dnevni_upisuje_rezultat_jednom():
+    play_all(user("select public.daily_start()"))
+    assert su(f"select count(*) from public.results where user_id = '{USER}' and mode = 'dnevni'") == "1"
+    assert "ERR" in user("select public.daily_start()")
+    # ručni upis dnevnog rezultata nije dopušten
+    assert "ERR" in user(f"insert into public.results (user_id, day, mode, category, score, max, correct, total) values ('{USER}', current_date + 1, 'dnevni', 'mix', 100, 100, 10, 10)")
+
+
+def test_dogadjaj_sve_vrste_pitanja():
+    play, res = play_all(anon("select public.event_start('TESTAB', 'Ana Test')"), who=anon)
+    assert res["done"]
+    assert su("select count(*) from public.event_results where name = 'Ana Test'") == "1"
+    assert "IME_ZAUZETO" in anon("select public.event_start('TESTAB', 'ana test')")
+
+
+# ---------- zaštita od varanja ----------
+def test_pitanje_bez_rjesenja():
+    r = j(anon("select public.event_start('TESTAB', 'Ivo Test')"))
+    q = json.dumps(r["q"])
+    for key in ('"correct"', '"answers"', '"pairs"', '"items"', '"answer"', '"explanation"'):
+        assert key not in q, f"igrač vidi {key}"
+
+
+def test_gost_ne_vidi_sluzbena_pitanja():
+    g = j(anon("select public.tournament_start()"))
+    key = lambda x: json.dumps({k: v for k, v in x.items() if k != "_c"}, sort_keys=True, ensure_ascii=False)
+    pg = {key(x) for x in j(su(f"select qs from public.sq_plays where id = '{g['play']}'"))}
+    week = su("select qids from public.tournament_week_row()")
+    official = {key(x) for x in j(su(f"select public.sq_load('{week}'::text[])"))}
+    assert pg and not (pg & official), "gost je dobio službena pitanja turnira"
+
+
+def test_stoperica_se_ne_resetira():
+    uid = str(uuid.uuid4())
+    su(f"insert into auth.users values ('{uid}', 'x@test.hr'); insert into public.profiles values ('{uid}', 'Stoperica', true)")
+    r = j(user("select public.daily_start()", uid))
+    time.sleep(2)
+    user(f"select public.sq_next('{r['play']}')", uid)
+    user("select public.daily_start()", uid)
+    el = float(su(f"select extract(epoch from now() - q_sent) from public.sq_plays where id = '{r['play']}'"))
+    assert el >= 1.8, f"štoperica je resetirana ({el:.1f} s)"
+
+
+def test_prebrzi_odgovor_ne_vrijedi():
+    r = j(anon("select public.event_start('TESTAB', 'Brzi Bot')"))
+    m = correct_move(r["play"])[0]
+    res = j(anon(f"select public.sq_act('{r['play']}', $k${json.dumps(m)}$k$::jsonb)"))
+    assert res.get("final") and not res.get("ok"), "odgovor brži od 0,3 s je priznat"
+
+
+def test_tudji_pokusaj():
+    r = j(user("select public.tournament_start()", ADMIN))
+    assert "igra_tudji_pokusaj" in user(f"select public.sq_act('{r['play']}', '{{\"k\":\"timeout\"}}')")
+    assert "ERR" in anon(f"select public.sq_act('{r['play']}', '{{\"k\":\"timeout\"}}')")
+
+
+def test_ogranicenje_gostiju():
+    su("insert into public.sq_plays (mode, ref, qs, n) select 'turnir', 'x', '[]', 1 from generate_series(1, 300)")
+    try:
+        assert "igra_previse" in anon("select public.tournament_start()")
+        assert not anon("select public.event_start('TESTAB', 'Gost Ok')").startswith("ERR")
+    finally:
+        su("delete from public.sq_plays where ref = 'x'")
+
+
+def test_dogadjaj_lazna_imena_ne_blokiraju():
+    su("update public.events set max_players = 3 where code = 'TESTAB'; delete from public.event_results; delete from public.sq_plays where mode = 'event'")
+    try:
+        for i in range(3):
+            anon(f"select public.event_start('TESTAB', 'Lazni {i}')")
+        assert "POPUNJENO" in anon("select public.event_start('TESTAB', 'Pravi Igrac')")
+        su("update public.sq_plays set started_at = now() - interval '31 minutes' where mode = 'event'")
+        assert not anon("select public.event_start('TESTAB', 'Pravi Igrac')").startswith("ERR")
+    finally:
+        su("update public.events set max_players = 50 where code = 'TESTAB'")
+
+
+def test_tablice_zakljucane():
+    assert "ERR" in anon("select * from public.sq_plays limit 1") or anon("select count(*) from public.sq_plays") == "0"
+    assert "ERR" in anon("select public.sq_reveal('{}'::jsonb, 'x')")
+    assert user("select count(*) from public.suspicious_plays()") == "0"           # igrač ne vidi ništa
+    assert int(user("select count(*) from public.suspicious_plays()", ADMIN)) >= 1  # admin vidi savršenu brzu igru iz prvog testa
+    assert "ERR" in anon("select public.submit_event_result('TESTAB', 'X', 100, 10, 10)")
+
+
+def test_spoji_bez_parova_u_istom_retku():
+    d = {"type": "spoji", "question": "x", "pairs": [[f"L{i}", f"R{i}"] for i in range(4)]}
+    for s in range(300):
+        o = j(su(f"select public.sq_public($k${json.dumps(d)}$k$::jsonb, 'seed{s}', '{{}}')"))
+        assert all(l[1:] != r[1:] for l, r in zip(o["left"], o["right"])), o
+
+
+def test_tipfeleri():
+    m = lambda a, b: su(f"select public.sq_match($k${a}$k$, $k${json.dumps(b)}$k$::jsonb)") == "t"
+    assert m("Zagerb", ["Zagreb"]) and m("Lizabon", ["Lisabon"])
+    assert m("hrvatsko ugraska nagodba", ["Hrvatsko-ugarska nagodba"])
+    assert not m("Zgrb", ["Zagreb"]) and not m("1990", ["1991"]) and not m("Pariz", ["Rim"])

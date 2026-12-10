@@ -75,7 +75,7 @@ function norm(s){
     .replace(/\b(dr|doctor)\b/g,"doktor").replace(/\bsv\b/g,"sveti").replace(/\bst\b/g,"saint");
 }
 function dist(a,b){
-  if(Math.abs(a.length-b.length)>1) return 2;
+  if(Math.abs(a.length-b.length)>2) return 3;
   const d = Array.from({length:a.length+1},(_,i)=>Array.from({length:b.length+1},(_,j)=>i?(j?0:i):j));
   for(let i=1;i<=a.length;i++) for(let j=1;j<=b.length;j++){
     d[i][j] = Math.min(d[i-1][j]+1, d[i][j-1]+1, d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
@@ -85,7 +85,10 @@ function dist(a,b){
 }
 function matches(input, accepted){
   const x = norm(input); if(!x) return false;
-  return accepted.some(a => { const y = norm(a); return x===y || (y.length>=5 && !/^\d+$/.test(y) && dist(x,y)<=1); });
+  return accepted.some(a => { const y = norm(a); if(x===y) return true;
+    if(y.length<5 || /^\d+$/.test(y)) return false;
+    return dist(x,y) <= (y.length>=10 ? 2 : 1);   // duži odgovor: dopuštena dva tipfelera
+  });
 }
 
 function el(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text!=null) e.textContent = text; return e; }
