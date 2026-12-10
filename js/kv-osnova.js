@@ -83,9 +83,22 @@ function dist(a,b){
   }
   return d[a.length][b.length];
 }
+// Odgovori s brojevima (matematika, godine, mjere): bez tolerancije tipfelera, ali jednako vrijede
+// x² = x^2 = x2, π = pi, 0,5 = 0.5, −8 = -8, a jedinice °, €, % i razmaci se zanemaruju.
+const SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹";
+function normMath(s){
+  return String(s).toLowerCase().replace(/đ/g,"d").normalize("NFD").replace(/[\u0300-\u036f]/g,"")
+    .replace(/[−–]/g,"-").replace(/π/g,"pi").replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g, c => String(SUP.indexOf(c)))
+    .replace(/[₀-₉]/g, c => String(c.charCodeAt(0) - 0x2080)).replace(/,/g,".")
+    .replace(/[\s^°€%*·×]/g,"")
+    .replace(/(^|[^0-9])\.+/g,"$1").replace(/\.+(?=[^0-9]|$)/g,"")
+    .replace(/[^a-z0-9+\-\/().:=<>]/g,"");
+}
 function matches(input, accepted){
   const x = norm(input); if(!x) return false;
-  return accepted.some(a => { const y = norm(a); if(x===y) return true;
+  return accepted.some(a => {
+    if(/\d/.test(a)) return normMath(input) === normMath(a);   // broj u odgovoru: točno podudaranje
+    const y = norm(a); if(x===y) return true;
     if(y.length<5 || /^\d+$/.test(y)) return false;
     return dist(x,y) <= (y.length>=10 ? 2 : 1);   // duži odgovor: dopuštena dva tipfelera
   });
@@ -94,5 +107,5 @@ function matches(input, accepted){
 function el(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text!=null) e.textContent = text; return e; }
 // hrvatski oblik uz broj: 1 partiju, 2 partije, 5 partija (11–14 uvijek treći oblik)
 const hrN = (n, one, few, many) => { const t = n % 100, u = n % 10; return t >= 11 && t <= 14 ? many : u === 1 ? one : u >= 2 && u <= 4 ? few : many; };
-window.KV = Object.assign(window.KV || {}, {shuffle, spojiOrder, seeded, ymd, today, yesterday, pretty, store, isStr, strs, valid, validFlag, norm, dist, matches, el, hrN});
+window.KV = Object.assign(window.KV || {}, {shuffle, spojiOrder, seeded, ymd, today, yesterday, pretty, store, isStr, strs, valid, validFlag, norm, normMath, dist, matches, el, hrN});
 })();

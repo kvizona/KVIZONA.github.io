@@ -226,3 +226,11 @@ def test_tipfeleri():
     assert m("Zagerb", ["Zagreb"]) and m("Lizabon", ["Lisabon"])
     assert m("hrvatsko ugraska nagodba", ["Hrvatsko-ugarska nagodba"])
     assert not m("Zgrb", ["Zagreb"]) and not m("1990", ["1991"]) and not m("Pariz", ["Rim"])
+
+
+def test_brojevi_tocno():
+    m = lambda a, b: su(f"select public.sq_match($k${a}$k$, $k${json.dumps(b)}$k$::jsonb)") == "t"
+    assert not m("8", ["−8"]) and not m("23", ["2 i 3"]) and not m("19", ["18"])
+    assert m("-8", ["−8"]) and m("2.5", ["2,5"]) and m("3x^2", ["3x²"]) and m("1914", ["1914."])
+    assert m("12 pi", ["12π"]) and m("90", ["90 €"]) and m("(2,-3)", ["(2, −3)"])
+    assert int(su("select count(*) from public.questions where category = 'matura' and data->>'type' = 'upis'")) >= 500
