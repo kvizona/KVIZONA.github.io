@@ -356,3 +356,14 @@ def test_karta_hrvatske(page):
     assert page.inner_text("#hkScore").startswith("50")
     stats = page.evaluate("JSON.parse(localStorage.getItem('kvizona_stats'))")
     assert stats["hrk"] == 1 and stats["got"].get("hrk")
+
+
+def test_gumb_za_temu(page):
+    """Gumb sunce/mjesec na početnoj prebacuje temu i pamti izbor."""
+    first = page.get_attribute("#themeBtn", "aria-label")
+    page.click("#themeBtn")
+    cls = page.evaluate("document.documentElement.className")
+    assert ("t-light" in cls) or ("t-dark" in cls)
+    assert page.get_attribute("#themeBtn", "aria-label") != first
+    page.reload(); page.wait_for_selector("#menu:not(.hidden)")
+    assert page.evaluate("document.documentElement.className") == cls

@@ -913,3 +913,10 @@ html.t-dark{color-scheme:dark}
 .expl{background:transparent!important;border:1px solid var(--line);border-radius:2px}
 .expl b{color:var(--gold)}
 .expl::before{box-shadow:none!important}
+
+/* gumb za temu (sunce / mjesec) u gornjem desnom kutu početne */
+.top{position:relative}
+.themebtn{position:absolute;right:0;top:4px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--gold);display:grid;place-items:center;padding:0;z-index:2}
+.themebtn:hover{border-color:var(--gold)}
+.themebtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+body.xmas .top::after{right:60px}
