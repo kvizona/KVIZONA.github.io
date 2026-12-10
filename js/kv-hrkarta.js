@@ -16,6 +16,28 @@ function km(a, b){   // udaljenost dviju točaka [šir, duž] u km
   const h = Math.sin(dla / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dlo / 2) ** 2;
   return 2 * 6371 * Math.asin(Math.sqrt(h));
 }
+// najbliža točka na izlomljenoj liniji: za planinu se računa hrbat, za otok njegova os
+function inside(g, ring){
+  let c = false;
+  for(let i = 0, j = ring.length - 1; i < ring.length; j = i++){
+    const [yi, xi] = ring[i], [yj, xj] = ring[j];
+    if((yi > g[0]) !== (yj > g[0]) && g[1] < (xj - xi) * (g[0] - yi) / (yj - yi) + xi) c = !c;
+  }
+  return c;
+}
+function nearest(g, pts, area){
+  if(area){ if(inside(g, pts)) return {d: 0, p: g}; pts = pts.concat([pts[0]]); }   // područje: unutra je pogodak, inače do obruba
+  if(pts.length === 1) return {d: km(g, pts[0]), p: pts[0]};
+  const c = Math.cos(g[0] * Math.PI / 180), X = p => [p[1] * c * 111.32, p[0] * 110.57], G = X(g);
+  let best = null;
+  for(let i = 0; i < pts.length - 1; i++){
+    const A = X(pts[i]), B = X(pts[i + 1]), dx = B[0] - A[0], dy = B[1] - A[1];
+    const u = Math.max(0, Math.min(1, ((G[0] - A[0]) * dx + (G[1] - A[1]) * dy) / (dx * dx + dy * dy || 1)));
+    const q = [pts[i][0] + u * (pts[i + 1][0] - pts[i][0]), pts[i][1] + u * (pts[i + 1][1] - pts[i][1])], d = km(g, q);
+    if(!best || d < best.d) best = {d, p: q};
+  }
+  return best;
+}
 const FULL = 15, HALF = 20, ROUNDS = 10;
 const LEVELS = [[1, "🟢 Lako", "veći gradovi, veliki otoci i najpoznatija mjesta"], [2, "🟡 Srednje", "manji gradovi, otoci, planine i parkovi"], [3, "🔴 Teško", "mala mjesta, otočići, vrhovi i skrivene znamenitosti"]];
 const SEEN = "kvizona_hrkarta_vidjeno", BEST = "kvizona_hrkarta";
@@ -61,16 +83,18 @@ function guess(ev){
   if(x < 0 || y < 0 || x > PR.w || y > PR.h) return;
   S.open = false;
   const m = S.list[S.i], g = toLL(x, y);
-  let best = null;   // najbliža točka mjesta (dugi otoci i planine imaju više točaka)
-  m[3].forEach(p => { const d = km(g, p); if(!best || d < best.d) best = {d, p}; });
+  const best = nearest(g, m[3], m[4] === "područje");   // najbliža točka na liniji (planine, otoci) ili sama točka
   const d = Math.round(best.d), pts = d <= FULL ? 10 : d <= HALF ? 5 : 0;
   S.score += pts; S.res.push({n: m[0], d, pts});
   const [tx, ty] = toXY(best.p[0], best.p[1]), sc = S.zoom ? 0.55 : 1.4;   // na povećanoj karti manje oznake
   // krug od 15 km oko točnog mjesta, crta od pokušaja do mjesta, oznake
+  if(m[3].length > 1)   // planina, otok ili poluotok: prikaži cijelu liniju
+    svg.append(svgEl(m[4] === "područje" ? "polygon" : "polyline", {points: m[3].map(p => toXY(p[0], p[1]).join(",")).join(" "), class: m[4] === "područje" ? "hkarea" : "hkridge"}));
   svg.append(svgEl("circle", {cx: tx, cy: ty, r: FULL * PR.k / 111.2, class: "hkzone"}));
   svg.append(svgEl("line", {x1: x, y1: y, x2: tx, y2: ty, class: "hkline"}));
   mark("hkme", x, y, 7 * sc); mark("hkok", tx, ty, 8 * sc);
-  const lbl = svgEl("text", {x: tx, y: ty - 16 * sc, class: "hklbl" + (S.zoom ? "" : " big"), "text-anchor": "middle"}); lbl.textContent = m[0]; svg.append(lbl);
+  const [lx, ly] = m[3].length > 1 ? toXY(m[3][Math.floor(m[3].length / 2)][0], m[3][Math.floor(m[3].length / 2)][1]) : [tx, ty];
+  const lbl = svgEl("text", {x: lx, y: ly - 16 * sc, class: "hklbl" + (S.zoom ? "" : " big"), "text-anchor": "middle"}); lbl.textContent = m[0]; svg.append(lbl);
   const fb = $("hkFb"); fb.className = "hkfb " + (pts === 10 ? "ok" : pts ? "mid" : "bad");
   fb.append(el("b", null, (pts === 10 ? "🎯 Pogodak! " : pts ? "👍 Blizu! " : "✕ Promašaj. ") + (d < 1 ? "Točno na mjestu" : "Udaljenost: " + d + " km") + " · +" + pts + " b"));
   $("hkInfo").textContent = (S.i + 1) + " / " + ROUNDS + " · " + S.score + " b";

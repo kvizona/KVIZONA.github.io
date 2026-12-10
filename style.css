@@ -777,3 +777,5 @@ body.modal{overflow:hidden}
 .hklist li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
 .hklist li.ok b{color:#1f8a4c}.hklist li.mid b{color:#a8750c}.hklist li.bad b{color:var(--red)}
 .hklbl.big{font-size:40px;stroke-width:8px}
+.hkridge{fill:none;stroke:#1f8a4c;stroke-width:14;stroke-linecap:round;stroke-linejoin:round;opacity:.45}
+.hkarea{fill:rgba(31,138,76,.25);stroke:#1f8a4c;stroke-width:4;stroke-linejoin:round}

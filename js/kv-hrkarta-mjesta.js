@@ -1,6 +1,7 @@
 "use strict";
 // KVIZONA · mjesta za kartu Hrvatske: [naziv, vrsta, težina (1 lako, 2 srednje, 3 teško), točke [[šir, duž], …]]
-// Za duge otoke i planine zadano je više točaka: udaljenost se mjeri do najbliže.
+// Peti podatak "područje" znači da točke opisuju obrub: klik unutar njega je pogodak.
+// Za planine, poluotoke, duge otoke i velike parkove zadana je linija (hrbat ili os): udaljenost se mjeri do najbliže točke na liniji.
 window.KVIZONA_HR_MJESTA = [
   // ---------- lako ----------
   ["Zagreb", "grad", 1, [[45.815, 15.982]]],
@@ -25,8 +26,8 @@ window.KVIZONA_HR_MJESTA = [
   ["Hvar", "otok", 1, [[43.172, 16.442], [43.150, 16.650], [43.120, 16.880], [43.125, 17.190]]],
   ["Brač", "otok", 1, [[43.384, 16.483], [43.320, 16.650], [43.284, 16.876]]],
   ["Korčula", "otok", 1, [[42.960, 17.135], [42.930, 16.880], [42.963, 16.719]]],
-  ["Istra", "poluotok", 1, [[45.250, 13.900]]],
-  ["Učka", "planina", 1, [[45.284, 14.200]]],
+  ["Istra", "poluotok", 1, [[45.490, 13.500], [45.480, 13.750], [45.420, 14.000], [45.330, 14.220], [45.130, 14.180], [44.950, 14.080], [44.790, 13.910], [44.870, 13.800], [45.080, 13.630], [45.230, 13.580], [45.430, 13.510]], "područje"],
+  ["Učka", "planina", 1, [[45.360, 14.250], [45.284, 14.200], [45.200, 14.170]]],
   // ---------- srednje ----------
   ["Poreč", "grad", 1, [[45.227, 13.595]]],
   ["Rovinj", "grad", 1, [[45.081, 13.639]]],
@@ -61,10 +62,10 @@ window.KVIZONA_HR_MJESTA = [
   ["Risnjak", "nacionalni park", 2, [[45.430, 14.620]]],
   ["Kornati", "nacionalni park", 2, [[43.800, 15.300], [43.700, 15.450]]],
   ["Brijuni", "nacionalni park", 1, [[44.920, 13.760]]],
-  ["Kopački rit", "park prirode", 2, [[45.600, 18.800]]],
-  ["Biokovo", "planina", 1, [[43.342, 17.054], [43.320, 17.120]]],
-  ["Velebit", "planina", 1, [[44.950, 14.980], [44.700, 15.100], [44.500, 15.300], [44.300, 15.600]]],
-  ["Medvednica (Sljeme)", "planina", 2, [[45.902, 15.964]]],
+  ["Kopački rit", "park prirode", 2, [[45.650, 18.800], [45.580, 18.880]]],
+  ["Biokovo", "planina", 1, [[43.400, 16.900], [43.342, 17.054], [43.280, 17.170], [43.220, 17.270]]],
+  ["Velebit", "planina", 1, [[45.020, 14.930], [44.800, 15.000], [44.620, 15.100], [44.530, 15.180], [44.360, 15.500], [44.220, 15.780]]],
+  ["Medvednica (Sljeme)", "planina", 2, [[45.860, 15.850], [45.902, 15.964], [45.930, 16.070]]],
   ["Dvorac Trakošćan", "znamenitost", 2, [[46.258, 15.946]]],
   ["Pelješki most", "znamenitost", 2, [[42.920, 17.510]]],
   // ---------- teško ----------
@@ -95,13 +96,13 @@ window.KVIZONA_HR_MJESTA = [
   ["Palagruža", "otok", 3, [[42.393, 16.255]]],
   ["Rt Kamenjak", "znamenitost", 3, [[44.770, 13.910]]],
   ["Telašćica", "park prirode", 3, [[43.890, 15.170]]],
-  ["Vransko jezero", "park prirode", 3, [[43.900, 15.550]]],
-  ["Lonjsko polje", "park prirode", 3, [[45.390, 16.620]]],
-  ["Papuk", "planina", 3, [[45.530, 17.660]]],
-  ["Ivanščica", "planina", 3, [[46.180, 16.130]]],
+  ["Vransko jezero", "park prirode", 3, [[43.920, 15.520], [43.870, 15.590]]],
+  ["Lonjsko polje", "park prirode", 3, [[45.450, 16.450], [45.390, 16.620], [45.300, 16.850]]],
+  ["Papuk", "planina", 3, [[45.590, 17.480], [45.530, 17.660], [45.490, 17.860]]],
+  ["Ivanščica", "planina", 3, [[46.170, 15.950], [46.185, 16.130], [46.200, 16.250]]],
   ["Klek", "planina", 3, [[45.250, 15.150]]],
-  ["Dinara", "planina", 3, [[44.065, 16.383], [43.960, 16.500]]],
-  ["Sjeverni Velebit", "nacionalni park", 3, [[44.750, 15.000]]],
+  ["Dinara", "planina", 3, [[44.180, 16.220], [44.065, 16.383], [43.990, 16.480]]],
+  ["Sjeverni Velebit", "nacionalni park", 3, [[44.820, 14.970], [44.700, 15.050]]],
   // ---------- dodatno: srednje ----------
   ["Velika Gorica", "grad", 1, [[45.712, 16.075]]],
   ["Zaprešić", "grad", 2, [[45.857, 15.808]]],
@@ -148,10 +149,10 @@ window.KVIZONA_HR_MJESTA = [
   ["Silba", "otok", 3, [[44.370, 14.700]]],
   ["Šipan", "otok", 3, [[42.720, 17.880]]],
   ["Zlarin", "otok", 3, [[43.700, 15.840]]],
-  ["Mosor", "planina", 3, [[43.530, 16.600]]],
-  ["Kalnik", "planina", 3, [[46.130, 16.470]]],
-  ["Psunj", "planina", 3, [[45.400, 17.330]]],
-  ["Žumberak", "planina", 3, [[45.750, 15.450]]],
+  ["Mosor", "planina", 3, [[43.560, 16.520], [43.530, 16.600], [43.490, 16.730]]],
+  ["Kalnik", "planina", 3, [[46.130, 16.400], [46.130, 16.470], [46.120, 16.580]]],
+  ["Psunj", "planina", 3, [[45.410, 17.240], [45.400, 17.330], [45.360, 17.450]]],
+  ["Žumberak", "planina", 3, [[45.780, 15.380], [45.750, 15.450], [45.700, 15.550]]],
   ["Lokvarsko jezero", "jezero", 3, [[45.370, 14.750]]],
   ["Izvor Cetine", "znamenitost", 3, [[43.975, 16.430]]],
   ["Vučedol", "znamenitost", 3, [[45.370, 19.040]]]
