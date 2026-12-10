@@ -4137,7 +4137,7 @@
    "Tokio",
    "Tokyo"
   ],
-  "explanation": "Gradsko područje Tokija najveće je na svijetu."
+  "explanation": "Gradsko područje Tokija jedno je od najvećih na svijetu."
  },
  {
   "category": "geografija",
@@ -4193,7 +4193,7 @@
   "answers": [
    "Moskva"
   ],
-  "explanation": "Moskva je najveći grad Europe."
+  "explanation": "Moskva je najveći grad koji cijeli leži u Europi."
  },
  {
   "category": "geografija",
@@ -7952,7 +7952,7 @@
    "11"
   ],
   "correct": 0,
-  "explanation": "Četiri su na kopnu, a četiri na moru i otocima."
+  "explanation": "Pet je na kopnu (Plitvička jezera, Paklenica, Risnjak, Sjeverni Velebit i Krka), a tri na otocima (Brijuni, Kornati i Mljet)."
  },
  {
   "category": "hrvatska",
@@ -10863,13 +10863,13 @@
   "explanation": "Tupi kut veći je od 90°, a manji od 180°."
  },
  {
-  "question": "Kako se zove trokut kojem su sve stranice jednake?",
+  "question": "Kako se zove trokut kojemu su svi kutovi po 60°?",
   "answers": [
    "Jednakostranični",
    "jednakostraničan",
    "jednakostranični trokut"
   ],
-  "explanation": "Svi su mu kutovi po 60°.",
+  "explanation": "Sve su mu stranice iste duljine.",
   "type": "upis",
   "category": "s56"
  },
@@ -12590,7 +12590,7 @@
  {
   "category": "s78",
   "type": "upis",
-  "question": "Koliko pari kromosoma ima čovjek?",
+  "question": "Koliko parova kromosoma ima čovjek?",
   "answers": [
    "23",
    "dvadeset tri"
@@ -13670,11 +13670,13 @@
  {
   "category": "ss12",
   "type": "upis",
-  "question": "Kako se zove glavni junak Homerove „Odiseje“?",
+  "question": "Na koji se otok Odisej vraća nakon dugog lutanja u Homerovoj „Odiseji”?",
   "answers": [
-   "Odisej"
+   "Itaka",
+   "Itaku",
+   "Ithaka"
   ],
-  "explanation": "Nakon Trojanskog rata deset je godina putovao kući."
+  "explanation": "Putovanje kući trajalo je deset godina nakon Trojanskog rata."
  },
  {
   "category": "ss12",
@@ -14039,12 +14041,13 @@
   "explanation": "Za ugljik-14 iznosi oko 5730 godina."
  },
  {
-  "question": "Kako se zovu spojevi građeni samo od ugljika i vodika?",
+  "question": "Kako se zovu spojevi poput metana, etana i propana?",
   "answers": [
-   "Ugljikovodici",
-   "ugljikovodik"
+   "ugljikovodici",
+   "ugljikovodik",
+   "alkani"
   ],
-  "explanation": "Primjeri su metan i propan.",
+  "explanation": "Građeni su samo od ugljika i vodika.",
   "type": "upis",
   "category": "ss34"
  },
@@ -15626,12 +15629,12 @@
  {
   "category": "glazba",
   "type": "upis",
-  "question": "Kako se zove znak koji povisuje notu za pola tona?",
+  "question": "Kako se zove znak ♯ u notnom zapisu?",
   "answers": [
    "povisilica",
    "križ"
   ],
-  "explanation": "Snizilica je znak koji notu snizuje."
+  "explanation": "Povisuje notu za pola tona; snizilica (♭) je snizuje."
  },
  {
   "category": "glazba",
@@ -22371,13 +22374,13 @@
  {
   "category": "slavonija",
   "type": "upis",
-  "question": "Kako se zove riječno jelo od više vrsta ribe s puno paprike?",
+  "question": "Kako se zove riječno jelo od šarana, soma i štuke koje se kuha u kotliću na otvorenoj vatri?",
   "answers": [
    "fiš paprikaš",
    "fiš",
    "riblji paprikaš"
   ],
-  "explanation": "Fiš se kuha u kotliću na otvorenoj vatri."
+  "explanation": "Fiš paprikaš začinjen je slatkom i ljutom paprikom."
  },
  {
   "category": "slavonija",
@@ -55753,13 +55756,13 @@
  {
   "category": "gastro",
   "type": "upis",
-  "question": "Kako se zove slavonsko riblje jelo od više vrsta ribe s puno paprike?",
+  "question": "Kako se zove slavonsko jelo od šarana, soma i štuke koje se kuha u kotliću na otvorenoj vatri?",
   "answers": [
    "fiš paprikaš",
    "fiš",
    "riblji paprikaš"
   ],
-  "explanation": "Fiš se kuha u kotliću na otvorenoj vatri."
+  "explanation": "Fiš paprikaš začinjen je slatkom i ljutom paprikom."
  },
  {
   "category": "gastro",
@@ -56354,7 +56357,7 @@
  },
  {
   "category": "matura",
-  "question": "Kako se zove stih od jedanaest slogova?",
+  "question": "Kojim je stihom Dante ispjevao „Božanstvenu komediju”?",
   "label": "🎓 Matura",
   "subj": "hrv",
   "explanation": "Jedanaesterac je stih talijanske i renesansne poezije.",
@@ -56511,7 +56514,7 @@
  {
   "category": "matura",
   "type": "upis",
-  "question": "Kako se zove Šenoin roman o seljačkoj buni 1573.?",
+  "question": "Kako se zove Šenoin povijesni roman o Matiji Gupcu i događajima 1573.?",
   "answers": [
    "Seljačka buna"
   ],
@@ -58791,10 +58794,10 @@
  },
  {
   "category": "matura",
-  "question": "Koji je slikarski pravac dobio ime po Monetovoj slici „Impresija, izlazak sunca“?",
+  "question": "Kojem slikarskom pravcu pripadaju Monet, Renoir i Degas?",
   "label": "🎓 Matura",
   "subj": "umj",
-  "explanation": "Slika je izložena 1874. u Parizu.",
+  "explanation": "Pravac je ime dobio po Monetovoj slici „Impresija, izlazak sunca” (1874.).",
   "type": "upis",
   "answers": [
    "impresionizam"
@@ -65036,7 +65039,7 @@
  {
   "category": "nogomet",
   "type": "upis",
-  "question": "Kako se razgovorno zove trofej Lige prvaka, zbog velikih ručki?",
+  "question": "Kako se razgovorno zove trofej Lige prvaka?",
   "answers": [
    "velike uši",
    "Velike uši",
@@ -69053,15 +69056,17 @@
  },
  {
   "category": "matura",
-  "question": "Kako se zove sjecište težišnica trokuta?",
-  "explanation": "Težište dijeli svaku težišnicu u omjeru 2 : 1.",
+  "question": "U kojem omjeru težište dijeli svaku težišnicu trokuta (računajući od vrha)?",
+  "explanation": "Dio od vrha do težišta dvostruko je dulji od dijela do polovišta stranice.",
   "label": "🎓 Matura",
   "subj": "mat",
   "tema": "Oblik i prostor",
   "raz": "osn",
   "type": "upis",
   "answers": [
-   "težište"
+   "2 : 1",
+   "2:1",
+   "2/1"
   ]
  },
  {
@@ -71352,8 +71357,8 @@
  },
  {
   "category": "matura",
-  "question": "Kako se zove pjesnički smjer nastao oponašanjem Petrarce?",
-  "explanation": "U Hrvatskoj su ga njegovali Šiško Menčetić i Džore Držić.",
+  "question": "Kako se zove ljubavno pjesništvo Šiška Menčetića i Džore Držića, nastalo oponašanjem jednoga talijanskog pjesnika?",
+  "explanation": "Petrarkizam je nazvan po Francescu Petrarci.",
   "label": "🎓 Matura",
   "subj": "hrv",
   "tema": "Djela za školski esej",
@@ -71588,14 +71593,15 @@
  },
  {
   "category": "matura",
-  "question": "Kako se zove stih od deset slogova?",
-  "explanation": "Deseterac je stih hrvatske usmene epike.",
+  "question": "Kojim su stihom ispjevane hrvatske narodne epske pjesme?",
+  "explanation": "Deseterac ima deset slogova.",
   "label": "🎓 Matura",
   "subj": "hrv",
   "tema": "Teorija književnosti",
   "type": "upis",
   "answers": [
-   "deseterac"
+   "deseterac",
+   "epski deseterac"
   ]
  },
  {
@@ -75193,14 +75199,16 @@
  },
  {
   "category": "matura",
-  "question": "Koja grana vlasti donosi zakone?",
-  "explanation": "U Hrvatskoj je to Hrvatski sabor.",
+  "question": "Kojoj grani vlasti pripada Hrvatski sabor?",
+  "explanation": "Sabor donosi zakone; izvršnu vlast ima Vlada, a sudbenu sudovi.",
   "label": "🎓 Matura",
   "subj": "pol",
   "tema": "Politika i gospodarstvo",
   "type": "upis",
   "answers": [
-   "zakonodavna"
+   "zakonodavna",
+   "zakonodavnoj",
+   "zakonodavna vlast"
   ]
  },
  {
@@ -79669,12 +79677,12 @@
  {
   "category": "olimpijske",
   "type": "upis",
-  "question": "Kako se zove grčko svetište u kojem su se održavale antičke Olimpijske igre?",
+  "question": "U čast kojega su se boga održavale antičke Olimpijske igre?",
   "answers": [
-   "Olimpija",
-   "Olympia"
+   "Zeus",
+   "Zeusa"
   ],
-  "explanation": "Tamo se i danas pali olimpijski plamen."
+  "explanation": "Održavale su se u svetištu Olimpiji, gdje se i danas pali olimpijski plamen."
  },
  {
   "category": "olimpijske",
@@ -79901,11 +79909,11 @@
  {
   "category": "olimpijske",
   "type": "upis",
-  "question": "Kako se zove atletska disciplina za muškarce koja se sastoji od deset disciplina?",
+  "question": "Kako se zove dvodnevno atletsko višeboje za muškarce u kojem su i 100 m, skok s motkom i bacanje koplja?",
   "answers": [
    "desetoboj"
   ],
-  "explanation": "Žene se natječu u sedmoboju."
+  "explanation": "Ima deset disciplina; žene se natječu u sedmoboju."
  },
  {
   "category": "olimpijske",
@@ -80220,7 +80228,7 @@
    "Tomislav",
    "kralj Tomislav"
   ],
-  "explanation": "Krunidba se spominje u pismu pape Ivana X."
+  "explanation": "Papa Ivan X. u pismu iz 925. naziva ga kraljem Hrvata."
  },
  {
   "category": "povijest",
@@ -80236,7 +80244,8 @@
   "type": "upis",
   "question": "Kako se zove kamena ploča s otoka Krka, jedan od najstarijih hrvatskih glagoljskih spomenika?",
   "answers": [
-   "Bašćanska ploča"
+   "Bašćanska ploča",
+   "Bašćanska"
   ],
   "explanation": "Nastala je oko 1100. godine."
  },
@@ -80693,7 +80702,7 @@
  {
   "category": "znanost",
   "type": "upis",
-  "question": "Kako se zove brzina kojom se svjetlost giba kroz vakuum, oko 300 000 km/s?",
+  "question": "Koja se fizikalna konstanta, oko 300 000 km/s, označava slovom c?",
   "answers": [
    "brzina svjetlosti",
    "svjetlosna brzina"
@@ -81941,11 +81950,12 @@
  {
   "category": "ss12",
   "type": "upis",
-  "question": "Kako se zove stih od dvanaest slogova?",
+  "question": "Kojim je stihom Marulić ispjevao „Juditu”?",
   "answers": [
-   "dvanaesterac"
+   "dvanaesterac",
+   "dvostruko rimovani dvanaesterac"
   ],
-  "explanation": "Dvanaesterac je čest u starijoj hrvatskoj književnosti, npr. u Marulićevoj „Juditi”."
+  "explanation": "Dvanaesterac ima dvanaest slogova i čest je u starijoj hrvatskoj književnosti."
  },
  {
   "category": "ss12",
@@ -82635,7 +82645,7 @@
  {
   "category": "jezik",
   "type": "upis",
-  "question": "Koji znak stoji na kraju upitne rečenice?",
+  "question": "Koji interpunkcijski znak stoji na kraju rečenice „Kamo ideš”?",
   "answers": [
    "upitnik"
   ],
@@ -82653,12 +82663,14 @@
  {
   "category": "jezik",
   "type": "upis",
-  "question": "Kako se zove vrsta riječi koja zamjenjuje imenicu, npr. ja, ti ili on?",
+  "question": "Koja je vrsta riječi „ja”, „ti” i „on”?",
   "answers": [
    "zamjenica",
-   "zamjenice"
+   "zamjenice",
+   "osobna zamjenica",
+   "osobne zamjenice"
   ],
-  "explanation": "Primjeri zamjenica su ja, ti, on, ona i mi."
+  "explanation": "Zamjenice zamjenjuju imenice."
  },
  {
   "category": "jezik",
@@ -82910,7 +82922,8 @@
    "Sun Yat-sen",
    "Sun Yatsen",
    "Sun Zhongshan"
-  ]
+  ],
+  "explanation": "Umro je 1925., a u Tajvanu i Kini slavi se kao otac moderne Kine."
  },
  {
   "category": "povijest",
