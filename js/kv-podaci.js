@@ -8,7 +8,10 @@ const API = REMOTE ? String(CFG.url).replace(/\/$/,"") : "";
 async function loadRemote(since){
   const url = from => API + "/rest/v1/questions?select=id,category,data,updated_at&status=eq.approved" + (since ? "&updated_at=gt." + encodeURIComponent(since) : "") + "&order=id&offset=" + from + "&limit=1000";
   const get = async (from, count) => {
-    const res = await fetch(url(from), {headers: Object.assign({apikey: CFG.anonKey}, count ? {Prefer: "count=exact"} : {}), referrerPolicy:"no-referrer", cache:"no-store"});
+    const R = window.__kvRano, pre = !since && R && R.pages[from];
+    if(pre) delete R.pages[from];                       // odgovor ranog zahtjeva (js/kv-rano.js) koristi se samo jednom
+    const res = await ((pre && pre.catch(() => null).then(r => r && r.ok ? r : null)) || Promise.resolve(null))
+      .then(r => r || fetch(url(from), {headers: Object.assign({apikey: CFG.anonKey}, count ? {Prefer: "count=exact"} : {}), referrerPolicy:"no-referrer", cache:"no-store"}));
     if(!res.ok) throw new Error("Supabase HTTP " + res.status);
     return {rows: await res.json(), total: count ? +((res.headers.get("Content-Range") || "").split("/")[1]) : 0};
   };
@@ -48,8 +51,10 @@ async function loadCached(){
 // Mali upit: broj pitanja i vrijeme zadnje izmjene. Sva pitanja preuzimaju se samo kad se nešto promijenilo (i barem jednom dnevno).
 const META_KEY = "kvizona_qmeta";
 async function remoteMeta(){
-  const res = await fetch(API + "/rest/v1/questions?select=updated_at&status=eq.approved&order=updated_at.desc.nullslast&limit=1",
-    {headers: {apikey: CFG.anonKey, Prefer: "count=exact"}, referrerPolicy: "no-referrer", cache: "no-store"});
+  const R = window.__kvRano, pre = R && R.meta; if(R) R.meta = null;
+  const res = await ((pre && pre.catch(() => null).then(r => r && r.ok ? r : null)) || Promise.resolve(null))
+    .then(r => r || fetch(API + "/rest/v1/questions?select=updated_at&status=eq.approved&order=updated_at.desc.nullslast&limit=1",
+      {headers: {apikey: CFG.anonKey, Prefer: "count=exact"}, referrerPolicy: "no-referrer", cache: "no-store"}));
   if(!res.ok) throw new Error("Supabase HTTP " + res.status);
   const rows = await res.json(), total = (res.headers.get("Content-Range") || "").split("/")[1] || "";
   if(!total) throw new Error("bez broja pitanja");

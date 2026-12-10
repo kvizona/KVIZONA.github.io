@@ -39,7 +39,7 @@ async function load(){
     let fresh = null, meta = null;
     const getAll = () => loadRemote().then(r => r.length ? r : null).catch(e => { console.warn("Baza nedostupna", e); return null; });
     if(!shown){
-      if(REMOTE){ meta = await remoteMeta().catch(() => null); fresh = await getAll(); }
+      if(REMOTE) [meta, fresh] = await Promise.all([remoteMeta().catch(() => null), getAll()]);   // istodobno, ne jedno za drugim
       if(fresh){ saveCached(fresh); if(meta) writeMeta(meta, fresh.last, true); } else fresh = await loadLocal();
       usePool(fresh); shown = true;
     }else if(REMOTE){
