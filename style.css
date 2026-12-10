@@ -748,3 +748,32 @@ body.modal{overflow:hidden}
 .klink.skip{border-style:dashed;color:var(--text)}
 .kbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .kbtns .ghost{width:auto;margin:0}
+
+/* ===== Karta Hrvatske ===== */
+.hklevels{display:grid;gap:8px;margin-top:12px}
+.hklevel{text-align:left}
+.hklevel b{display:block;font-size:1.05rem}
+.hkask{font-size:1.2rem;margin:10px 0}
+.hkask b{font-family:var(--serif);font-size:1.45rem}
+.hkask small{color:var(--muted)}
+.hkwrap{overflow:auto;border-radius:12px;border:1px solid var(--line);max-height:70vh;-webkit-overflow-scrolling:touch}
+.hkmap{position:relative;width:100%;line-height:0}
+.hkmap.zoom{width:230%}
+.hkmap img{width:100%;height:auto;display:block;cursor:crosshair;user-select:none;-webkit-user-select:none}
+.hksvg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hkzone{fill:rgba(31,138,76,.18);stroke:#1f8a4c;stroke-width:2;stroke-dasharray:6 4}
+.hkline{stroke:#333;stroke-width:2.5;stroke-dasharray:6 5}
+.hkme{fill:#c62828;stroke:#fff;stroke-width:3}
+.hkok{fill:#1f8a4c;stroke:#fff;stroke-width:3}
+.hklbl{font:700 26px system-ui,sans-serif;fill:#14213d;paint-order:stroke;stroke:#fff;stroke-width:6px}
+.hkfb{margin-top:10px;padding:10px 14px;border-radius:12px;border:2px solid var(--line)}
+.hkfb.ok{border-color:#1f8a4c;background:rgba(31,138,76,.10)}
+.hkfb.mid{border-color:#c48a12;background:rgba(196,138,18,.10)}
+.hkfb.bad{border-color:var(--red);background:rgba(200,40,40,.08)}
+.hkbtns{display:flex;gap:8px;align-items:center;margin-top:10px}
+.hkbtns .ghost{width:auto;margin:0}
+.hkbtns .primary{flex:1;margin:0}
+.hklist{padding-left:22px}
+.hklist li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+.hklist li.ok b{color:#1f8a4c}.hklist li.mid b{color:#a8750c}.hklist li.bad b{color:var(--red)}
+.hklbl.big{font-size:40px;stroke-width:8px}

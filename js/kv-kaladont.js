@@ -47,20 +47,20 @@ function joined(j){
   return f;
 }
 
-function part(id){ ["kSet", "kPlay", "kEnd"].forEach(p => $(p).classList.toggle("hidden", p !== id)); }
+function part(id){ ["klSet", "klPlay", "klEnd"].forEach(p => $(p).classList.toggle("hidden", p !== id)); }
 function stop(){ clearInterval(timer); timer = null; }
 function open(){
-  stop(); K = null; part("kSet");
+  stop(); K = null; part("klSet");
   const b = (() => { try{ return JSON.parse(localStorage.getItem(BEST)) || {}; }catch{ return {}; } })();
-  $("kBest").textContent = (b[5] != null || b[10] != null) ? "Najbolje: " + (b[5] != null ? b[5] + " (5 pitanja)" : "") + (b[5] != null && b[10] != null ? " · " : "") + (b[10] != null ? b[10] + " (10 pitanja)" : "") : "";
-  $("kMsg").textContent = "";
+  $("klBest").textContent = (b[5] != null || b[10] != null) ? "Najbolje: " + (b[5] != null ? b[5] + " (5 pitanja)" : "") + (b[5] != null && b[10] != null ? " · " : "") + (b[10] != null ? b[10] + " (10 pitanja)" : "") : "";
+  $("klMsg").textContent = "";
   window.KV.app.show("kaladont");
 }
 function begin(n){
   const chain = buildChain(n);
-  if(!chain){ $("kMsg").textContent = "Pitanja se još učitavaju. Pokušaj za trenutak."; return; }
+  if(!chain){ $("klMsg").textContent = "Pitanja se još učitavaju. Pokušaj za trenutak."; return; }
   K = {chain, n, order: [...Array(n).keys()], p: 0, score: 0, ok: 0, res: [], skipUsed: false, skipped: -1};
-  part("kPlay"); question();
+  part("klPlay"); question();
 }
 const cur = () => K.order[K.p];
 function drawChain(box, final){
@@ -76,19 +76,19 @@ function drawChain(box, final){
 }
 function question(){
   const j = cur(), q = K.chain[j]; K.open = true;
-  $("kInfo").textContent = "Pitanje " + (K.p + 1) + " / " + K.n + " · " + K.score + " b";
-  $("kQ").textContent = q.question;
+  $("klInfo").textContent = "Pitanje " + (K.p + 1) + " / " + K.n + " · " + K.score + " b";
+  $("klQ").textContent = q.question;
   const a = startHint(j), z = endHint(j);
-  $("kHint").textContent = a && z ? "Odgovor počinje s " + a + "… i završava s …" + z
+  $("klHint").textContent = a && z ? "Odgovor počinje s " + a + "… i završava s …" + z
     : a ? "Odgovor počinje s: " + a + "…" : z ? "Odgovor završava s: …" + z
     : j === 0 ? "Prvo pitanje: bez traga. Sljedeći odgovor počinjat će sa zadnja dva slova ovog odgovora."
     : "Prethodno pitanje si preskočio, pa ovo nema traga.";
-  const inp = $("kIn"); inp.value = ""; inp.disabled = false;
-  $("kOk").classList.remove("hidden"); $("kSkip").classList.remove("hidden"); $("kNext").classList.add("hidden");
+  const inp = $("klIn"); inp.value = ""; inp.disabled = false;
+  $("klOk").classList.remove("hidden"); $("klSkip").classList.remove("hidden"); $("klNext").classList.add("hidden");
   // preskakanje: jednom po igri, ne na zadnjem pitanju u redu
-  $("kLater").classList.toggle("hidden", K.skipUsed || K.p >= K.n - 1);
-  $("kFb").className = "kfb hidden"; $("kFb").replaceChildren();
-  drawChain($("kChain"));
+  $("klLater").classList.toggle("hidden", K.skipUsed || K.p >= K.n - 1);
+  $("klFb").className = "kfb hidden"; $("klFb").replaceChildren();
+  drawChain($("klChain"));
   stop(); K.left = TIME; tick(); timer = setInterval(tick, 1000);
   setTimeout(() => inp.focus(), 50);
 }
@@ -100,7 +100,7 @@ function later(){
 }
 function tick(){
   if(!K || $("kaladont").classList.contains("hidden")){ stop(); return; }
-  $("kTime").textContent = K.left + " s"; $("kTime").classList.toggle("late", K.left <= 5);
+  $("klTime").textContent = K.left + " s"; $("klTime").classList.toggle("late", K.left <= 5);
   if(K.left <= 0){ answer(null); return; }
   K.left--;
 }
@@ -111,9 +111,9 @@ function answer(txt, why){
   K.open = false; stop();
   const ok = txt !== null && window.KV.matches(txt, q.answers);
   K.res[j] = ok; if(ok){ K.ok++; K.score += 10; }
-  $("kIn").disabled = true;
-  ["kOk", "kSkip", "kLater"].forEach(id => $(id).classList.add("hidden"));
-  const fb = $("kFb"); fb.className = "kfb " + (ok ? "ok" : "bad");
+  $("klIn").disabled = true;
+  ["klOk", "klSkip", "klLater"].forEach(id => $(id).classList.add("hidden"));
+  const fb = $("klFb"); fb.className = "kfb " + (ok ? "ok" : "bad");
   const head = el("b", null, ok ? "✔ Točno: " : (why === "skip" ? "Preskočeno. " : txt === null ? "⏰ Vrijeme je isteklo. " : "✕ Netočno. ") + "Točan odgovor: ");
   head.append(joined(j)); fb.append(head);
   if(q.explanation) fb.append(el("p", null, q.explanation));
@@ -122,18 +122,18 @@ function answer(txt, why){
     const nj = cur(), a = startHint(nj), z = endHint(nj);
     if(a || z) fb.append(el("p", "khint2", "Sljedeći odgovor " + (a ? "počinje s " + a + "…" : "") + (a && z ? " i " : "") + (z ? "završava s …" + z : "")));
   }
-  drawChain($("kChain"));
-  $("kInfo").textContent = "Pitanje " + K.p + " / " + K.n + " · " + K.score + " b";
-  $("kNext").textContent = K.p >= K.n ? "🏁 Rezultat" : "Sljedeće pitanje →";
-  $("kNext").classList.remove("hidden"); $("kNext").focus();
+  drawChain($("klChain"));
+  $("klInfo").textContent = "Pitanje " + K.p + " / " + K.n + " · " + K.score + " b";
+  $("klNext").textContent = K.p >= K.n ? "🏁 Rezultat" : "Sljedeće pitanje →";
+  $("klNext").classList.remove("hidden"); $("klNext").focus();
 }
 function next(){ if(!K || K.open) return; if(K.p >= K.n) return end(); question(); }
 function end(){
-  stop(); part("kEnd");
+  stop(); part("klEnd");
   const perfect = K.ok === K.n, bonus = perfect ? BONUS[K.n] : 0, total = K.score + bonus;
-  $("kScore").textContent = total + " bodova";
-  $("kSum").textContent = K.ok + " od " + K.n + " točno" + (perfect ? " · cijeli lanac bez greške, bonus +" + bonus + "! 🎉" : "");
-  drawChain($("kFinal"), true);
+  $("klScore").textContent = total + " bodova";
+  $("klSum").textContent = K.ok + " od " + K.n + " točno" + (perfect ? " · cijeli lanac bez greške, bonus +" + bonus + "! 🎉" : "");
+  drawChain($("klFinal"), true);
   try{ const b = JSON.parse(localStorage.getItem(BEST)) || {}; if(!(b[K.n] >= total)){ b[K.n] = total; localStorage.setItem(BEST, JSON.stringify(b)); } }catch{}
   const n = K.n;
   if(window.KV.app.badge) window.KV.app.badge(s => { s.kal = (s.kal || 0) + 1; if(perfect && n === 10) s.kal10 = true; s.upis = (s.upis || 0) + K.ok; });
@@ -142,14 +142,14 @@ function end(){
 document.addEventListener("DOMContentLoaded", () => {
   if(!$("kaladont")) return;
   $("kalBtn").addEventListener("click", open);
-  $("k5").addEventListener("click", () => begin(5));
-  $("k10").addEventListener("click", () => begin(10));
-  $("kOk").addEventListener("click", () => answer($("kIn").value));
-  $("kSkip").addEventListener("click", () => answer(null, "skip"));
-  $("kLater").addEventListener("click", later);
-  $("kIn").addEventListener("keydown", e => { if(e.key === "Enter"){ e.preventDefault(); answer($("kIn").value); } });
-  $("kNext").addEventListener("click", next);
-  $("kAgain").addEventListener("click", open);
+  $("kl5").addEventListener("click", () => begin(5));
+  $("kl10").addEventListener("click", () => begin(10));
+  $("klOk").addEventListener("click", () => answer($("klIn").value));
+  $("klSkip").addEventListener("click", () => answer(null, "skip"));
+  $("klLater").addEventListener("click", later);
+  $("klIn").addEventListener("keydown", e => { if(e.key === "Enter"){ e.preventDefault(); answer($("klIn").value); } });
+  $("klNext").addEventListener("click", next);
+  $("klAgain").addEventListener("click", open);
   $("kaladont").querySelectorAll("[data-home]").forEach(b => b.addEventListener("click", () => { stop(); K = null; }));
 });
 })();

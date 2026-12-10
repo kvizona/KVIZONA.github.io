@@ -54,6 +54,7 @@
         <button class="mode" id="blitzBtn" type="button"><b>⚡ Brzalica</b><span>60 s, točno ili ne</span></button>
         <button class="mode" id="wordBtn" type="button"><b>🔤 Riječ dana</b><span>Riječ od 5 slova</span></button>
         <button class="mode" id="kartaBtn" type="button"><b>🗺️ Karta</b><span>Pronađi državu</span></button>
+        <button class="mode" id="hrkBtn" type="button"><b>🇭🇷 Karta HR</b><span>Pronađi mjesto</span></button>
       </div>
       <button class="hero turbtn hidden" id="turBtn" type="button"><b>🏆 Tjedni turnir</b><span id="turSub">Ista pitanja za sve, jedan pokušaj tjedno</span></button>
       <button class="hero matbtn hidden" id="maturaBtn" type="button"><b>🎓 Državna matura</b><span id="maturaSub">Vježbaj po predmetima: matematika, hrvatski, engleski i izborni predmeti</span></button>
@@ -194,32 +195,56 @@
     <button class="ghost small" id="pReset" type="button">Vrati zadano</button>
   </section>
 
+  <section id="hrkarta" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <div id="hkSet">
+      <h2 class="h0">🇭🇷 Karta Hrvatske</h2>
+      <p class="sub">Zadat ćemo ti 10 mjesta: gradove, otoke, planine, parkove i znamenitosti. Dodirni kartu gdje misliš da se nalaze. Do 15 km od točnog mjesta dobivaš 10 bodova, do 20 km 5 bodova.</p>
+      <div class="hklevels" id="hkLevels"></div>
+    </div>
+    <div id="hkPlay" class="hidden">
+      <div class="vtop"><span id="hkInfo"></span></div>
+      <p class="hkask">Pronađi: <b id="hkTarget"></b> <small id="hkKind"></small></p>
+      <div class="hkwrap"><div class="hkmap" id="hkMap"><img id="hkImg" src="bg/karta-hr.webp" width="1000" height="967" alt="Karta Hrvatske" draggable="false"></div></div>
+      <div class="hkfb hidden" id="hkFb" role="status"></div>
+      <div class="hkbtns"><button class="ghost small" id="hkZoom" type="button">🔍 Povećaj kartu</button><button class="primary hidden" id="hkNext" type="button">Sljedeće mjesto →</button></div>
+      <p class="hint">Karta: © OpenStreetMap suradnici (ODbL)</p>
+    </div>
+    <div id="hkEnd" class="hidden">
+      <h2 class="h0">🏁 Rezultat</h2>
+      <p class="vwin" id="hkScore"></p>
+      <p class="sub" id="hkSum"></p>
+      <ol class="hklist" id="hkList"></ol>
+      <button class="primary" id="hkAgain" type="button">Igraj ponovno</button>
+    </div>
+  </section>
+
   <section id="kaladont" class="card hidden">
     <button class="back" type="button" data-home>← Natrag</button>
-    <div id="kSet">
+    <div id="klSet">
       <h2 class="h0">🔗 Kaladont</h2>
       <p class="sub">Odgovaraš upisivanjem. Svaki sljedeći odgovor počinje sa <b>zadnja dva slova</b> prethodnog odgovora, pa ti prethodni odgovor pomaže pogoditi sljedeći. Za svaki točan odgovor dobivaš 10 bodova, a za cijeli lanac bez greške i bonus. Jednom po igri možeš preskočiti pitanje i vratiti mu se poslije, kad znaš i kako odgovor završava.</p>
       <p class="sub">Primjer: PARI<b>Z</b> → <b>IZ</b>RAEL → <b>EL</b>BA → <b>BA</b>NANA…</p>
-      <div class="kpick"><button class="primary" id="k5" type="button">5 pitanja</button><button class="primary" id="k10" type="button">10 pitanja</button></div>
-      <p class="err" id="kMsg" role="alert"></p>
-      <p class="hint" id="kBest"></p>
+      <div class="kpick"><button class="primary" id="kl5" type="button">5 pitanja</button><button class="primary" id="kl10" type="button">10 pitanja</button></div>
+      <p class="err" id="klMsg" role="alert"></p>
+      <p class="hint" id="klBest"></p>
     </div>
-    <div id="kPlay" class="hidden">
-      <div class="vtop"><span id="kInfo"></span><span class="vtime" id="kTime"></span></div>
-      <div class="kchain" id="kChain" aria-label="Lanac odgovora"></div>
-      <p class="khint" id="kHint"></p>
-      <h2 class="kq" id="kQ"></h2>
-      <div class="kinrow"><input id="kIn" type="text" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Tvoj odgovor" placeholder="Upiši odgovor…"><button class="primary" id="kOk" type="button">Odgovori</button></div>
-      <div class="kbtns"><button class="ghost small" id="kLater" type="button">⏭ Preskoči, vrati se poslije</button><button class="ghost small" id="kSkip" type="button">Ne znam</button></div>
-      <div class="kfb hidden" id="kFb" role="status"></div>
-      <button class="primary hidden" id="kNext" type="button">Sljedeće pitanje →</button>
+    <div id="klPlay" class="hidden">
+      <div class="vtop"><span id="klInfo"></span><span class="vtime" id="klTime"></span></div>
+      <div class="kchain" id="klChain" aria-label="Lanac odgovora"></div>
+      <p class="khint" id="klHint"></p>
+      <h2 class="kq" id="klQ"></h2>
+      <div class="kinrow"><input id="klIn" type="text" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Tvoj odgovor" placeholder="Upiši odgovor…"><button class="primary" id="klOk" type="button">Odgovori</button></div>
+      <div class="kbtns"><button class="ghost small" id="klLater" type="button">⏭ Preskoči, vrati se poslije</button><button class="ghost small" id="klSkip" type="button">Ne znam</button></div>
+      <div class="kfb hidden" id="klFb" role="status"></div>
+      <button class="primary hidden" id="klNext" type="button">Sljedeće pitanje →</button>
     </div>
-    <div id="kEnd" class="hidden">
+    <div id="klEnd" class="hidden">
       <h2 class="h0">🏁 Kraj lanca</h2>
-      <p class="vwin" id="kScore"></p>
-      <p class="sub" id="kSum"></p>
-      <div class="kchain" id="kFinal"></div>
-      <button class="primary" id="kAgain" type="button">Nova igra</button>
+      <p class="vwin" id="klScore"></p>
+      <p class="sub" id="klSum"></p>
+      <div class="kchain" id="klFinal"></div>
+      <button class="primary" id="klAgain" type="button">Nova igra</button>
     </div>
   </section>
 
@@ -468,5 +493,7 @@
 <script src="js/kv-uvod.js"></script>
 <script src="js/kv-voditelj.js"></script>
 <script src="js/kv-kaladont.js"></script>
+<script src="js/kv-hrkarta-mjesta.js"></script>
+<script src="js/kv-hrkarta.js"></script>
 </body>
 </html>

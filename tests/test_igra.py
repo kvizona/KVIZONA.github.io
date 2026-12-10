@@ -87,7 +87,8 @@ def play_round(pg, max_q=20):
     for _ in range(max_q):
         if not pg.is_visible("#game"):
             break
-        seen.add(pg.locator("#options").get_attribute("class") or "abc")
+        # pitanje na upisivanje prepoznaje se po polju za upis (nema posebnu klasu)
+        seen.add("upis" if pg.locator("#upisInput").count() else (pg.locator("#options").get_attribute("class") or "abc"))
         play_question(pg)
         assert pg.inner_text("#verdict").strip(), "Nakon odgovora nema poruke točno/netočno"
         pg.click("#next")
@@ -300,21 +301,21 @@ def test_nacin_voditelja(page):
 def test_kaladont(page):
     """Kaladont: lanac od 5 pitanja, svaki odgovor počinje sa zadnja dva slova prethodnog; na kraju značka."""
     page.click("#kalBtn")
-    page.click("#k5")
+    page.click("#kl5")
     prev = None
     for i in range(5):
-        q = page.inner_text("#kQ")
+        q = page.inner_text("#klQ")
         ans = page.evaluate("""q => { const P = window.KV.app.POOL;
             for(const c in P) for(const x of P[c]) if(x.question === q && x.type === "upis") return x.answers[0]; return ""; }""", q)
         assert ans, "pitanje nije iz baze pitanja na upisivanje"
         if prev:
             assert ans.lower()[:2] == prev.lower()[-2:], f"{prev} → {ans} ne poštuje kaladont"
-            assert prev[-2:].upper() in page.inner_text("#kHint").upper()
-        page.fill("#kIn", ans)
-        page.click("#kOk")
-        page.click("#kNext")
+            assert prev[-2:].upper() in page.inner_text("#klHint").upper()
+        page.fill("#klIn", ans)
+        page.click("#klOk")
+        page.click("#klNext")
         prev = ans
-    assert "5 od 5" in page.inner_text("#kSum")
+    assert "5 od 5" in page.inner_text("#klSum")
     page.click("#kaladont [data-home]")
     page.click("#badgeBtn")
     assert "Kaladontaš" in page.inner_text("#badgeList")
@@ -324,15 +325,34 @@ def test_kaladont(page):
 
 def test_kaladont_preskakanje(page):
     """Kaladont: preskočeno pitanje vraća se odmah nakon sljedećeg, s početkom i krajem odgovora."""
-    page.click("#kalBtn"); page.click("#k5")
+    page.click("#kalBtn"); page.click("#kl5")
     find = """q => { const P = window.KV.app.POOL;
         for(const c in P) for(const x of P[c]) if(x.question === q && x.type === "upis") return x.answers[0]; return ""; }"""
-    a1 = page.evaluate(find, page.inner_text("#kQ"))
-    page.fill("#kIn", a1); page.click("#kOk"); page.click("#kNext")
-    q2 = page.inner_text("#kQ"); page.click("#kLater")
-    assert page.inner_text("#kQ") != q2 and not page.is_visible("#kLater")
-    a3 = page.evaluate(find, page.inner_text("#kQ"))
-    page.fill("#kIn", a3); page.click("#kOk"); page.click("#kNext")
-    assert page.inner_text("#kQ") == q2
-    hint = page.inner_text("#kHint").upper()
+    a1 = page.evaluate(find, page.inner_text("#klQ"))
+    page.fill("#klIn", a1); page.click("#klOk"); page.click("#klNext")
+    q2 = page.inner_text("#klQ"); page.click("#klLater")
+    assert page.inner_text("#klQ") != q2 and not page.is_visible("#klLater")
+    a3 = page.evaluate(find, page.inner_text("#klQ"))
+    page.fill("#klIn", a3); page.click("#klOk"); page.click("#klNext")
+    assert page.inner_text("#klQ") == q2
+    hint = page.inner_text("#klHint").upper()
     assert a1[-2:].upper() in hint and a3[:2].upper() in hint and "ZAVRŠAVA" in hint
+
+
+def test_karta_hrvatske(page):
+    """Karta Hrvatske: klik na točno mjesto daje 10 bodova, klik daleko 0; na kraju značka."""
+    import math
+    lon0, lat1, c = 13.30, 46.62, math.cos(math.radians(44.4)); k = 1000 / ((19.55 - 13.30) * c)
+    page.click("#hrkBtn"); page.locator(".hklevel").nth(1).click()
+    for i in range(10):
+        name = page.inner_text("#hkTarget")
+        la, lo = page.evaluate("n => window.KVIZONA_HR_MJESTA.find(m => m[0] === n)[3][0]", name)
+        if i % 2: la += -0.5 if la > 44.5 else 0.5   # oko 55 km dalje: promašaj (uvijek unutar karte)
+        box = page.locator("#hkImg").bounding_box()
+        page.mouse.click(box["x"] + (lo - lon0) * c * k / 1000 * box["width"], box["y"] + (lat1 - la) * k / 967 * box["height"])
+        fb = page.inner_text("#hkFb")
+        assert ("+10 b" in fb) if i % 2 == 0 else ("+0 b" in fb), (name, fb)
+        page.click("#hkNext")
+    assert page.inner_text("#hkScore").startswith("50")
+    stats = page.evaluate("JSON.parse(localStorage.getItem('kvizona_stats'))")
+    assert stats["hrk"] == 1 and stats["got"].get("hrk")

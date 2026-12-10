@@ -217,7 +217,7 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj","kaladont"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
+function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj","kaladont","hrkarta"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
   document.body.classList.toggle("playing", id==="game" || id==="end");
   if(id==="home"){ drawRecent(); drawReviewBtn(); refreshProgTiles(); }
   if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
@@ -1184,6 +1184,8 @@ const BADGES = [
   ["kraj","🗺️","Lokalpatriot","Odigraj kviz o nekom kraju.", s => Object.keys(LOCAL).some(k => s.cats[k]), null],
   ["kal1","🔗","Kaladontaš","Završi jedan kaladont.", s => (s.kal || 0) >= 1, s => [s.kal || 0, 1]],
   ["kal10","⛓️","Neprekinuti lanac","Riješi kaladont od 10 pitanja bez greške.", s => !!s.kal10, null],
+  ["hrk","🇭🇷","Domaći teren","Odigraj krug na karti Hrvatske.", s => (s.hrk || 0) >= 1, s => [s.hrk || 0, 1]],
+  ["hrk3","🧭","Živi GPS","Osvoji barem 80 bodova na teškoj karti Hrvatske.", s => !!s.hrk3, null],
   ["vod","👩‍🏫","Voditelj","Vodi kviz do kraja u Načinu voditelja.", s => (s.vod || 0) >= 1, s => [s.vod || 0, 1]],
   ["turnir","🏆","Turnirski borac","Odigraj tjedni turnir.", s => (s.tour || 0) >= 1, s => [s.tour || 0, 1]],
   ["turnir10","🎖️","Stalni natjecatelj","Odigraj 10 tjednih turnira.", s => (s.tour || 0) >= 10, s => [s.tour || 0, 10]],
