@@ -779,3 +779,118 @@ body.modal{overflow:hidden}
 .hklbl.big{font-size:40px;stroke-width:8px}
 .hkridge{fill:none;stroke:#1f8a4c;stroke-width:14;stroke-linecap:round;stroke-linejoin:round;opacity:.45}
 .hkarea{fill:rgba(31,138,76,.25);stroke:#1f8a4c;stroke-width:4;stroke-linejoin:round}
+
+/* =====================================================================
+   TEMA 2026 · tamna, zlatni naglasci, klasična slova za naslove (B + C)
+   Sloj preko starog izgleda: mijenja samo boje, slova i oblike.
+   ===================================================================== */
+@font-face{font-family:"Fraunces";src:url("fonts/Fraunces.woff") format("woff");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Inter";src:url("fonts/Inter.woff") format("woff");font-weight:300 800;font-display:swap}
+:root{
+  --pat:#121831; --dot:rgba(255,255,255,.08); --dot2:rgba(255,255,255,.05); --btn:#e8c24a; --btnt:#0e1222;
+  --bg:#0e1222; --card:#151a30; --card2:#1a2039; --text:#f3efe6; --muted:#9aa1bd; --line:#2a3150; --line2:#3a4266;
+  --navy:#e8c24a; --navy2:#f0d16e; --navyt:#e8c24a; --accent:#e8c24a; --gold:#e8c24a; --red:#d4434b;
+  --ok:#5cc28d; --bad:#ff7a72; --shadow:none;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif; --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1222;--card:#151a30;--text:#f3efe6;--muted:#9aa1bd;--line:#2a3150;--navy:#e8c24a;--navy2:#f0d16e;--navyt:#e8c24a;--accent:#e8c24a;--red:#d4434b;--ok:#5cc28d;--bad:#ff7a72;--shadow:none}}
+body{font-family:var(--sans);background-color:var(--bg);
+  background-image:repeating-conic-gradient(var(--pat) 0 25%,transparent 0 50%);background-size:64px 64px;background-attachment:fixed}
+body::before{display:none}
+.scene,.scene-cap{display:none!important}
+h1{font-family:var(--serif);font-weight:700;letter-spacing:-.01em;color:var(--text)}
+h1::before{display:none}
+h1 .gold{color:var(--gold)}
+h2{font-family:var(--serif);font-weight:500}
+h2::after{background:var(--line)}
+a{color:var(--gold)}
+/* plohe: bez stakla i sjena, tanki obrubi, blaži kutovi */
+.glass,.card,.grp,.levelbox,.rbtn,.daily,.mode,.cat,.hero,.opt,.verdict{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important}
+.glass{background:transparent;border:0;border-bottom:1px solid var(--line2);border-radius:0}
+.card{background:color-mix(in srgb,var(--card) 92%,transparent);border:1px solid var(--line);border-radius:4px}
+.top{padding:6px 0 16px}
+.tag{font-family:var(--sans);font-style:normal;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.top .sub{color:var(--muted)}
+.streak{color:var(--gold)}
+/* gumbi */
+.primary{background:var(--btn);color:var(--btnt);border-radius:2px;font-weight:600;letter-spacing:.04em}
+.primary:hover{background:var(--navy2)}
+.ghost{border:1px solid var(--line2);border-radius:2px;color:var(--text)}
+.ghost:hover{border-color:var(--gold)}
+/* dnevni izazov */
+.daily{background:var(--card);border:1px solid var(--gold);border-radius:4px;padding:18px 18px}
+.daily::after{display:none}
+.daily b{font-family:var(--serif);font-weight:500;font-size:1.3rem}
+.daily .dgo{background:var(--btn);color:var(--btnt);border-radius:2px;box-shadow:none;letter-spacing:.04em}
+.daily.done{border-color:var(--line2)}
+.daily.done .dgo{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+/* načini igre: mreža s tankim crtama */
+.modes{gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.mode,.mode.mix{background:transparent!important;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0}
+.mode:hover{background:color-mix(in srgb,var(--gold) 6%,transparent)!important}
+.mode b,.mode.mix b{font-family:var(--serif);font-weight:500;color:var(--text)!important}
+.mode span,.mode.mix span{color:var(--muted)!important}
+/* istaknuti gumbi (turnir, matura, kaladont, voditelj): numerirani popis */
+.hero,.hero.turbtn,.hero.matbtn,.hero.kalbtn,.hero.vodbtn{background:transparent!important;color:var(--text);border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0;padding:16px 4px}
+.hero::after{display:none}
+.hero b{font-family:var(--serif);font-weight:500;color:var(--text)}
+.hero span{color:var(--muted);opacity:1}
+.hero:hover{background:color-mix(in srgb,var(--gold) 5%,transparent)!important}
+#menu{counter-reset:hero}
+#menu .hero:not(.hidden){counter-increment:hero;padding-left:44px;position:relative}
+#menu .hero:not(.hidden)::before{content:counter(hero,decimal-leading-zero);position:absolute;left:4px;top:15px;font-family:var(--serif);font-size:1.35rem;color:var(--gold)}
+/* skupine i kategorije */
+.grp{background:color-mix(in srgb,var(--card) 70%,transparent);border:1px solid var(--line);border-left:1px solid var(--line);border-radius:4px}
+.grp>summary b{font-family:var(--serif);font-weight:500;color:var(--text)!important}
+.grp>summary .gi{background:transparent!important;border:1px solid var(--line2);color:var(--gold)}
+.grp>summary .gn{background:transparent!important;border:1px solid var(--line2);color:var(--muted)!important}
+.cat,.grp .cat{background:transparent;border:1px solid var(--line);border-top:1px solid var(--line);border-radius:2px}
+.cat::before{display:none}
+.cat:hover,.grp .cat:hover{border-color:var(--gold)}
+.cat b{font-family:var(--serif);font-weight:500}
+.rbtn{background:transparent;border:1px solid var(--line);border-radius:2px}
+.rbtn:hover{border-color:var(--gold)}
+.levelbox{background:transparent;border:1px solid var(--line);border-radius:2px}
+.levelbox button{border-radius:2px}
+.levelbox button.on{background:var(--btn);color:var(--btnt)}
+/* igra */
+.q{font-family:var(--serif);font-weight:500;font-size:1.55rem;line-height:1.25}
+.opt{background:transparent;border:1px solid var(--line2);border-radius:2px;color:var(--text)}
+.opt:hover:not(:disabled){border-color:var(--gold);background:color-mix(in srgb,var(--gold) 5%,transparent)}
+.opt.ok{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent)}
+.opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,transparent)}
+.bar{height:3px;border-radius:0;background:var(--line)}
+.bar div,#tbar div{background:var(--gold)}
+#tbar.low div{background:var(--red)}
+.verdict{border-radius:0;background:transparent!important;border-left:2px solid var(--gold);padding:6px 0 6px 14px;font-family:var(--serif);font-weight:500}
+.verdict.ok{color:var(--gold)}
+.verdict.bad{border-left-color:var(--bad);color:var(--bad)}
+.verdict .vic{display:none}
+.back{color:var(--muted)}
+input,select,textarea{background:var(--card);border-color:var(--line2);color:var(--text)}
+.foot{border-top:1px solid var(--line)}
+/* Božić i Advent (1. prosinca – 6. siječnja): točkice poput pahulja i zlatni ukras uz naslov */
+body.xmas{background-image:radial-gradient(var(--dot) 1.2px,transparent 1.6px),radial-gradient(var(--dot2) 1px,transparent 1.4px);background-size:46px 46px,29px 29px;background-position:0 0,13px 19px}
+body.xmas .top{position:relative}
+body.xmas .top::after{content:"";position:absolute;right:56px;top:0;width:120px;height:80px;pointer-events:none;opacity:.8;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 100' fill='none' stroke='%23e8c24a' stroke-width='1.3' stroke-linecap='round'%3E%3Cg opacity='.8'%3E%3Cpath d='M30 14v28M16 28h28M20 18l20 20M40 18 20 38'/%3E%3C/g%3E%3Cg opacity='.5'%3E%3Cpath d='M104 54v18M95 63h18M98 57l12 12M110 57 98 69'/%3E%3C/g%3E%3Cpath d='M72 18l2.2 5 5.3.6-4 3.6 1.1 5.3-4.6-2.7-4.6 2.7 1.1-5.3-4-3.6 5.3-.6z' fill='%23e8c24a' stroke='none'/%3E%3Cpath d='M132 22l1.3 3 3.2.3-2.4 2.2.7 3.2-2.8-1.6-2.8 1.6.7-3.2-2.4-2.2 3.2-.3z' fill='%23e8c24a' stroke='none' opacity='.6'/%3E%3C/svg%3E") no-repeat center/contain}
+body.xmas .daily{border-top:4px solid var(--red)}
+.snow{display:none!important}
+h1{display:block}
+.xmas .top{padding-top:6px}
+.xmas .top::before,.xmas .top h1::after{display:none!important;content:none!important}
+
+/* ----- svijetla varijanta: papir, tamna slova, bordo naglasci (prema sustavu ili ručno u Prikazu) ----- */
+@media (prefers-color-scheme:light){html:not(.t-dark){
+  --pat:#efe9df; --dot:rgba(28,26,23,.10); --dot2:rgba(28,26,23,.06); --btn:#1c1a17; --btnt:#f7f4ee;
+  --bg:#f7f4ee; --card:#fffdf8; --card2:#f1ece2; --text:#1c1a17; --muted:#6d665c; --line:#e3ddd1; --line2:#cfc7b8;
+  --navy:#8c1c1c; --navy2:#6e1515; --navyt:#8c1c1c; --accent:#8c1c1c; --gold:#8c1c1c; --red:#b3262e;
+  --ok:#1f7a4d; --bad:#b3261e; color-scheme:light}}
+html.t-light{
+  --pat:#efe9df; --dot:rgba(28,26,23,.10); --dot2:rgba(28,26,23,.06); --btn:#1c1a17; --btnt:#f7f4ee;
+  --bg:#f7f4ee; --card:#fffdf8; --card2:#f1ece2; --text:#1c1a17; --muted:#6d665c; --line:#e3ddd1; --line2:#cfc7b8;
+  --navy:#8c1c1c; --navy2:#6e1515; --navyt:#8c1c1c; --accent:#8c1c1c; --gold:#8c1c1c; --red:#b3262e;
+  --ok:#1f7a4d; --bad:#b3261e; color-scheme:light}
+html.t-dark{color-scheme:dark}
+.pthemes{margin-bottom:14px}
+.modes,.modes.row4{gap:0}

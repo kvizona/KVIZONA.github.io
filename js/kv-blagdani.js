@@ -4,7 +4,7 @@
 const {el} = window.KV;
 (() => {
   const d = new Date();
-  if(!(d.getMonth() === 11 && d.getDate() <= 26)) return;
+  if(!(d.getMonth() === 11 || (d.getMonth() === 0 && d.getDate() <= 6))) return;   // 1. prosinca – Sveta tri kralja
   document.body.classList.add("xmas");
   if(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const snow = el("div","snow"); snow.setAttribute("aria-hidden","true");

@@ -781,7 +781,6 @@ function revealClue(cur, auto){
 function tick(){
   const fr = Math.max(0, Math.min(1, left/limit)), bar = $("tbar").firstElementChild;
   bar.style.width = (fr*100) + "%";
-  bar.style.backgroundColor = "hsl(" + Math.round(fr > .5 ? 145 - (1-fr)*2*105 : 40*fr*2) + " " + (fr > .5 ? 55 : 75) + "% " + (fr > .5 ? 38 : 47) + "%)";
   $("tbar").classList.toggle("low", left<=5);
 }
 // ----- prijava netočnog pitanja -----

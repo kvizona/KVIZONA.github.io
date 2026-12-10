@@ -2,6 +2,9 @@
 // Pozadinske ilustracije. Na početnoj se izmjenjuju svakih 20 sekundi,
 // a u kvizu se prikazuje pozadina vezana uz kategoriju.
 (() => {
+  // Tema 2026 nema naslikanih pozadina: ostaje samo sučelje koje ostatak aplikacije poziva.
+  window.KvizonaScene = {forCat(){}, rotate(){}};
+  if(!window.KVIZONA_STARE_POZADINE) return;
   const SCENES = {
     vodotoranj: ["vodotoranj.svg", "Vukovarski vodotoranj"],
     velebit: ["velebit.svg", "Velebit nad Jadranom"],

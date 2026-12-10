@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://*.supabase.co; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://*.supabase.co; img-src 'self' data:; font-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#1e2a5e">
 <title>Kvizona – kvizovi</title>
@@ -31,7 +31,7 @@
 <main>
   <section id="home">
     <header class="top glass">
-      <h1>Kvizona</h1>
+      <h1>Kviz<span class="gold">ona</span></h1>
       <p class="tag">Svaki dan nauči nešto novo.</p>
       <p class="sub">Odaberi kategoriju i provjeri što znaš. Čekaju te klasična pitanja, pet tragova, uljezi i pitanja točno ili netočno.</p>
       <p class="streak hidden" id="streak"></p>
@@ -188,6 +188,8 @@
     <button class="back" type="button" data-home>← Natrag</button>
     <h2 class="h0">Aa Prikaz</h2>
     <p class="sub">Prilagodi Kvizonu svojim očima. Izbor se pamti na ovom uređaju.</p>
+    <h3 class="h3">Tema</h3>
+    <div class="levelbox pthemes" id="pTheme" role="group" aria-label="Tema"><button type="button" data-t="auto">Automatski</button><button type="button" data-t="dark">Tamna</button><button type="button" data-t="light">Svijetla</button></div>
     <h3 class="h3">Veličina slova</h3>
     <div class="levelbox" id="pFont" role="group" aria-label="Veličina slova"><button type="button" data-f="n">A Obična</button><button type="button" data-f="l">A+ Veća</button><button type="button" data-f="xl">A++ Najveća</button></div>
     <label class="inline pset"><input type="checkbox" id="pContrast"> <span><b>Jači kontrast</b><br><small>Bez pozadinskih slika, tamniji tekst i jasniji rubovi.</small></span></label>
