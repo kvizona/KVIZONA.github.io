@@ -278,3 +278,21 @@ def test_dvoboj_uzivo():
     rv = j(anon(f"select public.duel_rematch('{p1}')"))
     assert j(user(f"select public.duel_state('{p2}')"))["rematch"] == rv["code"]
     assert "dvoboj_nema" in anon("select public.duel_join('ZZZZ', 'X')")
+
+
+def test_nastavnik_zadaca():
+    assert "ERR" in anon("select public.teacher_create('Zadaća', 'osnovna', 'ni', '8', 10, 7, 30)")          # samo prijavljeni
+    z = j(user("select public.teacher_create('8.b · nacionalni ispit', 'osnovna', 'ni', '8', 10, 7, 30)", uid=ADMIN))
+    assert z["n"] == 10 and len(z["code"]) == 6
+    assert "nastavnik_premalo" in user("select public.teacher_create('Prazno', 'osnovna', 'mat', '3', 10, 7, 30)", uid=ADMIN)
+    s = j(anon(f"select public.event_start('{z['code']}', 'Ana K.')"))
+    p = s["play"]
+    time.sleep(0.4)
+    j(anon(f"select public.sq_act('{p}', $k${json.dumps(_tocan_potez(p))}$k$)"))          # 1. pitanje točno
+    j(anon(f"select public.sq_next('{p}')")); j(anon(f"select public.sq_act('{p}', '{{\"k\":\"timeout\"}}')"))   # 2. propušteno
+    r = j(user(f"select public.teacher_report('{z['code'].lower()}')", uid=ADMIN))
+    assert r["n"] == 10 and len(r["questions"]) == 10 and all(q["a"] for q in r["questions"])
+    st = r["students"][0]
+    assert st["name"] == "Ana K." and st["ok"] == [True, False] and st["correct"] == 1 and not st["done"]
+    assert "nastavnik_nije_tvoje" in user(f"select public.teacher_report('{z['code']}')")          # drugi korisnik
+    assert "ERR" in anon(f"select public.teacher_report('{z['code']}')")

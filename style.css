@@ -932,3 +932,20 @@ body.xmas .top::after{right:60px}
 .dubar em{font-style:normal;font-weight:400;color:var(--muted)}
 .foot .copy{display:block;width:100%;margin-top:6px;color:var(--muted);font-size:.78rem}
 .osni{width:100%;margin:0 0 12px}
+/* način za nastavnike */
+.taskbtn{margin-top:8px}
+.trow{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.rstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.rstat{border:1px solid var(--line);border-radius:8px;padding:10px;text-align:center}
+.rstat b{display:block;font-family:var(--serif);font-size:1.6rem;font-weight:500}
+.rstat span{font-size:.8rem;color:var(--muted)}
+.rscroll{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+.rtab{border-collapse:collapse;width:100%;font-size:.88rem}
+.rtab th,.rtab td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:center;white-space:nowrap}
+.rtab th:first-child,.rtab td.rname{text-align:left;position:sticky;left:0;background:var(--card)}
+.rtab td.ok{color:var(--ok)}.rtab td.bad{color:var(--red)}.rtab td.na{color:var(--muted)}
+.rtab tr.notdone td{opacity:.7}.rtab td.empty{white-space:normal;color:var(--muted);text-align:left}
+.rqs{padding-left:0;list-style:none;display:grid;gap:8px}
+.rqs li{border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:grid;gap:2px}
+.rqs li.hard{border-color:var(--red)}
+.rqs li b{font-size:.9rem}.rqs .rq{font-weight:600}.rqs .ra{font-size:.86rem;color:var(--muted)}

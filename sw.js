@@ -1,7 +1,7 @@
 // Kvizona service worker: datoteke aplikacije otvaraju se odmah iz spremljene kopije.
 // Nova verzija (nov naziv CACHE) preuzima se u pozadini, a aplikacija se osvježi kad je igrač na početnoj.
 // VAŽNO: kod svake nove verzije promijeni broj u CACHE, inače se izmjene neće pojaviti.
-const CACHE = "kvizona-v83";
+const CACHE = "kvizona-v84";
 const CORE = ["./","index.html","style.css","app.js", "js/kv-greske.js", "js/kv-ikone.js", "js/kv-prikaz.js", "js/kv-uvod.js", "js/kv-voditelj.js", "js/kv-kaladont.js", "js/kv-hrkarta-mjesta.js", "js/kv-hrkarta.js", "js/kv-dvoboj.js", "bg/karta-hr.webp", "fonts/Fraunces.woff", "fonts/Inter.woff", "js/kv-osnova.js", "js/kv-podaci.js", "js/kv-crtezi.js", "js/kv-zvuk.js", "js/kv-slika.js", "js/kv-matura.js", "js/kv-osnovna.js", "js/kv-ljestvica.js", "js/kv-blagdani.js","scenes.js","categories.js","config.js","account.js","dogadjaj.html","dogadjaj.js","qr.js","privatnost.html","uvjeti.html","pitanja.json","manifest.json","icon-192.png","icon-512.png","zastave.png","games.js","rijeci.js", "rijeci-popis.js", "turnir.js", "karta-data.js", "karta.js", "predlosci.js","og.jpg"];
 const CORE_URLS = new Set(CORE.map(u => new URL(u, self.location).href));
 self.addEventListener("install", e => {

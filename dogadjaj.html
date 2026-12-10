@@ -12,7 +12,7 @@
 <body>
 <main class="wrap">
   <section class="card" id="ev">
-    <p class="tag"><a href="./">Kvizona</a> · 🎉 Kviz za događaj</p>
+    <p class="tag"><a href="./">Kvizona</a> · 🎉 Kviz za događaj · 📚 Zadaće za razred</p>
 
     <div id="vLogin" class="hidden">
       <h2 class="h0">Prijava organizatora</h2>
@@ -30,6 +30,7 @@
       <h2 class="h0">Moji kvizovi</h2>
       <p class="sub">Složi pitanja, podijeli QR kod i prati ljestvicu. Svaki kviz vrijedi 30 dana, do 50 igrača i do 50 pitanja. Besplatno.</p>
       <button class="primary" type="button" id="newBtn">➕ Novi kviz</button>
+      <button class="primary taskbtn" type="button" id="taskBtn">📚 Nova zadaća za razred</button>
       <div id="list"></div>
       <p class="hidden" id="listMsg"></p>
       <button class="ghost small" type="button" id="logoutBtn">Odjava</button>
@@ -91,6 +92,40 @@
       <button class="ghost small" type="button" id="toBoard">🏆 Ljestvica uživo</button>
       <a class="ghost small btnlink" id="tryLink" target="_blank" rel="noopener">▶️ Isprobaj kviz</a>
       <p class="hint">Savjet: otvori ovu stranicu na projektoru, a na kraju prikaži ljestvicu uživo.</p>
+    </div>
+
+    <div id="vTask" class="hidden">
+      <button class="back" type="button" id="taskBack">← Moji kvizovi</button>
+      <h2 class="h0">📚 Nova zadaća za razred</h2>
+      <p class="sub">Kvizona složi pitanja iz baze, a ti učenicima podijeliš kod ili QR. Svaki učenik zadaću rješava jednom, odgovore provjerava server, a ti dobiješ izvještaj po učeniku i po pitanju.</p>
+      <label for="tSrc">Gradivo</label>
+      <select id="tSrc"></select>
+      <label for="tTitle">Naziv zadaće</label>
+      <input id="tTitle" maxlength="60" placeholder="npr. 7.b · Matematika · postotci">
+      <div class="trow">
+        <div><label for="tN">Broj pitanja</label><select id="tN"><option>5</option><option selected>10</option><option>15</option><option>20</option></select></div>
+        <div><label for="tDays">Rok</label><select id="tDays"><option value="1">1 dan</option><option value="3">3 dana</option><option value="7" selected>7 dana</option><option value="14">14 dana</option><option value="30">30 dana</option></select></div>
+        <div><label for="tMax">Najviše učenika</label><input id="tMax" type="number" min="2" max="50" value="35"></div>
+      </div>
+      <button class="primary" type="button" id="tGo">✨ Napravi zadaću</button>
+      <p class="hidden" id="tMsg"></p>
+      <p class="hint">Savjet za privatnost: neka učenici upisuju samo ime i početno slovo prezimena (npr. Ana K.).</p>
+    </div>
+
+    <div id="vReport" class="hidden">
+      <button class="back" type="button" id="repBack">← Moji kvizovi</button>
+      <h2 class="h0" id="rTitle"></h2>
+      <p class="sub" id="rInfo"></p>
+      <div class="rstats" id="rStats"></div>
+      <h3 class="h3">Učenici</h3>
+      <div class="rscroll"><table class="rtab" id="rTab"></table></div>
+      <h3 class="h3">Pitanja, od najtežeg</h3>
+      <ol class="rqs" id="rQs"></ol>
+      <div class="row">
+        <button class="ghost small" type="button" id="rCopy">📋 Kopiraj tablicu (za Excel)</button>
+        <button class="ghost small" type="button" id="rRefresh">🔄 Osvježi</button>
+      </div>
+      <p class="hidden" id="rMsg"></p>
     </div>
 
     <div id="vBoard" class="hidden">

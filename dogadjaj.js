@@ -56,7 +56,7 @@ function human(e){
 let boardTimer = null, current = null;
 function view(name){
   clearInterval(boardTimer);
-  ["login","list","edit","share","board"].forEach(v => $("v" + v[0].toUpperCase() + v.slice(1)).classList.toggle("hidden", v !== name));
+  ["login","list","edit","share","board","task","report"].forEach(v => $("v" + v[0].toUpperCase() + v.slice(1)).classList.toggle("hidden", v !== name));
   window.scrollTo(0, 0);
 }
 const linkFor = code => location.origin + location.pathname.replace(/dogadjaj\.html$/, "") + "?k=" + code;
@@ -67,7 +67,7 @@ $("loginF").addEventListener("submit", async e => {
   try{
     const r = await call("/auth/v1/token?grant_type=password", {method: "POST", body: JSON.stringify({email: $("lEmail").value.trim(), password: $("lPass").value})});
     if(!setSession(r)) throw new Error("Prijava nije uspjela.");
-    $("lPass").value = ""; m.className = "hidden"; openList();
+    $("lPass").value = ""; m.className = "hidden"; if(location.hash === "#zadaca") openTask(); else openList();
   }catch(ex){ msg(m, human(ex)); }
 });
 $("logoutBtn").addEventListener("click", async () => {
@@ -81,18 +81,20 @@ async function openList(){
   view("list");
   const box = $("list"); box.replaceChildren(el("p","sub","Učitavam…")); $("listMsg").className = "hidden";
   try{
-    events = await call("/rest/v1/events?select=id,code,title,questions,max_players,expires_at,event_results(count)&order=created_at.desc", {}, true);
+    events = await call("/rest/v1/events?select=id,code,title,kind,questions,max_players,expires_at,event_results(count)&order=created_at.desc", {}, true);
     box.replaceChildren();
     if(!events.length){ box.append(el("p","sub","Još nemaš nijedan kviz. Klikni „Novi kviz“ i složi prvi!")); return; }
     events.forEach(ev => {
       const players = ev.event_results && ev.event_results[0] ? ev.event_results[0].count : 0;
       const expired = new Date(ev.expires_at) < new Date();
       const c = el("div","card evcard" + (expired ? " expired" : ""));
-      c.append(el("b", null, ev.title),
+      const task = ev.kind === "zadaca";
+      c.append(el("b", null, (task ? "📚 " : "") + ev.title),
         el("p","sub", "Kod " + ev.code + " · " + ev.questions.length + " pitanja · " + players + "/" + ev.max_players + " igrača · " +
           (expired ? "istekao " : "vrijedi do ") + dateHr(ev.expires_at)));
       const row = el("div","row");
-      row.append(btn("ghost small","📱 Link i QR", () => openShare(ev)), btn("ghost small","🏆 Ljestvica", () => openBoard(ev)),
+      row.append(btn("ghost small","📱 Link i QR", () => openShare(ev)),
+        task ? btn("ghost small","📊 Izvještaj", () => openReport(ev)) : btn("ghost small","🏆 Ljestvica", () => openBoard(ev)),
         btn("ghost small","✏️ Uredi", () => openEdit(ev)));
       const del = btn("ghost small danger","🗑️ Obriši", async () => {
         if(!del.dataset.sure){ del.dataset.sure = "1"; del.textContent = "Klikni ponovno za brisanje"; return; }
@@ -352,6 +354,7 @@ function openShare(ev){
   $("shCode").textContent = "Kod: " + ev.code;
   $("shLink").value = link; $("tryLink").href = link;
   $("copyMsg").className = "hidden";
+  $("toBoard").textContent = ev.kind === "zadaca" ? "📊 Izvještaj" : "🏆 Ljestvica uživo";
   try{ $("qrBox").replaceChildren(window.KvizonaQR.svg(link)); }catch{ $("qrBox").replaceChildren(el("p","sub","QR kod nije moguće napraviti, koristi link.")); }
   view("share");
 }
@@ -359,7 +362,7 @@ $("copyBtn").addEventListener("click", async () => {
   try{ await navigator.clipboard.writeText($("shLink").value); msg($("copyMsg"), "Link je kopiran!", true); }
   catch{ $("shLink").select(); msg($("copyMsg"), "Označio sam link, kopiraj ga ručno.", true); }
 });
-$("toBoard").addEventListener("click", () => openBoard(current));
+$("toBoard").addEventListener("click", () => current && current.kind === "zadaca" ? openReport(current) : openBoard(current));
 $("shareBack").addEventListener("click", openList);
 
 // ---------- ljestvica uživo ----------
@@ -393,7 +396,84 @@ $("fsBtn").addEventListener("click", () => {
 });
 $("boardBack").addEventListener("click", openList);
 
+// ---------- način za nastavnike: zadaće i izvještaji ----------
+const T_SUBJ = {mat:"Matematika", hrv:"Hrvatski jezik", eng:"Engleski jezik", pri:"Priroda", bio:"Biologija", kem:"Kemija", fiz:"Fizika", geo:"Geografija", pov:"Povijest",
+  fil:"Filozofija, psihologija i sociologija", pol:"Politika i gospodarstvo", umj:"Likovna i glazbena umjetnost", lat:"Latinski jezik"};
+const OS_PLAN = {"5":["mat","hrv","eng","pri","geo","pov"], "6":["mat","hrv","eng","pri","geo","pov"], "7":["mat","hrv","eng","bio","kem","fiz","geo","pov"], "8":["mat","hrv","eng","bio","kem","fiz","geo","pov"]};
+const MAT_PLAN = ["mat","hrv","eng","pov","geo","bio","kem","fiz","fil","pol","umj"];
+const ERR_T = {nastavnik_premalo: "Za to gradivo nema dovoljno pitanja (treba barem 5). Izaberi drugo gradivo.", nastavnik_naslov: "Naziv mora imati 3–60 znakova.",
+  nastavnik_neispravno: "Provjeri broj pitanja, rok i broj učenika (2–50).", nastavnik_nije_tvoje: "Ovaj izvještaj pripada drugom korisniku."};
+const tErr = ex => ERR_T[String(ex && ex.message)] || human(ex);
+function fillSources(){
+  const sel = $("tSrc"); if(sel.options.length) return;
+  const grp = (label, items) => { const g = document.createElement("optgroup"); g.label = label; items.forEach(([v, t]) => { const o = el("option", null, t); o.value = v; g.append(o); }); sel.append(g); };
+  Object.entries(OS_PLAN).forEach(([r, subs]) => grp("🏫 Osnovna škola · " + r + ". razred",
+    [["osnovna|" + r + "|", r + ". razred · svi predmeti"]].concat(r === "8" ? [["osnovna|8|ni", "8. razred · priprema za nacionalni ispit"]] : [], subs.map(s => ["osnovna|" + r + "|" + s, r + ". razred · " + T_SUBJ[s]]))));
+  grp("🎓 Državna matura", MAT_PLAN.map(s => ["matura||" + s, "Matura · " + T_SUBJ[s]]));
+  grp("📚 Kategorije", Object.keys(ALL).filter(k => k !== "matura" && k !== "osnovna").map(k => ["kat|" + k, ALL[k].i + " " + ALL[k].n]));
+}
+function openTask(){
+  fillSources(); view("task"); $("tMsg").className = "hidden";
+  if(!$("tTitle").value) $("tTitle").placeholder = $("tSrc").selectedOptions[0].textContent;
+}
+$("tSrc").addEventListener("change", () => { $("tTitle").placeholder = $("tSrc").selectedOptions[0].textContent; });
+$("taskBtn").addEventListener("click", openTask);
+$("taskBack").addEventListener("click", openList);
+$("tGo").addEventListener("click", async () => {
+  const [kind, a, b] = $("tSrc").value.split("|"), m = $("tMsg"), go = $("tGo");
+  const cat = kind === "kat" ? a : kind, raz = kind === "osnovna" ? a : "", subj = kind === "kat" ? "" : b;
+  const title = ($("tTitle").value.trim() || $("tSrc").selectedOptions[0].textContent).slice(0, 60);
+  go.disabled = true; msg(m, "Slažem zadaću…", true);
+  try{
+    const r = await call("/rest/v1/rpc/teacher_create", {method: "POST", body: JSON.stringify({t: title, cat, subj, raz, n: +$("tN").value, days: +$("tDays").value, maxp: Math.max(2, Math.min(50, +$("tMax").value || 35))})}, true);
+    $("tTitle").value = "";
+    openShare({id: r.id, code: r.code, title: r.title, expires_at: r.expires, kind: "zadaca", questions: Array(r.n)});
+  }catch(ex){ msg(m, tErr(ex)); }
+  finally{ go.disabled = false; }
+});
+// ----- izvještaj -----
+let repEv = null, repTsv = "";
+function openReport(ev){ repEv = ev; $("rTitle").textContent = "📊 " + ev.title; view("report"); loadReport(); }
+async function loadReport(){
+  const m = $("rMsg"); m.className = "hidden";
+  $("rInfo").textContent = "Učitavam…"; $("rStats").replaceChildren(); $("rTab").replaceChildren(); $("rQs").replaceChildren();
+  try{
+    const r = await call("/rest/v1/rpc/teacher_report", {method: "POST", body: JSON.stringify({c: repEv.code})}, true);
+    const st = r.students, done = st.filter(s => s.done), n = r.n;
+    $("rInfo").textContent = "Kod " + r.code + " · " + n + " pitanja · rok " + dateHr(r.expires) + (new Date(r.expires) < new Date() ? " (istekao)" : "");
+    const avg = done.length ? Math.round(done.reduce((x, s) => x + s.correct, 0) / done.length / n * 100) : 0;
+    [[done.length, "predalo"], [st.length - done.length, "u tijeku ili odustalo"], [done.length ? avg + " %" : "–", "prosječna točnost"]]
+      .forEach(([v, t]) => { const d = el("div", "rstat"); d.append(el("b", null, String(v)), el("span", null, t)); $("rStats").append(d); });
+    // tablica učenika
+    const tab = $("rTab"), head = el("tr");
+    ["Učenik", "Točno", "Bodovi", "Vrijeme"].concat(r.questions.map((_, i) => String(i + 1))).forEach(h => head.append(el("th", null, h)));
+    tab.append(head);
+    repTsv = ["Učenik", "Točno", "Od", "Bodovi", "Vrijeme (s)", "Predano"].concat(r.questions.map((_, i) => "P" + (i + 1))).join("\t") + "\n";
+    if(!st.length){ const tr = el("tr"); const td = el("td", "empty", "Još nitko nije riješio zadaću. Podijeli učenicima kod " + r.code + "."); td.colSpan = 4 + n; tr.append(td); tab.append(tr); }
+    st.forEach(s => {
+      const tr = el("tr", s.done ? null : "notdone");
+      tr.append(el("td", "rname", s.name + (s.done ? "" : " ⏳")), el("td", null, s.correct + "/" + n), el("td", null, String(s.score)), el("td", null, s.s + " s"));
+      for(let i = 0; i < n; i++){ const v = s.ok[i]; tr.append(el("td", v === true ? "ok" : v === false ? "bad" : "na", v === true ? "✓" : v === false ? "✗" : "·")); }
+      tab.append(tr);
+      repTsv += [s.name, s.correct, n, s.score, s.s, s.done ? "da" : "ne"].concat(Array.from({length: n}, (_, i) => s.ok[i] === true ? 1 : s.ok[i] === false ? 0 : "")).join("\t") + "\n";
+    });
+    // pitanja od najtežeg
+    const rows = r.questions.map((q, i) => { const ans = st.filter(s => s.ok[i] !== undefined); const ok = ans.filter(s => s.ok[i]).length; return {i, q, n: ans.length, p: ans.length ? Math.round(ok / ans.length * 100) : null}; });
+    rows.sort((x, y) => (x.p === null) - (y.p === null) || x.p - y.p).forEach(x => {
+      const li = el("li", x.p !== null && x.p < 50 ? "hard" : null);
+      li.append(el("b", null, (x.p === null ? "–" : x.p + " %") + " točno"), el("span", "rq", (x.i + 1) + ". " + x.q.q), el("span", "ra", "Točan odgovor: " + x.q.a));
+      $("rQs").append(li);
+    });
+  }catch(ex){ $("rInfo").textContent = ""; msg(m, tErr(ex)); }
+}
+$("rRefresh").addEventListener("click", loadReport);
+$("repBack").addEventListener("click", openList);
+$("rCopy").addEventListener("click", async () => {
+  try{ await navigator.clipboard.writeText(repTsv); msg($("rMsg"), "Kopirano. Zalijepi u Excel ili Google Sheets.", true); }
+  catch{ msg($("rMsg"), "Kopiranje nije uspjelo u ovom pregledniku."); }
+});
+
 // ---------- start ----------
 if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(API)){ view("login"); msg($("loginMsg"), "Baza nije povezana (config.js)."); }
-else if(S) openList(); else view("login");
+else if(S){ if(location.hash === "#zadaca") openTask(); else openList(); } else view("login");
 })();

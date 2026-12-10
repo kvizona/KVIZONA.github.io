@@ -398,3 +398,16 @@ def test_dvoboj_uzivo_ekran(page):
     assert "4 znaka" in page.inner_text("#duMsg")
     page.click("#dvu [data-home]")
     assert page.is_visible("#menu")
+
+
+def test_nastavnik_zadaca_ekran(page, site):
+    # bez prijave: stranica traži prijavu; s prijavom (lažna sesija) otvara se obrazac zadaće s popisom gradiva
+    page.goto(site + "dogadjaj.html#zadaca")
+    page.wait_for_selector("#vLogin:not(.hidden)")
+    page.evaluate("localStorage.setItem('kvizona_sesija', JSON.stringify({access:'x',refresh:'y',exp:Math.floor(Date.now()/1000)+3600,id:'33333333-3333-3333-3333-333333333333',email:'n@t.hr'}))")
+    page.reload()
+    page.wait_for_selector("#vTask:not(.hidden)")
+    values = page.eval_on_selector_all("#tSrc option", "os => os.map(o => o.value)")
+    assert "osnovna|8|ni" in values and "matura||mat" in values and any(v.startswith("kat|") for v in values)
+    page.click("#tGo")                                         # bez veze sa serverom: poruka, bez rušenja
+    page.wait_for_selector("#tMsg.err")
