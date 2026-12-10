@@ -74,7 +74,7 @@ async function load(){
   }
 }
 
-const NEW_CATS = {automoto: "Novo", f1: "Novo", nogomet: "Novo"};
+const NEW_CATS = {olimpijske: "Novo", automoto: "Novo", f1: "Novo"};
 const HARD_CATS = new Set(["automoto","hp","tolkien","domace","marvel","starwars","pokemon","ww2","disney","got","mozgalice"]);
 const GROUP_COL = {opce:"#1e2a5e", znanost:"#0f766e", zabava:"#7c3aed", sportfan:"#c2410c", fan:"#9d174d", hr:"#c8102e", jezici:"#0369a1", kraj:"#15803d", blagdani:"#b45309", zivot:"#a16207", skola:"#2563eb", ostalo:"#6b7280"};
 function tile(box,key,c){
