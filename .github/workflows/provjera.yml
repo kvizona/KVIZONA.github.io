@@ -37,6 +37,7 @@ jobs:
 
       - name: Priprema preglednika
         run: |
+          sudo apt-get update
           pip install pytest playwright
           python -m playwright install --with-deps chromium
 
