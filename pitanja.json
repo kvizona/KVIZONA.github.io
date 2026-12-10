@@ -216,17 +216,6 @@
  },
  {
   "category": "umjetnost",
-  "question": "Koja Beethovenova simfonija završava „Odom radosti“?",
-  "answers": [
-   "Peta",
-   "Treća",
-   "Deveta"
-  ],
-  "correct": 2,
-  "explanation": "Njezina je melodija službena himna Europske unije."
- },
- {
-  "category": "umjetnost",
   "question": "Tko je naslikao „Krik“?",
   "answers": [
    "Edvard Munch",
@@ -235,17 +224,6 @@
   ],
   "correct": 0,
   "explanation": "Norveški ekspresionist."
- },
- {
-  "category": "umjetnost",
-  "question": "Tko je autor epa „Ilijada“?",
-  "answers": [
-   "Vergilije",
-   "Homer",
-   "Sofoklo"
-  ],
-  "correct": 1,
-  "explanation": "Ep opisuje Trojanski rat."
  },
  {
   "category": "umjetnost",
@@ -925,17 +903,6 @@
  },
  {
   "category": "ss34",
-  "question": "Što je inflacija?",
-  "answers": [
-   "Pad cijena",
-   "Opći rast cijena",
-   "Porast plaća"
-  ],
-  "correct": 1,
-  "explanation": "Novac gubi kupovnu moć."
- },
- {
-  "category": "ss34",
   "question": "Po čemu je programski jezik Python dobio ime?",
   "answers": [
    "Po zmiji",
@@ -1231,16 +1198,6 @@
  },
  {
   "category": "geografija",
-  "type": "upis",
-  "question": "Koji je glavni grad Kanade?",
-  "answers": [
-   "Ottawa",
-   "Otava"
-  ],
-  "explanation": "Najveći kanadski grad je Toronto."
- },
- {
-  "category": "geografija",
   "question": "Koja je najduža rijeka u Europi?",
   "answers": [
    "Dunav",
@@ -1315,17 +1272,6 @@
   ],
   "correct": 0,
   "explanation": "Nil se ulijeva u Sredozemno more."
- },
- {
-  "category": "geografija",
-  "question": "Koja je najviša planina Afrike?",
-  "answers": [
-   "Kilimandžaro",
-   "Mount Kenya",
-   "Atlas"
-  ],
-  "correct": 0,
-  "explanation": "Kilimandžaro ima oko 5895 m."
  },
  {
   "category": "geografija",
@@ -1452,17 +1398,6 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je skladao „Četiri godišnja doba“?",
-  "answers": [
-   "Antonio Vivaldi",
-   "J. S. Bach",
-   "G. F. Händel"
-  ],
-  "correct": 0,
-  "explanation": "Riječ je o četiri violinska koncerta."
- },
- {
-  "category": "umjetnost",
   "question": "Tko je autor skulpture „Mislilac“?",
   "answers": [
    "Auguste Rodin",
@@ -1559,17 +1494,6 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je naslikao „Rođenje Venere“?",
-  "answers": [
-   "Sandro Botticelli",
-   "Tizian",
-   "Caravaggio"
-  ],
-  "correct": 0,
-  "explanation": "Slika se čuva u firentinskoj galeriji Uffizi."
- },
- {
-  "category": "umjetnost",
   "question": "Tko je skladao balet „Labuđe jezero“?",
   "answers": [
    "P. I. Čajkovski",
@@ -1662,16 +1586,6 @@
    "Leonardo"
   ],
   "explanation": "Freska se nalazi u Milanu."
- },
- {
-  "category": "umjetnost",
-  "type": "upis",
-  "question": "Tko je napisao „Čudnovate zgode šegrta Hlapića“?",
-  "answers": [
-   "Ivana Brlić-Mažuranić",
-   "Brlić-Mažuranić"
-  ],
-  "explanation": "Knjiga je objavljena 1913."
  },
  {
   "category": "umjetnost",
@@ -1934,28 +1848,6 @@
  },
  {
   "category": "znanost",
-  "question": "Koliko kromosoma ima ljudska tjelesna stanica?",
-  "answers": [
-   "23",
-   "46",
-   "48"
-  ],
-  "correct": 1,
-  "explanation": "Spolne stanice imaju 23 kromosoma."
- },
- {
-  "category": "znanost",
-  "question": "Koji je planet najpoznatiji po prstenovima?",
-  "answers": [
-   "Saturn",
-   "Mars",
-   "Merkur"
-  ],
-  "correct": 0,
-  "explanation": "I drugi plinoviti planeti imaju prstenove, ali slabije vidljive."
- },
- {
-  "category": "znanost",
   "question": "Koji je element najzastupljeniji u svemiru?",
   "answers": [
    "Vodik",
@@ -1997,17 +1889,6 @@
   ],
   "correct": 0,
   "explanation": "Granica se po njemu zove Moho diskontinuitet."
- },
- {
-  "category": "znanost",
-  "question": "Koji je najveći organ ljudskog tijela?",
-  "answers": [
-   "Koža",
-   "Jetra",
-   "Pluća"
-  ],
-  "correct": 0,
-  "explanation": "Jetra je najveći unutarnji organ."
  },
  {
   "category": "znanost",
@@ -2059,25 +1940,6 @@
   "explanation": "Jedan herc je jedan titraj u sekundi."
  },
  {
-  "category": "znanost",
-  "type": "upis",
-  "question": "Koji je kemijski simbol zlata?",
-  "answers": [
-   "Au"
-  ],
-  "explanation": "Od latinskog aurum."
- },
- {
-  "category": "znanost",
-  "type": "upis",
-  "question": "Koliko nogu ima kukac?",
-  "answers": [
-   "6",
-   "šest"
-  ],
-  "explanation": "Pauci nisu kukci i imaju osam nogu."
- },
- {
   "category": "hrvatska",
   "question": "Koji je grad sjedište Istarske županije?",
   "answers": [
@@ -2117,17 +1979,6 @@
    "kravata"
   ],
   "explanation": "Hrvatski konjanici u Francuskoj nosili su marame oko vrata."
- },
- {
-  "category": "hrvatska",
-  "question": "Koji je najviši vrh Velebita?",
-  "answers": [
-   "Vaganski vrh",
-   "Sveto brdo",
-   "Zavižan"
-  ],
-  "correct": 0,
-  "explanation": "Visok je 1757 m."
  },
  {
   "category": "hrvatska",
@@ -2172,17 +2023,6 @@
   ],
   "correct": 0,
   "explanation": "Sustav se naziva daktiloskopija."
- },
- {
-  "category": "hrvatska",
-  "question": "Koje je godine Hrvatska postala članica NATO-a?",
-  "answers": [
-   "2009.",
-   "2013.",
-   "2004."
-  ],
-  "correct": 0,
-  "explanation": "U EU je ušla 2013."
  },
  {
   "category": "hrvatska",
@@ -2252,17 +2092,6 @@
  },
  {
   "category": "hrvatska",
-  "question": "Koje je najveće prirodno jezero u Hrvatskoj?",
-  "answers": [
-   "Vransko jezero kod Biograda",
-   "Jezero Kozjak",
-   "Perućko jezero"
-  ],
-  "correct": 0,
-  "explanation": "Vransko jezero na Cresu je dublje, ali manje površine. Peruća je umjetno jezero."
- },
- {
-  "category": "hrvatska",
   "type": "upis",
   "question": "Kako se zove najviši vrh Medvednice?",
   "answers": [
@@ -2308,17 +2137,6 @@
   ],
   "correct": 1,
   "explanation": "Zimi je najhladnije."
- },
- {
-  "category": "s12",
-  "question": "Koliko nogu ima pauk?",
-  "answers": [
-   "6",
-   "8",
-   "10"
-  ],
-  "correct": 1,
-  "explanation": "Pauk nije kukac."
  },
  {
   "category": "s12",
@@ -2464,33 +2282,12 @@
   "explanation": "8 × 5 = 40."
  },
  {
-  "category": "s34",
-  "type": "upis",
-  "question": "Kako se zove mladunče psa?",
-  "answers": [
-   "štene",
-   "štenac"
-  ],
-  "explanation": "Mladunče mačke je mače."
- },
- {
   "category": "s56",
   "type": "upis",
   "question": "Koliko je 15 % od 200?",
   "answers": [
    "30"
   ]
- },
- {
-  "category": "s56",
-  "question": "Koliko stupnjeva ima pravi kut?",
-  "answers": [
-   "45°",
-   "90°",
-   "180°"
-  ],
-  "correct": 1,
-  "explanation": "Ispruženi kut ima 180°."
  },
  {
   "category": "s56",
@@ -2513,17 +2310,6 @@
   ],
   "correct": 0,
   "explanation": "Odgovara na pitanje tko ili što."
- },
- {
-  "category": "s56",
-  "question": "Koji je najveći planet Sunčeva sustava?",
-  "answers": [
-   "Jupiter",
-   "Saturn",
-   "Zemlja"
-  ],
-  "correct": 0,
-  "explanation": "Jupiter je plinoviti div."
  },
  {
   "category": "s56",
@@ -2693,17 +2479,6 @@
    "1",
    "jedan"
   ]
- },
- {
-  "category": "ss12",
-  "question": "Tko je napisao roman „Proces“?",
-  "answers": [
-   "Franz Kafka",
-   "Thomas Mann",
-   "Hermann Hesse"
-  ],
-  "correct": 0,
-  "explanation": "Objavljen je posthumno 1925."
  },
  {
   "category": "ss12",
@@ -3942,16 +3717,6 @@
    "Republika Dubrovnik"
   ],
   "explanation": "Na latinskom se zvala Respublica Ragusina."
- },
- {
-  "category": "geografija",
-  "type": "upis",
-  "question": "Koji je glavni grad Australije?",
-  "answers": [
-   "Canberra",
-   "Kanbera"
-  ],
-  "explanation": "Grad je sagrađen kao kompromis između Sydneyja i Melbournea."
  },
  {
   "category": "geografija",
@@ -5279,17 +5044,6 @@
  },
  {
   "category": "umjetnost",
-  "question": "Kojem stilu pripada katedrala Notre-Dame u Parizu?",
-  "answers": [
-   "Gotici",
-   "Baroku",
-   "Romanici"
-  ],
-  "correct": 0,
-  "explanation": "Gradnja je počela 1163."
- },
- {
-  "category": "umjetnost",
   "question": "Koji je graditelj zaslužan za Šibensku katedralu?",
   "answers": [
    "Juraj Dalmatinac",
@@ -5312,17 +5066,6 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je skladao operu „Ero s onoga svijeta“?",
-  "answers": [
-   "Jakov Gotovac",
-   "Ivan Zajc",
-   "Vatroslav Lisinski"
-  ],
-  "correct": 0,
-  "explanation": "Praizvedena je 1935. u Zagrebu."
- },
- {
-  "category": "umjetnost",
   "question": "Koji je najveći gudački instrument u orkestru?",
   "answers": [
    "Kontrabas",
@@ -5331,17 +5074,6 @@
   ],
   "correct": 0,
   "explanation": "Svira se stojeći ili sjedeći na visokoj stolici."
- },
- {
-  "category": "umjetnost",
-  "question": "Koliko crta ima notno crtovlje?",
-  "answers": [
-   "5",
-   "4",
-   "6"
-  ],
-  "correct": 0,
-  "explanation": "Note se pišu na crtama i između njih."
  },
  {
   "category": "umjetnost",
@@ -6511,15 +6243,6 @@
  {
   "category": "sport",
   "type": "upis",
-  "question": "Kako se zove nadimak hrvatske rukometne reprezentacije?",
-  "answers": [
-   "Kauboji"
-  ],
-  "explanation": "Nadimak je dobila zbog borbenosti."
- },
- {
-  "category": "sport",
-  "type": "upis",
   "question": "U kojem su gradu održane Olimpijske igre 2021.?",
   "answers": [
    "Tokio",
@@ -7024,28 +6747,6 @@
  },
  {
   "category": "znanost",
-  "question": "Koji je planet najbliži Suncu?",
-  "answers": [
-   "Merkur",
-   "Venera",
-   "Mars"
-  ],
-  "correct": 0,
-  "explanation": "Merkur obiđe Sunce za samo 88 dana."
- },
- {
-  "category": "znanost",
-  "question": "Koji je planet najtopliji u Sunčevu sustavu?",
-  "answers": [
-   "Venera",
-   "Merkur",
-   "Mars"
-  ],
-  "correct": 0,
-  "explanation": "Gusta atmosfera zadržava toplinu, pa je ondje oko 460 °C."
- },
- {
-  "category": "znanost",
   "question": "Koliko otprilike traje jedan obilazak Mjeseca oko Zemlje?",
   "answers": [
    "Oko 27 dana",
@@ -7076,17 +6777,6 @@
   ],
   "correct": 0,
   "explanation": "To je oko 9,46 bilijuna kilometara."
- },
- {
-  "category": "znanost",
-  "question": "Koji je kemijski simbol kalija?",
-  "answers": [
-   "K",
-   "Ka",
-   "P"
-  ],
-  "correct": 0,
-  "explanation": "Dolazi od latinskog kalium."
  },
  {
   "category": "znanost",
@@ -7241,17 +6931,6 @@
   ],
   "correct": 0,
   "explanation": "Zjenica je otvor u sredini šarenice."
- },
- {
-  "category": "znanost",
-  "question": "Koja je najbrža kopnena životinja?",
-  "answers": [
-   "Gepard",
-   "Lav",
-   "Antilopa"
-  ],
-  "correct": 0,
-  "explanation": "Kratko može trčati i više od 100 km/h."
  },
  {
   "category": "znanost",
@@ -7616,13 +7295,6 @@
  {
   "category": "znanost",
   "type": "istina",
-  "question": "Zlatne ribice pamte samo tri sekunde.",
-  "correct": false,
-  "explanation": "Netočno. Pamte mjesecima."
- },
- {
-  "category": "znanost",
-  "type": "istina",
   "question": "Banane su blago radioaktivne.",
   "correct": true,
   "explanation": "Točno. Sadrže kalij, a dio kalija je radioaktivan, ali posve bezopasan."
@@ -7640,13 +7312,6 @@
   "question": "Na Veneri je jedan dan dulji od godine.",
   "correct": true,
   "explanation": "Točno. Okrene se oko svoje osi sporije nego što obiđe Sunce."
- },
- {
-  "category": "znanost",
-  "type": "istina",
-  "question": "Ljudi i dinosauri živjeli su u isto vrijeme.",
-  "correct": false,
-  "explanation": "Netočno. Dijeli ih više od 60 milijuna godina."
  },
  {
   "category": "znanost",
@@ -7729,19 +7394,6 @@
   ],
   "correct": 3,
   "explanation": "Kisik lako reagira s drugim tvarima."
- },
- {
-  "category": "znanost",
-  "type": "uljez",
-  "question": "Koja životinja nije sisavac?",
-  "answers": [
-   "Dupin",
-   "Kit",
-   "Šišmiš",
-   "Morski pas"
-  ],
-  "correct": 3,
-  "explanation": "Morski pas je riba."
  },
  {
   "category": "znanost",
@@ -9323,33 +8975,11 @@
  },
  {
   "category": "s12",
-  "question": "Kako se zove mladunče konja?",
-  "answers": [
-   "Ždrijebe",
-   "Tele",
-   "Janje"
-  ],
-  "correct": 0,
-  "explanation": "Tele je mladunče krave."
- },
- {
-  "category": "s12",
   "type": "upis",
   "question": "Kako se zove mladunče krave?",
   "answers": [
    "tele"
   ]
- },
- {
-  "category": "s12",
-  "question": "Kako se zove mladunče ovce?",
-  "answers": [
-   "Janje",
-   "Jare",
-   "Tele"
-  ],
-  "correct": 0,
-  "explanation": "Jare je mladunče koze."
  },
  {
   "category": "s12",
@@ -11316,17 +10946,6 @@
  },
  {
   "category": "s56",
-  "question": "Koliko padeža ima hrvatski jezik?",
-  "answers": [
-   "7",
-   "5",
-   "6"
-  ],
-  "correct": 0,
-  "explanation": "N, G, D, A, V, L, I."
- },
- {
-  "category": "s56",
   "question": "Koji padež odgovara na pitanja „kome? čemu?“",
   "answers": [
    "Dativ",
@@ -11695,13 +11314,6 @@
   "question": "Na većini karata sjever je gore.",
   "correct": true,
   "explanation": "Točno."
- },
- {
-  "category": "s56",
-  "type": "istina",
-  "question": "Gljive su biljke.",
-  "correct": false,
-  "explanation": "Netočno. Gljive su posebno carstvo živih bića."
  },
  {
   "category": "s56",
@@ -12673,17 +12285,6 @@
  },
  {
   "category": "s78",
-  "question": "Koliko bitova ima jedan bajt?",
-  "answers": [
-   "8",
-   "10",
-   "16"
-  ],
-  "correct": 0,
-  "explanation": "Jedan bajt može zapisati 256 vrijednosti."
- },
- {
-  "category": "s78",
   "question": "Koliko otprilike traje godina na Marsu?",
   "answers": [
    "Oko 687 dana",
@@ -12885,19 +12486,6 @@
   ],
   "correct": 3,
   "explanation": "Destilirana voda je čista tvar."
- },
- {
-  "category": "s78",
-  "type": "uljez",
-  "question": "Što nije krvna stanica?",
-  "answers": [
-   "Eritrocit",
-   "Leukocit",
-   "Trombocit",
-   "Neuron"
-  ],
-  "correct": 3,
-  "explanation": "Neuron je živčana stanica."
  },
  {
   "category": "s78",
@@ -14122,17 +13710,6 @@
  {
   "category": "ss12",
   "type": "upis",
-  "question": "Koliko je cos 60°?",
-  "answers": [
-   "1/2",
-   "0,5",
-   "0.5"
-  ],
-  "explanation": "sin 30° također iznosi 1/2."
- },
- {
-  "category": "ss12",
-  "type": "upis",
   "question": "Koliko je log₁₀ 100?",
   "answers": [
    "2"
@@ -14766,17 +14343,6 @@
   ],
   "correct": 0,
   "explanation": "Obrnuto je suficit."
- },
- {
-  "category": "ss34",
-  "question": "Što je kamatna stopa?",
-  "answers": [
-   "Cijena posuđenog novca",
-   "Porez na dohodak",
-   "Tečaj valute"
-  ],
-  "correct": 0,
-  "explanation": "Izražava se u postocima godišnje."
  },
  {
   "category": "ss34",
@@ -16010,15 +15576,6 @@
   ],
   "correct": 0,
   "explanation": "Pravo joj je ime Sonata quasi una fantasia."
- },
- {
-  "category": "glazba",
-  "type": "upis",
-  "question": "Koliko žica ima violina?",
-  "answers": [
-   "4",
-   "četiri"
-  ]
  },
  {
   "category": "glazba",
@@ -22617,17 +22174,6 @@
  },
  {
   "category": "dalmacija",
-  "question": "Koji je rimski car dao sagraditi palaču u Splitu?",
-  "answers": [
-   "Dioklecijan",
-   "Konstantin",
-   "August"
-  ],
-  "correct": 0,
-  "explanation": "Palača je građena oko 300. godine."
- },
- {
-  "category": "dalmacija",
   "question": "Kako se zove središnji trg Dioklecijanove palače?",
   "answers": [
    "Peristil",
@@ -26174,17 +25720,6 @@
   ],
   "correct": 0,
   "explanation": "Reintegracija je dovršena 15. siječnja 1998."
- },
- {
-  "category": "domovina",
-  "question": "Tko je napisao stihove hrvatske himne?",
-  "answers": [
-   "Antun Mihanović",
-   "Petar Preradović",
-   "Ivan Mažuranić"
-  ],
-  "correct": 0,
-  "explanation": "Pjesma „Horvatska domovina“ objavljena je 1835."
  },
  {
   "category": "domovina",
@@ -33667,18 +33202,6 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je naslikao „Postojanost pamćenja“ s rastopljenim satovima?",
-  "answers": [
-   "Salvador Dalí",
-   "René Magritte",
-   "Joan Miró"
-  ],
-  "correct": 0,
-  "explanation": "Slika iz 1931. nalazi se u MoMA-i.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "umjetnost",
   "question": "Koja je Monetova slika dala ime impresionizmu?",
   "answers": [
    "Impresija, izlazak sunca",
@@ -34231,18 +33754,6 @@
   ],
   "correct": 0,
   "explanation": "Prije Netsa igrao je za Portland.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "sport",
-  "question": "Koliko je NBA naslova Toni Kukoč osvojio s Chicago Bullsima?",
-  "answers": [
-   "3",
-   "1",
-   "6"
-  ],
-  "correct": 0,
-  "explanation": "Osvojio ih je 1996., 1997. i 1998.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -42636,17 +42147,6 @@
  },
  {
   "category": "povijest",
-  "type": "procjena",
-  "question": "Koje je godine pao Berlinski zid?",
-  "min": 1960,
-  "max": 2000,
-  "answer": 1989,
-  "unit": "",
-  "step": 1,
-  "explanation": "Pao je 9. studenoga 1989."
- },
- {
-  "category": "povijest",
   "type": "vise",
   "question": "Što je starije: Sveučilište u Zagrebu ili Sveučilište Harvard?",
   "answers": [
@@ -43114,17 +42614,6 @@
  {
   "category": "znanost",
   "type": "procjena",
-  "question": "Koliko kostiju ima odrasla osoba?",
-  "min": 100,
-  "max": 300,
-  "answer": 206,
-  "unit": "",
-  "step": 1,
-  "explanation": "Beba ih ima oko 300, a neke kasnije srastu."
- },
- {
-  "category": "znanost",
-  "type": "procjena",
   "question": "Koliko je otprilike udaljen Mjesec od Zemlje?",
   "min": 100000,
   "max": 600000,
@@ -43248,17 +42737,6 @@
   "unit": "",
   "step": 10000,
   "explanation": "Popis 2021. izbrojio je 3.871.833 stanovnika."
- },
- {
-  "category": "hrvatska",
-  "type": "procjena",
-  "question": "Koliko je visok Veliki slap na Plitvicama?",
-  "min": 20,
-  "max": 150,
-  "answer": 78,
-  "unit": "m",
-  "step": 1,
-  "explanation": "Najviši je slap u Hrvatskoj."
  },
  {
   "category": "hrvatska",
@@ -43487,17 +42965,6 @@
   "unit": "",
   "step": 1,
   "explanation": "Deveta završava Odom radosti."
- },
- {
-  "category": "glazba",
-  "type": "procjena",
-  "question": "Koliko tipki ima standardni klavir?",
-  "min": 50,
-  "max": 120,
-  "answer": 88,
-  "unit": "",
-  "step": 1,
-  "explanation": "Ima 52 bijele i 36 crnih tipki."
  },
  {
   "category": "glazba",
@@ -45748,17 +45215,6 @@
  },
  {
   "category": "svemir",
-  "question": "Koji je planet najbliži Suncu?",
-  "answers": [
-   "Merkur",
-   "Venera",
-   "Mars"
-  ],
-  "correct": 0,
-  "explanation": "Merkur nema nijedan prirodni satelit."
- },
- {
-  "category": "svemir",
   "type": "upis",
   "question": "Koji je planet najtopliji u Sunčevu sustavu?",
   "answers": [
@@ -45780,17 +45236,6 @@
  },
  {
   "category": "svemir",
-  "question": "Koliko planeta ima Sunčev sustav?",
-  "answers": [
-   "8",
-   "9",
-   "10"
-  ],
-  "correct": 0,
-  "explanation": "Pluton je 2006. svrstan među patuljaste planete."
- },
- {
-  "category": "svemir",
   "type": "upis",
   "question": "Kako se zove naša galaksija?",
   "answers": [
@@ -45798,17 +45243,6 @@
    "Mliječna staza",
    "Kumova slama"
   ]
- },
- {
-  "category": "svemir",
-  "question": "Koja je zvijezda najbliža Zemlji?",
-  "answers": [
-   "Sunce",
-   "Proxima Centauri",
-   "Sirius"
-  ],
-  "correct": 0,
-  "explanation": "Proxima Centauri najbliža je nakon Sunca."
  },
  {
   "category": "svemir",
@@ -49303,13 +48737,6 @@
  },
  {
   "category": "mozgalice",
-  "type": "istina",
-  "question": "Broj 1 je prost broj.",
-  "correct": false,
-  "explanation": "Netočno. Prost broj ima točno dva djelitelja, a 1 ima samo jedan."
- },
- {
-  "category": "mozgalice",
   "type": "upis",
   "question": "Što ide gore, a nikad dolje?",
   "answers": [
@@ -49457,21 +48884,6 @@
    ]
   ],
   "explanation": "Neparni brojevi rastu za 2, drugi niz se udvostručuje, treći su kvadrati, a četvrti se svaki put prepolovi."
- },
- {
-  "category": "mozgalice",
-  "type": "vise",
-  "question": "Što je veće: 2¹⁰ ili 10³?",
-  "answers": [
-   "2¹⁰",
-   "10³"
-  ],
-  "correct": 0,
-  "vals": [
-   "1024",
-   "1000"
-  ],
-  "explanation": "2¹⁰ = 1024, a 10³ = 1000, pa je 2¹⁰ veće za 24."
  },
  {
   "category": "mozgalice",
@@ -82140,16 +81552,6 @@
  {
   "category": "znanost",
   "type": "upis",
-  "question": "Koja je kemijska formula vode?",
-  "answers": [
-   "H2O",
-   "H₂O"
-  ],
-  "explanation": "Dva atoma vodika i jedan atom kisika."
- },
- {
-  "category": "znanost",
-  "type": "upis",
   "question": "Koji je kemijski simbol kisika?",
   "answers": [
    "O"
@@ -82172,15 +81574,6 @@
    "Sunce"
   ],
   "explanation": "Sljedeća najbliža je Proxima Centauri."
- },
- {
-  "category": "znanost",
-  "type": "upis",
-  "question": "Koliko kostiju ima odrasli čovjek?",
-  "answers": [
-   "206"
-  ],
-  "explanation": "Novorođenče ih ima i više od 270, ali se neke kasnije srastu."
  },
  {
   "category": "znanost",
@@ -83311,14 +82704,6 @@
  {
   "category": "ss12",
   "type": "upis",
-  "question": "Koliko je log₁₀ 1000?",
-  "answers": [
-   "3"
-  ]
- },
- {
-  "category": "ss12",
-  "type": "upis",
   "question": "Koji kemijski element ima atomski broj 1?",
   "answers": [
    "vodik",
@@ -84039,16 +83424,6 @@
   ]
  },
  {
-  "category": "jezik",
-  "type": "upis",
-  "question": "Koje je hrvatsko narječje dobilo ime po upitnoj zamjenici „kaj”?",
-  "answers": [
-   "kajkavsko",
-   "kajkavski",
-   "kajkavsko narječje"
-  ]
- },
- {
   "category": "domovina",
   "type": "upis",
   "question": "Kojeg se datuma slavi Dan državnosti?",
@@ -84101,15 +83476,6 @@
   "answers": [
    "Hrvatski sabor",
    "Sabor"
-  ]
- },
- {
-  "category": "domovina",
-  "type": "upis",
-  "question": "Koje je godine Hrvatska postala članica NATO-a?",
-  "answers": [
-   "2009",
-   "2009."
   ]
  },
  {

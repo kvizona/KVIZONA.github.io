@@ -18,7 +18,7 @@ const EVT_ON = REMOTE && /^[A-HJ-NP-Z2-9]{6}$/.test(EVT);
 let isEvent = false, evtData = null, evtName = "";
 let run, idx, score, locked, curName, lastKey = "mix", lastSubj = null, lastRaz = null, timer, left, limit;
 // Zajednički alati iz js/kv-*.js (učitavaju se prije app.js)
-const {shuffle, seeded, ymd, today, yesterday, pretty, store, isStr, strs, valid, validFlag, norm, dist, matches, el, hrN,
+const {shuffle, spojiOrder, seeded, ymd, today, yesterday, pretty, store, isStr, strs, valid, validFlag, norm, dist, matches, el, hrN,
        loadRemote, mergeRows, loadCached, remoteMeta, readMeta, writeMeta, saveCached, loadLocal, rpc,
        clockSvg, svgEl, flagSvg, mapSvg, flagSprite, Snd, SUBJ, RAZ_N, drawMaturaBtn, openMatura, cardImage, openWeek} = window.KV;
 // Dijelovi koje koriste moduli (js/kv-matura.js, js/kv-ljestvica.js…)
@@ -347,7 +347,7 @@ function prep(q, rnd){
     case "veza":    return Object.assign(base,{words:q.clues, accept:q.answers});
     case "vise":    return Object.assign(base,{opts:q.answers.map((t,i)=>({t, ok:i===q.correct, v:q.vals ? q.vals[i] : ""}))});
     case "asocijacija": return Object.assign(base,{cols:q.cols, accept:q.answers, open:q.cols.map(() => [0,0,0,0]), solved:[0,0,0,0], opened:0, miss:0});
-    case "spoji":   return Object.assign(base,{pairs:q.pairs, left:shuffle(q.pairs.map(p=>p[0]), rnd), right:shuffle(q.pairs.map(p=>p[1]), rnd), done:0, miss:0});
+    case "spoji":   return Object.assign(base,{pairs:q.pairs}, spojiOrder(q.pairs, rnd), {done:0, miss:0});
     default:        return Object.assign(base,{type:"abc", opts:shuffle(q.answers.map((t,i)=>({t,ok:i===q.correct})), rnd)});
   }
 }

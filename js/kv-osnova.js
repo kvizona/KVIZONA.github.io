@@ -8,6 +8,12 @@ function shuffle(arr, rnd){
   for(let i=a.length-1;i>0;i--){const j=rnd ? Math.floor(rnd()*(i+1)) : r[i]%(i+1);[a[i],a[j]]=[a[j],a[i]];}
   return a;
 }
+// Spoji parove: oba stupca ispremiješana, a nijedan par nije u istom retku.
+function spojiOrder(pairs, rnd){
+  const n = pairs.length, L = shuffle([...Array(n).keys()], rnd), R = shuffle([...Array(n).keys()], rnd);
+  if(n > 1) for(let i=0;i<n;i++) if(R[i] === L[i]){ const j = (i+1) % n; [R[i], R[j]] = [R[j], R[i]]; }
+  return {left: L.map(i => pairs[i][0]), right: R.map(i => pairs[i][1])};
+}
 // Ponovljiv slučajni niz iz teksta (isti datum = ista pitanja za sve igrače).
 function seeded(str){
   let h = 1779033703 ^ str.length;
@@ -85,5 +91,5 @@ function matches(input, accepted){
 function el(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text!=null) e.textContent = text; return e; }
 // hrvatski oblik uz broj: 1 partiju, 2 partije, 5 partija (11–14 uvijek treći oblik)
 const hrN = (n, one, few, many) => { const t = n % 100, u = n % 10; return t >= 11 && t <= 14 ? many : u === 1 ? one : u >= 2 && u <= 4 ? few : many; };
-window.KV = Object.assign(window.KV || {}, {shuffle, seeded, ymd, today, yesterday, pretty, store, isStr, strs, valid, validFlag, norm, dist, matches, el, hrN});
+window.KV = Object.assign(window.KV || {}, {shuffle, spojiOrder, seeded, ymd, today, yesterday, pretty, store, isStr, strs, valid, validFlag, norm, dist, matches, el, hrN});
 })();

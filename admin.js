@@ -75,6 +75,26 @@ $("tabs").addEventListener("click", e => {
   if(b.dataset.t === "sumnjivo") loadSus();
 });
 
+// ---------- sigurnosna kopija svih pitanja (preuzimanje JSON datoteke) ----------
+$("qExport").addEventListener("click", async () => {
+  const info = $("qExportInfo"), btn = $("qExport"); btn.disabled = true;
+  try{
+    const all = [];
+    for(let from = 0; ; from += 1000){
+      info.textContent = "Preuzimam… " + all.length;
+      const rows = await api("/rest/v1/questions?select=id,category,status,data,source,created_at,updated_at&order=id", {headers: {Range: from + "-" + (from + 999)}});
+      all.push(...rows);
+      if(rows.length < 1000) break;
+    }
+    const day = new Date().toISOString().slice(0, 10);
+    const blob = new Blob([JSON.stringify({izvoz: day, broj: all.length, pitanja: all}, null, 1)], {type: "application/json"});
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "kvizona-pitanja-" + day + ".json";
+    document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    info.textContent = "✓ Preuzeto " + all.length + " pitanja. Spremi datoteku na sigurno mjesto (npr. Google Drive).";
+  }catch(ex){ if(quiet(ex)) info.textContent = "Nije uspjelo: " + ex.message; }
+  btn.disabled = false;
+});
+
 // ---------- sumnjivo brzi savršeni rezultati ----------
 async function loadSus(){
   const list = $("susList"); list.replaceChildren(); $("susInfo").textContent = "Učitavam…";

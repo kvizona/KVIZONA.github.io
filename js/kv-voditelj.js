@@ -15,6 +15,10 @@ const HINT = {abc: "Odaberite točan odgovor", istina: "Točno ili netočno?", u
   tragovi: "Pet tragova: tko prvi pogodi?", vise: "Koji ima najviše?", veza: "Što povezuje ove pojmove?", procjena: "Procijenite broj",
   spoji: "Spojite parove", redom: "Poredajte redom"};
 const LET = "ABCDEFGH";
+// desni stupac bez ijednog para u istom retku kao lijevi (lijevi je u izvornom redoslijedu)
+const spojiRight = pairs => { const n = pairs.length, R = shuffle([...Array(n).keys()]);
+  if(n > 1) for(let i = 0; i < n; i++) if(R[i] === i){ const j = (i + 1) % n; [R[i], R[j]] = [R[j], R[i]]; }
+  return R.map(i => pairs[i][1]); };
 const ALLC = Object.assign({}, window.KVIZONA_CATS, window.KVIZONA_FAN || {}, window.KVIZONA_THEME || {}, window.KVIZONA_LOCAL || {});
 const PTS = 10;
 
@@ -78,7 +82,7 @@ function question(){
   G.open = false; G.got = new Set(); G.clue = 1;
   G.opts = (t === "abc" || t === "uljez") ? shuffle(q.answers.map((a, k) => ({a, ok: k === q.correct}))) :
            t === "vise" ? q.answers.map((a, k) => ({a, ok: k === q.correct, v: q.vals ? q.vals[k] : ""})) : null;
-  G.mixed = t === "redom" ? shuffle(q.items) : t === "spoji" ? shuffle(q.pairs.map(p => p[1])) : null;
+  G.mixed = t === "redom" ? shuffle(q.items) : t === "spoji" ? spojiRight(q.pairs) : null;
   const c = ALLC[q.category];
   $("vInfo").textContent = "Pitanje " + (G.i + 1) + " / " + G.qs.length + (c ? " · " + c.i + " " + c.n : "");
   $("vHint").textContent = HINT[t] || "";
