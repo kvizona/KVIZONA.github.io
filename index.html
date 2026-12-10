@@ -59,6 +59,7 @@
       </div>
       <button class="hero turbtn hidden" id="turBtn" type="button"><b>🏆 Tjedni turnir</b><span id="turSub">Ista pitanja za sve, jedan pokušaj tjedno</span></button>
       <button class="hero matbtn hidden" id="maturaBtn" type="button"><b>🎓 Državna matura</b><span id="maturaSub">Vježbaj po predmetima: matematika, hrvatski, engleski i izborni predmeti</span></button>
+      <button class="hero matbtn osbtn hidden" id="osnovnaBtn" type="button"><b>🏫 Osnovna škola</b><span id="osnovnaSub">Od 5. do 8. razreda, po predmetima · priprema za nacionalne ispite</span></button>
       <button class="hero kalbtn" id="kalBtn" type="button"><b>🔗 Kaladont</b><span>Lanac od 5 ili 10 pitanja: svaki odgovor počinje sa zadnja dva slova prethodnog</span></button>
       <button class="hero dvubtn hidden" id="dvuBtn" type="button"><b>⚔️ Dvoboj uživo</b><span>Ti protiv prijatelja, istodobno: 10 pitanja, brži i točniji pobjeđuje</span></button>
       <button class="hero vodbtn" id="vodBtn" type="button"><b>👩‍🏫 Način voditelja</b><span>Kviz za razred ili društvo na projektoru: ekipe i bodovi, bez mobitela</span></button>
@@ -91,6 +92,7 @@
       <a href="uvjeti.html">📄 Uvjeti korištenja</a>
       <span>·</span>
       <a href="mailto:kvizona.info@gmail.com">✉️ kvizona.info@gmail.com</a>
+      <small class="copy">© 2026 Kvizona · sva prava pridržana. Kopiranje koda, pitanja i izgleda nije dopušteno bez dopuštenja.</small>
     </footer>
   </section>
 
@@ -151,6 +153,24 @@
       <h3 class="mathd" id="matLvlTitle"></h3>
       <div class="matgrid" id="matLvlBox"></div>
       <button class="ghost matmix" id="matLvlBack" type="button">← Svi predmeti</button>
+    </div>
+  </section>
+
+  <section id="osnovna" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <h2 class="h0">🏫 Osnovna škola</h2>
+    <p class="sub">Vježbaj gradivo od 5. do 8. razreda. Većina pitanja traži da sam upišeš odgovor, pa se ne može pogađati.</p>
+    <label class="matnt"><input type="checkbox" id="osNoTimer"> <span><b>⏱ Bez štoperice</b> · razmisli i računaj koliko god treba</span></label>
+    <div id="osPart1">
+      <h3 class="mathd">Izaberi razred</h3>
+      <div class="matgrid" id="osRaz"></div>
+    </div>
+    <div id="osPart2" class="hidden">
+      <h3 class="mathd" id="osRazTitle"></h3>
+      <button class="primary osni hidden" id="osNi" type="button">📝 Priprema za nacionalni ispit (8. razred)</button>
+      <div class="matgrid" id="osPred"></div>
+      <button class="ghost matmix" id="osAll" type="button">🎲 Sve iz razreda</button>
+      <button class="ghost matmix" id="osBack" type="button">← Svi razredi</button>
     </div>
   </section>
 
@@ -515,6 +535,7 @@
 <script src="js/kv-zvuk.js"></script>
 <script src="js/kv-slika.js"></script>
 <script src="js/kv-matura.js"></script>
+<script src="js/kv-osnovna.js"></script>
 <script src="js/kv-ljestvica.js"></script>
 <script src="js/kv-blagdani.js"></script>
 <script src="app.js"></script>

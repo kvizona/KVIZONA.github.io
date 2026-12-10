@@ -19,7 +19,7 @@ window.KVIZONA_THEME = {
   jezik:{n:"Hrvatski jezik",i:"🗣️"}, zivotinje:{n:"Životinje",i:"🐾"}, svemir:{n:"Svemir",i:"🚀"}, crtici:{n:"Crtići i djetinjstvo",i:"📺"},
   tech:{n:"Tehnologija i internet",i:"💻"}, dino:{n:"Dinosauri",i:"🦖"}, domglazba:{n:"Domaća glazba",i:"🎤"}, mozgalice:{n:"Mozgalice",i:"🧩"},
   biljke:{n:"Biljke i priroda",i:"🌱"}, igre:{n:"Videoigre",i:"🎮"}, cinjenice:{n:"Neobične činjenice",i:"😲"}, zenski:{n:"Ženski kutak",i:"👗"},
-  novac:{n:"Novac i ekonomija",i:"💶"}, zdravlje:{n:"Zdravlje i tijelo",i:"🩺"}, jezici:{n:"Strani jezici",i:"🌍"}, engleski:{n:"Engleski jezik",i:"🇬🇧"}, matura:{n:"Državna matura",i:"🎓"}, automoto:{n:"Auto-moto",i:"🚗"}, olimpijske:{n:"Olimpijske igre",i:"🏅"}, gastro:{n:"Hrvatska vina i gastronomija",i:"🍷"}
+  novac:{n:"Novac i ekonomija",i:"💶"}, zdravlje:{n:"Zdravlje i tijelo",i:"🩺"}, jezici:{n:"Strani jezici",i:"🌍"}, engleski:{n:"Engleski jezik",i:"🇬🇧"}, matura:{n:"Državna matura",i:"🎓"}, osnovna:{n:"Osnovna škola",i:"🏫"}, automoto:{n:"Auto-moto",i:"🚗"}, olimpijske:{n:"Olimpijske igre",i:"🏅"}, gastro:{n:"Hrvatska vina i gastronomija",i:"🍷"}
 };
 // Moj kraj: lokalne kategorije.
 window.KVIZONA_LOCAL = {

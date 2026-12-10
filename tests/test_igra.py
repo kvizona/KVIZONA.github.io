@@ -120,7 +120,9 @@ def test_teska_pitanja(page):
     # Teško: tragovi, asocijacije, spajanje, poredaj, procjena…
     page.click("#levelBox button[data-l='hard']")
     seen = set()
-    for key in ["povijest", "mitologija", "film"]:
+    for key in ["povijest", "mitologija", "film", "znanost", "geografija", "glazba"]:
+        if len(seen) >= 3:
+            break                                      # pitanja su slučajna: igra dok ne vidi barem tri vrste
         page.goto(page.url)
         page.wait_for_selector("#menu:not(.hidden)")
         start_category(page, key)
@@ -142,6 +144,22 @@ def test_matura(page):
     if page.is_visible("#matLvl"):
         page.locator("#matLvlBox button").first.click()
     page.wait_for_selector("#game:not(.hidden)")
+    play_round(page)
+
+
+def test_osnovna_skola(page):
+    page.click("#osnovnaBtn")
+    page.wait_for_selector("#osnovna:not(.hidden)")
+    assert page.locator("#osRaz button").count() == 4                      # 5., 6., 7. i 8. razred
+    page.locator("#osRaz button").first.click()
+    assert not page.is_visible("#osNi")                                      # nacionalni ispit samo uz 8. razred
+    page.locator("#osPred button").first.click()
+    page.wait_for_selector("#game:not(.hidden)")
+    play_round(page)
+    page.goto(page.url); page.wait_for_selector("#menu:not(.hidden)")
+    page.click("#osnovnaBtn"); page.locator("#osRaz button").nth(3).click()
+    assert page.is_visible("#osNi")
+    page.click("#osNi"); page.wait_for_selector("#game:not(.hidden)")
     play_round(page)
 
 

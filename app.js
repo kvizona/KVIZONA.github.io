@@ -9,7 +9,7 @@ const API = REMOTE ? String(CFG.url).replace(/\/$/,"") : "";
 const MIX_SIZE = 10, ROUND_MAX = 10;
 const TIMES = {abc:15, upis:25, istina:12, uljez:20, tragovi:40, slike:20, prebroji:25, sat:25, redom:30, spoji:40, zastava:15, karta:20, asocijacija:150, procjena:25, veza:30, vise:12};
 const CLUE_EVERY = 8;                 // sekundi do sljedećeg traga
-const SLOW_CATS = {s12:30, s34:30, hp:22, tolkien:22, nogomet:20, domace:20, marvel:20, starwars:20, pokemon:20, ww2:22, f1:22, kosarka:20, mozgalice:30, rukomet:20, disney:20, got:22, matura:22, automoto:22};   // mlađi razredi i teška fan pitanja imaju više vremena
+const SLOW_CATS = {s12:30, s34:30, hp:22, tolkien:22, nogomet:20, domace:20, marvel:20, starwars:20, pokemon:20, ww2:22, f1:22, kosarka:20, mozgalice:30, rukomet:20, disney:20, got:22, matura:22, automoto:22, osnovna:22};   // mlađi razredi i teška fan pitanja imaju više vremena
 const $ = id => document.getElementById(id);
 const POOL = {};
 // Kviz za događaj: index.html?k=KOD
@@ -28,7 +28,7 @@ window.KV.app = {POOL, start, show, progLine, badge: (...a) => badge(...a)};
 function usePool(rows){
   Object.keys(POOL).forEach(k => delete POOL[k]);
   rows.filter(valid).forEach(q=>(POOL[q.category] ||= []).push(q));
-  REV_INDEX = null; buildMenu(); drawMaturaBtn(); drawReviewBtn(); drawDaily(); drawStreak(); drawBadgeBtn(); drawRecent();
+  REV_INDEX = null; buildMenu(); drawMaturaBtn(); if(window.KV.osnovna) window.KV.osnovna.draw(); drawReviewBtn(); drawDaily(); drawStreak(); drawBadgeBtn(); drawRecent();
   if($("catSearch").value.trim()) filterCats();
 }
 async function load(){
@@ -124,7 +124,7 @@ $("reviewBtn").addEventListener("click", () => start("review"));
 const PROG_KEY = "kvizona_prog";
 function trackProgress(correct, total){
   if(isEvent || isDaily || duelVs || lastKey === "mix" || lastKey === "review" || !total) return;
-  const k = lastKey + (lastKey === "matura" && lastSubj ? ":" + lastSubj : "");
+  const k = lastKey === "osnovna" ? "osnovna:" + lastRaz + (lastSubj ? ":" + lastSubj : "") : lastKey + (lastKey === "matura" && lastSubj ? ":" + lastSubj : "");
   const p = store(PROG_KEY) || {}, s = p[k] || {n:0, b:0, t:total, c:0, a:0};
   s.n++; s.c += correct; s.a += total;
   if(correct / total >= s.b / (s.t || 1)){ s.b = correct; s.t = total; }
@@ -144,6 +144,7 @@ function refreshProgTiles(){
 function progName(k){
   const [c, sub] = k.split(":");
   if(c === "matura" && sub){ const s = SUBJ.find(x => x.k === sub); return "🎓 Matura · " + (s ? s.n : sub); }
+  if(c === "osnovna" && sub){ const [, r, p] = k.split(":"), s = (window.KV.OS_SUBJ || []).find(x => x.k === p); return "🏫 " + r + ". razred" + (p ? " · " + (p === "ni" ? "nacionalni ispit" : s ? s.n : p) : ""); }
   return ALLC[c] ? ALLC[c].i + " " + ALLC[c].n : null;
 }
 
@@ -179,14 +180,14 @@ function openProgress(){
 $("progBtn").addEventListener("click", openProgress);
 
 // Vježba bez štoperice za Maturu (uključena dok je igrač ne isključi; izbor se pamti).
-const noTimerNow = () => lastKey==="matura" && !isDaily && !duelVs && !isEvent && store("kvizona_notimer") !== false;
+const noTimerNow = () => (lastKey==="matura" || lastKey==="osnovna") && !isDaily && !duelVs && !isEvent && store("kvizona_notimer") !== false;
 // Početna stranica: kategorije su u sklopivim skupinama (window.KVIZONA_GROUPS u categories.js).
 function groupState(){ return Object.fromEntries([...$("groups").children].map(d => [d.dataset.id, d.open])); }
 function buildMenu(){
   const wrap = $("groups"); wrap.replaceChildren();
   const groups = (window.KVIZONA_GROUPS || []).map(g => Object.assign({}, g));
   const placed = new Set(groups.flatMap(g => g.cats));
-  const rest = Object.keys(ALLC).filter(k => !placed.has(k) && k !== "matura");
+  const rest = Object.keys(ALLC).filter(k => !placed.has(k) && k !== "matura" && k !== "osnovna");
   if(rest.length) groups.push({id: "ostalo", n: "Ostalo", i: "✨", cats: rest});
   const saved = store("kvizona_groups");
   groups.forEach(g => {
@@ -217,7 +218,7 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj","kaladont","hrkarta","dvu"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
+function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj","kaladont","hrkarta","dvu","osnovna"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
   document.body.classList.toggle("playing", id==="game" || id==="end");
   if(id==="home"){ drawRecent(); drawReviewBtn(); refreshProgTiles(); }
   if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
@@ -370,7 +371,7 @@ function drawRecent(){
   if(!keys.length) return;
   box.append(el("p","rtitle","↩️ Nastavi gdje si stao"));
   const row = el("div","rrow");
-  keys.forEach(k => { const b = el("button","rbtn"); b.type = "button"; b.append(el("span","ri",ALLC[k].i), el("span",null,ALLC[k].n)); b.addEventListener("click", () => k==="matura" ? openMatura() : start(k)); row.append(b); });
+  keys.forEach(k => { const b = el("button","rbtn"); b.type = "button"; b.append(el("span","ri",ALLC[k].i), el("span",null,ALLC[k].n)); b.addEventListener("click", () => k==="matura" ? openMatura() : k==="osnovna" ? window.KV.osnovna.open() : start(k)); row.append(b); });
   box.append(row);
 }
 function drawDaily(){
@@ -418,6 +419,7 @@ function start(key, subj, raz){
   }
   if(key==="mix"){set = Object.keys(CATS).flatMap(k=>POOL[k]||[]); size = MIX_SIZE; curName = "🎲 Miks";}
   else if(key==="matura" && subj){const s = SUBJ.find(x => x.k===subj) || {i:"🎓", n:"Matura"}; set = (POOL.matura||[]).filter(q => q.subj===subj && (!raz || q.raz===raz)); size = ROUND_MAX; curName = "🎓 Matura · " + s.n + (raz ? " · " + RAZ_N[raz].toLowerCase() : "");}
+  else if(key==="osnovna" && raz){const s = (window.KV.OS_SUBJ || []).find(x => x.k===subj); set = (POOL.osnovna||[]).filter(q => q.raz===raz && (!subj || subj==="ni" || q.subj===subj)); size = ROUND_MAX; curName = "🏫 " + raz + ". razred" + (subj==="ni" ? " · nacionalni ispit" : s ? " · " + s.n : "");}
   else {const c = ALLC[key]; set = POOL[key]||[]; size = ROUND_MAX; curName = c.i + " " + c.n;}
   if(level() !== "mix") curName += " · " + LEVELS[level()];
   if(!set.length) return;

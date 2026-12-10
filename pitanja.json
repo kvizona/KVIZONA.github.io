@@ -84338,5 +84338,5501 @@
   "explanation": "Radnja se odvija u Veroni.",
   "label": "🎓 Matura",
   "subj": "hrv"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 125 + 378?",
+  "answers": [
+   "503"
+  ],
+  "explanation": "125 + 378 = 503.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 1000 − 457?",
+  "answers": [
+   "543"
+  ],
+  "explanation": "1000 − 457 = 543.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 36 · 25?",
+  "answers": [
+   "900"
+  ],
+  "explanation": "36 · 25 = 9 · 100 = 900.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 864 : 8?",
+  "answers": [
+   "108"
+  ],
+  "explanation": "800 : 8 = 100 i 64 : 8 = 8.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 2 + 3 · 4?",
+  "answers": [
+   "14"
+  ],
+  "explanation": "Prvo se množi: 3 · 4 = 12, pa 2 + 12 = 14.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je (2 + 3) · 4?",
+  "answers": [
+   "20"
+  ],
+  "explanation": "Prvo se računa u zagradi: 5 · 4 = 20.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 5 tisuća + 3 stotice + 4 jedinice?",
+  "answers": [
+   "5304",
+   "5 304"
+  ],
+  "explanation": "5000 + 300 + 4 = 5304.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je broj 4678 zaokružen na stotice?",
+  "answers": [
+   "4700",
+   "4 700"
+  ],
+  "explanation": "Znamenka desetica je 7 (≥ 5), pa se zaokružuje naviše.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je najmanji prosti broj?",
+  "answers": [
+   "2"
+  ],
+  "explanation": "2 je jedini paran prosti broj.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "istina",
+  "question": "Broj 91 je prost broj.",
+  "correct": false,
+  "explanation": "91 = 7 · 13, pa nije prost.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko djelitelja ima broj 12?",
+  "answers": [
+   "6",
+   "šest"
+  ],
+  "explanation": "Djelitelji su 1, 2, 3, 4, 6 i 12.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliki je najveći zajednički djelitelj brojeva 18 i 24?",
+  "answers": [
+   "6"
+  ],
+  "explanation": "Najveći broj koji dijeli i 18 i 24 je 6.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliki je najmanji zajednički višekratnik brojeva 6 i 8?",
+  "answers": [
+   "24"
+  ],
+  "explanation": "Višekratnici broja 8: 8, 16, 24…; 24 je prvi djeljiv sa 6.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji višekratnik broja 7 dolazi odmah nakon 63?",
+  "answers": [
+   "70"
+  ],
+  "explanation": "63 + 7 = 70.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Ako je zbroj znamenaka nekog broja djeljiv s 3, s kojim je još brojem sigurno djeljiv taj broj (osim s 1)?",
+  "answers": [
+   "3"
+  ],
+  "explanation": "To je pravilo djeljivosti s 3.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 3/4 od 20?",
+  "answers": [
+   "15"
+  ],
+  "explanation": "20 : 4 = 5, a 5 · 3 = 15.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "question": "Koji je razlomak veći?",
+  "answers": [
+   "2/3",
+   "3/5",
+   "jednaki su"
+  ],
+  "correct": 0,
+  "explanation": "2/3 = 10/15, a 3/5 = 9/15.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se decimalni broj 0,7 piše kao razlomak?",
+  "answers": [
+   "7/10"
+  ],
+  "explanation": "0,7 je sedam desetinki.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 2,5 + 1,75?",
+  "answers": [
+   "4,25"
+  ],
+  "explanation": "2,50 + 1,75 = 4,25.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 3,6 · 10?",
+  "answers": [
+   "36"
+  ],
+  "explanation": "Množenjem s 10 decimalna se točka pomiče za jedno mjesto udesno.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko stupnjeva ima pravi kut?",
+  "answers": [
+   "90",
+   "90°"
+  ],
+  "explanation": "Pravi kut ima 90°.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove kut veći od 90°, a manji od 180°?",
+  "answers": [
+   "tupi kut",
+   "tupi"
+  ],
+  "explanation": "Kut manji od 90° je šiljasti, a veći od 90° i manji od 180° tupi.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko stupnjeva ima ispruženi kut?",
+  "answers": [
+   "180",
+   "180°"
+  ],
+  "explanation": "Krakovi ispruženog kuta leže na istom pravcu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove dio pravca omeđen dvjema točkama?",
+  "answers": [
+   "dužina"
+  ],
+  "explanation": "Dio pravca omeđen samo jednom točkom zove se polupravac.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliki je opseg kvadrata sa stranicom 6 cm (u cm)?",
+  "answers": [
+   "24",
+   "24 cm"
+  ],
+  "explanation": "o = 4 · 6 = 24 cm.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je vrsta riječi „trčati”?",
+  "answers": [
+   "glagol"
+  ],
+  "explanation": "Glagoli izriču radnju, stanje ili zbivanje.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je vrsta riječi „zelen”?",
+  "answers": [
+   "pridjev"
+  ],
+  "explanation": "Pridjevi izriču osobine imenica.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojega je roda imenica „more”?",
+  "answers": [
+   "srednjega",
+   "srednjeg",
+   "srednji",
+   "srednji rod"
+  ],
+  "explanation": "Imenice na -o i -e najčešće su srednjega roda.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako glasi množina imenice „čovjek”?",
+  "answers": [
+   "ljudi"
+  ],
+  "explanation": "Množina se tvori od druge osnove.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "U kojem je padežu riječ „školu” u rečenici „Idem u školu.”?",
+  "answers": [
+   "akuzativu",
+   "akuzativ"
+  ],
+  "explanation": "Akuzativ odgovara na pitanje koga? što? (kamo?).",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko padeža ima hrvatski jezik?",
+  "answers": [
+   "7",
+   "sedam"
+  ],
+  "explanation": "Nominativ, genitiv, dativ, akuzativ, vokativ, lokativ i instrumental.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove padež za dozivanje?",
+  "answers": [
+   "vokativ"
+  ],
+  "explanation": "Npr. „Ivane, dođi!”",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je glagolsko vrijeme „pjevat ću”?",
+  "answers": [
+   "futur prvi",
+   "futur I",
+   "futur"
+  ],
+  "explanation": "Futur prvi izriče buduću radnju.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je glagolsko vrijeme „čitao sam”?",
+  "answers": [
+   "perfekt"
+  ],
+  "explanation": "Perfekt izriče prošlu radnju.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kakva je po značenju rečenica „Kako je lijep dan!”?",
+  "answers": [
+   "usklična",
+   "uskličnu"
+  ],
+  "explanation": "Usklične rečenice izriču osjećaje i završavaju uskličnikom.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove podudaranje glasova na kraju stihova?",
+  "answers": [
+   "rima",
+   "srok"
+  ],
+  "explanation": "Npr. „more – gore”.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove jedan redak pjesme?",
+  "answers": [
+   "stih"
+  ],
+  "explanation": "Više stihova čini strofu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove skupina stihova u pjesmi?",
+  "answers": [
+   "strofa",
+   "kitica"
+  ],
+  "explanation": "Strofa od četiri stiha zove se katren.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove kratka priča u kojoj životinje imaju ljudske osobine, a na kraju je pouka?",
+  "answers": [
+   "basna"
+  ],
+  "explanation": "Poznati basnopisci su Ezop i La Fontaine.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je napisao roman „Družba Pere Kvržice”?",
+  "answers": [
+   "Mato Lovrak",
+   "Lovrak"
+  ],
+  "explanation": "Lovrak je napisao i „Vlak u snijegu”.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je autorica zbirke „Priče iz davnine”?",
+  "answers": [
+   "Ivana Brlić-Mažuranić",
+   "Brlić-Mažuranić",
+   "Ivana Brlić Mažuranić"
+  ],
+  "explanation": "Zovu je i „hrvatskim Andersenom”.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove glavni lik romana „Čudnovate zgode šegrta Hlapića”?",
+  "answers": [
+   "Hlapić",
+   "šegrt Hlapić"
+  ],
+  "explanation": "Roman je napisala Ivana Brlić-Mažuranić.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove stilsko sredstvo kojim se neživim stvarima pridaju ljudske osobine?",
+  "answers": [
+   "personifikacija",
+   "poosobljenje"
+  ],
+  "explanation": "Npr. „Sunce se smiješi.”",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "question": "Koja je riječ pravilno napisana?",
+  "answers": [
+   "lijepo",
+   "ljepo",
+   "lepo"
+  ],
+  "correct": 0,
+  "explanation": "U hrvatskom standardnom jeziku piše se lijepo (dugi slog).",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako glasi umanjenica imenice „kuća”?",
+  "answers": [
+   "kućica"
+  ],
+  "explanation": "Umanjenice izriču nešto malo.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zovu riječi suprotnoga značenja, poput „dan – noć”?",
+  "answers": [
+   "antonimi",
+   "antonim",
+   "suprotnice"
+  ],
+  "explanation": "Riječi istoga ili sličnoga značenja su sinonimi.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove najmanja građevna i funkcionalna jedinica živog bića?",
+  "answers": [
+   "stanica"
+  ],
+  "explanation": "Sva živa bića građena su od stanica.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove proces kojim biljke uz pomoć svjetlosti proizvode hranu?",
+  "answers": [
+   "fotosinteza"
+  ],
+  "explanation": "Pritom troše ugljikov dioksid i vodu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji plin biljke otpuštaju u fotosintezi?",
+  "answers": [
+   "kisik"
+  ],
+  "explanation": "Taj kisik udišu ljudi i životinje.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji dio biljke upija vodu iz tla?",
+  "answers": [
+   "korijen"
+  ],
+  "explanation": "Korijen biljku i učvršćuje u tlu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zovu životinje koje imaju kralježnicu?",
+  "answers": [
+   "kralježnjaci"
+  ],
+  "explanation": "Životinje bez kralježnice su beskralježnjaci.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojoj skupini kralježnjaka pripada žaba?",
+  "answers": [
+   "vodozemci",
+   "vodozemcima",
+   "vodozemac"
+  ],
+  "explanation": "Vodozemci žive i u vodi i na kopnu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojoj skupini kralježnjaka pripada kit?",
+  "answers": [
+   "sisavci",
+   "sisavcima",
+   "sisavac"
+  ],
+  "explanation": "Kit diše plućima i mladunce hrani mlijekom.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Pri kojoj temperaturi voda vrije uz normalni tlak (u °C)?",
+  "answers": [
+   "100",
+   "100 °C"
+  ],
+  "explanation": "Voda se smrzava pri 0 °C.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Pri kojoj se temperaturi voda smrzava (u °C)?",
+  "answers": [
+   "0",
+   "0 °C"
+  ],
+  "explanation": "Pri toj temperaturi led se i tali.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove prijelaz vode iz tekućeg u plinovito stanje?",
+  "answers": [
+   "isparavanje",
+   "isparivanje",
+   "hlapljenje"
+  ],
+  "explanation": "Suprotan proces je kondenzacija.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je planet najbliži Suncu?",
+  "answers": [
+   "Merkur"
+  ],
+  "explanation": "Najveći planet je Jupiter.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko planeta ima Sunčev sustav?",
+  "answers": [
+   "8",
+   "osam"
+  ],
+  "explanation": "Od 2006. Pluton se smatra patuljastim planetom.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove Zemljin prirodni satelit?",
+  "answers": [
+   "Mjesec"
+  ],
+  "explanation": "Mjesec obiđe Zemlju za oko 27 dana.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji organ pumpa krv kroz tijelo?",
+  "answers": [
+   "srce"
+  ],
+  "explanation": "Srce je mišić.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove životinja koja se hrani samo biljkama?",
+  "answers": [
+   "biljojed",
+   "biljožder"
+  ],
+  "explanation": "Životinja koja jede druge životinje je mesojed.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je najveći kontinent?",
+  "answers": [
+   "Azija"
+  ],
+  "explanation": "Azija je najveća i po površini i po broju stanovnika.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je najveći ocean?",
+  "answers": [
+   "Tihi ocean",
+   "Tihi",
+   "Pacifik"
+  ],
+  "explanation": "Tihi ocean je veći od svih kopna zajedno.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove zamišljena crta koja dijeli Zemlju na sjevernu i južnu polutku?",
+  "answers": [
+   "ekvator",
+   "polutnik"
+  ],
+  "explanation": "Ekvator je dug oko 40 000 km.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kolika je geografska širina ekvatora (u stupnjevima)?",
+  "answers": [
+   "0",
+   "0°"
+  ],
+  "explanation": "Od ekvatora se širina mjeri prema polovima do 90°.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove umanjeni prikaz Zemljine površine na ravnoj plohi?",
+  "answers": [
+   "geografska karta",
+   "karta",
+   "zemljovid"
+  ],
+  "explanation": "Prikaz na kugli zove se globus.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove omjer udaljenosti na karti i u stvarnosti?",
+  "answers": [
+   "mjerilo"
+  ],
+  "explanation": "Npr. 1 : 100 000.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je strana svijeta suprotna istoku?",
+  "answers": [
+   "zapad"
+  ],
+  "explanation": "Sunce izlazi na istoku, a zalazi na zapadu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Za koliko se sati Zemlja jednom okrene oko svoje osi (približno)?",
+  "answers": [
+   "24"
+  ],
+  "explanation": "Okretanje oko osi zove se rotacija i uzrokuje dan i noć.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Za koliko dana Zemlja obiđe Sunce (približno)?",
+  "answers": [
+   "365"
+  ],
+  "explanation": "Svake četvrte godine dodaje se jedan dan (prijestupna godina).",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove gibanje Zemlje oko Sunca?",
+  "answers": [
+   "revolucija",
+   "obilaženje"
+  ],
+  "explanation": "Revolucija i nagib osi uzrokuju godišnja doba.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove instrument za određivanje strana svijeta?",
+  "answers": [
+   "kompas"
+  ],
+  "explanation": "Magnetna igla pokazuje prema sjeveru.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojom se bojom na reljefnoj karti obično prikazuju nizine?",
+  "answers": [
+   "zelenom",
+   "zelena"
+  ],
+  "explanation": "Uzvisine se prikazuju žutom i smeđom.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove razdoblje ljudske prošlosti prije pojave pisma?",
+  "answers": [
+   "prapovijest"
+  ],
+  "explanation": "Povijest počinje pojavom pisma.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove najstarije i najdulje razdoblje prapovijesti?",
+  "answers": [
+   "starije kameno doba",
+   "paleolitik"
+  ],
+  "explanation": "Ljudi su tada bili lovci i sakupljači.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Uz koju je rijeku nastala staroegipatska država?",
+  "answers": [
+   "Nil"
+  ],
+  "explanation": "Poplave Nila donosile su plodni mulj.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako su se zvali staroegipatski vladari?",
+  "answers": [
+   "faraoni",
+   "faraon"
+  ],
+  "explanation": "Egipćani su ih smatrali božanstvima.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove pismo starih Egipćana?",
+  "answers": [
+   "hijeroglifi",
+   "hijeroglifsko pismo"
+  ],
+  "explanation": "Odgonetnuto je pomoću kamena iz Rosette.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove pismo koje su razvili Sumerani u Mezopotamiji?",
+  "answers": [
+   "klinasto pismo",
+   "klinopis"
+  ],
+  "explanation": "Znakovi su se utiskivali u glinene pločice.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Između kojih dviju rijeka leži Mezopotamija?",
+  "answers": [
+   "Eufrata i Tigrisa",
+   "Eufrat i Tigris",
+   "Tigris i Eufrat",
+   "Tigrisa i Eufrata"
+  ],
+  "explanation": "Mezopotamija znači „zemlja između rijeka”.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "U kojem su se grčkom mjestu održavale antičke olimpijske igre?",
+  "answers": [
+   "Olimpija",
+   "Olimpiji"
+  ],
+  "explanation": "Održavale su se u čast Zeusa.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove starogrčki grad-država?",
+  "answers": [
+   "polis"
+  ],
+  "explanation": "Najpoznatiji poleis bili su Atena i Sparta.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "U kojem je grčkom gradu nastala demokracija?",
+  "answers": [
+   "Atena",
+   "Ateni"
+  ],
+  "explanation": "Demokracija znači „vladavina naroda”.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je bio prvi rimski car?",
+  "answers": [
+   "August",
+   "Oktavijan",
+   "Oktavijan August"
+  ],
+  "explanation": "Vladao je od 27. pr. Kr. do 14. godine.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je godine prema predaji osnovan Rim?",
+  "answers": [
+   "753. pr. Kr.",
+   "753 pr. Kr.",
+   "753"
+  ],
+  "explanation": "Prema legendi osnovao ga je Romul.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zvao rimski grad pokraj današnjeg Splita?",
+  "answers": [
+   "Salona"
+  ],
+  "explanation": "Bio je glavni grad rimske provincije Dalmacije.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se na engleskom kaže „mačka”?",
+  "answers": [
+   "cat"
+  ],
+  "explanation": "Množina je cats.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the plural of “child”?",
+  "answers": [
+   "children"
+  ],
+  "explanation": "Child – children je nepravilna množina.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the past simple of “go”?",
+  "answers": [
+   "went"
+  ],
+  "explanation": "Go – went – gone.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Which day comes after Monday?",
+  "answers": [
+   "Tuesday"
+  ],
+  "explanation": "Monday, Tuesday, Wednesday…",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the opposite of “big”?",
+  "answers": [
+   "small",
+   "little"
+  ],
+  "explanation": "Big – small.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se na engleskom kaže „crven”?",
+  "answers": [
+   "red"
+  ],
+  "explanation": "Boje: red, blue, green, yellow…",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the plural of “mouse”?",
+  "answers": [
+   "mice"
+  ],
+  "explanation": "Mouse – mice je nepravilna množina.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Complete the sentence: “She ___ a teacher.”",
+  "answers": [
+   "is"
+  ],
+  "explanation": "I am, you are, he/she/it is.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the third month of the year?",
+  "answers": [
+   "March"
+  ],
+  "explanation": "January, February, March…",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "How many days are there in a week?",
+  "answers": [
+   "seven",
+   "7"
+  ],
+  "explanation": "Monday to Sunday.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the past simple of “eat”?",
+  "answers": [
+   "ate"
+  ],
+  "explanation": "Eat – ate – eaten.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se na engleskom kaže „knjižnica”?",
+  "answers": [
+   "library"
+  ],
+  "explanation": "Pazi: bookshop je knjižara.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 2/7 + 3/7?",
+  "answers": [
+   "5/7"
+  ],
+  "explanation": "Razlomci s istim nazivnikom zbrajaju se tako da se zbroje brojnici.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 10 000 : 100?",
+  "answers": [
+   "100"
+  ],
+  "explanation": "Dijeljenjem sa 100 brišu se dvije nule.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko minuta imaju 3 sata?",
+  "answers": [
+   "180"
+  ],
+  "explanation": "3 · 60 = 180.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove pisac pjesama?",
+  "answers": [
+   "pjesnik",
+   "pjesnikinja"
+  ],
+  "explanation": "Pisac proze zove se prozaik ili pripovjedač.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojega je roda imenica „stol”?",
+  "answers": [
+   "muškoga",
+   "muškog",
+   "muški",
+   "muški rod"
+  ],
+  "explanation": "Imenice koje završavaju na suglasnik najčešće su muškoga roda.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko nogu ima kukac?",
+  "answers": [
+   "6",
+   "šest"
+  ],
+  "explanation": "Pauci nisu kukci: imaju osam nogu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove meridijan od 0° geografske dužine?",
+  "answers": [
+   "početni meridijan",
+   "nulti meridijan",
+   "griniški meridijan",
+   "Greenwich"
+  ],
+  "explanation": "Prolazi kroz Greenwich kraj Londona.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je grčki pjesnik prema predaji autor „Ilijade” i „Odiseje”?",
+  "answers": [
+   "Homer"
+  ],
+  "explanation": "„Ilijada” opisuje Trojanski rat.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "U kojem se hrvatskom gradu nalazi palača rimskog cara Dioklecijana?",
+  "answers": [
+   "Split",
+   "Splitu"
+  ],
+  "explanation": "Palača je sagrađena oko 300. godine.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What colour do you get when you mix blue and yellow?",
+  "answers": [
+   "green"
+  ],
+  "explanation": "Blue + yellow = green.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "5"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 1/2 + 1/3?",
+  "answers": [
+   "5/6"
+  ],
+  "explanation": "3/6 + 2/6 = 5/6.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 3/4 − 1/2?",
+  "answers": [
+   "1/4",
+   "0,25"
+  ],
+  "explanation": "3/4 − 2/4 = 1/4.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 2/3 · 3/5?",
+  "answers": [
+   "2/5",
+   "0,4"
+  ],
+  "explanation": "6/15 = 2/5.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 3/4 : 3/8?",
+  "answers": [
+   "2"
+  ],
+  "explanation": "3/4 · 8/3 = 2.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 0,25 · 0,4?",
+  "answers": [
+   "0,1"
+  ],
+  "explanation": "25 · 4 = 100; faktori zajedno imaju tri decimalna mjesta: 0,100 = 0,1.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 4,8 : 0,6?",
+  "answers": [
+   "8"
+  ],
+  "explanation": "48 : 6 = 8.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se razlomak 3/8 piše kao decimalni broj?",
+  "answers": [
+   "0,375"
+  ],
+  "explanation": "3 : 8 = 0,375.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je −5 + 8?",
+  "answers": [
+   "3"
+  ],
+  "explanation": "Od −5 pomaknemo se za 8 udesno na brojevnom pravcu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je −3 − 4?",
+  "answers": [
+   "−7"
+  ],
+  "explanation": "−3 + (−4) = −7.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je (−6) · (−3)?",
+  "answers": [
+   "18"
+  ],
+  "explanation": "Umnožak dvaju negativnih brojeva je pozitivan.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je −24 : 6?",
+  "answers": [
+   "−4"
+  ],
+  "explanation": "Negativan broj podijeljen pozitivnim daje negativan broj.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je broj suprotan broju −9?",
+  "answers": [
+   "9"
+  ],
+  "explanation": "Suprotni brojevi jednako su udaljeni od nule.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je |−12|?",
+  "answers": [
+   "12"
+  ],
+  "explanation": "Apsolutna vrijednost je udaljenost broja od nule.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je rješenje jednadžbe x + 7 = 15?",
+  "answers": [
+   "8",
+   "x = 8"
+  ],
+  "explanation": "x = 15 − 7 = 8.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je rješenje jednadžbe 3x = 27?",
+  "answers": [
+   "9",
+   "x = 9"
+  ],
+  "explanation": "x = 27 : 3 = 9.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je rješenje jednadžbe 2x − 5 = 11?",
+  "answers": [
+   "8",
+   "x = 8"
+  ],
+  "explanation": "2x = 16, x = 8.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliki je zbroj kutova u trokutu?",
+  "answers": [
+   "180",
+   "180°"
+  ],
+  "explanation": "Zbroj unutarnjih kutova svakog trokuta je 180°.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliki je zbroj kutova u četverokutu?",
+  "answers": [
+   "360",
+   "360°"
+  ],
+  "explanation": "Dijagonala dijeli četverokut na dva trokuta: 2 · 180°.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove trokut kojemu su sve stranice jednake duljine?",
+  "answers": [
+   "jednakostraničan",
+   "jednakostranični"
+  ],
+  "explanation": "Svi su mu kutovi po 60°.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove trokut koji ima jedan pravi kut?",
+  "answers": [
+   "pravokutan",
+   "pravokutni"
+  ],
+  "explanation": "Stranice uz pravi kut zovu se katete.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kolika je površina pravokutnika sa stranicama 7 cm i 4 cm (u cm²)?",
+  "answers": [
+   "28",
+   "28 cm²"
+  ],
+  "explanation": "P = a · b = 28 cm².",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kolika je površina trokuta s osnovicom 8 cm i visinom 5 cm (u cm²)?",
+  "answers": [
+   "20",
+   "20 cm²"
+  ],
+  "explanation": "P = a · v / 2 = 40 / 2 = 20 cm².",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kolika je površina paralelograma s osnovicom 9 cm i visinom 4 cm (u cm²)?",
+  "answers": [
+   "36",
+   "36 cm²"
+  ],
+  "explanation": "P = a · v = 36 cm².",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko kvadratnih centimetara ima 1 dm²?",
+  "answers": [
+   "100"
+  ],
+  "explanation": "1 dm = 10 cm, pa je 1 dm² = 10 · 10 cm².",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove četverokut kojemu su svi kutovi pravi, a susjedne stranice različite duljine?",
+  "answers": [
+   "pravokutnik"
+  ],
+  "explanation": "Ako su sve stranice jednake, to je kvadrat.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je vrsta riječi „on”?",
+  "answers": [
+   "zamjenica",
+   "osobna zamjenica"
+  ],
+  "explanation": "Osobne zamjenice zamjenjuju imenice.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je vrsta riječi „sutra”?",
+  "answers": [
+   "prilog",
+   "prilog vremena"
+  ],
+  "explanation": "Prilozi kazuju vrijeme, mjesto, način ili količinu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je vrsta riječi „ispod”?",
+  "answers": [
+   "prijedlog"
+  ],
+  "explanation": "Prijedlozi stoje uz imenice i zamjenice.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je vrsta riječi „i” u izrazu „Ana i Marko”?",
+  "answers": [
+   "veznik"
+  ],
+  "explanation": "Veznici povezuju riječi i rečenice.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je vrsta broja „treći”?",
+  "answers": [
+   "redni",
+   "redni broj"
+  ],
+  "explanation": "Redni brojevi kazuju redoslijed.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je vrsta broja „tri”?",
+  "answers": [
+   "glavni",
+   "glavni broj"
+  ],
+  "explanation": "Glavni brojevi kazuju količinu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako glasi komparativ pridjeva „dobar”?",
+  "answers": [
+   "bolji"
+  ],
+  "explanation": "Dobar – bolji – najbolji.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako glasi superlativ pridjeva „velik”?",
+  "answers": [
+   "najveći"
+  ],
+  "explanation": "Velik – veći – najveći.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako glasi imperativ glagola „pisati” za 2. lice jednine?",
+  "answers": [
+   "piši"
+  ],
+  "explanation": "Imperativ izriče zapovijed ili molbu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove govor kojim se tuđe riječi prenose točno onako kako su izgovorene?",
+  "answers": [
+   "upravni govor",
+   "upravni",
+   "izravni govor"
+  ],
+  "explanation": "Piše se u navodnicima; prepričani govor je neupravni.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove dio rečenice koji kazuje što subjekt radi?",
+  "answers": [
+   "predikat"
+  ],
+  "explanation": "Predikat je najčešće glagol.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove dio rečenice koji kazuje tko vrši radnju?",
+  "answers": [
+   "subjekt"
+  ],
+  "explanation": "Subjekt je najčešće u nominativu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove književna vrsta u kojoj pisac opisuje svoje putovanje?",
+  "answers": [
+   "putopis"
+  ],
+  "explanation": "Poznati su Matoševi putopisi.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove priča o svetcima ili čudesnim događajima vezanima uz stvarna mjesta ili osobe?",
+  "answers": [
+   "legenda"
+  ],
+  "explanation": "Legende su često vezane uz crkve i gradove.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je napisao „Malog princa”?",
+  "answers": [
+   "Antoine de Saint-Exupéry",
+   "Saint-Exupéry",
+   "Exupéry"
+  ],
+  "explanation": "Knjiga je objavljena 1943.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je napisao roman „Junaci Pavlove ulice”?",
+  "answers": [
+   "Ferenc Molnár",
+   "Molnár"
+  ],
+  "explanation": "Radnja se odvija u Budimpešti.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je napisao „Tajni dnevnik Adriana Molea”?",
+  "answers": [
+   "Sue Townsend",
+   "Townsend"
+  ],
+  "explanation": "Adrian u dnevnik piše o svojim tinejdžerskim brigama.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove stilsko sredstvo u kojem se dva pojma uspoređuju riječju „kao”?",
+  "answers": [
+   "usporedba",
+   "poredba"
+  ],
+  "explanation": "Npr. „hrabar kao lav”.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove stilsko sredstvo pretjerivanja?",
+  "answers": [
+   "hiperbola"
+  ],
+  "explanation": "Npr. „Rekao sam ti tisuću puta!”",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zovu riječi istoga ili sličnoga značenja?",
+  "answers": [
+   "sinonimi",
+   "sinonim",
+   "istoznačnice",
+   "bliskoznačnice"
+  ],
+  "explanation": "Npr. „lijep – krasan”.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "question": "Koja je riječ pravilno napisana?",
+  "answers": [
+   "dijete",
+   "djete",
+   "dite"
+  ],
+  "correct": 0,
+  "explanation": "Dijete ima dugi slog, pa se piše ije.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove lirska pjesma koja opisuje prirodu?",
+  "answers": [
+   "pejzažna pjesma",
+   "pejzažna"
+  ],
+  "explanation": "Lirske pjesme izražavaju osjećaje i doživljaje.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove zeleni pigment u biljkama?",
+  "answers": [
+   "klorofil"
+  ],
+  "explanation": "Klorofil upija svjetlost potrebnu za fotosintezu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji dio cvijeta stvara pelud?",
+  "answers": [
+   "prašnik",
+   "prašnici"
+  ],
+  "explanation": "Ženski dio cvijeta je tučak.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove prijenos peluda s prašnika na njušku tučka?",
+  "answers": [
+   "oprašivanje"
+  ],
+  "explanation": "Oprašuju vjetar, kukci i drugi.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove skupina jedinki iste vrste koje žive na istom području?",
+  "answers": [
+   "populacija"
+  ],
+  "explanation": "Više populacija čini životnu zajednicu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove životinja koja se hrani i biljkama i životinjama?",
+  "answers": [
+   "svejed",
+   "svejedi"
+  ],
+  "explanation": "Primjer je medvjed.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove plinoviti omotač oko Zemlje?",
+  "answers": [
+   "atmosfera"
+  ],
+  "explanation": "Atmosfera nas štiti od štetnog zračenja.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji plin čini najveći dio zraka?",
+  "answers": [
+   "dušik"
+  ],
+  "explanation": "Dušika ima oko 78 %, a kisika oko 21 %.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove smjesa šećera otopljenog u vodi?",
+  "answers": [
+   "otopina"
+  ],
+  "explanation": "Tvar koja se otapa je otopljena tvar, a voda otapalo.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojim se postupkom pijesak odvaja od vode?",
+  "answers": [
+   "filtriranje",
+   "filtracija",
+   "cijeđenje"
+  ],
+  "explanation": "Pijesak ostaje na filtar-papiru.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove tijelo koje privlači željezne predmete?",
+  "answers": [
+   "magnet"
+  ],
+  "explanation": "Magnet ima sjeverni i južni pol.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je osnovna mjerna jedinica za masu?",
+  "answers": [
+   "kilogram",
+   "kg"
+  ],
+  "explanation": "1 kg = 1000 g.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zovu krvne žile koje odvode krv od srca?",
+  "answers": [
+   "arterije",
+   "arterija",
+   "žile kucavice"
+  ],
+  "explanation": "Krv u srce dovode vene.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "U kojem se organu odvija izmjena plinova pri disanju?",
+  "answers": [
+   "pluća",
+   "plućima",
+   "u plućima"
+  ],
+  "explanation": "Kisik ulazi u krv, a ugljikov dioksid izlazi.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove razgradnja hrane u tijelu na sastojke koje tijelo može upiti?",
+  "answers": [
+   "probava"
+  ],
+  "explanation": "Probava počinje već u ustima.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove sloj tla u kojem je najviše humusa?",
+  "answers": [
+   "humusni sloj",
+   "površinski sloj",
+   "oranični sloj"
+  ],
+  "explanation": "Humus nastaje raspadanjem biljnih i životinjskih ostataka.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je najviši vrh Hrvatske?",
+  "answers": [
+   "Dinara",
+   "Sinjal",
+   "Dinara (Sinjal)"
+  ],
+  "explanation": "Vrh Dinara (Sinjal) visok je 1831 m.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je najdulja rijeka u Hrvatskoj?",
+  "answers": [
+   "Sava"
+  ],
+  "explanation": "Sava teče i kroz Zagreb.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Na koje more izlazi Hrvatska?",
+  "answers": [
+   "Jadransko more",
+   "Jadransko",
+   "Jadran"
+  ],
+  "explanation": "Jadran je dio Sredozemnog mora.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je najveći nacionalni park u Hrvatskoj?",
+  "answers": [
+   "Plitvička jezera",
+   "Plitvice"
+  ],
+  "explanation": "Plitvice su na UNESCO-ovu popisu svjetske baštine od 1979.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove podzemna šupljina nastala otapanjem vapnenca?",
+  "answers": [
+   "špilja",
+   "pećina"
+  ],
+  "explanation": "Vodoravne su špilje, a okomite jame.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove hladan vjetar koji na mahove puše s kopna prema moru na Jadranu?",
+  "answers": [
+   "bura"
+  ],
+  "explanation": "Najjača je pod Velebitom.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove topao i vlažan vjetar koji puše s juga na Jadranu?",
+  "answers": [
+   "jugo"
+  ],
+  "explanation": "Jugo često donosi kišu i visoke valove.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove poluotok na kojem su Pula i Rovinj?",
+  "answers": [
+   "Istra"
+  ],
+  "explanation": "Istra je najveći hrvatski poluotok.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja rijeka teče kroz Zagreb?",
+  "answers": [
+   "Sava"
+  ],
+  "explanation": "Zagreb leži između Medvednice i Save.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je najveće prirodno jezero u Hrvatskoj?",
+  "answers": [
+   "Vransko jezero",
+   "Vransko"
+  ],
+  "explanation": "Nalazi se između Biograda na Moru i Pakoštana.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove klima uz Jadransko more?",
+  "answers": [
+   "sredozemna",
+   "mediteranska",
+   "sredozemna klima"
+  ],
+  "explanation": "Ljeta su vruća i suha, a zime blage i kišovite.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je najdulja rijeka u Europi?",
+  "answers": [
+   "Volga"
+  ],
+  "explanation": "Volga teče kroz Rusiju i ulijeva se u Kaspijsko jezero.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je glavni grad Austrije?",
+  "answers": [
+   "Beč"
+  ],
+  "explanation": "Kroz Beč teče Dunav.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je godine prestalo postojati Zapadno Rimsko Carstvo?",
+  "answers": [
+   "476.",
+   "476"
+  ],
+  "explanation": "Tom se godinom završava stari vijek.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se naziva Istočno Rimsko Carstvo?",
+  "answers": [
+   "Bizant",
+   "Bizantsko Carstvo"
+  ],
+  "explanation": "Glavni grad bio je Carigrad.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je franački vladar 800. godine okrunjen za cara?",
+  "answers": [
+   "Karlo Veliki"
+  ],
+  "explanation": "Okrunio ga je papa Lav III. u Rimu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove srednjovjekovni društveni sustav utemeljen na odnosu seniora i vazala?",
+  "answers": [
+   "feudalizam"
+  ],
+  "explanation": "Vazal je od seniora dobivao zemlju (feud).",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je bio prvi hrvatski kralj?",
+  "answers": [
+   "Tomislav",
+   "kralj Tomislav"
+  ],
+  "explanation": "Prema predaji okrunjen je 925. godine.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je godine prema predaji okrunjen kralj Tomislav?",
+  "answers": [
+   "925.",
+   "925"
+  ],
+  "explanation": "Prije toga bio je knez.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove kamena ploča s glagoljskim natpisom iz Jurandvora na otoku Krku?",
+  "answers": [
+   "Bašćanska ploča",
+   "Bašćanska"
+  ],
+  "explanation": "Nastala je oko 1100. godine.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojim je pismom napisana Bašćanska ploča?",
+  "answers": [
+   "glagoljicom",
+   "glagoljica"
+  ],
+  "explanation": "Glagoljica je najstarije slavensko pismo.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove ugovor iz 1102. kojim je Hrvatska ušla u zajednicu s Ugarskom?",
+  "answers": [
+   "Pacta conventa"
+  ],
+  "explanation": "Odtada su Hrvatska i Ugarska imale zajedničkog kralja.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zovu vojni pohodi kršćana u Svetu zemlju?",
+  "answers": [
+   "križarski ratovi",
+   "križarski pohodi"
+  ],
+  "explanation": "Prvi je započeo 1096.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je hrvatski kralj Jadran nazvao „našim morem”?",
+  "answers": [
+   "Petar Krešimir IV.",
+   "Petar Krešimir",
+   "Krešimir"
+  ],
+  "explanation": "Vladao je od 1058. do 1074.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojega je hrvatskog kralja u Solinu okrunio izaslanik pape Grgura VII.?",
+  "answers": [
+   "Zvonimir",
+   "Dmitar Zvonimir"
+  ],
+  "explanation": "Zvonimir je bio papin saveznik i vazal.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zvala bolest koja je sredinom 14. st. pomorila trećinu Europljana?",
+  "answers": [
+   "kuga",
+   "crna smrt"
+  ],
+  "explanation": "Širili su je buhe i štakori.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the past simple of “see”?",
+  "answers": [
+   "saw"
+  ],
+  "explanation": "See – saw – seen.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the past simple of “write”?",
+  "answers": [
+   "wrote"
+  ],
+  "explanation": "Write – wrote – written.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the comparative of “good”?",
+  "answers": [
+   "better"
+  ],
+  "explanation": "Good – better – the best.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the superlative of “big”?",
+  "answers": [
+   "the biggest",
+   "biggest"
+  ],
+  "explanation": "Big – bigger – the biggest.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Complete the sentence: “I ___ playing football now.”",
+  "answers": [
+   "am"
+  ],
+  "explanation": "Present continuous: I am playing.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the plural of “tooth”?",
+  "answers": [
+   "teeth"
+  ],
+  "explanation": "Tooth – teeth, foot – feet.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the opposite of “early”?",
+  "answers": [
+   "late"
+  ],
+  "explanation": "Early – late.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se na engleskom kaže „rođendan”?",
+  "answers": [
+   "birthday"
+  ],
+  "explanation": "Happy birthday!",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "question": "Which word is a fruit?",
+  "answers": [
+   "banana",
+   "carrot",
+   "potato"
+  ],
+  "correct": 0,
+  "explanation": "Carrot (mrkva) i potato (krumpir) su povrće.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Complete the sentence: “There ___ two cats in the garden.”",
+  "answers": [
+   "are"
+  ],
+  "explanation": "There is + jednina, there are + množina.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the past simple of “buy”?",
+  "answers": [
+   "bought"
+  ],
+  "explanation": "Buy – bought – bought.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se na engleskom kaže „medicinska sestra”?",
+  "answers": [
+   "nurse"
+  ],
+  "explanation": "Liječnik je doctor.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 2,4 + (−3,6)?",
+  "answers": [
+   "−1,2"
+  ],
+  "explanation": "3,6 − 2,4 = 1,2, a predznak je negativan jer je −3,6 po apsolutnoj vrijednosti veći.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je recipročna vrijednost broja 3/7?",
+  "answers": [
+   "7/3"
+  ],
+  "explanation": "Umnožak broja i njegove recipročne vrijednosti je 1.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako glasi vokativ imenice „prijatelj”?",
+  "answers": [
+   "prijatelju"
+  ],
+  "explanation": "Vokativ služi za dozivanje: „Prijatelju, dođi!”",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je vrsta zamjenice „moj”?",
+  "answers": [
+   "posvojna",
+   "posvojna zamjenica"
+  ],
+  "explanation": "Posvojne zamjenice kazuju čije je nešto.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove dio stanice u kojem je nasljedna uputa?",
+  "answers": [
+   "jezgra",
+   "stanična jezgra"
+  ],
+  "explanation": "Jezgra upravlja radom stanice.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove planina iznad Zagreba?",
+  "answers": [
+   "Medvednica",
+   "Zagrebačka gora",
+   "Sljeme"
+  ],
+  "explanation": "Najviši vrh Medvednice je Sljeme (1033 m).",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove hrvatski zakonik iz 1288. pisan glagoljicom?",
+  "answers": [
+   "Vinodolski zakonik",
+   "Vinodolski"
+  ],
+  "explanation": "Jedan je od najstarijih pravnih spomenika na hrvatskom jeziku.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je godine Kristofor Kolumbo stigao u Ameriku?",
+  "answers": [
+   "1492.",
+   "1492"
+  ],
+  "explanation": "Tim se događajem često označava kraj srednjeg vijeka.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove živo biće koje samo proizvodi hranu (npr. biljka) u hranidbenom lancu?",
+  "answers": [
+   "proizvođač",
+   "proizvođači"
+  ],
+  "explanation": "Životinje su potrošači.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pri",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the past simple of “take”?",
+  "answers": [
+   "took"
+  ],
+  "explanation": "Take – took – taken.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "6"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 20 % od 150?",
+  "answers": [
+   "30"
+  ],
+  "explanation": "0,2 · 150 = 30.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 15 % od 80?",
+  "answers": [
+   "12"
+  ],
+  "explanation": "0,15 · 80 = 12.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Cijena od 200 € snižena je za 10 %. Kolika je nova cijena (u eurima)?",
+  "answers": [
+   "180",
+   "180 €"
+  ],
+  "explanation": "10 % od 200 je 20, a 200 − 20 = 180.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 0,6 izraženo u postocima?",
+  "answers": [
+   "60 %",
+   "60"
+  ],
+  "explanation": "0,6 = 60/100 = 60 %.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tri bilježnice stoje 6 €. Koliko eura stoji sedam takvih bilježnica?",
+  "answers": [
+   "14",
+   "14 €"
+  ],
+  "explanation": "Jedna stoji 2 €, a 7 · 2 = 14 (proporcionalnost).",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Četiri radnika obave posao za 6 dana. Za koliko dana isti posao obave osam radnika?",
+  "answers": [
+   "3"
+  ],
+  "explanation": "Dvostruko više radnika treba upola manje dana (obrnuta proporcionalnost).",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako glasi omjer 12 : 18 skraćen do kraja?",
+  "answers": [
+   "2 : 3",
+   "2:3"
+  ],
+  "explanation": "Oba broja dijelimo sa 6.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je −2/3 + 1/6?",
+  "answers": [
+   "−1/2",
+   "−0,5"
+  ],
+  "explanation": "−4/6 + 1/6 = −3/6 = −1/2.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je (−3/4) · (−8/9)?",
+  "answers": [
+   "2/3"
+  ],
+  "explanation": "24/36 = 2/3; umnožak dvaju negativnih brojeva je pozitivan.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je recipročna vrijednost broja −5?",
+  "answers": [
+   "−1/5",
+   "−0,2"
+  ],
+  "explanation": "−5 · (−1/5) = 1.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je rješenje jednadžbe 3(x − 2) = 12?",
+  "answers": [
+   "6",
+   "x = 6"
+  ],
+  "explanation": "x − 2 = 4, pa je x = 6.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je rješenje jednadžbe x/4 + 1 = 3?",
+  "answers": [
+   "8",
+   "x = 8"
+  ],
+  "explanation": "x/4 = 2, pa je x = 8.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Ako je y = 3x, koliko je y za x = 4?",
+  "answers": [
+   "12"
+  ],
+  "explanation": "y = 3 · 4 = 12.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "U kojem kvadrantu koordinatnog sustava leži točka (−2, 5)?",
+  "answers": [
+   "u drugom",
+   "drugom",
+   "drugi",
+   "II"
+  ],
+  "explanation": "x je negativan, a y pozitivan.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje su koordinate ishodišta koordinatnog sustava?",
+  "answers": [
+   "(0, 0)",
+   "(0,0)",
+   "0, 0"
+  ],
+  "explanation": "Ishodište je sjecište osi x i y.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliki je zbroj unutarnjih kutova peterokuta?",
+  "answers": [
+   "540",
+   "540°"
+  ],
+  "explanation": "(5 − 2) · 180° = 540°.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko dijagonala ima četverokut?",
+  "answers": [
+   "2",
+   "dvije"
+  ],
+  "explanation": "Iz svakog vrha ide jedna dijagonala, a svaka spaja dva vrha.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko iznosi svaki unutarnji kut pravilnog šesterokuta?",
+  "answers": [
+   "120",
+   "120°"
+  ],
+  "explanation": "720° : 6 = 120°.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove trokut kojemu su dvije stranice jednake duljine?",
+  "answers": [
+   "jednakokračan",
+   "jednakokračni"
+  ],
+  "explanation": "Jednake stranice zovu se krakovi, a treća osnovica.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove dužina koja spaja dvije točke kružnice i prolazi njezinim središtem?",
+  "answers": [
+   "promjer"
+  ],
+  "explanation": "Promjer je dvostruko dulji od polumjera.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliki je opseg kruga polumjera 5 cm (izrazi s π)?",
+  "answers": [
+   "10π",
+   "10π cm"
+  ],
+  "explanation": "o = 2rπ = 10π cm.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kolika je površina kruga polumjera 4 cm (izrazi s π)?",
+  "answers": [
+   "16π",
+   "16π cm²"
+  ],
+  "explanation": "P = r²π = 16π cm².",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je glagolsko vrijeme „dođoh”?",
+  "answers": [
+   "aorist"
+  ],
+  "explanation": "Aorist izriče prošlu svršenu radnju.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je glagolsko vrijeme „bijah”?",
+  "answers": [
+   "imperfekt"
+  ],
+  "explanation": "Imperfekt izriče prošlu nesvršenu radnju.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove glagolski oblik „čitajući”?",
+  "answers": [
+   "glagolski prilog sadašnji"
+  ],
+  "explanation": "Izriče radnju istodobnu s drugom radnjom.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove glagolski oblik „pročitavši”?",
+  "answers": [
+   "glagolski prilog prošli"
+  ],
+  "explanation": "Izriče radnju koja se dogodila prije druge radnje.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kakva je rečenica „Pada kiša i puše vjetar.”?",
+  "answers": [
+   "nezavisnosložena sastavna",
+   "nezavisnosložena",
+   "sastavna"
+  ],
+  "explanation": "Dvije su nezavisne surečenice povezane veznikom „i”.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zovu nezavisnosložene rečenice povezane veznikom „ali”?",
+  "answers": [
+   "suprotne",
+   "suprotna",
+   "suprotne rečenice"
+  ],
+  "explanation": "Izriču suprotnost: „Htio sam doći, ali nisam mogao.”",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove ponavljanje iste riječi na početku stihova?",
+  "answers": [
+   "anafora"
+  ],
+  "explanation": "Ponavljanje na kraju stihova zove se epifora.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove stih od osam slogova?",
+  "answers": [
+   "osmerac"
+  ],
+  "explanation": "Osmerac je čest u narodnim lirskim pjesmama.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove stih od deset slogova?",
+  "answers": [
+   "deseterac"
+  ],
+  "explanation": "Deseterac je stih narodnih epskih pjesama.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je napisao „Pustolovine Toma Sawyera”?",
+  "answers": [
+   "Mark Twain",
+   "Twain"
+  ],
+  "explanation": "Radnja se odvija uz rijeku Mississippi.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je napisao roman „Oliver Twist”?",
+  "answers": [
+   "Charles Dickens",
+   "Dickens"
+  ],
+  "explanation": "Roman prikazuje život siromašnih u Londonu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je napisao „Hobita”?",
+  "answers": [
+   "J. R. R. Tolkien",
+   "Tolkien",
+   "J.R.R. Tolkien"
+  ],
+  "explanation": "Glavni lik je Bilbo Baggins.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove književni rod namijenjen izvođenju na pozornici?",
+  "answers": [
+   "drama"
+  ],
+  "explanation": "Ostala dva roda su lirika i epika.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove razgovor dvaju ili više likova u drami?",
+  "answers": [
+   "dijalog"
+  ],
+  "explanation": "Govor jednog lika samome sebi je monolog.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove govor jednoga lika samome sebi?",
+  "answers": [
+   "monolog"
+  ],
+  "explanation": "U drami monolog otkriva misli lika.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove riječ nastala spajanjem dviju riječi, poput „parobrod”?",
+  "answers": [
+   "složenica"
+  ],
+  "explanation": "Tvorba slaganjem.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zovu riječi istoga izraza, a različitoga značenja?",
+  "answers": [
+   "homonimi",
+   "homonim"
+  ],
+  "explanation": "Npr. „kosa” (na glavi) i „kosa” (alat).",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se piše kratica za „na primjer”?",
+  "answers": [
+   "npr."
+  ],
+  "explanation": "Ova se kratica piše s točkom na kraju.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove skupina stanica istoga oblika i uloge?",
+  "answers": [
+   "tkivo"
+  ],
+  "explanation": "Više tkiva čini organ.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja organela proizvodi energiju u stanici?",
+  "answers": [
+   "mitohondrij",
+   "mitohondriji"
+  ],
+  "explanation": "Zovu je „elektranom stanice”.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove ovojnica koja obavija svaku stanicu?",
+  "answers": [
+   "stanična membrana",
+   "membrana"
+  ],
+  "explanation": "Biljne stanice imaju i staničnu stijenku.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zovu organizmi građeni od samo jedne stanice?",
+  "answers": [
+   "jednostanični organizmi",
+   "jednostanični",
+   "jednostaničari"
+  ],
+  "explanation": "Primjeri su bakterije i papučica.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove dišni organ riba?",
+  "answers": [
+   "škrge"
+  ],
+  "explanation": "Škrgama uzimaju kisik otopljen u vodi.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove razvoj ličinke u odraslu jedinku, npr. punoglavca u žabu?",
+  "answers": [
+   "metamorfoza",
+   "preobrazba"
+  ],
+  "explanation": "Leptiri prolaze stadije gusjenice i kukuljice.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je najveća životinja na Zemlji?",
+  "answers": [
+   "plavi kit"
+  ],
+  "explanation": "Može biti dulji od 30 m.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove životna zajednica zajedno sa staništem?",
+  "answers": [
+   "ekosustav"
+  ],
+  "explanation": "Npr. šuma, livada ili jezero.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zovu cvjetnice kojima su sjemenke zatvorene u plodu?",
+  "answers": [
+   "kritosjemenjače",
+   "kritosjemenke"
+  ],
+  "explanation": "Golosjemenjače, poput bora, nemaju plod.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je uveo dvojno nazivlje vrsta (npr. Homo sapiens)?",
+  "answers": [
+   "Carl Linné",
+   "Linné",
+   "Linnaeus",
+   "Carl Linnaeus"
+  ],
+  "explanation": "Švedski prirodoslovac iz 18. stoljeća.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zovu životinje kojima tjelesna temperatura ovisi o okolini?",
+  "answers": [
+   "hladnokrvne",
+   "hladnokrvne životinje",
+   "poikilotermne"
+  ],
+  "explanation": "Takvi su gmazovi, vodozemci i ribe.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojoj skupini životinja pripadaju pauci?",
+  "answers": [
+   "paučnjaci",
+   "paučnjacima"
+  ],
+  "explanation": "Imaju osam nogu, za razliku od kukaca.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove najmanja čestica kemijskog elementa?",
+  "answers": [
+   "atom"
+  ],
+  "explanation": "Atom je građen od jezgre i elektronskog omotača.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je kemijski simbol kisika?",
+  "answers": [
+   "O"
+  ],
+  "explanation": "Od latinskog oxygenium.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je kemijski simbol ugljika?",
+  "answers": [
+   "C"
+  ],
+  "explanation": "Od latinskog carboneum.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je kemijska formula vode?",
+  "answers": [
+   "H₂O",
+   "H2O"
+  ],
+  "explanation": "Dva atoma vodika i jedan atom kisika.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove tvar građena od samo jedne vrste atoma?",
+  "answers": [
+   "element",
+   "kemijski element"
+  ],
+  "explanation": "Tvar od više vrsta atoma povezanih u čestice je spoj.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zovu pozitivno nabijene čestice u jezgri atoma?",
+  "answers": [
+   "protoni",
+   "proton"
+  ],
+  "explanation": "U jezgri su i neutroni, bez naboja.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zovu negativno nabijene čestice u omotaču atoma?",
+  "answers": [
+   "elektroni",
+   "elektron"
+  ],
+  "explanation": "Broj elektrona u atomu jednak je broju protona.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove tablica u kojoj su složeni svi kemijski elementi?",
+  "answers": [
+   "periodni sustav elemenata",
+   "periodni sustav"
+  ],
+  "explanation": "Elementi su poredani po broju protona.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je sastavio periodni sustav elemenata?",
+  "answers": [
+   "Dmitrij Mendeljejev",
+   "Mendeljejev"
+  ],
+  "explanation": "Objavio ga je 1869.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Je li otapanje šećera u vodi fizikalna ili kemijska promjena?",
+  "answers": [
+   "fizikalna",
+   "fizikalna promjena"
+  ],
+  "explanation": "Ne nastaje nova tvar: isparavanjem vode šećer se vraća.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove promjena pri kojoj nastaju nove tvari?",
+  "answers": [
+   "kemijska promjena",
+   "kemijska reakcija",
+   "kemijska"
+  ],
+  "explanation": "Primjer je gorenje drva.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove smjesa u kojoj se sastojci ne razlikuju ni pod povećalom?",
+  "answers": [
+   "homogena smjesa",
+   "homogena"
+  ],
+  "explanation": "Npr. otopina soli. U heterogenoj smjesi sastojci se vide.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je mjerna jedinica sile?",
+  "answers": [
+   "njutn",
+   "newton",
+   "N"
+  ],
+  "explanation": "Nazvana je po Isaacu Newtonu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojim se instrumentom mjeri sila?",
+  "answers": [
+   "dinamometar",
+   "dinamometrom"
+  ],
+  "explanation": "Radi na principu istezanja opruge.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kolika je težina tijela mase 5 kg (g ≈ 10 N/kg) u njutnima?",
+  "answers": [
+   "50",
+   "50 N"
+  ],
+  "explanation": "G = m · g = 5 · 10 = 50 N.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove sila kojom Zemlja privlači sva tijela?",
+  "answers": [
+   "sila teža",
+   "gravitacijska sila",
+   "gravitacija"
+  ],
+  "explanation": "Zbog nje tijela padaju prema tlu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove sila koja se opire gibanju tijela po podlozi?",
+  "answers": [
+   "trenje",
+   "sila trenja"
+  ],
+  "explanation": "Na glatkom ledu trenje je malo.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kolika je gustoća vode (u kg/m³)?",
+  "answers": [
+   "1000"
+  ],
+  "explanation": "1 litra vode ima masu 1 kg.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je mjerna jedinica tlaka?",
+  "answers": [
+   "paskal",
+   "Pa"
+  ],
+  "explanation": "1 Pa = 1 N/m².",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove gibanje pri kojem tijelo u jednakim vremenskim razmacima prelazi jednake putove?",
+  "answers": [
+   "jednoliko gibanje",
+   "jednoliko pravocrtno gibanje",
+   "jednoliko"
+  ],
+  "explanation": "Brzina mu je stalna.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Automobil vozi stalnom brzinom 60 km/h. Koliko kilometara prijeđe za 3 sata?",
+  "answers": [
+   "180",
+   "180 km"
+  ],
+  "explanation": "s = v · t = 60 · 3 = 180 km.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kolika je brzina tijela (u m/s) koje za 10 s prijeđe 50 m?",
+  "answers": [
+   "5",
+   "5 m/s"
+  ],
+  "explanation": "v = s / t = 50 / 10 = 5 m/s.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je mjerna jedinica rada i energije?",
+  "answers": [
+   "džul",
+   "joule",
+   "J"
+  ],
+  "explanation": "Nazvana je po Jamesu Jouleu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove energija koju tijelo ima zbog gibanja?",
+  "answers": [
+   "kinetička energija",
+   "kinetička"
+  ],
+  "explanation": "Energija zbog položaja je potencijalna.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je glavni grad Francuske?",
+  "answers": [
+   "Pariz"
+  ],
+  "explanation": "Kroz Pariz teče Seina.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je država Europske unije najmnogoljudnija?",
+  "answers": [
+   "Njemačka"
+  ],
+  "explanation": "Ima više od 80 milijuna stanovnika.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje planine na istoku dijele Europu od Azije?",
+  "answers": [
+   "Ural"
+  ],
+  "explanation": "Granica ide i rijekom Ural do Kaspijskog jezera.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je najveći europski otok?",
+  "answers": [
+   "Velika Britanija"
+  ],
+  "explanation": "Drugi po veličini je Island.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove tjesnac između Europe i Afrike?",
+  "answers": [
+   "Gibraltarski tjesnac",
+   "Gibraltar",
+   "Gibraltarska vrata"
+  ],
+  "explanation": "Spaja Sredozemno more s Atlantskim oceanom.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja rijeka teče kroz Pariz?",
+  "answers": [
+   "Seina",
+   "Sena"
+  ],
+  "explanation": "Ulijeva se u kanal La Manche.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je glavni grad Mađarske?",
+  "answers": [
+   "Budimpešta"
+  ],
+  "explanation": "Nastala je spajanjem Budima i Pešte.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je najviši vrh Alpa?",
+  "answers": [
+   "Mont Blanc"
+  ],
+  "explanation": "Visok je oko 4806 m.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja europska država ima oblik čizme?",
+  "answers": [
+   "Italija"
+  ],
+  "explanation": "Apeninski poluotok.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je glavni grad Slovenije?",
+  "answers": [
+   "Ljubljana"
+  ],
+  "explanation": "Kroz Ljubljanu teče Ljubljanica.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Čija je ekspedicija prva oplovila Zemlju?",
+  "answers": [
+   "Ferdinand Magellan",
+   "Magellan",
+   "Magellanova"
+  ],
+  "explanation": "Magellan je poginuo na putu, a plovidbu je 1522. završio Juan Sebastián Elcano.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je 1517. pokrenuo reformaciju?",
+  "answers": [
+   "Martin Luther",
+   "Luther"
+  ],
+  "explanation": "Objavio je 95 teza u Wittenbergu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je oko 1450. izumio tiskarski stroj s pomičnim slovima?",
+  "answers": [
+   "Johannes Gutenberg",
+   "Gutenberg"
+  ],
+  "explanation": "Prva velika tiskana knjiga bila je Biblija.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje se godine odigrala bitka na Mohačkom polju?",
+  "answers": [
+   "1526.",
+   "1526"
+  ],
+  "explanation": "U njoj je poginuo ugarsko-hrvatski kralj Ludovik II.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je hrvatski velikaš 1566. branio Siget od Osmanlija?",
+  "answers": [
+   "Nikola Šubić Zrinski",
+   "Zrinski",
+   "Nikola Zrinski"
+  ],
+  "explanation": "Poginuo je u proboju iz opkoljene utvrde.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje se godine odigrala bitka kod Siska u kojoj su Osmanlije poraženi?",
+  "answers": [
+   "1593.",
+   "1593"
+  ],
+  "explanation": "Bila je to prekretnica u obrani od Osmanlija.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje su godine pogubljeni Petar Zrinski i Fran Krsto Frankopan?",
+  "answers": [
+   "1671.",
+   "1671"
+  ],
+  "explanation": "Pogubljeni su 30. travnja 1671.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "U kojem su gradu pogubljeni Petar Zrinski i Fran Krsto Frankopan?",
+  "answers": [
+   "Bečko Novo Mjesto",
+   "Wiener Neustadt",
+   "Bečkom Novom Mjestu"
+  ],
+  "explanation": "Grad je južno od Beča.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je godine započela Francuska revolucija?",
+  "answers": [
+   "1789.",
+   "1789"
+  ],
+  "explanation": "Simbol početka je pad Bastille 14. srpnja.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako su se zvale francuske pokrajine pod Napoleonom koje su obuhvaćale i dio Hrvatske?",
+  "answers": [
+   "Ilirske pokrajine"
+  ],
+  "explanation": "Postojale su od 1809. do 1813.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je stroj pokrenuo industrijsku revoluciju?",
+  "answers": [
+   "parni stroj"
+  ],
+  "explanation": "Usavršio ga je James Watt.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Complete the sentence: “I have ___ (see) that film.”",
+  "answers": [
+   "seen"
+  ],
+  "explanation": "Present perfect: have + past participle.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the past simple of “think”?",
+  "answers": [
+   "thought"
+  ],
+  "explanation": "Think – thought – thought.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the past participle of “write”?",
+  "answers": [
+   "written"
+  ],
+  "explanation": "Write – wrote – written.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the comparative of “bad”?",
+  "answers": [
+   "worse"
+  ],
+  "explanation": "Bad – worse – the worst.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Complete the sentence: “If it rains, we ___ stay at home.”",
+  "answers": [
+   "will"
+  ],
+  "explanation": "First conditional: if + present, will + infinitive.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se na engleskom kaže „okoliš”?",
+  "answers": [
+   "environment"
+  ],
+  "explanation": "Npr. protect the environment.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the opposite of “cheap”?",
+  "answers": [
+   "expensive"
+  ],
+  "explanation": "Cheap – expensive.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Complete the sentence: “She has lived here ___ 2015.”",
+  "answers": [
+   "since"
+  ],
+  "explanation": "Since + točka u vremenu, for + razdoblje.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Complete the sentence: “He is good ___ maths.”",
+  "answers": [
+   "at"
+  ],
+  "explanation": "Good at something.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What do you call a person who writes books?",
+  "answers": [
+   "writer",
+   "author"
+  ],
+  "explanation": "Pisac – writer ili author.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "7"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je 13²?",
+  "answers": [
+   "169"
+  ],
+  "explanation": "13 · 13 = 169.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je √81?",
+  "answers": [
+   "9"
+  ],
+  "explanation": "9 · 9 = 81.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je √0,25?",
+  "answers": [
+   "0,5"
+  ],
+  "explanation": "0,5 · 0,5 = 0,25.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je (−4)²?",
+  "answers": [
+   "16"
+  ],
+  "explanation": "(−4) · (−4) = 16.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je √(9 · 16)?",
+  "answers": [
+   "12"
+  ],
+  "explanation": "√9 · √16 = 3 · 4 = 12.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Katete pravokutnog trokuta duge su 9 cm i 12 cm. Kolika je hipotenuza (u cm)?",
+  "answers": [
+   "15",
+   "15 cm"
+  ],
+  "explanation": "√(81 + 144) = √225 = 15.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Hipotenuza pravokutnog trokuta je 25 cm, a jedna kateta 7 cm. Kolika je druga kateta (u cm)?",
+  "answers": [
+   "24",
+   "24 cm"
+  ],
+  "explanation": "√(625 − 49) = √576 = 24.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "question": "Kolika je dijagonala kvadrata sa stranicom 1?",
+  "answers": [
+   "√2",
+   "2",
+   "1"
+  ],
+  "correct": 0,
+  "explanation": "d = √(1² + 1²) = √2 (Pitagorin poučak).",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "istina",
+  "question": "Broj √2 je racionalan broj.",
+  "correct": false,
+  "explanation": "√2 se ne može zapisati kao razlomak; to je iracionalan broj.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Čemu je jednako (a + b)²?",
+  "answers": [
+   "a² + 2ab + b²"
+  ],
+  "explanation": "Kvadrat zbroja.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je (x + 3)(x − 3)?",
+  "answers": [
+   "x² − 9"
+  ],
+  "explanation": "Razlika kvadrata: (a + b)(a − b) = a² − b².",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliki je koeficijent smjera pravca y = 2x − 5?",
+  "answers": [
+   "2"
+  ],
+  "explanation": "U y = ax + b koeficijent smjera je a.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliki je odsječak na osi y pravca y = −3x + 4?",
+  "answers": [
+   "4"
+  ],
+  "explanation": "Za x = 0 je y = 4.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je nultočka funkcije y = 2x − 8?",
+  "answers": [
+   "4",
+   "x = 4"
+  ],
+  "explanation": "2x − 8 = 0 ⇒ x = 4.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliki je x ako je x + y = 7 i x − y = 1?",
+  "answers": [
+   "4",
+   "x = 4"
+  ],
+  "explanation": "Zbrajanjem jednadžbi: 2x = 8.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliki je obujam kocke s bridom 4 cm (u cm³)?",
+  "answers": [
+   "64",
+   "64 cm³"
+  ],
+  "explanation": "V = a³ = 64 cm³.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliki je obujam kvadra s bridovima 3 cm, 4 cm i 5 cm (u cm³)?",
+  "answers": [
+   "60",
+   "60 cm³"
+  ],
+  "explanation": "V = a · b · c = 60 cm³.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliki je obujam valjka polumjera 3 cm i visine 10 cm (izrazi s π)?",
+  "answers": [
+   "90π",
+   "90π cm³"
+  ],
+  "explanation": "V = r²π · v = 9π · 10 = 90π cm³.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko je oplošje kocke s bridom 5 cm (u cm²)?",
+  "answers": [
+   "150",
+   "150 cm²"
+  ],
+  "explanation": "O = 6a² = 6 · 25 = 150 cm².",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko vrhova ima kocka?",
+  "answers": [
+   "8",
+   "osam"
+  ],
+  "explanation": "Kocka ima 8 vrhova, 12 bridova i 6 strana.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko bridova ima kocka?",
+  "answers": [
+   "12",
+   "dvanaest"
+  ],
+  "explanation": "Kocka ima 8 vrhova, 12 bridova i 6 strana.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Dva slična trokuta imaju omjer stranica 1 : 3. U kojem su omjeru njihove površine?",
+  "answers": [
+   "1 : 9",
+   "1:9",
+   "1/9"
+  ],
+  "explanation": "Površine su u omjeru kvadrata omjera stranica.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kolika je vjerojatnost da pri bacanju novčića padne pismo?",
+  "answers": [
+   "1/2",
+   "0,5"
+  ],
+  "explanation": "Dva su jednako moguća ishoda.",
+  "label": "🏫 Osnovna škola",
+  "subj": "mat",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kakva je rečenica „Kad dođeš, nazovi me.”?",
+  "answers": [
+   "zavisnosložena",
+   "zavisnosložena vremenska",
+   "vremenska"
+  ],
+  "explanation": "Zavisna surečenica „kad dođeš” kazuje vrijeme.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove zavisna surečenica uvedena veznikom „jer”?",
+  "answers": [
+   "uzročna",
+   "uzročna surečenica"
+  ],
+  "explanation": "Kazuje uzrok radnje glavne surečenice.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove zavisna surečenica uvedena veznikom „ako”?",
+  "answers": [
+   "pogodbena",
+   "pogodbena surečenica",
+   "uvjetna"
+  ],
+  "explanation": "Kazuje uvjet: „Ako budeš učio, uspjet ćeš.”",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja se glasovna promjena dogodila u obliku „vrapci” (od vrabac)?",
+  "answers": [
+   "jednačenje po zvučnosti",
+   "jednačenje suglasnika po zvučnosti"
+  ],
+  "explanation": "Zvučni b ispred bezvučnog c prelazi u bezvučni p.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja se glasovna promjena dogodila u vokativu „junače” (od junak)?",
+  "answers": [
+   "palatalizacija"
+  ],
+  "explanation": "K, g, h ispred e prelaze u č, ž, š.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja se glasovna promjena dogodila u obliku „ruci” (od ruka)?",
+  "answers": [
+   "sibilarizacija"
+  ],
+  "explanation": "K, g, h ispred i prelaze u c, z, s.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja se glasovna promjena dogodila u riječi „grožđe” (od grozd)?",
+  "answers": [
+   "jotacija"
+  ],
+  "explanation": "Spajanjem s j nastaje novi glas: zd + j → žđ.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Na kojem se narječju temelji hrvatski standardni jezik?",
+  "answers": [
+   "na štokavskom",
+   "štokavskom",
+   "štokavsko"
+  ],
+  "explanation": "Ostala narječja su kajkavsko i čakavsko.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove književni pravac 19. stoljeća koji nastoji vjerno prikazati stvarnost?",
+  "answers": [
+   "realizam"
+  ],
+  "explanation": "Prethodio mu je romantizam.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je napisao roman „Zlatarovo zlato”?",
+  "answers": [
+   "August Šenoa",
+   "Šenoa"
+  ],
+  "explanation": "Prvi hrvatski povijesni roman (1871.).",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je napisao spjev „Smrt Smail-age Čengića”?",
+  "answers": [
+   "Ivan Mažuranić",
+   "Mažuranić"
+  ],
+  "explanation": "Objavljen je 1846.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je napisao poemu „Jama”?",
+  "answers": [
+   "Ivan Goran Kovačić",
+   "Goran Kovačić",
+   "Kovačić"
+  ],
+  "explanation": "Napisana je 1943. o stradanju u Drugom svjetskom ratu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je napisao „Dnevnik Anne Frank”?",
+  "answers": [
+   "Anne Frank",
+   "Ana Frank"
+  ],
+  "explanation": "Dnevnik je vodila skrivajući se u Amsterdamu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je napisao tragediju „Romeo i Julija”?",
+  "answers": [
+   "William Shakespeare",
+   "Shakespeare"
+  ],
+  "explanation": "Radnja se odvija u Veroni.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove pjesma od četrnaest stihova?",
+  "answers": [
+   "sonet"
+  ],
+  "explanation": "Sastoji se od dva katrena i dvije tercine.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove stilsko sredstvo koje spaja pojmove suprotnoga značenja, npr. „ledena vatra”?",
+  "answers": [
+   "oksimoron"
+  ],
+  "explanation": "Antiteza suprotstavlja cijele dijelove rečenice.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove pripovjedač koji je ujedno lik u priči i govori u prvom licu?",
+  "answers": [
+   "pripovjedač u prvom licu",
+   "ja-pripovjedač",
+   "prvo lice"
+  ],
+  "explanation": "Npr. u dnevniku.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove kraća prozna vrsta s jednim središnjim događajem, često s neočekivanim obratom?",
+  "answers": [
+   "novela",
+   "pripovijetka"
+  ],
+  "explanation": "Dulja prozna vrsta s više događaja i likova je roman.",
+  "label": "🏫 Osnovna škola",
+  "subj": "hrv",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko kostiju ima odrasli čovjek?",
+  "answers": [
+   "206"
+  ],
+  "explanation": "Novorođenče ih ima više jer neke kasnije srastu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je najveća žlijezda u ljudskom tijelu?",
+  "answers": [
+   "jetra"
+  ],
+  "explanation": "Jetra proizvodi žuč.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje krvne stanice prenose kisik?",
+  "answers": [
+   "crvene krvne stanice",
+   "eritrociti"
+  ],
+  "explanation": "Sadrže hemoglobin.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje krvne stanice brane tijelo od uzročnika bolesti?",
+  "answers": [
+   "bijele krvne stanice",
+   "leukociti"
+  ],
+  "explanation": "Dio su imunosnog sustava.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji organ upravlja radom cijeloga tijela?",
+  "answers": [
+   "mozak"
+  ],
+  "explanation": "Mozak i kralježnična moždina čine središnji živčani sustav.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji hormon gušterače smanjuje razinu šećera u krvi?",
+  "answers": [
+   "inzulin"
+  ],
+  "explanation": "Nedostatak inzulina uzrokuje šećernu bolest.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko pari kromosoma ima čovjek?",
+  "answers": [
+   "23"
+  ],
+  "explanation": "Ukupno 46 kromosoma.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove molekula koja nosi nasljednu uputu?",
+  "answers": [
+   "DNA",
+   "DNK"
+  ],
+  "explanation": "Ima oblik dvostruke zavojnice.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "U kojem se dijelu uha nalazi osjetilo za ravnotežu?",
+  "answers": [
+   "u unutarnjem uhu",
+   "unutarnje uho",
+   "unutarnjem uhu"
+  ],
+  "explanation": "Ondje je i pužnica, osjetilo sluha.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove bolest pri kojoj tijelo ne stvara dovoljno inzulina ili ga ne koristi dobro?",
+  "answers": [
+   "šećerna bolest",
+   "dijabetes"
+  ],
+  "explanation": "Liječi se prehranom, lijekovima i inzulinom.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove pripravak koji potiče stvaranje otpornosti (imuniteta) na neku bolest?",
+  "answers": [
+   "cjepivo"
+  ],
+  "explanation": "Prvo cjepivo (protiv velikih boginja) razvio je Edward Jenner.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji vitamin nastaje u koži pod utjecajem sunčeve svjetlosti?",
+  "answers": [
+   "D",
+   "vitamin D"
+  ],
+  "explanation": "Potreban je za zdrave kosti.",
+  "label": "🏫 Osnovna škola",
+  "subj": "bio",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kolika je pH vrijednost neutralne otopine?",
+  "answers": [
+   "7"
+  ],
+  "explanation": "pH manji od 7 je kiseo, a veći lužnat.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Je li otopina s pH vrijednošću 3 kisela ili lužnata?",
+  "answers": [
+   "kisela"
+  ],
+  "explanation": "Što je pH manji, otopina je kiselija.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove reakcija kiseline i lužine pri kojoj nastaju sol i voda?",
+  "answers": [
+   "neutralizacija"
+  ],
+  "explanation": "Npr. HCl + NaOH → NaCl + H₂O.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je kemijska formula kuhinjske soli?",
+  "answers": [
+   "NaCl"
+  ],
+  "explanation": "Natrijev klorid.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je kemijska formula ugljikova dioksida?",
+  "answers": [
+   "CO₂",
+   "CO2"
+  ],
+  "explanation": "Jedan atom ugljika i dva atoma kisika.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove najjednostavniji ugljikovodik?",
+  "answers": [
+   "metan"
+  ],
+  "explanation": "Glavni je sastojak prirodnog plina.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je kemijska formula metana?",
+  "answers": [
+   "CH₄",
+   "CH4"
+  ],
+  "explanation": "Ugljik tvori četiri veze s vodikom.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji plin nastaje potpunim gorenjem ugljika?",
+  "answers": [
+   "ugljikov dioksid",
+   "CO₂",
+   "CO2"
+  ],
+  "explanation": "Uz nedovoljno kisika nastaje otrovni ugljikov monoksid.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove alkohol u alkoholnim pićima?",
+  "answers": [
+   "etanol",
+   "etilni alkohol"
+  ],
+  "explanation": "Formula mu je C₂H₅OH.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je metal tekući pri sobnoj temperaturi?",
+  "answers": [
+   "živa"
+  ],
+  "explanation": "Simbol žive je Hg.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je kemijski simbol natrija?",
+  "answers": [
+   "Na"
+  ],
+  "explanation": "Od latinskog natrium.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zovu elementi 18. skupine periodnog sustava?",
+  "answers": [
+   "plemeniti plinovi"
+  ],
+  "explanation": "Npr. helij, neon i argon; vrlo slabo reagiraju.",
+  "label": "🏫 Osnovna škola",
+  "subj": "kem",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je mjerna jedinica električnog napona?",
+  "answers": [
+   "volt",
+   "V"
+  ],
+  "explanation": "Nazvana je po Alessandru Volti.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je mjerna jedinica jakosti električne struje?",
+  "answers": [
+   "amper",
+   "A"
+  ],
+  "explanation": "Nazvana je po André-Marieu Ampèreu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je mjerna jedinica električnog otpora?",
+  "answers": [
+   "om",
+   "ohm",
+   "Ω"
+  ],
+  "explanation": "Nazvana je po Georgu Ohmu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kolika struja (u A) teče kroz otpornik od 4 Ω uz napon 12 V?",
+  "answers": [
+   "3",
+   "3 A"
+  ],
+  "explanation": "I = U / R = 12 / 4 = 3 A (Ohmov zakon).",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojim se instrumentom mjeri električni napon?",
+  "answers": [
+   "voltmetar",
+   "voltmetrom"
+  ],
+  "explanation": "Spaja se usporedno s trošilom.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojim se instrumentom mjeri jakost električne struje?",
+  "answers": [
+   "ampermetar",
+   "ampermetrom"
+  ],
+  "explanation": "Spaja se serijski s trošilom.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kolika je brzina svjetlosti u vakuumu, približno (u km/s)?",
+  "answers": [
+   "300000",
+   "300 000"
+  ],
+  "explanation": "Točnije 299 792 km/s.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove promjena smjera svjetlosti pri prijelazu iz jednog sredstva u drugo?",
+  "answers": [
+   "lom svjetlosti",
+   "lom",
+   "refrakcija"
+  ],
+  "explanation": "Zato štap u vodi izgleda slomljeno.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove odbijanje svjetlosti od glatke površine?",
+  "answers": [
+   "refleksija",
+   "odbijanje svjetlosti",
+   "odbijanje"
+  ],
+  "explanation": "Na tome rade zrcala.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je mjerna jedinica frekvencije?",
+  "answers": [
+   "herc",
+   "hertz",
+   "Hz"
+  ],
+  "explanation": "1 Hz je jedan titraj u sekundi.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Uređaj snage 2000 W radi 2 sata. Koliko kilovatsati električne energije potroši?",
+  "answers": [
+   "4",
+   "4 kWh"
+  ],
+  "explanation": "2 kW · 2 h = 4 kWh.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove leća koja skuplja (lomi prema osi) svjetlosne zrake?",
+  "answers": [
+   "sabirna leća",
+   "konvergentna leća",
+   "sabirna",
+   "konvergentna",
+   "ispupčena leća"
+  ],
+  "explanation": "Rastresna leća zrake raspršuje.",
+  "label": "🏫 Osnovna škola",
+  "subj": "fiz",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koliko županija ima Hrvatska (ne računajući Grad Zagreb)?",
+  "answers": [
+   "20",
+   "dvadeset"
+  ],
+  "explanation": "Grad Zagreb ima poseban položaj grada i županije.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je drugi najveći grad u Hrvatskoj?",
+  "answers": [
+   "Split"
+  ],
+  "explanation": "Najveći je Zagreb, a slijede Split, Rijeka i Osijek.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojom se rijekom Hrvatska dijelom graniči sa Srbijom?",
+  "answers": [
+   "Dunav",
+   "Dunavom"
+  ],
+  "explanation": "Dunav teče kroz Vukovar i Ilok.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Na kojoj se rijeci nalazi Osijek?",
+  "answers": [
+   "Drava",
+   "Dravi"
+  ],
+  "explanation": "Drava se nedaleko od Osijeka ulijeva u Dunav.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je najdulja planina u Hrvatskoj?",
+  "answers": [
+   "Velebit"
+  ],
+  "explanation": "Duga je oko 145 km.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove nacionalni park, otočje od 89 otoka, otočića i hridi?",
+  "answers": [
+   "Kornati"
+  ],
+  "explanation": "Kornati su nacionalni park od 1980.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "S koliko država Hrvatska graniči na kopnu?",
+  "answers": [
+   "5",
+   "pet"
+  ],
+  "explanation": "Slovenija, Mađarska, Srbija, Bosna i Hercegovina i Crna Gora; s Italijom graniči na moru.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koja je službena valuta Hrvatske od 2023.?",
+  "answers": [
+   "euro",
+   "eur"
+  ],
+  "explanation": "Euro je zamijenio kunu 1. siječnja 2023.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kojoj velikoj nizini pripada istočna Hrvatska?",
+  "answers": [
+   "Panonska nizina",
+   "Panonskoj nizini",
+   "Panonska"
+  ],
+  "explanation": "Ime je dobila po rimskoj provinciji Panoniji.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je grad sjedište Istarske županije?",
+  "answers": [
+   "Pazin"
+  ],
+  "explanation": "Najveći grad u Istri je Pula.",
+  "label": "🏫 Osnovna škola",
+  "subj": "geo",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove pokret za nacionalni preporod u Hrvatskoj u prvoj polovici 19. stoljeća?",
+  "answers": [
+   "ilirski pokret",
+   "ilirizam",
+   "hrvatski narodni preporod"
+  ],
+  "explanation": "Pokret je zagovarao jedinstvo Južnih Slavena i hrvatski jezik.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je bio vođa ilirskog pokreta?",
+  "answers": [
+   "Ljudevit Gaj",
+   "Gaj"
+  ],
+  "explanation": "Reformirao je hrvatsku latinicu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je hrvatski ban 1848. ukinuo kmetstvo?",
+  "answers": [
+   "Josip Jelačić",
+   "Jelačić"
+  ],
+  "explanation": "Njegov je spomenik na glavnom zagrebačkom trgu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je godine počeo Prvi svjetski rat?",
+  "answers": [
+   "1914.",
+   "1914"
+  ],
+  "explanation": "Završio je 1918.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koji je događaj bio povod za Prvi svjetski rat?",
+  "answers": [
+   "Sarajevski atentat",
+   "atentat u Sarajevu",
+   "atentat na Franju Ferdinanda"
+  ],
+  "explanation": "Ubijen je austrougarski prijestolonasljednik Franjo Ferdinand.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je godine završio Drugi svjetski rat?",
+  "answers": [
+   "1945.",
+   "1945"
+  ],
+  "explanation": "U Europi je završio u svibnju, a u Aziji u rujnu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove razdoblje napetosti između SAD-a i SSSR-a nakon Drugog svjetskog rata?",
+  "answers": [
+   "hladni rat"
+  ],
+  "explanation": "Trajao je do raspada SSSR-a 1991.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je godine Hrvatska proglasila samostalnost?",
+  "answers": [
+   "1991.",
+   "1991"
+  ],
+  "explanation": "Sabor je odluku donio 25. lipnja 1991.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Tko je bio prvi predsjednik Republike Hrvatske?",
+  "answers": [
+   "Franjo Tuđman",
+   "Tuđman"
+  ],
+  "explanation": "Predsjednik od 1990. do 1999.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se zove vojno-redarstvena operacija iz kolovoza 1995. kojom je oslobođen velik dio Hrvatske?",
+  "answers": [
+   "Oluja"
+  ],
+  "explanation": "Počela je 4. kolovoza 1995.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Koje je godine Hrvatska postala članica Europske unije?",
+  "answers": [
+   "2013.",
+   "2013"
+  ],
+  "explanation": "1. srpnja 2013.",
+  "label": "🏫 Osnovna škola",
+  "subj": "pov",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Complete the sentence: “The book ___ written by Mark Twain.”",
+  "answers": [
+   "was"
+  ],
+  "explanation": "Passive voice: was + past participle.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the past participle of “go”?",
+  "answers": [
+   "gone"
+  ],
+  "explanation": "Go – went – gone.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Complete the sentence: “If I ___ rich, I would travel the world.”",
+  "answers": [
+   "were",
+   "was"
+  ],
+  "explanation": "Second conditional: if + past simple, would + infinitive.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the opposite of “success”?",
+  "answers": [
+   "failure"
+  ],
+  "explanation": "Success – failure.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Complete the sentence: “I'm looking forward ___ seeing you.”",
+  "answers": [
+   "to"
+  ],
+  "explanation": "Look forward to + -ing.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the superlative of “beautiful”?",
+  "answers": [
+   "the most beautiful",
+   "most beautiful"
+  ],
+  "explanation": "Dugi pridjevi tvore superlativ s most.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Complete the sentence: “He has been waiting ___ two hours.”",
+  "answers": [
+   "for"
+  ],
+  "explanation": "For + razdoblje, since + točka u vremenu.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What is the past simple of “catch”?",
+  "answers": [
+   "caught"
+  ],
+  "explanation": "Catch – caught – caught.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "What do you call the day before today?",
+  "answers": [
+   "yesterday"
+  ],
+  "explanation": "Tomorrow je sutra.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "8"
+ },
+ {
+  "category": "osnovna",
+  "type": "upis",
+  "question": "Kako se na engleskom kaže „posao” (zaposlenje)?",
+  "answers": [
+   "job"
+  ],
+  "explanation": "Npr. a part-time job.",
+  "label": "🏫 Osnovna škola",
+  "subj": "eng",
+  "raz": "8"
  }
 ]
