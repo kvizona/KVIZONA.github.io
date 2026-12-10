@@ -83369,5 +83369,386 @@
    "36"
   ],
   "explanation": "To su kvadrati brojeva 1, 2, 3, 4, 5 i 6."
+ },
+ {
+  "category": "geografija",
+  "question": "Koje su dvije najveće države s jednom vremenskom zonom, jedna po površini, a druga po broju stanovnika?",
+  "answers": [
+   "Kina i Indija",
+   "Rusija i Kina",
+   "Brazil i Indija"
+  ],
+  "correct": 0,
+  "explanation": "Kina je najveća država s jednom vremenskom zonom po površini, a Indija po broju stanovnika."
+ },
+ {
+  "category": "geografija",
+  "type": "upis",
+  "question": "Ova je afrička država 1984. pod vodstvom Thomasa Sankare dobila ime Burkina Faso, „Zemlja uspravnih ljudi”. Kako se zvala od neovisnosti 1960. do te promjene? Ime je dobila po rijeci koja kroz nju protječe.",
+  "answers": [
+   "Gornja Volta",
+   "Volta"
+  ],
+  "explanation": "Ime je dobila po rijeci Volti."
+ },
+ {
+  "category": "geografija",
+  "type": "upis",
+  "question": "Kako se zove morski prolaz između Islanda i Grenlanda? Ime podsjeća na državu kojoj Grenland pripada.",
+  "answers": [
+   "Danski prolaz",
+   "Danski tjesnac",
+   "Denmark Strait"
+  ],
+  "explanation": "Grenland je autonomno područje unutar Kraljevine Danske."
+ },
+ {
+  "category": "dalmacija",
+  "type": "upis",
+  "question": "Koji se krševiti vapnenački kraj u sjevernoj Dalmaciji nalazi unutar trokuta Benkovac – Obrovac – Knin? Omeđen je Zrmanjom, Krkom te Karinskim i Novigradskim morem, a najviši mu je vrh Jurišinka (674 m).",
+  "answers": [
+   "Bukovica"
+  ],
+  "explanation": "Istoimeni gorski greben dominira središtem kraja."
+ },
+ {
+  "category": "glazba",
+  "type": "upis",
+  "question": "U spotu za „Dancing in the Dark” Bruce Springsteen iz publike izvuče djevojku i pleše s njom. Scena je režirana, a djevojka je kasnije postala poznata glumica. Kako se zove?",
+  "answers": [
+   "Courteney Cox",
+   "Cox"
+  ],
+  "explanation": "Courteney Cox kasnije je postala slavna kao Monica u seriji „Prijatelji”."
+ },
+ {
+  "category": "glazba",
+  "type": "upis",
+  "question": "Koje je glazbeno djelo, praizvedeno 1928. u Parizu, gotovo cijelo izgrađeno na ponavljanju iste melodije uz sve glasniji orkestar? Naslov mu je i ime španjolskog plesa, a proslavili su ga i klizači Torvill i Dean 1984.",
+  "answers": [
+   "Bolero",
+   "Ravelov Bolero"
+  ],
+  "explanation": "Skladao ga je Maurice Ravel."
+ },
+ {
+  "category": "rukomet",
+  "type": "upis",
+  "question": "Kako se prezivaju sestre blizanke iz Križevaca koje su s hrvatskom ženskom rukometnom reprezentacijom osvojile broncu na Europskom prvenstvu 2020. u Danskoj?",
+  "answers": [
+   "Kalaus",
+   "Dora i Larissa Kalaus"
+  ],
+  "explanation": "Riječ je o Dori i Larissi Kalaus."
+ },
+ {
+  "category": "hrvatska",
+  "type": "upis",
+  "question": "Ovaj hrvatski matematičar i astronom rođen je 1760. u Virovitici. Njegova su mjerenja poslužila Janu Lipszkyju za kartu Ugarske i Hrvatske iz 1806., a napisao je i prvu svjetsku povijest na hrvatskom, „Dogodjaji svieta”. Kako se preziva?",
+  "answers": [
+   "Bogdanić",
+   "Mirko Danijel Bogdanić"
+  ],
+  "explanation": "U stranim izvorima zabilježen je kao Emericus Danielus ili Emmerich Daniel."
+ },
+ {
+  "category": "hrvatska",
+  "type": "upis",
+  "question": "Koja je hrvatska pjesnikinja napisala pjesmu „Ti koja imaš nevinije ruke”?",
+  "answers": [
+   "Vesna Parun",
+   "Parun"
+  ],
+  "explanation": "To je jedna od najpoznatijih hrvatskih ljubavnih pjesama."
+ },
+ {
+  "category": "hrvatska",
+  "question": "Na kojoj od ovih funkcija Hrvatska još nije imala ženu?",
+  "answers": [
+   "guvernerka HNB-a",
+   "ministrica obrane",
+   "predsjednica Vlade"
+  ],
+  "correct": 0,
+  "explanation": "Ministrica obrane bila je Željka Antunović, a predsjednica Vlade Jadranka Kosor."
+ },
+ {
+  "category": "povijest",
+  "type": "upis",
+  "question": "Iako je po struci bio liječnik, ovaj je revolucionar postao ključna figura u rušenju dinastije Qing 1911. Kao „oca domovine” štuju ga i u NR Kini i na Tajvanu, a bio je prvi privremeni predsjednik Republike Kine. Kako se zove?",
+  "answers": [
+   "Sun Jat-sen",
+   "Sun Yat-sen",
+   "Sun Yatsen",
+   "Sun Zhongshan"
+  ]
+ },
+ {
+  "category": "povijest",
+  "type": "upis",
+  "question": "Kako se zove američka aktivistica za građanska prava koja je 1955. u Montgomeryju u autobusu odbila ustati s mjesta rezerviranog za bijelce?",
+  "answers": [
+   "Rosa Parks",
+   "Parks"
+  ],
+  "explanation": "Njezino uhićenje potaknulo je bojkot gradskih autobusa."
+ },
+ {
+  "category": "znanost",
+  "type": "upis",
+  "question": "Kako glasi puni naziv kratice DNK?",
+  "answers": [
+   "deoksiribonukleinska kiselina"
+  ],
+  "explanation": "DNK nosi nasljednu uputu svih živih bića."
+ },
+ {
+  "category": "znanost",
+  "type": "upis",
+  "question": "Koliko ima pravilnih poliedara, Platonovih tijela?",
+  "answers": [
+   "5",
+   "pet"
+  ],
+  "explanation": "To su tetraedar, heksaedar (kocka), oktaedar, dodekaedar i ikosaedar."
+ },
+ {
+  "category": "znanost",
+  "type": "procjena",
+  "question": "Ubrzanje sile teže na Zemlji je 9,81 m/s². Koliko je na površini Sunca?",
+  "min": 50,
+  "max": 500,
+  "answer": 274,
+  "unit": "m/s²",
+  "step": 1,
+  "explanation": "Na Suncu bismo bili gotovo 28 puta teži."
+ },
+ {
+  "category": "svemir",
+  "type": "upis",
+  "question": "Kako se zove ruska svemirska letjelica čiji počeci sežu u 1960-e, a i danas prevozi posade na Međunarodnu svemirsku postaju? Ime joj znači „savez”.",
+  "answers": [
+   "Sojuz",
+   "Soyuz"
+  ],
+  "explanation": "U njoj zajedno lete ruski, američki i drugi astronauti."
+ },
+ {
+  "category": "svemir",
+  "type": "upis",
+  "question": "Kako se zove hipotetska golema skupina ledenih tijela na rubu Sunčeva sustava, iz koje potječu mnogi dugoperiodični kometi? Nazvana je po nizozemskom astronomu.",
+  "answers": [
+   "Oortov oblak",
+   "Öpik-Oortov oblak",
+   "Oort"
+  ],
+  "explanation": "Jan Oort predložio je njezino postojanje 1950."
+ },
+ {
+  "category": "nogomet",
+  "type": "upis",
+  "question": "Koji klub domaće utakmice igra na stadionu prozvanom „kamenolom”, koji je ugostio dvije utakmice Eura 2004.?",
+  "answers": [
+   "Braga",
+   "SC Braga",
+   "Sporting Braga"
+  ],
+  "explanation": "Stadion je uklesan u stijenu bivšeg kamenoloma."
+ },
+ {
+  "category": "nogomet",
+  "type": "upis",
+  "question": "Hrvatski nogometni kup od neovisnosti osvojilo je pet klubova: Dinamo, Hajduk, Rijeka, Osijek i peti, osvajač prvog kupa 1992. Kako se tada zvao taj klub?",
+  "answers": [
+   "Inker Zaprešić",
+   "Inker"
+  ],
+  "explanation": "Danas je to NK Inter Zaprešić."
+ },
+ {
+  "category": "nogomet",
+  "type": "upis",
+  "question": "Po kojem se još aktivnom sportašu zove međunarodna zračna luka na Madeiri?",
+  "answers": [
+   "Cristiano Ronaldo",
+   "Ronaldo"
+  ],
+  "explanation": "Ronaldo je rođen u Funchalu na Madeiri."
+ },
+ {
+  "category": "tolkien",
+  "type": "upis",
+  "question": "Kako se zove patuljački kralj zvan Hrastoštit (Oakenshield)?",
+  "answers": [
+   "Thorin",
+   "Thorin Hrastoštit"
+  ],
+  "explanation": "Thorin predvodi patuljke u „Hobitu”."
+ },
+ {
+  "category": "domovina",
+  "type": "upis",
+  "question": "Kojeg se datuma Dan državnosti slavio od 2001. do 2019.?",
+  "answers": [
+   "25. lipnja",
+   "25 lipnja",
+   "25.6."
+  ],
+  "explanation": "Od 2020. slavi se 30. svibnja, a 25. lipnja je Dan neovisnosti."
+ },
+ {
+  "category": "film",
+  "type": "upis",
+  "question": "Iz kojeg je filma slavna rečenica „I see dead people”?",
+  "answers": [
+   "Šesto čulo",
+   "The Sixth Sense"
+  ],
+  "explanation": "Film je 1999. režirao M. Night Shyamalan."
+ },
+ {
+  "category": "domace",
+  "type": "upis",
+  "question": "Koji je nadimak Imbre Grabarića u Gruntovčanima?",
+  "answers": [
+   "Presvetli"
+  ]
+ },
+ {
+  "category": "domace",
+  "type": "upis",
+  "question": "Koji je nadimak Franca Ožbolta u Gruntovčanima?",
+  "answers": [
+   "Cinober"
+  ]
+ },
+ {
+  "category": "umjetnost",
+  "type": "spoji",
+  "question": "Spoji književni lik i autora.",
+  "pairs": [
+   [
+    "Leopold Bloom",
+    "James Joyce"
+   ],
+   [
+    "Meursault",
+    "Albert Camus"
+   ],
+   [
+    "Pilar Ternera",
+    "Gabriel García Márquez"
+   ],
+   [
+    "Mitja Karamazov",
+    "Dostojevski"
+   ]
+  ],
+  "explanation": "Uliks, Stranac, Sto godina samoće i Braća Karamazovi."
+ },
+ {
+  "category": "domglazba",
+  "type": "upis",
+  "question": "Kako se zove djevojka iz pjesme „nečiste kulturne ustanove” (Prljavog kazališta) koja ima oči boje najpoznatije europske rijeke?",
+  "answers": [
+   "Marina"
+  ]
+ },
+ {
+  "category": "domglazba",
+  "type": "upis",
+  "question": "Kako se zove splitska hip-hop grupa koja je 2013. objavila album poznat kao „Folder”? Članovi su bili Krešo Bengalka, Kid Rađa i Vojko V.",
+  "answers": [
+   "Kiša metaka"
+  ]
+ },
+ {
+  "category": "zdravlje",
+  "type": "upis",
+  "question": "Bio je engleski liječnik, ljekarnik, geolog i paleontolog, a 1817. napisao je „Esej o drhtavici”. Kako se preziva?",
+  "answers": [
+   "Parkinson",
+   "James Parkinson"
+  ],
+  "explanation": "Po njemu je nazvana Parkinsonova bolest."
+ },
+ {
+  "category": "zivotinje",
+  "type": "upis",
+  "question": "Koja životinja već pri rođenju ima rogove, a stražnje su joj noge kraće od prednjih?",
+  "answers": [
+   "žirafa"
+  ],
+  "explanation": "Žirafini „rogovi” zovu se osikoni i prekriveni su kožom."
+ },
+ {
+  "category": "tech",
+  "type": "upis",
+  "question": "Kako se zove nagrada koju zovu „Nobelovom nagradom za računarstvo”? Dodjeljuje se od 1966. i nosi ime britanskog „oca računalne znanosti”.",
+  "answers": [
+   "Turingova nagrada",
+   "Turing",
+   "Turing Award"
+  ],
+  "explanation": "Nazvana je po Alanu Turingu."
+ },
+ {
+  "category": "igre",
+  "type": "upis",
+  "question": "Koji je film iz 2022., snimljen prema istoimenoj videoigri, postao jedan od najuspješnijih u karijeri Toma Hollanda?",
+  "answers": [
+   "Uncharted"
+  ],
+  "explanation": "Holland glumi lovca na blago Nathana Drakea."
+ },
+ {
+  "category": "gastro",
+  "type": "upis",
+  "question": "Kako se zove kolač od kora od bjelanjaka i šećera, kreme od žumanjaka i šlaga, najčešće s bananama, kivijem i jagodama?",
+  "answers": [
+   "Ledeni vjetar"
+  ]
+ },
+ {
+  "category": "cinjenice",
+  "type": "procjena",
+  "question": "Concorde je 1996. postavio rekord za najbrži komercijalni let preko Atlantika. Koliko je minuta trajao let od New Yorka do Londona?",
+  "min": 100,
+  "max": 400,
+  "answer": 173,
+  "unit": "min",
+  "step": 1,
+  "explanation": "Let je trajao 2 sata, 52 minute i 59 sekundi."
+ },
+ {
+  "category": "cinjenice",
+  "type": "procjena",
+  "question": "Prema popisu iz 2021., kolika je prosječna starost stanovnika Hrvatske?",
+  "min": 30,
+  "max": 60,
+  "answer": 44.3,
+  "unit": "godina",
+  "step": 0.1
+ },
+ {
+  "category": "cinjenice",
+  "type": "procjena",
+  "question": "Koliko je gradova bilo u Hrvatskoj prema popisu 2021.?",
+  "min": 50,
+  "max": 300,
+  "answer": 128,
+  "unit": "",
+  "step": 1
+ },
+ {
+  "category": "cinjenice",
+  "type": "procjena",
+  "question": "Kolika je ukupna površina Europske unije, u milijunima km²?",
+  "min": 1,
+  "max": 10,
+  "answer": 4.2,
+  "unit": "mil. km²",
+  "step": 0.1,
+  "explanation": "Točnije 4 233 262 km²."
  }
 ]

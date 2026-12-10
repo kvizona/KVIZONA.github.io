@@ -172,6 +172,7 @@ function end(){
   r.forEach((t, k) => { if(t.s !== prev){ rk = k + 1; prev = t.s; } const li = el("li", "vrk" + (rk === 1 ? " win" : ""));
     li.append(el("span", "vmed", ["🥇", "🥈", "🥉"][rk - 1] || rk + "."), el("span", null, t.n), el("b", null, t.s + " b")); box.append(li); });
   const best = r.filter(t => t.s === r[0].s);
+  if(G.i >= G.qs.length && window.KV.app.badge) window.KV.app.badge(s => { s.vod = (s.vod || 0) + 1; });   // značka samo za kviz odigran do kraja
   $("vWin").textContent = r[0].s === 0 ? "Ovaj put nitko nije osvojio bodove." : best.length > 1 ? "Neriješeno! Pobjednici: " + best.map(t => t.n).join(", ") : "🎉 Pobjednik: " + r[0].n + "!";
 }
 

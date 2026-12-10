@@ -22,7 +22,7 @@ const {shuffle, spojiOrder, seeded, ymd, today, yesterday, pretty, store, isStr,
        loadRemote, mergeRows, loadCached, remoteMeta, readMeta, writeMeta, saveCached, loadLocal, rpc,
        clockSvg, svgEl, flagSvg, mapSvg, flagSprite, Snd, SUBJ, RAZ_N, drawMaturaBtn, openMatura, cardImage, openWeek} = window.KV;
 // Dijelovi koje koriste moduli (js/kv-matura.js, js/kv-ljestvica.js…)
-window.KV.app = {POOL, start, show, progLine};
+window.KV.app = {POOL, start, show, progLine, badge: (...a) => badge(...a)};
 
 
 function usePool(rows){
@@ -217,7 +217,7 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
+function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj","kaladont"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
   document.body.classList.toggle("playing", id==="game" || id==="end");
   if(id==="home"){ drawRecent(); drawReviewBtn(); refreshProgTiles(); }
   if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
@@ -1154,25 +1154,40 @@ async function drawBoard(box, me, keep){
 }
 // ---------- značke ----------
 const STATS_KEY = "kvizona_stats";
+// [id, ikona, naziv, opis, uvjet, napredak → [trenutno, cilj]]
+const nCats = (s, set) => Object.keys(set).filter(k => s.cats[k]).length;
 const BADGES = [
-  ["prvi","🌱","Prvi korak","Odigraj prvi krug.", s => s.rounds >= 1],
-  ["r10","🎯","Zagrijan","Odigraj 10 krugova.", s => s.rounds >= 10],
-  ["r50","🏃","Kvizaš","Odigraj 50 krugova.", s => s.rounds >= 50],
-  ["r200","🏛️","Živa enciklopedija","Odigraj 200 krugova.", s => s.rounds >= 200],
-  ["sav1","💯","Savršenstvo","Odgovori točno na sva pitanja u krugu.", s => s.perfect >= 1],
-  ["sav5","👑","Nepogrešivi","Imaj 5 savršenih krugova.", s => s.perfect >= 5],
-  ["niz3","🔥","Na plamenu","Igraj 3 dana zaredom.", s => s.streak >= 3],
-  ["niz7","☀️","Tjedan bez pauze","Igraj 7 dana zaredom.", s => s.streak >= 7],
-  ["niz30","🌙","Mjesec dana","Igraj 30 dana zaredom.", s => s.streak >= 30],
-  ["dnevni10","📅","Dnevni ritual","Odigraj 10 dnevnih izazova.", s => s.daily >= 10],
-  ["istra","🧭","Istraživač","Odigraj 10 različitih kategorija.", s => Object.keys(s.cats).length >= 10],
-  ["skola","🎒","Đak generacije","Odigraj sve školske razrede.", s => Object.keys(SCHOOL).every(k => s.cats[k])],
-  ["fan","🔮","Pravi fan","Imaj savršen krug u fan kategoriji.", s => Object.keys(FAN).some(k => s.fanPerfect[k])],
-  ["dvoboj","⚔️","Pobjednik dvoboja","Pobijedi prijatelja u dvoboju.", s => s.duelWins >= 1],
-  ["blagdan","🎄","Blagdanski duh","Odigraj tematski kviz.", s => Object.keys(THEME).some(k => s.cats[k])],
-  ["kraj","🗺️","Lokalpatriot","Odigraj kviz o nekom kraju.", s => Object.keys(LOCAL).some(k => s.cats[k])],
-  ["turnir","🏆","Turnirski borac","Odigraj tjedni turnir.", s => (s.tour || 0) >= 1],
-  ["postolje","🥇","Na postolju","Budi među prva tri na tjednom turniru.", s => !!s.podium]
+  ["prvi","🌱","Prvi korak","Odigraj prvi krug.", s => s.rounds >= 1, s => [s.rounds, 1]],
+  ["r10","🎯","Zagrijan","Odigraj 10 krugova.", s => s.rounds >= 10, s => [s.rounds, 10]],
+  ["r50","🏃","Kvizaš","Odigraj 50 krugova.", s => s.rounds >= 50, s => [s.rounds, 50]],
+  ["r200","🏛️","Živa enciklopedija","Odigraj 200 krugova.", s => s.rounds >= 200, s => [s.rounds, 200]],
+  ["r500","📚","Legenda Kvizone","Odigraj 500 krugova.", s => s.rounds >= 500, s => [s.rounds, 500]],
+  ["sav1","💯","Savršenstvo","Odgovori točno na sva pitanja u krugu.", s => s.perfect >= 1, s => [s.perfect, 1]],
+  ["sav5","👑","Nepogrešivi","Imaj 5 savršenih krugova.", s => s.perfect >= 5, s => [s.perfect, 5]],
+  ["sav25","💎","Dijamantni um","Imaj 25 savršenih krugova.", s => s.perfect >= 25, s => [s.perfect, 25]],
+  ["upis50","✍️","Pero u ruci","Točno upiši 50 odgovora.", s => (s.upis || 0) >= 50, s => [s.upis || 0, 50]],
+  ["upis500","🖋️","Majstor nadopunjavanja","Točno upiši 500 odgovora.", s => (s.upis || 0) >= 500, s => [s.upis || 0, 500]],
+  ["niz3","🔥","Na plamenu","Igraj 3 dana zaredom.", s => s.streak >= 3, s => [s.streak, 3]],
+  ["niz7","☀️","Tjedan bez pauze","Igraj 7 dana zaredom.", s => s.streak >= 7, s => [s.streak, 7]],
+  ["niz30","🌙","Mjesec dana","Igraj 30 dana zaredom.", s => s.streak >= 30, s => [s.streak, 30]],
+  ["niz100","🌟","Sto dana","Igraj 100 dana zaredom.", s => s.streak >= 100, s => [s.streak, 100]],
+  ["dnevni10","📅","Dnevni ritual","Odigraj 10 dnevnih izazova.", s => s.daily >= 10, s => [s.daily, 10]],
+  ["dnevni50","🗓️","Vjerni izazivač","Odigraj 50 dnevnih izazova.", s => s.daily >= 50, s => [s.daily, 50]],
+  ["istra","🧭","Istraživač","Odigraj 10 različitih kategorija.", s => Object.keys(s.cats).length >= 10, s => [Object.keys(s.cats).length, 10]],
+  ["sve","🌍","Svestrani","Odigraj svih 10 općih kategorija.", s => nCats(s, CATS) >= Object.keys(CATS).length, s => [nCats(s, CATS), Object.keys(CATS).length]],
+  ["skola","🎒","Đak generacije","Odigraj sve školske razrede.", s => Object.keys(SCHOOL).every(k => s.cats[k]), s => [nCats(s, SCHOOL), Object.keys(SCHOOL).length]],
+  ["matura","🎓","Maturant","Odigraj krug za državnu maturu.", s => !!s.cats.matura, s => [s.cats.matura ? 1 : 0, 1]],
+  ["fan","🔮","Pravi fan","Imaj savršen krug u fan kategoriji.", s => Object.keys(FAN).some(k => s.fanPerfect[k]), null],
+  ["olimp","🏅","Olimpijac","Imaj savršen krug u Olimpijskim igrama.", s => !!(s.perf && s.perf.olimpijske), null],
+  ["dvoboj","⚔️","Pobjednik dvoboja","Pobijedi prijatelja u dvoboju.", s => s.duelWins >= 1, s => [s.duelWins, 1]],
+  ["blagdan","🎄","Blagdanski duh","Odigraj tematski kviz.", s => Object.keys(THEME).some(k => s.cats[k]), null],
+  ["kraj","🗺️","Lokalpatriot","Odigraj kviz o nekom kraju.", s => Object.keys(LOCAL).some(k => s.cats[k]), null],
+  ["kal1","🔗","Kaladontaš","Završi jedan kaladont.", s => (s.kal || 0) >= 1, s => [s.kal || 0, 1]],
+  ["kal10","⛓️","Neprekinuti lanac","Riješi kaladont od 10 pitanja bez greške.", s => !!s.kal10, null],
+  ["vod","👩‍🏫","Voditelj","Vodi kviz do kraja u Načinu voditelja.", s => (s.vod || 0) >= 1, s => [s.vod || 0, 1]],
+  ["turnir","🏆","Turnirski borac","Odigraj tjedni turnir.", s => (s.tour || 0) >= 1, s => [s.tour || 0, 1]],
+  ["turnir10","🎖️","Stalni natjecatelj","Odigraj 10 tjednih turnira.", s => (s.tour || 0) >= 10, s => [s.tour || 0, 10]],
+  ["postolje","🥇","Na postolju","Budi među prva tri na tjednom turniru.", s => !!s.podium, null]
 ];
 function loadStats(){
   const s = store(STATS_KEY) || {};
@@ -1197,6 +1212,11 @@ function openBadges(){
   BADGES.forEach(b => {
     const on = !!s.got[b[0]], d = el("div", "badge" + (on ? " on" : ""));
     d.append(el("span","bi", b[1]), el("b", null, b[2]), el("small", null, on ? "Osvojeno " + pretty(s.got[b[0]]) : b[3]));
+    if(!on && b[5]){   // napredak do značke, npr. 7/10
+      const [c, g] = b[5](s), bar = el("span", "bar"), fill = el("i");
+      fill.style.width = Math.min(100, Math.round(100 * c / g)) + "%"; bar.append(fill);
+      d.append(bar, el("small", null, Math.min(c, g) + " / " + g));
+    }
     box.append(d);
   });
   show("badges");
@@ -1206,7 +1226,9 @@ function endExtras(max){
   s.rounds++;
   if(lastKey !== "mix" && lastKey !== "review" && !isDaily) s.cats[lastKey] = true;
   if(isDaily) s.daily++;
-  if(correct === run.length){ s.perfect++; if(FAN[lastKey] && !isDaily) s.fanPerfect[lastKey] = true; }
+  s.upis = (s.upis || 0) + run.filter(r => r && r.type === "upis" && r.res && r.res.ok).length;
+  if(correct === run.length){ s.perfect++; if(FAN[lastKey] && !isDaily) s.fanPerfect[lastKey] = true;
+    if(lastKey !== "mix" && lastKey !== "review" && !isDaily){ s.perf = s.perf || {}; s.perf[lastKey] = true; } }
   // dvoboj
   const res = $("duelRes"); res.classList.add("hidden");
   if(duelVs){
@@ -1300,6 +1322,17 @@ function dailyDone(score, correct, total, grid){
   const s = loadStats(); s.rounds++; s.daily++; if(correct === total) s.perfect++;
   evalBadges(s); store(STATS_KEY, s); drawBadgeBtn(); drawDaily(); drawStreak();
   return text;
+}
+// Drugi dijelovi aplikacije (kaladont, način voditelja) javljaju napredak za značke.
+function badge(update){
+  const s = loadStats(); update(s);
+  const fresh = evalBadges(s); store(STATS_KEY, s); drawBadgeBtn();
+  if(fresh.length){
+    const t = el("div", "badgetoast"); 
+    fresh.forEach(b => { const d = el("div","badge on pop"); d.append(el("span","bi",b[1]), el("b",null,"Nova značka: " + b[2]), el("small",null,b[3])); t.append(d); });
+    document.body.append(t); setTimeout(() => t.remove(), 4500);
+  }
+  return fresh;
 }
 // Tjedni turnir javlja odigrani pokušaj i mjesto na postolju (za značke).
 function tourBadge(kind){

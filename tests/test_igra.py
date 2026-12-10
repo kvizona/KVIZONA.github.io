@@ -295,3 +295,44 @@ def test_nacin_voditelja(page):
     assert page.is_visible("#vEnd"), "nema konačnog rezultata"
     total = sum(int(t.split()[0]) for t in page.locator("#vRank b").all_inner_texts())
     assert total == 100, "zbroj bodova ekipa trebao bi biti 100"
+
+
+def test_kaladont(page):
+    """Kaladont: lanac od 5 pitanja, svaki odgovor počinje sa zadnja dva slova prethodnog; na kraju značka."""
+    page.click("#kalBtn")
+    page.click("#k5")
+    prev = None
+    for i in range(5):
+        q = page.inner_text("#kQ")
+        ans = page.evaluate("""q => { const P = window.KV.app.POOL;
+            for(const c in P) for(const x of P[c]) if(x.question === q && x.type === "upis") return x.answers[0]; return ""; }""", q)
+        assert ans, "pitanje nije iz baze pitanja na upisivanje"
+        if prev:
+            assert ans.lower()[:2] == prev.lower()[-2:], f"{prev} → {ans} ne poštuje kaladont"
+            assert prev[-2:].upper() in page.inner_text("#kHint").upper()
+        page.fill("#kIn", ans)
+        page.click("#kOk")
+        page.click("#kNext")
+        prev = ans
+    assert "5 od 5" in page.inner_text("#kSum")
+    page.click("#kaladont [data-home]")
+    page.click("#badgeBtn")
+    assert "Kaladontaš" in page.inner_text("#badgeList")
+    stats = page.evaluate("JSON.parse(localStorage.getItem('kvizona_stats'))")
+    assert stats["kal"] == 1 and stats["got"].get("kal1")
+
+
+def test_kaladont_preskakanje(page):
+    """Kaladont: preskočeno pitanje vraća se odmah nakon sljedećeg, s početkom i krajem odgovora."""
+    page.click("#kalBtn"); page.click("#k5")
+    find = """q => { const P = window.KV.app.POOL;
+        for(const c in P) for(const x of P[c]) if(x.question === q && x.type === "upis") return x.answers[0]; return ""; }"""
+    a1 = page.evaluate(find, page.inner_text("#kQ"))
+    page.fill("#kIn", a1); page.click("#kOk"); page.click("#kNext")
+    q2 = page.inner_text("#kQ"); page.click("#kLater")
+    assert page.inner_text("#kQ") != q2 and not page.is_visible("#kLater")
+    a3 = page.evaluate(find, page.inner_text("#kQ"))
+    page.fill("#kIn", a3); page.click("#kOk"); page.click("#kNext")
+    assert page.inner_text("#kQ") == q2
+    hint = page.inner_text("#kHint").upper()
+    assert a1[-2:].upper() in hint and a3[:2].upper() in hint and "ZAVRŠAVA" in hint

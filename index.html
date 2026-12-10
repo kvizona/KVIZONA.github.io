@@ -57,6 +57,7 @@
       </div>
       <button class="hero turbtn hidden" id="turBtn" type="button"><b>🏆 Tjedni turnir</b><span id="turSub">Ista pitanja za sve, jedan pokušaj tjedno</span></button>
       <button class="hero matbtn hidden" id="maturaBtn" type="button"><b>🎓 Državna matura</b><span id="maturaSub">Vježbaj po predmetima: matematika, hrvatski, engleski i izborni predmeti</span></button>
+      <button class="hero kalbtn" id="kalBtn" type="button"><b>🔗 Kaladont</b><span>Lanac od 5 ili 10 pitanja: svaki odgovor počinje sa zadnja dva slova prethodnog</span></button>
       <button class="hero vodbtn" id="vodBtn" type="button"><b>👩‍🏫 Način voditelja</b><span>Kviz za razred ili društvo na projektoru: ekipe i bodovi, bez mobitela</span></button>
       <div class="recent hidden" id="recent"></div>
       <div class="levelbox" id="levelBox" role="group" aria-label="Težina pitanja"><span>Težina:</span><button type="button" data-l="easy">🌱 Lagano</button><button type="button" data-l="mix">🎯 Mješovito</button><button type="button" data-l="hard">🧠 Teško</button></div>
@@ -191,6 +192,35 @@
     <label class="inline pset"><input type="checkbox" id="pContrast"> <span><b>Jači kontrast</b><br><small>Bez pozadinskih slika, tamniji tekst i jasniji rubovi.</small></span></label>
     <label class="inline pset"><input type="checkbox" id="pStill"> <span><b>Bez animacija</b><br><small>Bez snijega, bljeskanja i pokretnih prijelaza.</small></span></label>
     <button class="ghost small" id="pReset" type="button">Vrati zadano</button>
+  </section>
+
+  <section id="kaladont" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <div id="kSet">
+      <h2 class="h0">🔗 Kaladont</h2>
+      <p class="sub">Odgovaraš upisivanjem. Svaki sljedeći odgovor počinje sa <b>zadnja dva slova</b> prethodnog odgovora, pa ti prethodni odgovor pomaže pogoditi sljedeći. Za svaki točan odgovor dobivaš 10 bodova, a za cijeli lanac bez greške i bonus. Jednom po igri možeš preskočiti pitanje i vratiti mu se poslije, kad znaš i kako odgovor završava.</p>
+      <p class="sub">Primjer: PARI<b>Z</b> → <b>IZ</b>RAEL → <b>EL</b>BA → <b>BA</b>NANA…</p>
+      <div class="kpick"><button class="primary" id="k5" type="button">5 pitanja</button><button class="primary" id="k10" type="button">10 pitanja</button></div>
+      <p class="err" id="kMsg" role="alert"></p>
+      <p class="hint" id="kBest"></p>
+    </div>
+    <div id="kPlay" class="hidden">
+      <div class="vtop"><span id="kInfo"></span><span class="vtime" id="kTime"></span></div>
+      <div class="kchain" id="kChain" aria-label="Lanac odgovora"></div>
+      <p class="khint" id="kHint"></p>
+      <h2 class="kq" id="kQ"></h2>
+      <div class="kinrow"><input id="kIn" type="text" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Tvoj odgovor" placeholder="Upiši odgovor…"><button class="primary" id="kOk" type="button">Odgovori</button></div>
+      <div class="kbtns"><button class="ghost small" id="kLater" type="button">⏭ Preskoči, vrati se poslije</button><button class="ghost small" id="kSkip" type="button">Ne znam</button></div>
+      <div class="kfb hidden" id="kFb" role="status"></div>
+      <button class="primary hidden" id="kNext" type="button">Sljedeće pitanje →</button>
+    </div>
+    <div id="kEnd" class="hidden">
+      <h2 class="h0">🏁 Kraj lanca</h2>
+      <p class="vwin" id="kScore"></p>
+      <p class="sub" id="kSum"></p>
+      <div class="kchain" id="kFinal"></div>
+      <button class="primary" id="kAgain" type="button">Nova igra</button>
+    </div>
   </section>
 
   <section id="voditelj" class="card hidden">
@@ -437,5 +467,6 @@
 <script src="games.js"></script>
 <script src="js/kv-uvod.js"></script>
 <script src="js/kv-voditelj.js"></script>
+<script src="js/kv-kaladont.js"></script>
 </body>
 </html>
