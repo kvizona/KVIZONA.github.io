@@ -10,6 +10,14 @@ jobs:
   provjera:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    services:
+      postgres:                       # testna baza samo za ovu provjeru (ne dira Supabase)
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
     steps:
       - uses: actions/checkout@v4
 
@@ -32,5 +40,13 @@ jobs:
           pip install pytest playwright
           python -m playwright install --with-deps chromium
 
+      - name: Testovi zaštićene igre na serveru (SQL)
+        env:
+          KV_PG: "1"
+          PGHOST: localhost
+          PGUSER: postgres
+          PGPASSWORD: test
+        run: pytest tests/test_server.py -q
+
       - name: Testovi igre u pregledniku
-        run: pytest tests -q
+        run: pytest tests/test_igra.py -q
