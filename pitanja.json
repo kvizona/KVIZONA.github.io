@@ -84427,7 +84427,7 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Koliko je broj 4678 zaokružen na stotice?",
+  "question": "Koliko je 4678 zaokruženo na stotice?",
   "answers": [
    "4700",
    "4 700"
@@ -84511,11 +84511,11 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Ako je zbroj znamenaka nekog broja djeljiv s 3, s kojim je još brojem sigurno djeljiv taj broj (osim s 1)?",
+  "question": "Koji najmanji prirodni broj treba dodati broju 25 da zbroj bude djeljiv s 3?",
   "answers": [
-   "3"
+   "2"
   ],
-  "explanation": "To je pravilo djeljivosti s 3.",
+  "explanation": "25 + 2 = 27, a zbroj znamenaka 2 + 7 = 9 djeljiv je s 3.",
   "label": "🏫 Osnovna škola",
   "subj": "mat",
   "raz": "5"
@@ -84577,7 +84577,7 @@
   "answers": [
    "36"
   ],
-  "explanation": "Množenjem s 10 decimalna se točka pomiče za jedno mjesto udesno.",
+  "explanation": "Množenjem s 10 decimalni se zarez pomiče za jedno mjesto udesno.",
   "label": "🏫 Osnovna škola",
   "subj": "mat",
   "raz": "5"
@@ -84815,7 +84815,7 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove kratka priča u kojoj životinje imaju ljudske osobine, a na kraju je pouka?",
+  "question": "Kako se zove kratka priča u kojoj životinje imaju ljudske osobine, a na kraju donosi pouku?",
   "answers": [
    "basna"
   ],
@@ -84854,12 +84854,14 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove glavni lik romana „Čudnovate zgode šegrta Hlapića”?",
+  "question": "Kod kojeg je majstora šegrtovao Hlapić u romanu Ivane Brlić-Mažuranić?",
   "answers": [
-   "Hlapić",
-   "šegrt Hlapić"
+   "kod postolara",
+   "postolar",
+   "postolara",
+   "obućar"
   ],
-  "explanation": "Roman je napisala Ivana Brlić-Mažuranić.",
+  "explanation": "Hlapić je bio šegrt postolara Mrkonje.",
   "label": "🏫 Osnovna škola",
   "subj": "hrv",
   "raz": "5"
@@ -84968,11 +84970,11 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zovu životinje koje imaju kralježnicu?",
+  "question": "Kako se zove skupina životinja kojoj pripadaju ribe, vodozemci, gmazovi, ptice i sisavci?",
   "answers": [
    "kralježnjaci"
   ],
-  "explanation": "Životinje bez kralježnice su beskralježnjaci.",
+  "explanation": "Imaju kralježnicu; životinje bez nje su beskralježnjaci.",
   "label": "🏫 Osnovna škola",
   "subj": "pri",
   "raz": "5"
@@ -85353,12 +85355,13 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "U kojem su se grčkom mjestu održavale antičke olimpijske igre?",
+  "question": "Koliko je godina prolazilo između dviju antičkih olimpijskih igara?",
   "answers": [
-   "Olimpija",
-   "Olimpiji"
+   "4",
+   "četiri",
+   "svake četiri"
   ],
-  "explanation": "Održavale su se u čast Zeusa.",
+  "explanation": "Razdoblje od četiri godine između igara zvalo se olimpijada.",
   "label": "🏫 Osnovna škola",
   "subj": "pov",
   "raz": "5"
@@ -85370,7 +85373,7 @@
   "answers": [
    "polis"
   ],
-  "explanation": "Najpoznatiji poleis bili su Atena i Sparta.",
+  "explanation": "Najpoznatiji polisi bili su Atena i Sparta.",
   "label": "🏫 Osnovna škola",
   "subj": "pov",
   "raz": "5"
@@ -85601,7 +85604,7 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Koliko minuta imaju 3 sata?",
+  "question": "Koliko je minuta u 3 sata?",
   "answers": [
    "180"
   ],
@@ -85929,12 +85932,12 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove trokut kojemu su sve stranice jednake duljine?",
+  "question": "Kako se zove trokut kojemu su svi kutovi po 60°?",
   "answers": [
    "jednakostraničan",
    "jednakostranični"
   ],
-  "explanation": "Svi su mu kutovi po 60°.",
+  "explanation": "Sve su mu stranice iste duljine.",
   "label": "🏫 Osnovna škola",
   "subj": "mat",
   "raz": "6"
@@ -86232,12 +86235,12 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove stilsko sredstvo u kojem se dva pojma uspoređuju riječju „kao”?",
+  "question": "Kako se zove stilsko sredstvo u izrazu „hrabar kao lav”?",
   "answers": [
    "usporedba",
    "poredba"
   ],
-  "explanation": "Npr. „hrabar kao lav”.",
+  "explanation": "Dva se pojma povezuju riječju „kao”.",
   "label": "🏫 Osnovna škola",
   "subj": "hrv",
   "raz": "6"
@@ -86328,7 +86331,7 @@
   "answers": [
    "oprašivanje"
   ],
-  "explanation": "Oprašuju vjetar, kukci i drugi.",
+  "explanation": "Oprašivači su vjetar, kukci i neke ptice.",
   "label": "🏫 Osnovna škola",
   "subj": "pri",
   "raz": "6"
@@ -86464,7 +86467,7 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove razgradnja hrane u tijelu na sastojke koje tijelo može upiti?",
+  "question": "Kako se zove razgradnja hrane na sastojke koje organizam može upiti?",
   "answers": [
    "probava"
   ],
@@ -86476,13 +86479,11 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove sloj tla u kojem je najviše humusa?",
+  "question": "Kako se zove tamna, plodna tvar u tlu nastala raspadanjem biljnih i životinjskih ostataka?",
   "answers": [
-   "humusni sloj",
-   "površinski sloj",
-   "oranični sloj"
+   "humus"
   ],
-  "explanation": "Humus nastaje raspadanjem biljnih i životinjskih ostataka.",
+  "explanation": "Tlo bogato humusom tamnije je i plodnije.",
   "label": "🏫 Osnovna škola",
   "subj": "pri",
   "raz": "6"
@@ -86761,7 +86762,7 @@
   "answers": [
    "Pacta conventa"
   ],
-  "explanation": "Odtada su Hrvatska i Ugarska imale zajedničkog kralja.",
+  "explanation": "Otada su Hrvatska i Ugarska imale zajedničkog kralja.",
   "label": "🏫 Osnovna škola",
   "subj": "pov",
   "raz": "6"
@@ -86814,7 +86815,7 @@
    "kuga",
    "crna smrt"
   ],
-  "explanation": "Širili su je buhe i štakori.",
+  "explanation": "Širile su je buhe sa štakora.",
   "label": "🏫 Osnovna škola",
   "subj": "pov",
   "raz": "6"
@@ -87071,10 +87072,10 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove živo biće koje samo proizvodi hranu (npr. biljka) u hranidbenom lancu?",
+  "question": "Kako se u hranidbenom lancu zovu biljke, koje fotosintezom same stvaraju hranu?",
   "answers": [
-   "proizvođač",
-   "proizvođači"
+   "proizvođači",
+   "proizvođač"
   ],
   "explanation": "Životinje su potrošači.",
   "label": "🏫 Osnovna škola",
@@ -87328,12 +87329,12 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove trokut kojemu su dvije stranice jednake duljine?",
+  "question": "Kako se zove trokut koji ima točno dvije stranice iste duljine?",
   "answers": [
    "jednakokračan",
    "jednakokračni"
   ],
-  "explanation": "Jednake stranice zovu se krakovi, a treća osnovica.",
+  "explanation": "Te se stranice zovu krakovi, a treća osnovica.",
   "label": "🏫 Osnovna škola",
   "subj": "mat",
   "raz": "7"
@@ -87467,11 +87468,11 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove stih od osam slogova?",
+  "question": "Kako se zove kitica od četiri stiha?",
   "answers": [
-   "osmerac"
+   "katren"
   ],
-  "explanation": "Osmerac je čest u narodnim lirskim pjesmama.",
+  "explanation": "Kitica od tri stiha zove se tercina.",
   "label": "🏫 Osnovna škola",
   "subj": "hrv",
   "raz": "7"
@@ -87479,11 +87480,12 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove stih od deset slogova?",
+  "question": "Kojim su stihom ispjevane hrvatske narodne epske pjesme?",
   "answers": [
-   "deseterac"
+   "deseterac",
+   "epski deseterac"
   ],
-  "explanation": "Deseterac je stih narodnih epskih pjesama.",
+  "explanation": "Deseterac ima deset slogova.",
   "label": "🏫 Osnovna škola",
   "subj": "hrv",
   "raz": "7"
@@ -87616,12 +87618,12 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Koja organela proizvodi energiju u stanici?",
+  "question": "Koji stanični organel proizvodi energiju?",
   "answers": [
    "mitohondrij",
    "mitohondriji"
   ],
-  "explanation": "Zovu je „elektranom stanice”.",
+  "explanation": "Zovu ga „elektranom stanice”.",
   "label": "🏫 Osnovna škola",
   "subj": "bio",
   "raz": "7"
@@ -87642,13 +87644,12 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zovu organizmi građeni od samo jedne stanice?",
+  "question": "Koja su najsitnija živa bića čije stanice nemaju jezgru?",
   "answers": [
-   "jednostanični organizmi",
-   "jednostanični",
-   "jednostaničari"
+   "bakterije",
+   "bakterija"
   ],
-  "explanation": "Primjeri su bakterije i papučica.",
+  "explanation": "Bakterije su jednostanični organizmi.",
   "label": "🏫 Osnovna škola",
   "subj": "bio",
   "raz": "7"
@@ -87933,7 +87934,7 @@
    "dinamometar",
    "dinamometrom"
   ],
-  "explanation": "Radi na principu istezanja opruge.",
+  "explanation": "Radi na temelju istezanja opruge.",
   "label": "🏫 Osnovna škola",
   "subj": "fiz",
   "raz": "7"
@@ -88316,11 +88317,12 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako su se zvale francuske pokrajine pod Napoleonom koje su obuhvaćale i dio Hrvatske?",
+  "question": "Kako se zvala tvorevina pod Napoleonovom vlašću (1809.–1813.) koja je obuhvaćala i dio Hrvatske?",
   "answers": [
-   "Ilirske pokrajine"
+   "Ilirske pokrajine",
+   "Ilirija"
   ],
-  "explanation": "Postojale su od 1809. do 1813.",
+  "explanation": "Glavni grad bila je Ljubljana.",
   "label": "🏫 Osnovna škola",
   "subj": "pov",
   "raz": "7"
@@ -88448,12 +88450,12 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "What do you call a person who writes books?",
+  "question": "What do you call a person who treats sick people?",
   "answers": [
-   "writer",
-   "author"
+   "doctor",
+   "a doctor"
   ],
-  "explanation": "Pisac – writer ili author.",
+  "explanation": "Liječnik – doctor.",
   "label": "🏫 Osnovna škola",
   "subj": "eng",
   "raz": "7"
@@ -88906,12 +88908,12 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Tko je napisao „Dnevnik Anne Frank”?",
+  "question": "Kako se zove djevojčica koja je za Drugoga svjetskog rata, skrivajući se u Amsterdamu, pisala poznati dnevnik?",
   "answers": [
    "Anne Frank",
    "Ana Frank"
   ],
-  "explanation": "Dnevnik je vodila skrivajući se u Amsterdamu.",
+  "explanation": "Dnevnik je objavljen 1947.",
   "label": "🏫 Osnovna škola",
   "subj": "hrv",
   "raz": "8"
@@ -89060,7 +89062,7 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Koliko pari kromosoma ima čovjek?",
+  "question": "Koliko parova kromosoma ima čovjek?",
   "answers": [
    "23"
   ],
@@ -89141,7 +89143,7 @@
   "answers": [
    "7"
   ],
-  "explanation": "pH manji od 7 je kiseo, a veći lužnat.",
+  "explanation": "Otopina s pH manjim od 7 kisela je, a s većim lužnata.",
   "label": "🏫 Osnovna škola",
   "subj": "kem",
   "raz": "8"
@@ -89392,13 +89394,13 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove odbijanje svjetlosti od glatke površine?",
+  "question": "Na kojoj se pojavi temelji zrcalo?",
   "answers": [
    "refleksija",
    "odbijanje svjetlosti",
    "odbijanje"
   ],
-  "explanation": "Na tome rade zrcala.",
+  "explanation": "Svjetlost se odbija od glatke površine.",
   "label": "🏫 Osnovna škola",
   "subj": "fiz",
   "raz": "8"
@@ -89462,7 +89464,7 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Koji je drugi najveći grad u Hrvatskoj?",
+  "question": "Koji je po broju stanovnika drugi grad u Hrvatskoj?",
   "answers": [
    "Split"
   ],
@@ -89512,7 +89514,7 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove nacionalni park, otočje od 89 otoka, otočića i hridi?",
+  "question": "Koji je nacionalni park otočje od 89 otoka, otočića i hridi?",
   "answers": [
    "Kornati"
   ],
@@ -89576,7 +89578,7 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Kako se zove pokret za nacionalni preporod u Hrvatskoj u prvoj polovici 19. stoljeća?",
+  "question": "Kako se zove pokret Ljudevita Gaja iz prve polovice 19. stoljeća?",
   "answers": [
    "ilirski pokret",
    "ilirizam",
@@ -89590,12 +89592,12 @@
  {
   "category": "osnovna",
   "type": "upis",
-  "question": "Tko je bio vođa ilirskog pokreta?",
+  "question": "Tko je 1830. objavio „Kratku osnovu horvatsko-slavenskoga pravopisanja”?",
   "answers": [
    "Ljudevit Gaj",
    "Gaj"
   ],
-  "explanation": "Reformirao je hrvatsku latinicu.",
+  "explanation": "Tom je knjižicom reformirao hrvatsku latinicu.",
   "label": "🏫 Osnovna škola",
   "subj": "pov",
   "raz": "8"
