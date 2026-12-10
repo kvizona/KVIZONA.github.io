@@ -894,3 +894,22 @@ html.t-light{
 html.t-dark{color-scheme:dark}
 .pthemes{margin-bottom:14px}
 .modes,.modes.row4{gap:0}
+
+/* ikone umjesto emojija */
+.ic{width:1.15em;height:1.15em;flex:none;display:inline-block;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-right:.4em}
+.ic .icf{fill:currentColor;stroke:none}
+.ic-hr .icf{fill:var(--red)}
+.ic-hr{stroke:var(--red);stroke-width:1.4}
+.cat i .ic,.grp>summary .gi .ic{margin:0;width:1.05em;height:1.05em;stroke-width:1.4;color:var(--gold)}
+.mode b .ic,.hero b .ic,.daily b .ic,h2 .ic,h3 .ic{color:var(--gold)}
+.rbtn .ri .ic{margin:0;color:var(--gold)}
+/* „Znaš li?”: žarulja kao crtana ikona umjesto emojija */
+.expl::before{content:""!important;background:transparent!important;border:1px solid var(--line2);
+  -webkit-mask:none;background-image:none}
+.expl{position:relative}
+.expl::after{content:"";position:absolute;left:23px;top:21px;width:16px;height:16px;background:var(--gold);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z'/%3E%3C/svg%3E") center/contain no-repeat}
+.expl{background:transparent!important;border:1px solid var(--line);border-radius:2px}
+.expl b{color:var(--gold)}
+.expl::before{box-shadow:none!important}
