@@ -1878,6 +1878,7 @@
   "question": "Kako se zove proces prelaska vode iz tekućeg u plinovito stanje?",
   "answers": [
    "isparavanje",
+   "isparivanje",
    "evaporacija"
   ],
   "explanation": "Kondenzacija je obrnuti proces."
@@ -2163,7 +2164,7 @@
   "answers": [
    "mače"
   ],
-  "explanation": "Mladunče psa je štene."
+  "explanation": "Mačka obično okoti nekoliko mačića odjednom."
  },
  {
   "category": "s34",
@@ -2465,7 +2466,7 @@
    "Njutn"
   ],
   "correct": 0,
-  "explanation": "Vat je jedinica snage, a njutn sile."
+  "explanation": "Jedan džul je rad sile od 1 N na putu od 1 m."
  },
  {
   "category": "ss12",
@@ -2482,7 +2483,7 @@
   "answers": [
    "Mitoza"
   ],
-  "explanation": "Mejozom nastaju spolne stanice.",
+  "explanation": "Mitoza ima četiri faze: profazu, metafazu, anafazu i telofazu.",
   "type": "upis",
   "category": "ss12"
  },
@@ -6906,7 +6907,7 @@
  },
  {
   "category": "znanost",
-  "question": "Koja je mjerna jedinica tlaka?",
+  "question": "Koja je SI jedinica tlaka?",
   "answers": [
    "Paskal",
    "Bar",
@@ -6921,7 +6922,7 @@
    "Thomas Edison",
    "Edison"
   ],
-  "explanation": "Edison je svoju žarulju patentirao 1879.",
+  "explanation": "Edison je patent prijavio 1879., a dobio ga je 1880.",
   "type": "upis",
   "category": "znanost"
  },
@@ -7062,7 +7063,7 @@
    "bubrezi",
    "bubreg"
   ],
-  "explanation": "Kroz bubrege dnevno prođe oko 180 litara krvne plazme."
+  "explanation": "Bubrezi dnevno iz krvi profiltriraju oko 180 litara tekućine, a većinu je vrate natrag u krv."
  },
  {
   "category": "znanost",
@@ -9232,9 +9233,9 @@
  {
   "category": "s12",
   "type": "istina",
-  "question": "Cestu prelazimo kad je na semaforu crveno svjetlo za pješake.",
-  "correct": false,
-  "explanation": "Netočno. Prelazimo na zeleno."
+  "question": "U automobilu se uvijek vežemo pojasom.",
+  "correct": true,
+  "explanation": "Točno. Pojas nas štiti ako auto naglo zakoči."
  },
  {
   "category": "s12",
@@ -10220,9 +10221,9 @@
  {
   "category": "s34",
   "type": "istina",
-  "question": "Sunce izlazi na zapadu.",
-  "correct": false,
-  "explanation": "Netočno. Sunce izlazi na istoku."
+  "question": "Na zemljopisnoj karti sjever je obično gore.",
+  "correct": true,
+  "explanation": "Točno. Jug je dolje, istok desno, a zapad lijevo."
  },
  {
   "category": "s34",
@@ -10278,7 +10279,7 @@
   "type": "istina",
   "question": "U prijestupnoj godini postoji 29. veljače.",
   "correct": true,
-  "explanation": "Točno. Prijestupna je svaka četvrta godina."
+  "explanation": "Točno. Prijestupna je, uz rijetke iznimke, svaka četvrta godina."
  },
  {
   "category": "s34",
@@ -11354,7 +11355,7 @@
    "Lijepo"
   ],
   "correct": 3,
-  "explanation": "Lijepo je prilog."
+  "explanation": "„Lijepo” nije imenica: može biti prilog ili pridjev srednjeg roda."
  },
  {
   "category": "s56",
@@ -11671,7 +11672,7 @@
   "clues": [
    "Dug sam oko 40 000 km.",
    "Dijelim Zemlju na dvije polutke.",
-   "Uz mene je uvijek toplo.",
+   "Uz mene je uglavnom toplo.",
    "Zamišljena sam crta na 0° zemljopisne širine."
   ],
   "answers": [
@@ -11907,7 +11908,7 @@
    "K"
   ],
   "correct": 0,
-  "explanation": "C je ugljik, a K kalij."
+  "explanation": "Kalcij je važan za zdrave kosti i zube."
  },
  {
   "category": "s78",
@@ -12585,7 +12586,7 @@
   "answers": [
    "kiselina"
   ],
-  "explanation": "Tvari s pH većim od 7 su lužine."
+  "explanation": "Kiseline su npr. ocat i limunov sok."
  },
  {
   "category": "s78",
@@ -12690,7 +12691,7 @@
   "answers": [
    "parni stroj"
   ],
-  "explanation": "Po Wattu se zove jedinica snage."
+  "explanation": "Prve parne strojeve gradio je Thomas Newcomen."
  },
  {
   "category": "s78",
@@ -12763,7 +12764,7 @@
   "clues": [
    "Šesti sam planet od Sunca.",
    "Plinoviti sam div.",
-   "Imam najviše poznatih mjeseca.",
+   "Imam najviše poznatih mjeseci.",
    "Imam velike prstenove."
   ],
   "answers": [
@@ -15176,13 +15177,13 @@
  {
   "category": "film",
   "type": "upis",
-  "question": "Kako se zove drveni lutkar koji je izrezbario Pinokija?",
+  "question": "Kako se zove stari stolar koji je izrezbario Pinokija?",
   "answers": [
    "Geppetto",
    "Đepeto",
    "Gepeto"
   ],
-  "explanation": "Bio je siromašni stolar."
+  "explanation": "Komad drva koji govori dobio je od majstora Antonija."
  },
  {
   "category": "film",
@@ -15462,7 +15463,7 @@
    "Novi fosili"
   ],
   "correct": 0,
-  "explanation": "Glazbu je skladao Rajko Dujmić, a tekst napisao Zrinko Tutić."
+  "explanation": "Snimljena je 1991., u vrijeme Domovinskog rata."
  },
  {
   "category": "glazba",
@@ -15473,7 +15474,7 @@
    "Azra"
   ],
   "correct": 0,
-  "explanation": "Pjevač sastava je Jasenko Houra."
+  "explanation": "Pjesmu je napisao gitarist Jasenko Houra, a pjeva Mladen Bodalec."
  },
  {
   "category": "glazba",
@@ -15941,7 +15942,7 @@
   "category": "mitologija"
  },
  {
-  "question": "Kako se zove div iz „Priča iz davnine“ koji broji kamenje u zidinama grada Kitež?",
+  "question": "Kako se zove div iz „Priča iz davnine“ koji broji kamenje u zidinama grada Laguma?",
   "answers": [
    "Regoč"
   ],
@@ -16358,7 +16359,7 @@
    "Jabuka"
   ],
   "correct": 0,
-  "explanation": "Jedan kivi pokriva dnevne potrebe za vitaminom C."
+  "explanation": "Jedan kivi pokriva veći dio dnevnih potreba za vitaminom C."
  },
  {
   "category": "hrana",
@@ -16752,15 +16753,15 @@
  },
  {
   "type": "slike",
-  "question": "Što trebaš kad pada kiša?",
+  "question": "Što trebaš kad je vani snijeg i hladno?",
   "answers": [
+   "🩳",
+   "🧤",
    "🕶️",
-   "☂️",
-   "🩴",
-   "🎈"
+   "🩴"
   ],
   "correct": 1,
-  "explanation": "Kišobran nas čuva od kiše.",
+  "explanation": "Rukavice nam griju ruke kad je hladno.",
   "category": "s12"
  },
  {
@@ -16806,13 +16807,13 @@
   "type": "slike",
   "question": "Koji je uljez? Što ne pripada ostalima?",
   "answers": [
-   "🍎",
-   "🍐",
-   "🍌",
-   "🥕"
+   "⚽",
+   "🏀",
+   "🎾",
+   "🍞"
   ],
   "correct": 3,
-  "explanation": "Jabuka, kruška i banana su voće, a mrkva je povrće.",
+  "explanation": "Nogometna lopta, košarkaška lopta i teniska loptica služe za igru, a kruh je hrana.",
   "category": "s12"
  },
  {
@@ -24400,15 +24401,15 @@
  {
   "category": "s34",
   "type": "slike",
-  "question": "Koja je životinja sisavac?",
+  "question": "Koja je životinja ptica?",
   "answers": [
-   "🐬",
-   "🦈",
-   "🐙",
-   "🐢"
+   "🐧",
+   "🦇",
+   "🐿️",
+   "🐟"
   ],
   "correct": 0,
-  "explanation": "Dupin je sisavac: diše plućima i doji mladunčad."
+  "explanation": "Pingvin je ptica, iako ne leti. Šišmiš je sisavac."
  },
  {
   "category": "s34",
@@ -24421,7 +24422,7 @@
    "🦂"
   ],
   "correct": 0,
-  "explanation": "Kukci imaju šest nogu. Pauk i štipavac imaju osam, a puž je mekušac."
+  "explanation": "Kukci imaju šest nogu. Pauk i škorpion imaju osam, a puž je mekušac."
  },
  {
   "category": "s34",
@@ -33965,7 +33966,7 @@
  },
  {
   "category": "znanost",
-  "question": "Tko su 1953. objavili model dvostruke uzvojnice DNK-a?",
+  "question": "Koji su znanstvenici 1953. objavili model dvostruke uzvojnice DNK-a?",
   "answers": [
    "Watson i Crick",
    "Mendel i Darwin",
@@ -33977,11 +33978,11 @@
  },
  {
   "category": "znanost",
-  "question": "Na kojim je otocima Darwin proučavao zebe?",
+  "question": "Na kojem je otočju Darwin proučavao zebe?",
   "answers": [
-   "Galapagosu",
-   "Madagaskaru",
-   "Havajima"
+   "Galápagos",
+   "Havaji",
+   "Kanarski otoci"
   ],
   "correct": 0,
   "explanation": "Putovao je brodom Beagle.",
@@ -34178,7 +34179,7 @@
    "Marija Skłodowska-Curie"
   ],
   "label": "🧠 Teže pitanje",
-  "explanation": "Jedina je osoba s Nobelovim nagradama iz dviju znanosti, fizike i kemije."
+  "explanation": "Bila je i prva žena profesor na pariškoj Sorboni."
  },
  {
   "category": "znanost",
@@ -35192,7 +35193,7 @@
    "Hitchcock"
   ],
   "label": "🧠 Teže pitanje",
-  "explanation": "Alfred Hitchcock zvan je „majstor napetosti“. U gotovo svakom filmu kratko se pojavio kao statist."
+  "explanation": "Vitezom ga je proglasila kraljica Elizabeta II. 1980., nekoliko mjeseci prije smrti."
  },
  {
   "category": "film",
@@ -35295,14 +35296,14 @@
  },
  {
   "category": "glazba",
-  "question": "Za otvorenje kojeg je opernog kazališta Verdi napisao „Aidu“?",
+  "question": "Za koje je operno kazalište Verdi napisao „Aidu“?",
   "answers": [
    "Kairske opere",
    "Milanske Scale",
    "Bečke državne opere"
   ],
   "correct": 0,
-  "explanation": "Praizvedba je bila 1871.",
+  "explanation": "Praizvedena je 1871., dvije godine nakon otvorenja kairske opere.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -35534,7 +35535,7 @@
    "Rajko Dujmić",
    "Dujmić"
   ],
-  "explanation": "Pjesmu je izveo Hrvatski band aid.",
+  "explanation": "Dujmić je bio klavijaturist sastava Novi fosili.",
   "type": "upis",
   "label": "🧠 Teže pitanje",
   "category": "glazba"
@@ -35642,7 +35643,7 @@
    "Ludwig van Beethoven"
   ],
   "label": "🧠 Teže pitanje",
-  "explanation": "Beethoven je skladao i kad je potpuno ogluhio, uključujući Devetu simfoniju s Odom radosti."
+  "explanation": "Umro je u Beču 1827."
  },
  {
   "category": "glazba",
@@ -62095,7 +62096,7 @@
   "explanation": "U filmu „Neki to vole vruće“ glume Marilyn Monroe, Tony Curtis i Jack Lemmon."
  },
  {
-  "question": "Kako se zove narod vanzemaljaca s planeta Pandore u filmu „Avatar“?",
+  "question": "Kako se zove narod vanzemaljaca s Pandore u filmu „Avatar“?",
   "answers": [
    "Na'vi",
    "Navi"
@@ -62364,7 +62365,7 @@
    "fuga"
   ],
   "label": "🧠 Teže pitanje",
-  "explanation": "U fugi glasovi jedan za drugim ulaze s istom temom. Bachova „Umijeće fuge“ vrhunac je tog oblika."
+  "explanation": "U fugi glasovi jedan za drugim ulaze s istom temom. Bachovo „Umijeće fuge“ vrhunac je tog oblika."
  },
  {
   "category": "glazba",
@@ -80655,11 +80656,12 @@
  {
   "category": "znanost",
   "type": "upis",
-  "question": "Kako se zove čestica atoma s negativnim nabojem?",
+  "question": "Kako se zove pozitivno nabijena čestica u jezgri atoma?",
   "answers": [
-   "elektron"
+   "proton",
+   "protoni"
   ],
-  "explanation": "Elektron je 1897. otkrio J. J. Thomson."
+  "explanation": "Broj protona u jezgri određuje o kojem je kemijskom elementu riječ."
  },
  {
   "category": "znanost",
@@ -80674,21 +80676,21 @@
  {
   "category": "znanost",
   "type": "upis",
-  "question": "Koji je kemijski simbol željeza?",
+  "question": "Koji je kemijski simbol zlata?",
   "answers": [
-   "Fe"
+   "Au"
   ],
-  "explanation": "Dolazi od latinskog „ferrum”."
+  "explanation": "Dolazi od latinskog „aurum”."
  },
  {
   "category": "znanost",
   "type": "upis",
-  "question": "Kako se zove dio stanice koji proizvodi energiju?",
+  "question": "Kako se zove dio biljne stanice u kojem se odvija fotosinteza?",
   "answers": [
-   "mitohondrij",
-   "mitohondriji"
+   "kloroplast",
+   "kloroplasti"
   ],
-  "explanation": "Mitohondrij se često naziva „elektranom stanice”."
+  "explanation": "U kloroplastima je zeleni pigment klorofil."
  },
  {
   "category": "znanost",
@@ -80897,22 +80899,22 @@
  {
   "category": "film",
   "type": "upis",
-  "question": "U kojem se gradu filmski festival održava u antičkoj Areni?",
+  "question": "Koji glumac igra Harryja Pottera u filmovima?",
   "answers": [
-   "Pula",
-   "Puli"
+   "Daniel Radcliffe",
+   "Radcliffe"
   ],
-  "explanation": "Pulski filmski festival održava se od 1954."
+  "explanation": "Kad je počeo snimati prvi film, imao je 11 godina."
  },
  {
   "category": "film",
   "type": "upis",
-  "question": "Koji glumac igra boksača u filmovima „Rocky”?",
+  "question": "Koji glumac igra Forresta Gumpa?",
   "answers": [
-   "Sylvester Stallone",
-   "Stallone"
+   "Tom Hanks",
+   "Hanks"
   ],
-  "explanation": "Sam je napisao i scenarij za prvi film."
+  "explanation": "Za tu je ulogu 1995. dobio drugi Oscar zaredom."
  },
  {
   "category": "film",
@@ -80921,7 +80923,7 @@
   "answers": [
    "Elsa"
   ],
-  "explanation": "Elsina sestra zove se Anna."
+  "explanation": "Film je nastao prema Andersenovoj bajci „Snježna kraljica”."
  },
  {
   "category": "film",
@@ -81048,12 +81050,12 @@
  {
   "category": "glazba",
   "type": "upis",
-  "question": "Koji je jamajčanski glazbenik najpoznatiji izvođač reggaea?",
+  "question": "Koji je britanski glazbenik, poznat po liku Ziggyja Stardusta, umro 2016.?",
   "answers": [
-   "Bob Marley",
-   "Marley"
+   "David Bowie",
+   "Bowie"
   ],
-  "explanation": "Marley je umro 1981., u 36. godini."
+  "explanation": "Zadnji album „Blackstar” objavio je dva dana prije smrti."
  },
  {
   "category": "glazba",
@@ -81063,7 +81065,7 @@
    "Vivaldi",
    "Antonio Vivaldi"
   ],
-  "explanation": "Vivaldi je bio i svećenik, a zvali su ga „crvenokosi svećenik”."
+  "explanation": "Ciklus čine četiri violinska koncerta, po jedan za svako godišnje doba."
  },
  {
   "category": "glazba",
@@ -81116,20 +81118,21 @@
  {
   "category": "glazba",
   "type": "upis",
-  "question": "Koja je švedska grupa pobijedila na Euroviziji 1974. pjesmom „Waterloo”?",
+  "question": "Koji je irski sastav snimio album „The Joshua Tree”?",
   "answers": [
-   "ABBA"
+   "U2"
   ],
-  "explanation": "Ime ABBA sastavljeno je od početnih slova imena četvero članova."
+  "explanation": "Album je objavljen 1987."
  },
  {
   "category": "glazba",
   "type": "upis",
-  "question": "Kako se zove glazbeni sastav od četiri glazbenika?",
+  "question": "Kako se zove osoba koja ravna orkestrom?",
   "answers": [
-   "kvartet"
+   "dirigent",
+   "dirigentica"
   ],
-  "explanation": "Gudački kvartet čine dvije violine, viola i violončelo."
+  "explanation": "Dirigent palicom pokazuje tempo i ulaske glazbala."
  },
  {
   "category": "glazba",
@@ -81242,11 +81245,13 @@
  {
   "category": "mitologija",
   "type": "upis",
-  "question": "Kako se zove slavenski bog groma?",
+  "question": "Kako se zove slavenski bog sunca i darivatelj bogatstva?",
   "answers": [
-   "Perun"
+   "Dažbog",
+   "Dajbog",
+   "Daždbog"
   ],
-  "explanation": "Perun je bio vrhovni bog Slavena."
+  "explanation": "Ime mu znači „bog koji daje”."
  },
  {
   "category": "mitologija",
@@ -81272,12 +81277,12 @@
  {
   "category": "mitologija",
   "type": "upis",
-  "question": "Koja su njemačka braća sakupila bajke o Snjeguljici te Ivici i Marici?",
+  "question": "Koji je francuski pisac zapisao bajke „Crvenkapica”, „Pepeljuga” i „Mačak u čizmama”?",
   "answers": [
-   "braća Grimm",
-   "Grimm"
+   "Charles Perrault",
+   "Perrault"
   ],
-  "explanation": "Jacob i Wilhelm Grimm bili su jezikoslovci."
+  "explanation": "Njegova je zbirka bajki objavljena 1697."
  },
  {
   "category": "mitologija",
@@ -81323,12 +81328,11 @@
  {
   "category": "hrana",
   "type": "upis",
-  "question": "Od kojeg se voća pravi guacamole?",
+  "question": "Kako se zove meksički umak od rajčice, luka i ljute papričice?",
   "answers": [
-   "avokado",
-   "avokada"
+   "salsa"
   ],
-  "explanation": "Guacamole potječe iz Meksika."
+  "explanation": "Salsa na španjolskom znači jednostavno „umak”."
  },
  {
   "category": "hrana",
@@ -81384,11 +81388,13 @@
  {
   "category": "hrana",
   "type": "upis",
-  "question": "Kako se zove talijanska tjestenina u obliku leptira?",
+  "question": "Koja tjestenina nosi ime po talijanskoj riječi za uzicu?",
   "answers": [
-   "farfalle"
+   "špageti",
+   "spaghetti",
+   "špagete"
   ],
-  "explanation": "„Farfalle” na talijanskom znači „leptiri”."
+  "explanation": "Spago na talijanskom znači uzica."
  },
  {
   "category": "hrana",
@@ -81446,7 +81452,7 @@
    "paella",
    "paelja"
   ],
-  "explanation": "Potječe iz Valencije."
+  "explanation": "Kuha se u širokoj plitkoj tavi po kojoj je dobila ime."
  },
  {
   "category": "hrana",
@@ -81512,11 +81518,12 @@
  {
   "category": "s12",
   "type": "upis",
-  "question": "Koje je voće žuto i savijeno?",
+  "question": "Koje je voće narančasto i okruglo, a zove se isto kao i njegova boja?",
   "answers": [
-   "banana"
+   "naranča",
+   "naranču"
   ],
-  "explanation": "Banana raste u toplim krajevima."
+  "explanation": "Naranče su pune vitamina C."
  },
  {
   "category": "s12",
@@ -81562,11 +81569,11 @@
  {
   "category": "s34",
   "type": "upis",
-  "question": "Kako se zove životinja koja se hrani samo biljkama?",
+  "question": "Kako se zove dio biljke koji nosi listove i cvjetove?",
   "answers": [
-   "biljožder"
+   "stabljika"
   ],
-  "explanation": "Biljožderi su npr. krava, zec i jelen."
+  "explanation": "Stabljikom voda putuje od korijena do listova."
  },
  {
   "category": "s34",
@@ -81591,12 +81598,12 @@
  {
   "category": "s34",
   "type": "upis",
-  "question": "Kako se zove vrsta riječi koja imenuje bića, stvari i pojave?",
+  "question": "Koliko slova ima hrvatska abeceda?",
   "answers": [
-   "imenica",
-   "imenice"
+   "30",
+   "trideset"
   ],
-  "explanation": "Imenice su npr. mama, stol i kiša."
+  "explanation": "Slova dž, lj i nj pišu se dvama znakovima."
  },
  {
   "category": "s34",
@@ -81638,31 +81645,34 @@
  {
   "category": "s56",
   "type": "upis",
-  "question": "Kako se zove dio rečenice koji izriče što subjekt radi?",
+  "question": "Kojem se grčkom pjesniku pripisuju „Ilijada” i „Odiseja”?",
   "answers": [
-   "predikat"
+   "Homer",
+   "Homeru"
   ],
-  "explanation": "U rečenici „Ana pjeva.” predikat je „pjeva”."
+  "explanation": "„Ilijada” opisuje Trojanski rat."
  },
  {
   "category": "s56",
   "type": "upis",
-  "question": "Kako se zove kut veći od 90° i manji od 180°?",
+  "question": "Kako se zove kut od točno 90°?",
   "answers": [
-   "tupi kut",
-   "tupi"
+   "pravi kut",
+   "pravi"
   ],
-  "explanation": "Kut manji od 90° zove se šiljasti kut."
+  "explanation": "Pravi kut na crtežu označavamo točkicom ili malim kvadratom."
  },
  {
   "category": "s56",
   "type": "upis",
-  "question": "Kako se zove zamišljena crta koja dijeli Zemlju na sjevernu i južnu polutku?",
+  "question": "Kako se zove crta koja na karti spaja mjesta iste nadmorske visine?",
   "answers": [
-   "ekvator",
-   "polutnik"
+   "izohipsa",
+   "izohipse",
+   "slojnica",
+   "slojnice"
   ],
-  "explanation": "Duljina ekvatora je oko 40 000 km."
+  "explanation": "Što su izohipse gušće, to je teren strmiji."
  },
  {
   "category": "s56",
@@ -81726,13 +81736,13 @@
  {
   "category": "s56",
   "type": "upis",
-  "question": "Kako se zove broj koji je djeljiv samo s 1 i sa samim sobom?",
+  "question": "Kako se zove broj koji ima više od dva djelitelja, npr. 4, 6 ili 9?",
   "answers": [
-   "prosti broj",
-   "prosti",
-   "prim broj"
+   "složeni broj",
+   "složeni",
+   "složen"
   ],
-  "explanation": "Najmanji prosti broj je 2."
+  "explanation": "Broj 1 nije ni prost ni složen."
  },
  {
   "category": "s56",
@@ -81757,11 +81767,11 @@
  {
   "category": "s78",
   "type": "upis",
-  "question": "Koji je kemijski simbol natrija?",
+  "question": "Koji je kemijski simbol srebra?",
   "answers": [
-   "Na"
+   "Ag"
   ],
-  "explanation": "Simbol dolazi od latinskog naziva „natrium”."
+  "explanation": "Dolazi od latinskog „argentum”."
  },
  {
   "category": "s78",
@@ -81799,7 +81809,7 @@
    "vat",
    "watt"
   ],
-  "explanation": "Jedinica je nazvana po Jamesu Wattu, izumitelju parnog stroja."
+  "explanation": "Jedinica je nazvana po Jamesu Wattu, koji je usavršio parni stroj."
  },
  {
   "category": "s78",
@@ -81892,11 +81902,13 @@
  {
   "category": "ss12",
   "type": "upis",
-  "question": "Dovrši drugi Newtonov zakon: F = m · …",
+  "question": "Kako se zove mjerna jedinica za tlak?",
   "answers": [
-   "a"
+   "paskal",
+   "pascal",
+   "Pa"
   ],
-  "explanation": "Sila je umnožak mase i akceleracije."
+  "explanation": "Jedan paskal je tlak sile od 1 N na površinu od 1 m²."
  },
  {
   "category": "ss12",
@@ -81940,12 +81952,12 @@
  {
   "category": "ss12",
   "type": "upis",
-  "question": "Kako se zove grčki filozof koji je bio Platonov učitelj?",
+  "question": "Koji je grčki povjesničar prozvan „ocem povijesti”?",
   "answers": [
-   "Sokrat",
-   "Sokrates"
+   "Herodot",
+   "Herodotos"
   ],
-  "explanation": "Sokrat nije ništa napisao, a za njegovo učenje znamo iz Platonovih djela."
+  "explanation": "Opisao je grčko-perzijske ratove."
  },
  {
   "category": "ss12",
@@ -82028,11 +82040,11 @@
  {
   "category": "ss34",
   "type": "upis",
-  "question": "Kako se zove opći rast cijena i pad vrijednosti novca?",
+  "question": "Kako se zove tržište na kojem samo jedan prodavač nudi neki proizvod?",
   "answers": [
-   "inflacija"
+   "monopol"
   ],
-  "explanation": "Inflaciju u eurozoni prati Europska središnja banka."
+  "explanation": "Kad je prodavača tek nekoliko, riječ je o oligopolu."
  },
  {
   "category": "ss34",
@@ -82047,14 +82059,12 @@
  {
   "category": "ss34",
   "type": "upis",
-  "question": "Koja je međunarodna organizacija osnovana 1945. radi očuvanja mira u svijetu?",
+  "question": "Koji je sovjetski vođa provodio politiku perestrojke i glasnosti?",
   "answers": [
-   "Ujedinjeni narodi",
-   "UN",
-   "Organizacija ujedinjenih naroda",
-   "OUN"
+   "Mihail Gorbačov",
+   "Gorbačov"
   ],
-  "explanation": "Sjedište UN-a je u New Yorku."
+  "explanation": "Dobio je Nobelovu nagradu za mir 1990."
  },
  {
   "category": "ss34",
