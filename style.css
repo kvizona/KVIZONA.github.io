@@ -365,6 +365,8 @@ main{position:relative;z-index:2}
 .wrow{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
 .wrow.shake{animation:shake .4s}
 .wcell{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border:2px solid var(--line);border-radius:8px;font-size:1.6rem;font-weight:800;text-transform:uppercase;color:var(--text);background:var(--card)}
+.wcell.live{cursor:pointer}
+.wcell.cur{border-color:var(--navy);box-shadow:0 0 0 2px color-mix(in srgb,var(--navy) 35%,transparent)}
 .wcell.f{border-color:color-mix(in srgb,var(--navy) 45%,var(--line))}
 .wcell.g,.wkey.g{background:#2e8b57;border-color:#2e8b57;color:#fff}
 .wcell.y,.wkey.y{background:#d9a404;border-color:#d9a404;color:#fff}

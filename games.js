@@ -97,7 +97,7 @@ function answerFor(n){ const o = seededOrder(); return o[((n % o.length) + o.len
 function wLoad(){
   const n = dayNo(), saved = G.store("kvizona_word");
   W = saved && saved.day === n ? saved : {day: n, guesses: [], done: false, win: false, hint: false};
-  W.answer = answerFor(n); W.cur = "";
+  W.answer = answerFor(n); W.cur = ["", "", "", "", ""]; W.pos = 0;
 }
 function wSave(){ G.store("kvizona_word", {day: W.day, guesses: W.guesses, done: W.done, win: W.win, hint: !!W.hint}); }
 function score(guess, ans){
@@ -111,10 +111,11 @@ function wDraw(){
   for(let r = 0; r < 6; r++){
     const row = el("div", "wrow"); row.id = "wr" + r;
     const g = W.guesses[r], live = r === W.guesses.length && !W.done ? W.cur : null;
-    const chars = g ? [...g] : live ? [...live] : [];
+    const chars = g ? [...g] : live ? live : [];
     const res = g ? score(g, W.answer) : null;
     for(let c = 0; c < 5; c++){
-      const cell = el("div", "wcell" + (res ? " " + res[c] : chars[c] ? " f" : ""), chars[c] || "");
+      const cell = el("div", "wcell" + (res ? " " + res[c] : chars[c] ? " f" : "") + (live && c === W.pos ? " cur" : ""), chars[c] || "");
+      if(live){ cell.classList.add("live"); cell.addEventListener("click", () => { W.pos = c; msg(""); wDraw(); }); }
       row.append(cell);
     }
     b.append(row);
@@ -144,18 +145,32 @@ function wDraw(){
 function msg(t){ $("wMsg").textContent = t; }
 function wKey(key){
   if(!W || W.done) return;
-  if(key === "⌫" || key === "Backspace"){ W.cur = [...W.cur].slice(0, -1).join(""); msg(""); return wDraw(); }
+  if(key === "⌫" || key === "Backspace"){
+    if(!W.cur[W.pos] && W.pos > 0) W.pos--;
+    W.cur[W.pos] = ""; msg(""); return wDraw();
+  }
+  if(key === "Delete"){ W.cur[W.pos] = ""; return wDraw(); }
+  if(key === "ArrowLeft"){ W.pos = Math.max(0, W.pos - 1); return wDraw(); }
+  if(key === "ArrowRight"){ W.pos = Math.min(4, W.pos + 1); return wDraw(); }
   if(key === "ENTER" || key === "Enter"){
-    if([...W.cur].length < 5){ msg("Riječ mora imati 5 slova."); const row = $("wr" + W.guesses.length); row?.classList.remove("shake"); void row?.offsetWidth; row?.classList.add("shake"); return; }
-    if(!isWord(W.cur)){ msg("Te riječi nema na popisu. Pokušaj drugu – pokušaj se ne broji."); const row = $("wr" + W.guesses.length); row?.classList.remove("shake"); void row?.offsetWidth; row?.classList.add("shake"); return; }
-    W.guesses.push(W.cur); W.cur = "";
+    if(W.cur.some(c => !c)){ msg("Popuni svih 5 kućica."); const row = $("wr" + W.guesses.length); row?.classList.remove("shake"); void row?.offsetWidth; row?.classList.add("shake"); return; }
+    const word = W.cur.join("");
+    if(!isWord(word)){ msg("Te riječi nema na popisu. Pokušaj drugu – pokušaj se ne broji."); const row = $("wr" + W.guesses.length); row?.classList.remove("shake"); void row?.offsetWidth; row?.classList.add("shake"); return; }
+    W.guesses.push(word); W.cur = ["", "", "", "", ""]; W.pos = 0;
     if(W.guesses[W.guesses.length - 1] === W.answer){ W.done = true; W.win = true; msg(["Genijalno!", "Odlično!", "Bravo!", "Lijepo!", "Uspjelo je!", "Uf, za dlaku!"][W.guesses.length - 1]); wStats(true); }
     else if(W.guesses.length >= 6){ W.done = true; msg("Riječ je bila: " + W.answer.toUpperCase()); wStats(false); }
     else msg("");
     wSave(); return wDraw();
   }
   const ch = key.toLowerCase();
-  if(LETTERS.has(ch) && [...W.cur].length < 5){ W.cur += ch; wDraw(); }
+  if(LETTERS.has(ch)){
+    W.cur[W.pos] = ch; msg("");
+    // Kursor ide na sljedeću praznu kućicu desno, a ako je nema, na prvu praznu slijeva.
+    const next = [1, 2, 3, 4].map(k => W.pos + k).filter(i => i < 5).find(i => !W.cur[i]);
+    const any = W.cur.findIndex(c => !c);
+    W.pos = next !== undefined ? next : any >= 0 ? any : Math.min(4, W.pos + 1);
+    wDraw();
+  }
 }
 function wStats(win){
   const s = G.store("kvizona_word_stats") || {played: 0, wins: 0, streak: 0, best: 0, last: null};
@@ -186,7 +201,7 @@ $("wordBtn").addEventListener("click", wOpen);
 $("wShare").addEventListener("click", wShare);
 document.addEventListener("keydown", e => {
   if(e.ctrlKey || e.metaKey || e.altKey) return;
-  if(!$("word").classList.contains("hidden")){ if(e.key === "Enter" || e.key === "Backspace" || e.key.length === 1){ e.preventDefault(); wKey(e.key); } return; }
+  if(!$("word").classList.contains("hidden")){ if(["Enter", "Backspace", "Delete", "ArrowLeft", "ArrowRight"].includes(e.key) || e.key.length === 1){ e.preventDefault(); wKey(e.key); } return; }
   if(!$("blitz").classList.contains("hidden") && !$("blGame").classList.contains("hidden")){
     if(e.key === "ArrowLeft"){ e.preventDefault(); blAnswer(true); } else if(e.key === "ArrowRight"){ e.preventDefault(); blAnswer(false); }
   }
