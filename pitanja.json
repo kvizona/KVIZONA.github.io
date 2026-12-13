@@ -55987,10 +55987,10 @@
  },
  {
   "category": "matura",
-  "question": "Tko je napisao zbirku „Lirika“ (1912.) i pjesmu „Tajanstvo“?",
+  "question": "Tko je autor pjesama „Notturno” i „Utjeha kose”?",
   "label": "🎓 Matura",
   "subj": "hrv",
-  "explanation": "Lirika je izašla 1912., dvije godine prije Matoševe smrti.",
+  "explanation": "Za života nije objavio zbirku pjesama: „Pjesme” su izašle posmrtno, 1923.",
   "type": "upis",
   "answers": [
    "Antun Gustav Matoš",
@@ -55999,7 +55999,7 @@
  },
  {
   "category": "matura",
-  "question": "Kojom je zbirkom Tin Ujević 1920. započeo svoje stvaralaštvo?",
+  "question": "Kako se zove prva samostalna zbirka pjesama Tina Ujevića (1920.)?",
   "answers": [
    "Lelek sebra",
    "Kolajna",
@@ -56012,7 +56012,7 @@
  },
  {
   "category": "matura",
-  "question": "Koji je ep Marka Marulića prvo umjetničko djelo na hrvatskom jeziku?",
+  "question": "Kako se zove Marulićev ep, prvi umjetnički ep hrvatske književnosti?",
   "explanation": "Napisana 1501., tiskana 1521. u Veneciji.",
   "label": "🎓 Matura",
   "subj": "hrv",
@@ -56348,7 +56348,7 @@
  {
   "category": "matura",
   "question": "Kako se zove ponavljanje iste riječi na početku stihova?",
-  "explanation": "Epifora je ponavljanje na kraju.",
+  "explanation": "Anafora je česta u narodnim i domoljubnim pjesmama.",
   "label": "🎓 Matura",
   "subj": "hrv",
   "type": "upis",
@@ -56526,14 +56526,14 @@
  {
   "category": "matura",
   "type": "upis",
-  "question": "Kako se zove Krležina drama o propasti obitelji kojoj je trostruki naziv „Gospoda...“?",
+  "question": "Kako se zove Krležina drama o propasti bogate zagrebačke obitelji?",
   "answers": [
    "Glembajevi",
    "Gospoda Glembajevi"
   ],
   "label": "🎓 Matura",
   "subj": "hrv",
-  "explanation": "Drama je praizvedena 1929."
+  "explanation": "Drama je praizvedena 1929., a radnja se odvija u jednoj noći."
  },
  {
   "category": "matura",
@@ -57223,7 +57223,7 @@
   "type": "istina",
   "question": "Prvi hrvatski sabor u višestranačkoj demokraciji konstituiran je 30. svibnja 1990.",
   "correct": true,
-  "explanation": "Taj je datum dugo bio Dan državnosti.",
+  "explanation": "Točno. Taj se dan obilježava kao Dan državnosti.",
   "label": "🎓 Matura",
   "subj": "pov"
  },
@@ -58343,7 +58343,7 @@
   "label": "🎓 Matura",
   "subj": "mat",
   "raz": "osn",
-  "explanation": "Toliko bajta ima jedan kilobajt u računalstvu."
+  "explanation": "Toliko bajtova ima jedan kibibajt (KiB), koji se u računalstvu često zove i kilobajt."
  },
  {
   "category": "matura",
@@ -58948,7 +58948,7 @@
    ]
   ],
   "subj": "umj",
-  "explanation": "Dalí je najpoznatiji nadrealist, po slici „Postojanost pamćenja“."
+  "explanation": "Botticelli je slikao u Firenci u doba Medicija."
  },
  {
   "category": "matura",
@@ -67563,7 +67563,7 @@
    "6"
   ],
   "correct": 0,
-  "explanation": "Predsjednik Republike bira se na pet godina.",
+  "explanation": "Izbori se održavaju svake četiri godine, osim ako se Sabor ranije raspusti.",
   "label": "🎓 Matura",
   "subj": "pol"
  },
@@ -67582,7 +67582,7 @@
  {
   "category": "matura",
   "question": "U kojem se gradu nalazi Sud Europske unije?",
-  "explanation": "U Strasbourgu zasjeda Europski parlament.",
+  "explanation": "Sud tumači pravo EU-a i pazi da ga sve članice jednako primjenjuju.",
   "label": "🎓 Matura",
   "subj": "pol",
   "type": "upis",
@@ -67700,7 +67700,7 @@
  {
   "category": "matura",
   "question": "Koje je godine izgrađen Berlinski zid?",
-  "explanation": "Srušen je 1989.",
+  "explanation": "Dijelio je Berlin gotovo 28 godina.",
   "label": "🎓 Matura",
   "subj": "pov",
   "type": "upis",
@@ -67901,7 +67901,7 @@
  },
  {
   "category": "matura",
-  "question": "Koliko je (a³)² ?",
+  "question": "Koliko je (a³)²?",
   "explanation": "Potencija se potencira množenjem eksponenata: 3 · 2 = 6.",
   "label": "🎓 Matura",
   "subj": "mat",
@@ -68972,7 +68972,7 @@
  },
  {
   "category": "matura",
-  "question": "Udaljenost točaka A(1, 2) i B(4, 6) iznosi:",
+  "question": "Kolika je udaljenost točaka A(1, 2) i B(4, 6)?",
   "explanation": "d = √(3² + 4²) = 5.",
   "label": "🎓 Matura",
   "subj": "mat",
@@ -70954,7 +70954,7 @@
  {
   "category": "matura",
   "question": "Kako se zovu novostvorene riječi u jeziku?",
-  "explanation": "Primjer je „zrakoplov“ u 19. stoljeću.",
+  "explanation": "Primjer je „zaporka” za lozinku na računalu.",
   "label": "🎓 Matura",
   "subj": "hrv",
   "tema": "Leksik i semantika",
@@ -71697,7 +71697,7 @@
   "answers": [
    "epifora"
   ],
-  "explanation": "Ponavljanje na početku stihova zove se anafora.",
+  "explanation": "Epifora naglašava riječ koja se ponavlja na kraju svakog stiha.",
   "label": "🎓 Matura",
   "subj": "hrv",
   "tema": "Teorija književnosti"
@@ -73851,7 +73851,7 @@
  },
  {
   "category": "matura",
-  "question": "Pravokutnik opsega 20 cm ima najveću površinu kad su mu stranice duge:",
+  "question": "Kolike su stranice pravokutnika opsega 20 cm koji ima najveću površinu?",
   "explanation": "P = x(10 − x) najveća je za x = 5, dakle za kvadrat.",
   "label": "🎓 Matura",
   "subj": "mat",
@@ -74717,7 +74717,8 @@
   "tema": "Fizika",
   "type": "upis",
   "answers": [
-   "6 N"
+   "6 N",
+   "6"
   ]
  },
  {
@@ -74729,7 +74730,8 @@
   "tema": "Fizika",
   "type": "upis",
   "answers": [
-   "100 N"
+   "100 N",
+   "100"
   ]
  },
  {
@@ -74756,7 +74758,8 @@
   "tema": "Fizika",
   "type": "upis",
   "answers": [
-   "100 J"
+   "100 J",
+   "100"
   ]
  },
  {
@@ -74768,7 +74771,8 @@
   "tema": "Fizika",
   "type": "upis",
   "answers": [
-   "50 W"
+   "50 W",
+   "50"
   ]
  },
  {
@@ -74934,7 +74938,8 @@
   "tema": "Fizika",
   "type": "upis",
   "answers": [
-   "170 Hz"
+   "170 Hz",
+   "170"
   ]
  },
  {
@@ -75262,7 +75267,7 @@
    "u Luxembourgu"
   ],
   "correct": 0,
-  "explanation": "Europski parlament zasjeda u Strasbourgu i Bruxellesu.",
+  "explanation": "Komisija ima po jednog povjerenika iz svake države članice.",
   "label": "🎓 Matura",
   "subj": "pol",
   "tema": "Politika i gospodarstvo"
@@ -83844,12 +83849,12 @@
  {
   "category": "matura",
   "type": "upis",
-  "question": "Automobil iz mirovanja za 5 s postigne brzinu 20 m/s. Koliko mu je ubrzanje (u m/s²)?",
+  "question": "Kolika je brzina tijela koje za 4 s jednoliko prijeđe 100 m (u m/s)?",
   "answers": [
-   "4",
-   "4 m/s²"
+   "25",
+   "25 m/s"
   ],
-  "explanation": "a = Δv/Δt = 20/5 = 4 m/s².",
+  "explanation": "v = s / t = 100 : 4 = 25 m/s.",
   "label": "🎓 Matura",
   "subj": "fiz"
  },
@@ -83914,22 +83919,22 @@
  {
   "category": "matura",
   "type": "upis",
-  "question": "Koliko protona ima atom ugljika?",
+  "question": "Koji je kemijski simbol kalcija?",
   "answers": [
-   "6"
+   "Ca"
   ],
-  "explanation": "Atomski broj ugljika je 6.",
+  "explanation": "Od latinskog calx, vapno.",
   "label": "🎓 Matura",
   "subj": "kem"
  },
  {
   "category": "matura",
   "type": "upis",
-  "question": "Kolika je pH vrijednost neutralne otopine pri 25 °C?",
+  "question": "Kako se zove tvar koja ubrzava kemijsku reakciju, a sama se ne troši?",
   "answers": [
-   "7"
+   "katalizator"
   ],
-  "explanation": "pH < 7 je kiselo, pH > 7 lužnato.",
+  "explanation": "Enzimi su katalizatori u živim bićima.",
   "label": "🎓 Matura",
   "subj": "kem"
  },
@@ -83981,14 +83986,12 @@
  {
   "category": "matura",
   "type": "upis",
-  "question": "U kojoj se staničnoj organeli odvija fotosinteza?",
+  "question": "Kako se zovu krvne žile koje vode krv prema srcu?",
   "answers": [
-   "kloroplast",
-   "kloroplasti",
-   "kloroplastima",
-   "u kloroplastima"
+   "vene",
+   "vena"
   ],
-  "explanation": "Kloroplasti sadrže klorofil.",
+  "explanation": "Arterije vode krv od srca.",
   "label": "🎓 Matura",
   "subj": "bio"
  },
@@ -84042,12 +84045,11 @@
  {
   "category": "matura",
   "type": "upis",
-  "question": "Kako se zove zajednički život dvaju organizama na obostranu korist?",
+  "question": "Kako se zove odnos u kojem jedan organizam ima korist, a drugome šteti?",
   "answers": [
-   "mutualizam",
-   "simbioza"
+   "parazitizam"
   ],
-  "explanation": "Npr. lišaji (gljiva i alga).",
+  "explanation": "Primjeri su krpelji i trakavice.",
   "label": "🎓 Matura",
   "subj": "bio"
  },
@@ -84115,11 +84117,11 @@
  {
   "category": "matura",
   "type": "upis",
-  "question": "Koja rijeka teče kroz Beč, Budimpeštu i Beograd?",
+  "question": "Koja je najdulja rijeka u Europi?",
   "answers": [
-   "Dunav"
+   "Volga"
   ],
-  "explanation": "Druga najdulja rijeka u Europi.",
+  "explanation": "Duga je oko 3530 km i ulijeva se u Kaspijsko jezero.",
   "label": "🎓 Matura",
   "subj": "geo"
  },
@@ -84162,12 +84164,12 @@
  {
   "category": "matura",
   "type": "upis",
-  "question": "Koji je hrvatski ban 1848. ukinuo kmetstvo?",
+  "question": "Tko je bio hrvatski ban u vrijeme Hrvatsko-ugarske nagodbe 1868.?",
   "answers": [
-   "Josip Jelačić",
-   "Jelačić"
+   "Levin Rauch",
+   "Rauch"
   ],
-  "explanation": "Kmetstvo je ukinuto odlukom Sabora 1848.",
+  "explanation": "Rauch je bio ban od 1868. do 1871.",
   "label": "🎓 Matura",
   "subj": "pov"
  },
@@ -84285,19 +84287,19 @@
   "answers": [
    "ustav"
   ],
-  "explanation": "Hrvatski Ustav donesen je 22. prosinca 1990.",
+  "explanation": "Ustavni sud ocjenjuje jesu li zakoni u skladu s ustavom.",
   "label": "🎓 Matura",
   "subj": "pol"
  },
  {
   "category": "matura",
   "type": "upis",
-  "question": "Koliko stihova ima sonet?",
+  "question": "Tko je autor romana „Majstor i Margarita”?",
   "answers": [
-   "14",
-   "četrnaest"
+   "Mihail Bulgakov",
+   "Bulgakov"
   ],
-  "explanation": "Dva katrena i dvije tercine.",
+  "explanation": "Roman je objavljen posmrtno, 1966. i 1967.",
   "label": "🎓 Matura",
   "subj": "hrv"
  },
@@ -84340,13 +84342,12 @@
  {
   "category": "matura",
   "type": "upis",
-  "question": "Tko je napisao roman „Zločin i kazna“?",
+  "question": "Tko je napisao pripovijest „Kabanica”?",
   "answers": [
-   "Fjodor Mihajlovič Dostojevski",
-   "Dostojevski",
-   "Fjodor Dostojevski"
+   "Nikolaj Vasiljevič Gogolj",
+   "Gogolj"
   ],
-  "explanation": "Glavni lik je Raskoljnikov.",
+  "explanation": "Glavni je lik siromašni činovnik Akakij Akakijevič.",
   "label": "🎓 Matura",
   "subj": "hrv"
  },
