@@ -218,7 +218,7 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj","kaladont","hrkarta","dvu","osnovna","advent"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
+function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj","kaladont","lanac","hrkarta","dvu","blef","osnovna","advent"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
   document.body.classList.toggle("playing", id==="game" || id==="end");
   if(id==="home"){ drawRecent(); drawReviewBtn(); refreshProgTiles(); }
   if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
@@ -1185,6 +1185,8 @@ const BADGES = [
   ["kraj","🗺️","Lokalpatriot","Odigraj kviz o nekom kraju.", s => Object.keys(LOCAL).some(k => s.cats[k]), null],
   ["kal1","🔗","Kaladontaš","Završi jedan kaladont.", s => (s.kal || 0) >= 1, s => [s.kal || 0, 1]],
   ["kal10","⛓️","Neprekinuti lanac","Riješi kaladont od 10 pitanja bez greške.", s => !!s.kal10, null],
+  ["vrem20","⏳","Vremeplov","Složi 20 događaja zaredom na vremenskoj crti u Lancu vremena.", s => !!s.vrem20, null],
+  ["proc5","🎯","Kalkulator","U procjeni pogodi brojku s odstupanjem do 5 %.", s => !!s.proc5, null],
   ["hrk","🇭🇷","Domaći teren","Odigraj krug na karti Hrvatske.", s => (s.hrk || 0) >= 1, s => [s.hrk || 0, 1]],
   ["hrk3","🧭","Živi GPS","Osvoji barem 80 bodova na teškoj karti Hrvatske.", s => !!s.hrk3, null],
   ["vod","👩‍🏫","Voditelj","Vodi kviz do kraja u Načinu voditelja.", s => (s.vod || 0) >= 1, s => [s.vod || 0, 1]],

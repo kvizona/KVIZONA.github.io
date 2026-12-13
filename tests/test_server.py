@@ -296,3 +296,47 @@ def test_nastavnik_zadaca():
     assert st["name"] == "Ana K." and st["ok"] == [True, False] and st["correct"] == 1 and not st["done"]
     assert "nastavnik_nije_tvoje" in user(f"select public.teacher_report('{z['code']}')")          # drugi korisnik
     assert "ERR" in anon(f"select public.teacher_report('{z['code']}')")
+
+
+# ---------------- Blef ----------------
+def blef_state(me):
+    return j(anon(f"select public.blef_state('{me}')"))
+
+
+def test_blef_cijela_igra():
+    a = j(anon("select public.blef_create('Ana')"))
+    code, A = a["code"], a["me"]
+    B = j(anon(f"select public.blef_join('{code}', 'Ana')"))["me"]          # isto ime dobiva broj
+    assert "ERR" in anon(f"select public.blef_start('{A}')"), "igra s 2 igrača ne smije početi"
+    C = j(anon(f"select public.blef_join('{code}', 'Cvita')"))["me"]
+    assert "blef_nisi_domacin" in anon(f"select public.blef_start('{B}')")
+    names = sorted(p["name"] for p in blef_state(A)["players"])
+    assert names == ["Ana", "Ana 2", "Cvita"], names
+    for p in (A, B, C): blef_state(p)
+    anon(f"select public.blef_start('{A}')")
+    s = blef_state(A)
+    assert s["phase"] == "write" and s["round"] == 1 and "truth" not in s and "options" not in s
+    assert "blef_nema" in anon(f"select public.blef_join('{code}', 'Kasni')") or "blef_pocelo" in anon(f"select public.blef_join('{code}', 'Kasni')")
+    # pravi odgovor kao laž se odbija, a poveznica i ružne riječi također
+    truth = su(f"select p.odgovor from public.blef_rooms r join public.blef_pitanja p on p.id = r.qids[1] where r.code = '{code}'")
+    assert "blef_istina" in anon(f"select public.blef_lie('{A}', $${truth}$$)")
+    assert "blef_poveznica" in anon(f"select public.blef_lie('{A}', 'www.nesto.hr')")
+    for p, t in ((A, "Laž od Ane"), (B, "Laž od Ane 2"), (C, "Cvitina laž")):
+        assert not anon(f"select public.blef_lie('{p}', '{t}')").startswith("ERR")
+    s = blef_state(A)
+    assert s["phase"] == "vote", s["phase"]
+    opts = s["options"]
+    assert len(opts) == 4 and all("truth" not in o for o in opts), "istina se ne smije vidjeti prije otkrivanja"
+    mine = [o for o in opts if o["mine"]][0]
+    assert "blef_svoja" in anon(f"select public.blef_vote('{A}', '{mine['id']}')")
+    tid = [o["id"] for o in opts if o["t"] == truth][0]
+    cit = [o["id"] for o in opts if o["t"] == "Cvitina laž"][0]
+    anon(f"select public.blef_vote('{A}', '{tid}')"); anon(f"select public.blef_vote('{B}', '{cit}')"); anon(f"select public.blef_vote('{C}', '{tid}')")
+    s = blef_state(C)
+    assert s["phase"] == "reveal" and s["truth"] == truth
+    sc = {p["name"]: p["score"] for p in s["players"]}
+    assert sc == {"Ana": 100, "Ana 2": 0, "Cvita": 150}, sc
+    # nakon otkrivanja slijedi 2. runda
+    su(f"update public.blef_rooms set phase_end = now() - interval '1 second' where code = '{code}'")
+    s = blef_state(A)
+    assert s["phase"] == "write" and s["round"] == 2

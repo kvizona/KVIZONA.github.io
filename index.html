@@ -61,7 +61,9 @@
       <button class="hero turbtn hidden" id="turBtn" type="button"><b>🏆 Tjedni turnir</b><span id="turSub">Ista pitanja za sve, jedan pokušaj tjedno</span></button>
       <button class="hero matbtn hidden" id="maturaBtn" type="button"><b>🎓 Državna matura</b><span id="maturaSub">Vježbaj po predmetima: matematika, hrvatski, engleski i izborni predmeti</span></button>
       <button class="hero matbtn osbtn hidden" id="osnovnaBtn" type="button"><b>🏫 Osnovna škola</b><span id="osnovnaSub">Od 5. do 8. razreda, po predmetima · priprema za nacionalne ispite</span></button>
+      <button class="hero kalbtn" id="lanacBtn" type="button"><b>⏳ Lanac vremena</b><span>Složi događaje po redu, pogodi što je veće ili procijeni brojku</span></button>
       <button class="hero kalbtn" id="kalBtn" type="button"><b>🔗 Kaladont</b><span>Lanac od 5 ili 10 pitanja: svaki odgovor počinje sa zadnja dva slova prethodnog</span></button>
+      <button class="hero dvubtn hidden" id="blefBtn" type="button"><b>🎭 Blef</b><span>3–8 igrača: smisli uvjerljivu laž i prevari prijatelje, a sam pronađi istinu</span></button>
       <button class="hero dvubtn hidden" id="dvuBtn" type="button"><b>⚔️ Dvoboj uživo</b><span>Ti protiv prijatelja, istodobno: 10 pitanja, brži i točniji pobjeđuje</span></button>
       <button class="hero vodbtn" id="vodBtn" type="button"><b>👩‍🏫 Način voditelja</b><span>Kviz za razred ili društvo na projektoru: ekipe i bodovi, bez mobitela</span></button>
       <div class="recent hidden" id="recent"></div>
@@ -199,6 +201,55 @@
     <p class="sub"><a href="./">Kvizona · početna</a></p>
   </section>
 
+  <section id="blef" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <h2 class="h0">🎭 Blef</h2>
+    <p class="hint" id="bfRound"></p>
+    <p class="err hidden" id="bfMsg" role="alert"></p>
+    <div id="bfIntro">
+      <p class="sub">Svi dobiju isto neobično pitanje. Svatko upiše <b>uvjerljiv lažni odgovor</b>, a zatim svi biraju istinu među lažima. Pogođena istina nosi 100 bodova, a za svakog igrača kojeg tvoja laž prevari dobivaš 50. Igra ima 5 rundi, a igra se u društvu ili u razredu, svatko na svom mobitelu.</p>
+      <label class="dulbl" id="bfNameRow">Tvoje ime ili nadimak <input id="bfName" maxlength="20" autocomplete="nickname"></label>
+      <button class="primary" id="bfCreate" type="button">Otvori sobu</button>
+      <p class="hint">ili uđi u sobu s kodom:</p>
+      <div class="durow"><input id="bfCode" maxlength="4" placeholder="KOD" autocomplete="off" autocapitalize="characters" aria-label="Kod sobe"><button class="ghost" id="bfJoin" type="button">Uđi</button></div>
+    </div>
+    <div id="bfLobby" class="hidden">
+      <p class="sub">Kod sobe:</p>
+      <p class="ducode" id="bfShowCode"></p>
+      <button class="ghost" id="bfShare" type="button">📤 Pošalji poziv</button>
+      <p class="okmsg hidden" id="bfShareMsg"></p>
+      <ul class="bflist" id="bfLobbyList"></ul>
+      <p class="sub" id="bfLobbyNote"></p>
+      <button class="primary hidden" id="bfStart" type="button">▶ Pokreni igru</button>
+    </div>
+    <div id="bfWrite" class="hidden">
+      <h2 class="kq" id="bfWQ"></h2>
+      <p class="sub">Upiši odgovor koji zvuči istinito, ali nije.</p>
+      <div class="kinrow"><input id="bfLie" type="text" maxlength="60" autocomplete="off" spellcheck="false" aria-label="Tvoja laž" placeholder="Tvoja laž…"><button class="primary" id="bfSend" type="button">Pošalji</button></div>
+      <p class="hint" id="bfWNote" role="status"></p>
+      <ul class="bflist" id="bfWList"></ul>
+    </div>
+    <div id="bfVote" class="hidden">
+      <h2 class="kq" id="bfVQ"></h2>
+      <p class="sub" id="bfVNote"></p>
+      <div class="bfopts" id="bfOpts"></div>
+      <ul class="bflist" id="bfVList"></ul>
+    </div>
+    <div id="bfReveal" class="hidden">
+      <h2 class="kq" id="bfRQ"></h2>
+      <p class="bftruth" id="bfTruth"></p>
+      <p class="sub" id="bfExpl"></p>
+      <p class="sub" id="bfTruthBy"></p>
+      <ul class="bflies" id="bfLies"></ul>
+      <ul class="bflist" id="bfRList"></ul>
+    </div>
+    <div id="bfEnd" class="hidden">
+      <p class="dures" id="bfWin"></p>
+      <ul class="bflist" id="bfEList"></ul>
+      <button class="primary" id="bfAgain" type="button">Nova igra</button>
+    </div>
+  </section>
+
   <section id="dvu" class="card hidden">
     <button class="back" type="button" data-home>← Natrag</button>
     <h2 class="h0">⚔️ Dvoboj uživo</h2>
@@ -312,6 +363,48 @@
       <p class="sub" id="klSum"></p>
       <div class="kchain" id="klFinal"></div>
       <button class="primary" id="klAgain" type="button">Nova igra</button>
+    </div>
+  </section>
+
+  <section id="lanac" class="card hidden">
+    <button class="back" type="button" data-home>← Natrag</button>
+    <div id="lnSet">
+      <h2 class="h0">⏳ Lanac vremena</h2>
+      <p class="sub">Gradi lanac dok ne pogriješiš. Izaberi temu i način igre.</p>
+      <div class="lnteme" id="lnTeme" role="group" aria-label="Tema događaja"></div>
+      <div class="lnmodes">
+        <button class="mode" id="lnCrtaBtn" type="button"><b>📜 Vremenska crta</b><span>Umetni događaj na pravo mjesto u lancu</span></button>
+        <button class="mode" id="lnVmBtn" type="button"><b>⚖️ Više ili manje</b><span>Što je veće, više ili dulje?</span></button>
+        <button class="mode" id="lnPrBtn" type="button"><b>🎯 Procjena</b><span>10 pitanja, upiši broj</span></button>
+      </div>
+      <p class="err" id="lnMsg" role="alert"></p>
+      <p class="hint" id="lnBest"></p>
+    </div>
+    <div id="lnCrta" class="hidden">
+      <div class="vtop"><span id="lnCrtaInfo"></span></div>
+      <p class="sub">Gdje u lancu ide ovaj događaj?</p>
+      <div class="lnnova" id="lnKarta" role="status"></div>
+      <div class="lnlanac" id="lnLanac"></div>
+    </div>
+    <div id="lnVm" class="hidden">
+      <div class="vtop"><span id="lnVmInfo"></span></div>
+      <h2 class="kq" id="lnVmQ"></h2>
+      <div class="lnvm"><button class="lnvmbtn" id="lnVmA" type="button"></button><span class="lnili">ili</span><button class="lnvmbtn" id="lnVmB" type="button"></button></div>
+      <p class="hint" id="lnVmIzvor"></p>
+    </div>
+    <div id="lnPr" class="hidden">
+      <div class="vtop"><span id="lnPrInfo"></span></div>
+      <h2 class="kq" id="lnPrQ"></h2>
+      <div class="kinrow"><input id="lnPrIn" type="text" inputmode="decimal" autocomplete="off" aria-label="Tvoja procjena" placeholder="Upiši broj…"><span class="lnjed" id="lnPrJed"></span><button class="primary" id="lnPrOk" type="button">Procijeni</button></div>
+      <div class="kfb hidden" id="lnPrFb" role="status"></div>
+      <button class="primary hidden" id="lnPrNext" type="button">Sljedeće pitanje →</button>
+    </div>
+    <div id="lnEnd" class="hidden">
+      <h2 class="h0">🏁 <span id="lnEndT"></span></h2>
+      <p class="vwin" id="lnEndS"></p>
+      <p class="sub" id="lnEndN"></p>
+      <div class="kpick"><button class="primary" id="lnAgain" type="button">Igraj ponovno</button><button class="ghost" id="lnMenu" type="button">Drugi način</button><button class="ghost" id="lnShare" type="button">📤 Podijeli</button></div>
+      <p class="hint hidden" id="lnShareMsg"></p>
     </div>
   </section>
 
@@ -564,9 +657,12 @@
 <script src="js/kv-uvod.js"></script>
 <script src="js/kv-voditelj.js"></script>
 <script src="js/kv-kaladont.js"></script>
+<script src="js/kv-lanac-podaci.js"></script>
+<script src="js/kv-lanac.js"></script>
 <script src="js/kv-hrkarta-mjesta.js"></script>
 <script src="js/kv-hrkarta.js"></script>
 <script src="js/kv-dvoboj.js"></script>
+<script src="js/kv-blef.js"></script>
 <script src="js/kv-advent.js"></script>
 </body>
 </html>
