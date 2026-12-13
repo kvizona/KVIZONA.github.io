@@ -89867,5 +89867,537 @@
   "label": "🏫 Osnovna škola",
   "subj": "eng",
   "raz": "8"
+ },
+ {
+  "category": "nogomet",
+  "type": "upis",
+  "question": "Koji je hrvatski nogometaš zabio gol i u finalu Lige prvaka i u finalu Svjetskog prvenstva?",
+  "answers": [
+   "Mario Mandžukić",
+   "Mandžukić",
+   "Mandzukic",
+   "Mario Mandzukic"
+  ],
+  "explanation": "Mandžukić je zabio u finalima Lige prvaka 2013. za Bayern i 2017. za Juventus te u finalu SP-a 2018. protiv Francuske. Prije njega to su uspjeli Puskás, Czibor, Gerd Müller i Zidane, a poslije njega Messi."
+ },
+ {
+  "category": "nogomet",
+  "question": "Koji je trener s Dinamom osvojio prvenstvo Jugoslavije 1982.?",
+  "answers": [
+   "Miroslav Blažević",
+   "Blažević",
+   "Ćiro Blažević",
+   "Ćiro"
+  ],
+  "explanation": "Bio je to prvi Dinamov naslov prvaka nakon 1958. Ćiro Blažević poslije je s Hrvatskom osvojio broncu na SP-u 1998.",
+  "type": "upis"
+ },
+ {
+  "category": "nogomet",
+  "question": "U kojem je zagrebačkom naselju dom NK Hrvatski dragovoljac?",
+  "answers": [
+   "Siget",
+   "u Sigetu",
+   "Novi Zagreb"
+  ],
+  "explanation": "Klub iz Novog Zagreba ime je dobio u čast dragovoljaca Domovinskog rata, a 1990-ih je igrao i u Prvoj HNL.",
+  "type": "upis"
+ },
+ {
+  "category": "glazba",
+  "question": "Kako se zove južnokorejska ženska K-pop grupa poznata po pjesmi „How You Like That”?",
+  "answers": [
+   "Blackpink",
+   "Twice",
+   "Red Velvet"
+  ],
+  "correct": 0,
+  "explanation": "Blackpink je osnovan 2016. u Seulu, a četiri članice su Jisoo, Jennie, Rosé i Lisa.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "domglazba",
+  "question": "Na kojem instrumentu svira Ana Rucner?",
+  "answers": [
+   "violončelu",
+   "violončelo",
+   "čelo",
+   "violoncelo"
+  ],
+  "explanation": "Ana Rucner hrvatska je violončelistica koja svira i klasiku i obrade popularnih pjesama, često u neobičnim spojevima s drugim glazbenicima.",
+  "type": "upis"
+ },
+ {
+  "category": "slavonija",
+  "question": "U kojoj se županiji nalaze Našice?",
+  "answers": [
+   "Osječko-baranjskoj",
+   "Osječko-baranjska",
+   "Osječko baranjska"
+  ],
+  "explanation": "Našice su poznate po dvorcu Pejačević i tvornici cementa, a nalaze se na zapadu Osječko-baranjske županije.",
+  "type": "upis"
+ },
+ {
+  "category": "geografija",
+  "type": "upis",
+  "question": "Kako se zove rijeka koju Kinezi zovu Heilongjiang, „Rijeka crnog zmaja”?",
+  "answers": [
+   "Amur",
+   "rijeka Amur"
+  ],
+  "explanation": "Amur je dug oko 2800 km i velikim dijelom čini granicu između Rusije i Kine, a ulijeva se u Ohotsko more."
+ },
+ {
+  "category": "geografija",
+  "question": "Kroz koje tri države teče rijeka Brahmaputra?",
+  "answers": [
+   "Kinu (Tibet), Indiju i Bangladeš",
+   "Nepal, Indiju i Pakistan",
+   "Kinu, Mjanmar i Tajland"
+  ],
+  "correct": 0,
+  "explanation": "Brahmaputra izvire na Tibetu, teče kroz sjeveroistočnu Indiju, a u Bangladešu se spaja s Gangesom u najveću deltu na svijetu.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "geografija",
+  "question": "Koja velika sibirska rijeka teče kroz Novosibirsk?",
+  "answers": [
+   "Ob",
+   "Lena",
+   "Jenisej"
+  ],
+  "correct": 0,
+  "explanation": "Ob, Jenisej i Lena tri su velike sibirske rijeke koje teku prema Arktičkom oceanu. Novosibirsk, treći ruski grad po veličini, leži na Obu.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "geografija",
+  "question": "Koja je jedina rijeka koja istječe iz Bajkalskog jezera?",
+  "answers": [
+   "Angara",
+   "Amur",
+   "Volga"
+  ],
+  "correct": 0,
+  "explanation": "U Bajkal se ulijeva više od 300 rijeka, a istječe samo Angara, koja se poslije ulijeva u Jenisej.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "geografija",
+  "question": "Na kojem je japanskom otoku grad Sapporo?",
+  "answers": [
+   "Hokaido",
+   "Hokaidu",
+   "Hokkaido"
+  ],
+  "explanation": "Četiri glavna japanska otoka su Honšu, Hokaido, Kjušu i Šikoku. Sapporo je najveći grad Hokaida i bio je domaćin Zimskih olimpijskih igara 1972.",
+  "type": "upis"
+ },
+ {
+  "category": "geografija",
+  "question": "U kojoj se državi nalazi zaljev Leyte, poprište velike pomorske bitke 1944.?",
+  "answers": [
+   "Filipini",
+   "na Filipinima",
+   "Filipinima"
+  ],
+  "explanation": "Bitka u zaljevu Leyte (listopad 1944.) smatra se najvećom pomorskom bitkom u povijesti. Saveznici su nakon nje oslobodili Filipine.",
+  "type": "upis"
+ },
+ {
+  "category": "geografija",
+  "question": "Koji je kineski grad bio prijestolnica dinastije Tang i polazište Puta svile?",
+  "answers": [
+   "Xi'an",
+   "Šangaj",
+   "Hong Kong"
+  ],
+  "correct": 0,
+  "explanation": "Xi'an se nekad zvao Chang'an i bio je jedan od najvećih gradova svijeta. Kraj njega je grobnica prvog kineskog cara s terakotnom vojskom.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "geografija",
+  "question": "Koji je jezik, uz engleski, službeni jezik indijske središnje vlasti?",
+  "answers": [
+   "hindski",
+   "hindi"
+  ],
+  "explanation": "Hindski se piše pismom devanagari. Indijski ustav uz njega priznaje još 21 jezik, a savezne države imaju i svoje službene jezike.",
+  "type": "upis"
+ },
+ {
+  "category": "geografija",
+  "type": "upis",
+  "question": "Kako se zove točka u Tihom oceanu najudaljenija od svakog kopna?",
+  "answers": [
+   "Point Nemo",
+   "točka Nemo",
+   "Nemo"
+  ],
+  "explanation": "Point Nemo udaljena je oko 2700 km od najbližeg kopna. Ime je dobila po kapetanu Nemu iz Verneova romana, a ondje se namjerno ruše stari sateliti i svemirske postaje."
+ },
+ {
+  "category": "geografija",
+  "question": "Kako se zove skupina od pet slikovitih ribarskih sela na obali talijanske Ligurije?",
+  "answers": [
+   "Cinque Terre",
+   "Cinque Terra"
+  ],
+  "explanation": "Cinque Terre znači „pet zemalja”: Monterosso, Vernazza, Corniglia, Manarola i Riomaggiore. Od 1997. su na UNESCO-ovu popisu svjetske baštine.",
+  "type": "upis"
+ },
+ {
+  "category": "geografija",
+  "question": "U kojoj je državi grad Medellín?",
+  "answers": [
+   "Kolumbija",
+   "u Kolumbiji",
+   "Kolumbiji"
+  ],
+  "explanation": "Medellín je drugi po veličini grad Kolumbije. Osamdesetih je bio sjedište zloglasnog narkokartela, a danas je poznat po obnovi siromašnih četvrti i gradskim žičarama.",
+  "type": "upis"
+ },
+ {
+  "category": "geografija",
+  "question": "Koji je drugi po veličini grad u Republici Irskoj?",
+  "answers": [
+   "Cork"
+  ],
+  "explanation": "Najveći grad je Dublin, a drugi Cork na jugu otoka. Belfast je glavni grad Sjeverne Irske, koja je dio Ujedinjenog Kraljevstva.",
+  "type": "upis"
+ },
+ {
+  "category": "dalmacija",
+  "question": "Na kojem je otoku pokopan izumitelj Faust Vrančić?",
+  "answers": [
+   "Prvić",
+   "na Prviću",
+   "Prviću"
+  ],
+  "explanation": "Šibenčanin Faust Vrančić pokopan je 1617. u crkvi u Prvić Luci, a na otoku je danas i Memorijalni centar Faust Vrančić.",
+  "type": "upis"
+ },
+ {
+  "category": "slavonija",
+  "question": "Koji je grad na drugoj obali Save, preko puta Slavonskog Broda?",
+  "answers": [
+   "Brod",
+   "Bosanski Brod"
+  ],
+  "explanation": "Sava je granica Hrvatske i BiH, pa više gradova ima „blizanca” preko rijeke: Slavonski Brod i Brod, Županja i Orašje, Stara Gradiška i Gradiška.",
+  "type": "upis"
+ },
+ {
+  "category": "hrvatska",
+  "question": "Koliko parkova prirode ima Hrvatska?",
+  "answers": [
+   "12",
+   "dvanaest"
+  ],
+  "explanation": "Najnoviji je Park prirode Dinara (2021.). Uz 12 parkova prirode Hrvatska ima i 8 nacionalnih parkova.",
+  "type": "upis"
+ },
+ {
+  "category": "hrvatska",
+  "question": "Po kojem je gradiću dobio ime zaljev istočno od Rijeke, poznat po nekadašnjoj koksari?",
+  "answers": [
+   "Bakar",
+   "po Bakru",
+   "Bakru"
+  ],
+  "explanation": "Bakar je jedan od najmanjih hrvatskih gradova. Koksara u Bakarskom zaljevu zatvorena je 1994., a grad je poznat i po staroj pomorskoj školi.",
+  "type": "upis"
+ },
+ {
+  "category": "povijest",
+  "question": "Koji je vladar oko 2300. pr. Kr. stvorio Akadsko Carstvo, koje se često naziva prvim carstvom u povijesti?",
+  "answers": [
+   "Sargon Akadski",
+   "Hamurabi",
+   "Nabukodonozor"
+  ],
+  "correct": 0,
+  "explanation": "Sargon je pod svojom vlašću ujedinio gradove Mezopotamije, od Perzijskog zaljeva do Sredozemlja. Hamurabi je živio oko 500 godina kasnije.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "povijest",
+  "question": "Koji je rimski car, sin Marka Aurelija, nastupao kao gladijator u areni?",
+  "answers": [
+   "Komod",
+   "Commodus"
+  ],
+  "explanation": "Komod je vladao od 180. do 192. i rado se prikazivao kao Herkul. Ubijen je u zavjeri, a njegov je lik prikazan u filmu „Gladijator”.",
+  "type": "upis"
+ },
+ {
+  "category": "povijest",
+  "question": "Kako se zovu knjige tiskane od izuma tiska do kraja 1500. godine?",
+  "answers": [
+   "inkunabule",
+   "inkunabula"
+  ],
+  "explanation": "Riječ dolazi od latinskog „incunabula” (pelene, kolijevka), jer su to knjige iz „kolijevke” tiska. Prva hrvatska inkunabula je glagoljski misal iz 1483.",
+  "type": "upis"
+ },
+ {
+  "category": "povijest",
+  "question": "Kako se zove mađarski grad koji se na hrvatskom tradicionalno naziva Stolni Biograd?",
+  "answers": [
+   "Székesfehérvár",
+   "Esztergom",
+   "Pečuh"
+  ],
+  "correct": 0,
+  "explanation": "U Stolnom Biogradu stoljećima su krunjeni i pokapani ugarsko-hrvatski kraljevi. Ime znači „bijeli grad sa (kraljevskim) stolcem”.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "povijest",
+  "question": "Brakom kojih su se vladara 1469. povezale Kastilja i Aragon, temelj današnje Španjolske?",
+  "answers": [
+   "Ferdinanda Aragonskog i Izabele Kastiljske",
+   "Karla V. i Izabele Portugalske",
+   "Filipa II. i Marije Tudor"
+  ],
+  "correct": 0,
+  "explanation": "Ferdinand i Izabela zvali su se „Katolički kraljevi”. Godine 1492. osvojili su Granadu i poslali Kolumba na put koji je završio u Americi.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "povijest",
+  "question": "Kako se zvala ilirska kraljica koja je u 3. st. pr. Kr. ratovala s Rimom?",
+  "answers": [
+   "Teuta",
+   "Boudica",
+   "Zenobija"
+  ],
+  "correct": 0,
+  "explanation": "Teuta je vladala nakon smrti muža Agrona, a sjedište joj je bilo u Rizonu (današnji Risan). Napadi ilirskih brodova na trgovce doveli su 229. pr. Kr. do prvog ilirskog rata s Rimom.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "povijest",
+  "question": "Koje je godine Italija ušla u Prvi svjetski rat?",
+  "answers": [
+   "1915",
+   "1915."
+  ],
+  "explanation": "Italija je 1915. potpisala tajni Londonski ugovor, kojim su joj obećani i dijelovi istočne obale Jadrana, pa je ušla u rat protiv Austro-Ugarske.",
+  "type": "upis"
+ },
+ {
+  "category": "povijest",
+  "question": "Gdje je 11. studenoga 1918. potpisano primirje kojim je završio Prvi svjetski rat?",
+  "answers": [
+   "u željezničkom vagonu u šumi kod Compiègnea",
+   "u dvorcu Versaillesu",
+   "u Beču"
+  ],
+  "correct": 0,
+  "explanation": "Primirje je potpisano u vagonu maršala Focha. Hitler je 1940. Francusku natjerao da kapitulira u istom vagonu, na istom mjestu.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "povijest",
+  "question": "Koja je baskijska oružana organizacija službeno raspuštena 2018.?",
+  "answers": [
+   "ETA"
+  ],
+  "explanation": "ETA se od 1959. nasiljem borila za neovisnost Baskije, a 2011. je proglasila prekid oružane borbe. IRA je djelovala u Sjevernoj Irskoj, a RAF u Njemačkoj.",
+  "type": "upis"
+ },
+ {
+  "category": "povijest",
+  "question": "Koji je predsjednik SAD-a jedini podnio ostavku?",
+  "answers": [
+   "Richard Nixon",
+   "Nixon"
+  ],
+  "explanation": "Nixon je ostavku podnio 1974. zbog afere Watergate. Clinton i Johnson bili su optuženi u postupku opoziva, ali su ostali na dužnosti.",
+  "type": "upis"
+ },
+ {
+  "category": "domovina",
+  "question": "Tko je bio prvi poginuli hrvatski redarstvenik u Domovinskom ratu?",
+  "answers": [
+   "Josip Jović",
+   "Blago Zadro",
+   "Siniša Glavašević"
+  ],
+  "correct": 0,
+  "explanation": "Josip Jović poginuo je 31. ožujka 1991. na Plitvicama, u akciji hrvatske policije koja je nazvana „Krvavi Uskrs”.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "domovina",
+  "question": "Kako se zove antiteroristička jedinica hrvatske policije osnovana 1990.?",
+  "answers": [
+   "Lučko",
+   "ATJ Lučko"
+  ],
+  "explanation": "ATJ Lučko dobila je ime po naselju kraj Zagreba gdje je smještena. Njezini su pripadnici sudjelovali u mnogim akcijama Domovinskog rata.",
+  "type": "upis"
+ },
+ {
+  "category": "domovina",
+  "question": "Čiji je lik bio na novčanicama hrvatskog dinara (1991.–1994.)?",
+  "answers": [
+   "Ruđer Bošković",
+   "Bošković",
+   "Ruđera Boškovića"
+  ],
+  "explanation": "Dinar je bio prijelazna valuta, a na svim novčanicama bio je dubrovački znanstvenik Ruđer Bošković. Kuna ga je zamijenila 30. svibnja 1994.",
+  "type": "upis"
+ },
+ {
+  "category": "ww2",
+  "question": "Koji je njemački general bio jedan od tvoraca tenkovskog „munjevitog rata”?",
+  "answers": [
+   "Heinz Guderian",
+   "Friedrich Paulus",
+   "Karl Dönitz"
+  ],
+  "correct": 0,
+  "explanation": "Guderian je zagovarao samostalne tenkovske divizije, a predvodio ih je u napadima na Poljsku i Francusku. Paulus se predao kod Staljingrada, a Dönitz je zapovijedao podmornicama.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "ww2",
+  "question": "Koji je američki general zapovijedao Trećom armijom u brzom proboju kroz Francusku 1944.?",
+  "answers": [
+   "George Patton",
+   "Patton",
+   "George S. Patton"
+  ],
+  "explanation": "Patton je bio poznat po brzini i strogoći, a zvali su ga „Stari krv i utroba”. Umro je u prosincu 1945. nakon prometne nesreće u Njemačkoj.",
+  "type": "upis"
+ },
+ {
+  "category": "hrana",
+  "question": "Po kome je dobila ime torta Pavlova?",
+  "answers": [
+   "Ana Pavlova",
+   "Ani Pavlovoj",
+   "Pavlova",
+   "balerina Ana Pavlova",
+   "po balerini",
+   "balerini"
+  ],
+  "explanation": "Torta od pečenog bjelanjka, šlaga i voća nastala je u čast balerine nakon njezinih turneja 1920-ih, a i danas se Australija i Novi Zeland spore tko ju je izmislio.",
+  "type": "upis"
+ },
+ {
+  "category": "hrana",
+  "question": "Od čega se uglavnom pravi senf?",
+  "answers": [
+   "od gorušice",
+   "gorušica",
+   "sjemenke gorušice",
+   "od sjemenki gorušice",
+   "gorušice"
+  ],
+  "explanation": "Mljevene sjemenke gorušice miješaju se s octom ili vinom, vodom i solju. Žuta boja nekih senfova dolazi od dodane kurkume.",
+  "type": "upis"
+ },
+ {
+  "category": "hrana",
+  "question": "Po kome je dobila ime Dobošica (Dobos torta)?",
+  "answers": [
+   "po budimpeštanskom slastičaru Józsefu Dobosu",
+   "po bubnju (dobošu), na koji podsjeća",
+   "po mađarskom gradu Dobosu"
+  ],
+  "correct": 0,
+  "explanation": "József C. Dobos predstavio ju je 1885. u Budimpešti. Iako „doboš” znači bubanj, torta s tankim korama i karamelom nosi ime slastičara.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "zenski",
+  "question": "Kako se zove uska, ravna suknja do koljena?",
+  "answers": [
+   "olovka suknja",
+   "A-kroj suknja",
+   "plisirana suknja"
+  ],
+  "correct": 0,
+  "explanation": "Olovka (pencil) suknja usko prati liniju tijela kao olovka. A-kroj suknja širi se prema dolje, a plisirana ima glačane nabore."
+ },
+ {
+  "category": "zenski",
+  "question": "Kakav je oblik suknje A-kroja?",
+  "answers": [
+   "uska u struku, a prema dolje se širi",
+   "jednako široka od struka do ruba",
+   "široka u bokovima, a uska pri dnu"
+  ],
+  "correct": 0,
+  "explanation": "Ime dolazi od slova A, na koje suknja podsjeća. Kroj je proslavio Christian Dior 1955."
+ },
+ {
+  "category": "zenski",
+  "type": "istina",
+  "question": "Haljina pokriva i gornji i donji dio tijela, a suknja samo donji.",
+  "correct": true,
+  "explanation": "Točno. Suknja počinje u struku ili na bokovima, a haljina je jedan komad odjeće od ramena naniže."
+ },
+ {
+  "category": "zivotinje",
+  "question": "Koja je najveća pasmina domaće mačke?",
+  "answers": [
+   "Maine Coon",
+   "mainska rakunska mačka",
+   "mainska",
+   "mejn kun"
+  ],
+  "explanation": "Mužjaci mainske rakunske mačke mogu imati i više od 8 kg, a s repom biti dugi više od metra. Pasmina potječe iz američke savezne države Maine.",
+  "type": "upis"
+ },
+ {
+  "category": "zivotinje",
+  "question": "Za što se najčešće koristi pas lagotto romagnolo?",
+  "answers": [
+   "za traženje tartufa",
+   "tartufi",
+   "traženje tartufa",
+   "tartufe"
+  ],
+  "explanation": "Lagotto romagnolo talijanski je vodeni pas kovrčave dlake. Ima izvrstan njuh, pa je danas najpoznatiji tragač za tartufima, i u Istri.",
+  "type": "upis"
+ },
+ {
+  "category": "zivotinje",
+  "question": "Iz koje zemlje potječe pasmina akita?",
+  "answers": [
+   "Japan",
+   "iz Japana"
+  ],
+  "explanation": "Najpoznatija akita je Hachiko, koji je gotovo deset godina čekao preminulog vlasnika na željezničkoj postaji u Tokiju.",
+  "type": "upis"
+ },
+ {
+  "category": "zivotinje",
+  "question": "Za što je izvorno uzgojen border koli?",
+  "answers": [
+   "za tjeranje i čuvanje ovaca",
+   "za lov na zečeve",
+   "za čuvanje kuće"
+  ],
+  "correct": 0,
+  "explanation": "Border koli potječe s granice (engl. border) Engleske i Škotske. Smatra se jednim od najinteligentnijih pasa."
+ },
+ {
+  "category": "umjetnost",
+  "type": "upis",
+  "question": "Koji je ruski pisac napisao komediju „Revizor”?",
+  "answers": [
+   "Nikolaj Gogolj",
+   "Gogolj",
+   "Gogol"
+  ],
+  "explanation": "Nikolaj Vasiljevič Gogolj objavio je „Revizora” 1836. U zabitom gradiću činovnici mladog varalicu Hlestakova zamijene za strogog revizora iz Petrograda i natječu se tko će ga više podmititi."
  }
 ]
