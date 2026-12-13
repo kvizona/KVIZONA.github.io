@@ -1,5 +1,5 @@
 "use strict";
-// KVIZONA · Brzalica (60 s točno/netočno) i Riječ dana (5 slova, 6 pokušaja)
+// KVIZONA · Brzalica (60 s točno/netočno) i Riječ dana (5 slova, 7 pokušaja, jedno slovo otkriveno)
 (() => {
 const G = window.KvizonaGames;
 if(!G) return;
@@ -97,8 +97,11 @@ function answerFor(n){ const o = seededOrder(); return o[((n % o.length) + o.len
 function wLoad(){
   const n = dayNo(), saved = G.store("kvizona_word");
   W = saved && saved.day === n ? saved : {day: n, guesses: [], done: false, win: false, hint: false};
-  W.answer = answerFor(n); W.cur = ["", "", "", "", ""]; W.pos = 0;
+  W.answer = answerFor(n); W.rev = n % 5; wReset();
 }
+const TRIES = 7;
+// Novi red: otkriveno slovo je već upisano (može se i prepisati), kursor je na prvoj kućici.
+function wReset(){ W.cur = ["", "", "", "", ""]; W.cur[W.rev] = [...W.answer][W.rev]; W.pos = 0; }
 function wSave(){ G.store("kvizona_word", {day: W.day, guesses: W.guesses, done: W.done, win: W.win, hint: !!W.hint}); }
 function score(guess, ans){
   const g = [...guess], a = [...ans], res = Array(5).fill("n"), left = {};
@@ -108,14 +111,16 @@ function score(guess, ans){
 }
 function wDraw(){
   const b = $("wBoard"); b.replaceChildren();
-  for(let r = 0; r < 6; r++){
+  for(let r = 0; r < TRIES; r++){
     const row = el("div", "wrow"); row.id = "wr" + r;
     const g = W.guesses[r], live = r === W.guesses.length && !W.done ? W.cur : null;
     const chars = g ? [...g] : live ? live : [];
     const res = g ? score(g, W.answer) : null;
     for(let c = 0; c < 5; c++){
-      const cell = el("div", "wcell" + (res ? " " + res[c] : chars[c] ? " f" : "") + (live && c === W.pos ? " cur" : ""), chars[c] || "");
+      const rev = live && c === W.rev && chars[c] === [...W.answer][W.rev];
+      const cell = el("div", "wcell" + (res ? " " + res[c] : rev ? " rev" : chars[c] ? " f" : "") + (live && c === W.pos ? " cur" : ""), chars[c] || "");
       if(live){ cell.classList.add("live"); cell.addEventListener("click", () => { W.pos = c; msg(""); wDraw(); }); }
+      if(rev) cell.title = "Otkriveno slovo";
       row.append(cell);
     }
     b.append(row);
@@ -146,29 +151,34 @@ function msg(t){ $("wMsg").textContent = t; }
 function wKey(key){
   if(!W || W.done) return;
   if(key === "⌫" || key === "Backspace"){
-    if(!W.cur[W.pos] && W.pos > 0) W.pos--;
-    W.cur[W.pos] = ""; msg(""); return wDraw();
+    // Briše slovo pod kursorom; ako je kućica prazna, briše slovo lijevo.
+    let p = W.pos;
+    if(p > 4 || !W.cur[p]) p = Math.min(W.pos, 5) - 1;
+    if(p >= 0){ W.cur[p] = ""; W.pos = p; }
+    msg(""); return wDraw();
   }
-  if(key === "Delete"){ W.cur[W.pos] = ""; return wDraw(); }
-  if(key === "ArrowLeft"){ W.pos = Math.max(0, W.pos - 1); return wDraw(); }
+  if(key === "Delete"){ if(W.pos <= 4) W.cur[W.pos] = ""; return wDraw(); }
+  if(key === "ArrowLeft"){ W.pos = Math.max(0, Math.min(W.pos, 5) - 1); return wDraw(); }
   if(key === "ArrowRight"){ W.pos = Math.min(4, W.pos + 1); return wDraw(); }
   if(key === "ENTER" || key === "Enter"){
     if(W.cur.some(c => !c)){ msg("Popuni svih 5 kućica."); const row = $("wr" + W.guesses.length); row?.classList.remove("shake"); void row?.offsetWidth; row?.classList.add("shake"); return; }
     const word = W.cur.join("");
     if(!isWord(word)){ msg("Te riječi nema na popisu. Pokušaj drugu – pokušaj se ne broji."); const row = $("wr" + W.guesses.length); row?.classList.remove("shake"); void row?.offsetWidth; row?.classList.add("shake"); return; }
-    W.guesses.push(word); W.cur = ["", "", "", "", ""]; W.pos = 0;
-    if(W.guesses[W.guesses.length - 1] === W.answer){ W.done = true; W.win = true; msg(["Genijalno!", "Odlično!", "Bravo!", "Lijepo!", "Uspjelo je!", "Uf, za dlaku!"][W.guesses.length - 1]); wStats(true); }
-    else if(W.guesses.length >= 6){ W.done = true; msg("Riječ je bila: " + W.answer.toUpperCase()); wStats(false); }
+    W.guesses.push(word); wReset();
+    if(W.guesses[W.guesses.length - 1] === W.answer){ W.done = true; W.win = true; msg(["Genijalno!", "Odlično!", "Bravo!", "Lijepo!", "Uspjelo je!", "Dobro je!", "Uf, za dlaku!"][W.guesses.length - 1]); wStats(true); }
+    else if(W.guesses.length >= TRIES){ W.done = true; msg("Riječ je bila: " + W.answer.toUpperCase()); wStats(false); }
     else msg("");
     wSave(); return wDraw();
   }
   const ch = key.toLowerCase();
   if(LETTERS.has(ch)){
-    W.cur[W.pos] = ch; msg("");
-    // Kursor ide na sljedeću praznu kućicu desno, a ako je nema, na prvu praznu slijeva.
-    const next = [1, 2, 3, 4].map(k => W.pos + k).filter(i => i < 5).find(i => !W.cur[i]);
-    const any = W.cur.findIndex(c => !c);
-    W.pos = next !== undefined ? next : any >= 0 ? any : Math.min(4, W.pos + 1);
+    if(W.pos > 4) return; // red je pun: novo slovo tek nakon brisanja ili dodira kućice
+    const emptyFrom = from => { const r = [0, 1, 2, 3, 4].filter(i => i >= from).find(i => !W.cur[i]); return r !== undefined ? r : W.cur.findIndex(c => !c); };
+    msg("");
+    // Slovo se upisuje u bilo koju kućicu, pa i preko otkrivenog slova.
+    W.cur[W.pos] = ch;
+    if(W.pos + 1 === W.rev && W.cur[W.rev]) W.pos = W.rev;
+    else { const n = emptyFrom(W.pos + 1); W.pos = n >= 0 ? n : 5; }
     wDraw();
   }
 }
@@ -184,10 +194,10 @@ function wEndInfo(){
   if(!$("wMsg").textContent) msg(W.win ? "Pogođeno iz " + W.guesses.length + ". pokušaja!" : "Riječ je bila: " + W.answer.toUpperCase());
 }
 function wShare(){
-  const em = {g: "🟩", y: "🟨", n: "⬜"};
-  const grid = W.guesses.map(g => score(g, W.answer).map(r => em[r]).join("")).join("\n");
+  // Rezultat se dijeli kao rečenica, bez mreže kvadratića.
   const [y, m, d] = G.today().split("-");
-  shareText("Kvizona 🔤 Riječ dana " + Number(d) + ". " + Number(m) + ". " + (W.win ? W.guesses.length : "X") + "/6" + (W.hint ? " 💡" : "") + "\n" + grid + "\n" + SITE, "wShareMsg");
+  const res = W.win ? "pogođena u " + W.guesses.length + ". pokušaju od " + TRIES : "nije pogođena u " + TRIES + " pokušaja";
+  shareText("Kvizona 🔤 Riječ dana " + Number(d) + ". " + Number(m) + ".: " + res + (W.hint ? ", uz 💡 trag." : ", bez traga.") + "\n" + SITE, "wShareMsg");
 }
 function wOpen(){
   wLoad(); msg(""); $("wShareMsg").classList.add("hidden");
