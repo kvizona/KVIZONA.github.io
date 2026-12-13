@@ -20791,7 +20791,7 @@
  },
  {
   "category": "nogomet",
-  "question": "Tko je zabio iz jedanaesterca u prvoj minuti finala SP-a 1974.?",
+  "question": "Tko je zabio iz jedanaesterca u drugoj minuti finala SP-a 1974.?",
   "answers": [
    "Johan Neeskens",
    "Johan Cruyff",
@@ -23385,9 +23385,11 @@
   "question": "Koje je godine izašao prvi strip o Kapetanu Americi?",
   "answers": [
    "1941.",
-   "1941"
+   "1941",
+   "1940.",
+   "1940"
   ],
-  "explanation": "Na naslovnici je udarao Hitlera.",
+  "explanation": "Prvi broj nosi datum ožujak 1941., a u prodaji je bio već u prosincu 1940. Na naslovnici Kapetan Amerika udara Hitlera.",
   "type": "upis",
   "label": "🧠 Teže pitanje",
   "category": "marvel"
@@ -28654,7 +28656,7 @@
  },
  {
   "category": "marvel",
-  "question": "Koji je grad Ultron podigao u zrak?",
+  "question": "Koju je državu Ultron pokušao uništiti podižući njezin glavni grad u zrak?",
   "answers": [
    "Sokoviju",
    "Wakandu",
@@ -59838,15 +59840,15 @@
  },
  {
   "category": "nogomet",
-  "question": "Koji je klub 2015./16. osvojio Premier ligu uz koeficijente kladionica 5000:1?",
+  "question": "Koji je klub osvojio Premier ligu u sezoni 2024./25.?",
   "answers": [
-   "Leicester City",
-   "Southampton",
-   "West Ham"
+   "Liverpool",
+   "Arsenal",
+   "Manchester City"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje",
-  "explanation": "Momčad je vodio Claudio Ranieri."
+  "explanation": "Bila je to prva sezona Arnea Slota na klupi Liverpoola."
  },
  {
   "category": "nogomet",
@@ -59970,15 +59972,15 @@
  },
  {
   "category": "nogomet",
-  "question": "Koji je klub 2004. osvojio Ligu prvaka pod Joséom Mourinhom?",
+  "question": "Koja je reprezentacija osvojila Copa Américu 2019.?",
   "answers": [
-   "Porto",
-   "Chelsea",
-   "Inter"
+   "Brazil",
+   "Argentina",
+   "Čile"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje",
-  "explanation": "Porto je u finalu pobijedio Monaco 3:0."
+  "explanation": "U finalu u Rio de Janeiru Brazil je pobijedio Peru 3:1."
  },
  {
   "category": "nogomet",
@@ -60201,7 +60203,7 @@
    "španjolski stadioni",
    "stadion"
   ],
-  "explanation": "Camp Nou je Barcelonin, Bernabéu Realov, a Wanda Metropolitano Atléticov stadion."
+  "explanation": "Camp Nou je Barcelonin, Bernabéu Realov, a Metropolitano (do 2022. Wanda Metropolitano) Atléticov stadion."
  },
  {
   "category": "nogomet",
@@ -65105,10 +65107,12 @@
   "answers": [
    "Inter",
    "Inter Zaprešić",
-   "NK Inter"
+   "NK Inter",
+   "Inker",
+   "Inker Zaprešić"
   ],
   "label": "🧠 Teže pitanje",
-  "explanation": "Inter je 1992. osvojio Kup Hrvatske."
+  "explanation": "Inter je domaće utakmice igrao na stadionu ŠRC Zaprešić."
  },
  {
   "category": "nogomet",
@@ -65148,9 +65152,9 @@
  {
   "category": "nogomet",
   "type": "istina",
-  "question": "Hajduk je osnovan u pivnici u Pragu.",
+  "question": "Hajduk je ime dobio po hajducima, odmetnicima koji su se borili protiv Osmanlija.",
   "correct": true,
-  "explanation": "Osnovali su ga splitski studenti u pivnici U Fleků 1911.",
+  "explanation": "Točno. Ime je trebalo simbolizirati prkos i slobodu.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -65439,15 +65443,15 @@
  },
  {
   "category": "nogomet",
-  "question": "Koga je Dinamo pobijedio u finalu Kupa velesajamskih gradova 1967.?",
+  "question": "Koji je Dinamov kapetan 1967. podigao Kup velesajamskih gradova?",
   "answers": [
-   "Leeds United",
-   "Juventus",
-   "Ferencváros"
+   "Slaven Zambata",
+   "Stjepan Lamza",
+   "Rudolf Belin"
   ],
   "correct": 0,
   "label": "🧠 Teže pitanje",
-  "explanation": "To je najveći europski uspjeh u povijesti Dinama."
+  "explanation": "Zambata je sa šest golova bio drugi strijelac tog izdanja natjecanja."
  },
  {
   "category": "nogomet",
