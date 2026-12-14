@@ -1,21 +1,21 @@
 "use strict";
-// KVIZONA · Osnovna škola: izbor razreda (5.–8.) i predmeta; za 8. razred i priprema za nacionalni ispit.
+// KVIZONA · Osnovna škola: izbor razreda (4.–8.) i predmeta; za 4. i 8. razred i priprema za nacionalni ispit.
 (() => {
 const $ = id => document.getElementById(id);
 const A = () => window.KV.app;   // dijelovi iz app.js, dostupni kad se app.js učita
 const {el, store, hrN} = window.KV;
 const OS_SUBJ = [
   {k:"mat", n:"Matematika", i:"📐"}, {k:"hrv", n:"Hrvatski jezik", i:"📖"}, {k:"eng", n:"Engleski jezik", i:"🇬🇧"},
-  {k:"pri", n:"Priroda", i:"🌿"}, {k:"bio", n:"Biologija", i:"🧬"}, {k:"kem", n:"Kemija", i:"⚗️"}, {k:"fiz", n:"Fizika", i:"🔭"},
+  {k:"pid", n:"Priroda i društvo", i:"🌱"}, {k:"pri", n:"Priroda", i:"🌿"}, {k:"bio", n:"Biologija", i:"🧬"}, {k:"kem", n:"Kemija", i:"⚗️"}, {k:"fiz", n:"Fizika", i:"🔭"},
   {k:"geo", n:"Geografija", i:"🌍"}, {k:"pov", n:"Povijest", i:"🏛️"}
 ];
-const RAZREDI = ["5","6","7","8"];
+const RAZREDI = ["4","5","6","7","8"];
 const all = () => A().POOL.osnovna || [];
 const brP = n => n + " " + hrN(n, "pitanje", "pitanja", "pitanja");
 function draw(){
   const n = all().length;
   $("osnovnaBtn").classList.toggle("hidden", !n);
-  if(n) $("osnovnaSub").textContent = "Nacionalni ispiti, 5.–8. razred · " + brP(n);
+  if(n) $("osnovnaSub").textContent = "Vježba po predmetima i nacionalni ispiti, 4.–8. razred · " + brP(n);
 }
 function open(){
   $("osNoTimer").checked = store("kvizona_notimer") !== false;
@@ -39,7 +39,9 @@ function openRazred(r){
     const pl = A().progLine("osnovna:" + r + ":" + s.k); if(pl) b.append(el("small", "prog", pl));
     b.addEventListener("click", () => A().start("osnovna", s.k, r)); box.append(b);
   });
-  $("osNi").classList.toggle("hidden", r !== "8");
+  const ni = r === "4" || r === "8";
+  $("osNi").classList.toggle("hidden", !ni);
+  if(ni){ $("osNi").textContent = "📝 Priprema za nacionalni ispit (" + r + ". razred)"; $("osNi").onclick = () => A().start("osnovna", "ni", r); }
   $("osAll").textContent = "🎲 Sve iz " + r + ". razreda";
   $("osAll").onclick = () => A().start("osnovna", null, r);
   $("osPart1").classList.add("hidden"); $("osPart2").classList.remove("hidden"); window.scrollTo(0, 0);
@@ -47,6 +49,5 @@ function openRazred(r){
 $("osNoTimer").addEventListener("change", e => store("kvizona_notimer", e.target.checked));
 $("osnovnaBtn").addEventListener("click", open);
 $("osBack").addEventListener("click", () => { $("osPart1").classList.remove("hidden"); $("osPart2").classList.add("hidden"); });
-$("osNi").addEventListener("click", () => A().start("osnovna", "ni", "8"));
 window.KV = Object.assign(window.KV || {}, {OS_SUBJ, osnovna: {draw, open}});
 })();

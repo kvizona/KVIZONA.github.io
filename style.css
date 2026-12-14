@@ -1049,3 +1049,10 @@ body.xmas.playing .snow,html.still body.xmas .snow{display:none!important}
 @media (prefers-reduced-motion:reduce){body.xmas .snow{display:none!important}}
 body.xmas .snow span{color:#cfd8ea}
 body.xmas .daily::after{display:block!important;left:auto;bottom:auto;top:0;right:22px;width:38px;height:28px}
+
+/* 1.–2. razred: veća slova i gumb za čitanje naglas */
+#game.kid .q{font-size:1.75rem;line-height:1.3}
+#game.kid .opt{font-size:1.35rem;min-height:66px}
+#game.kid .upis input{font-size:1.35rem}
+.readbtn{display:inline-flex;align-items:center;gap:6px;margin:4px 0 6px;padding:8px 14px;min-height:44px;border:1.5px solid var(--line2);border-radius:999px;background:transparent;font-size:1rem;cursor:pointer}
+.readbtn:hover{border-color:var(--navy)}

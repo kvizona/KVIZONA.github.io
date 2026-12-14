@@ -182,16 +182,65 @@ def test_fizika_tolerancija_i_cetiri_odgovora(page):
 def test_osnovna_skola(page):
     page.click("#osnovnaBtn")
     page.wait_for_selector("#osnovna:not(.hidden)")
-    assert page.locator("#osRaz button").count() == 4                      # 5., 6., 7. i 8. razred
+    n4 = page.evaluate("() => (window.KV.app.POOL.osnovna || []).filter(q => q.raz === '4').length")
+    assert page.locator("#osRaz button").count() == (5 if n4 else 4)        # 4. razred tek kad ima pitanja
     page.locator("#osRaz button").first.click()
     assert not page.is_visible("#osNi")                                      # nacionalni ispit samo uz 8. razred
     page.locator("#osPred button").first.click()
     page.wait_for_selector("#game:not(.hidden)")
     play_round(page)
     page.goto(page.url); page.wait_for_selector("#menu:not(.hidden)")
-    page.click("#osnovnaBtn"); page.locator("#osRaz button").nth(3).click()
+    page.click("#osnovnaBtn"); page.locator("#osRaz button").last.click()
     assert page.is_visible("#osNi")
     page.click("#osNi"); page.wait_for_selector("#game:not(.hidden)")
+    play_round(page)
+
+
+def test_skola_krug_po_tezini(page):
+    # svaki krug Škole po razredima: 4 laka, 4 srednja i 2 teška pitanja, iz više predmeta
+    for key in ["s34", "s78", "ss34"]:
+        page.evaluate("k => window.KV.app.start(k)", key)
+        page.wait_for_selector("#game:not(.hidden)")
+        tez, subj = page.evaluate("() => [window.KV.app.run.map(c => c.src.tez).sort().join(''), new Set(window.KV.app.run.map(c => c.src.subj)).size]")
+        assert tez == "1111222233", key + ": " + tez
+        assert subj >= 3, key
+        page.click("#backBtn")
+        page.wait_for_selector("#menu:not(.hidden)")
+
+
+def test_prvi_drugi_razred(page):
+    # 1.–2. razred: najviše 3 ponuđena odgovora, veća slova i bez štoperice
+    for _ in range(3):
+        page.evaluate("() => window.KV.app.start('s12')")
+        page.wait_for_selector("#game:not(.hidden)")
+        assert page.evaluate("() => window.KV.app.run.every(c => !c.opts || c.type === 'vise' || c.opts.length <= 3)")
+        page.click("#backBtn")
+        page.wait_for_selector("#menu:not(.hidden)")
+    start_category(page, "s12")
+    assert "kid" in page.get_attribute("#game", "class")
+    assert "off" in page.get_attribute("#tbar", "class")
+    # gumb za čitanje vidi se samo ako preglednik ima hrvatski glas
+    has_hr = page.evaluate("() => 'speechSynthesis' in window && speechSynthesis.getVoices().some(v => /^hr/i.test(v.lang))")
+    assert page.is_visible("#readBtn") == has_hr
+    play_round(page)
+    start_category(page, "s34")
+    assert "kid" not in (page.get_attribute("#game", "class") or "")
+
+
+def test_osnovna_cetvrti_razred(page):
+    # pitanje s raz "4" otvara 4. razred s Prirodom i društvom i pripremom za nacionalni ispit
+    page.evaluate("""() => { const p = window.KV.app.POOL; p.osnovna = (p.osnovna || []).concat([
+      {category: 'osnovna', question: 'Koliko je 7 · 8?', answers: ['56', '54', '64'], correct: 0, subj: 'mat', raz: '4'},
+      {category: 'osnovna', question: 'Koji je najviši vrh Hrvatske?', answers: ['Dinara', 'Učka', 'Sljeme'], correct: 0, subj: 'pid', raz: '4'}]); }""")
+    page.click("#osnovnaBtn")
+    page.wait_for_selector("#osnovna:not(.hidden)")
+    assert page.locator("#osRaz button").first.inner_text().startswith("4.")
+    page.locator("#osRaz button").first.click()
+    assert page.locator("#osPred button", has_text="Priroda i društvo").count() == 1
+    assert page.is_visible("#osNi") and "4. razred" in page.inner_text("#osNi")
+    page.click("#osNi")
+    page.wait_for_selector("#game:not(.hidden)")
+    assert all(c == "4" for c in page.evaluate("() => window.KV.app.run.map(c => c.src.raz)"))
     play_round(page)
 
 

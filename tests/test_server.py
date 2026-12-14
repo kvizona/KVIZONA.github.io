@@ -417,3 +417,18 @@ def test_ovlasti_igraca():
     su("delete from public.security_events")
     assert j(user("select public.teacher_report('TESTAB')"))["err"] == "nastavnik_nije_tvoje"
     assert su("select count(*) from public.security_events where kind = 'tudi_izvjestaj'") == "1"
+
+
+def test_sql54_predmet_i_tezina_skole():
+    # SQL 54 dodaje subj i tez školskim pitanjima; pokretanje dvaput ne mijenja ništa više
+    skola = "('s12','s34','s56','s78','ss12','ss34')"
+    su(f"update public.questions set data = data - 'subj' - 'tez' where category in {skola}")
+    assert su(f"select count(*) from public.questions where category in {skola} and data ? 'tez'") == "0"
+    psql_file(ROOT / "sql" / "54-skola-predmet-tezina.sql")
+    prije = su(f"select max(updated_at) from public.questions where category in {skola}")
+    psql_file(ROOT / "sql" / "54-skola-predmet-tezina.sql")
+    assert su(f"select max(updated_at) from public.questions where category in {skola}") == prije
+    qs = json.loads((ROOT / "pitanja.json").read_text(encoding="utf-8"))
+    for c in ("s12", "s34", "s56", "s78", "ss12", "ss34"):
+        n = sum(1 for q in qs if q["category"] == c)
+        assert su(f"select count(*) from public.questions where category = '{c}' and data ? 'subj' and data->>'tez' in ('1','2','3')") == str(n), c

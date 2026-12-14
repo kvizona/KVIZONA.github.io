@@ -22,7 +22,7 @@ const {shuffle, spojiOrder, seeded, ymd, today, yesterday, pretty, store, isStr,
        loadRemote, mergeRows, loadCached, remoteMeta, readMeta, writeMeta, saveCached, loadLocal, rpc,
        clockSvg, svgEl, flagSvg, mapSvg, flagSprite, Snd, SUBJ, RAZ_N, drawMaturaBtn, openMatura, cardImage, openWeek} = window.KV;
 // Dijelovi koje koriste moduli (js/kv-matura.js, js/kv-ljestvica.js…)
-window.KV.app = {POOL, start, show, progLine, badge: (...a) => badge(...a)};
+window.KV.app = {POOL, start, show, progLine, badge: (...a) => badge(...a), get run(){ return run; }};
 
 
 function usePool(rows){
@@ -180,7 +180,7 @@ function openProgress(){
 $("progBtn").addEventListener("click", openProgress);
 
 // Vježba bez štoperice za Maturu (uključena dok je igrač ne isključi; izbor se pamti).
-const noTimerNow = () => (lastKey==="matura" || lastKey==="osnovna") && !isDaily && !duelVs && !isEvent && store("kvizona_notimer") !== false;
+const noTimerNow = () => (lastKey==="matura" || lastKey==="osnovna" || lastKey==="s12") && !isDaily && !duelVs && !isEvent && store("kvizona_notimer") !== false;
 // Početna stranica: kategorije su u sklopivim skupinama (window.KVIZONA_GROUPS u categories.js).
 // Karte: jedna pločica otvara izbor između karte svijeta i karte Hrvatske
 $("kartePick").addEventListener("click", () => { const r = $("karteRow"), open = r.classList.toggle("hidden") === false; $("kartePick").setAttribute("aria-expanded", String(open)); });
@@ -220,7 +220,7 @@ function filterCats(){
   $("catNone").classList.toggle("hidden", !q || any);
 }
 $("catSearch").addEventListener("input", filterCats);
-function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game") SRV = null;["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj","kaladont","lanac","hrkarta","dvu","blef","osnovna","advent"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
+function show(id){if(id==="home" && window.__swNew){ location.reload(); return; }clearInterval(timer);if(id!=="game"){ SRV = null; stopReading(); }["home","game","end","account","evt","week","badges","duel","blitz","word","karta","matura","napredak","turnir","prikaz","voditelj","kaladont","lanac","hrkarta","dvu","blef","osnovna","advent"].forEach(s=>$(s).classList.toggle("hidden",s!==id));window.scrollTo(0,0);
   document.body.classList.toggle("playing", id==="game" || id==="end");
   if(id==="home"){ drawRecent(); drawReviewBtn(); refreshProgTiles(); }
   if(id!=="game" && id!=="end") window.KvizonaScene?.rotate();
@@ -398,7 +398,7 @@ function bumpStreak(){
 }
 // Razine težine: teška su pitanja s oznakom „🧠” i zahtjevniji formati; laka su ostala.
 const HARD_TYPES = new Set(["asocijacija","procjena","tragovi","upis","veza","spoji","redom"]);
-const isHard = q => (q.label || "").startsWith("🧠") || HARD_TYPES.has(q.type || "abc");
+const isHard = q => q.tez ? q.tez === 3 : (q.label || "").startsWith("🧠") || HARD_TYPES.has(q.type || "abc");   // školska pitanja imaju vlastitu težinu (tez 1–3)
 const LEVELS = {easy: "Lagano", mix: "Mješovito", hard: "Teško"};
 function level(){ const l = store("kvizona_level"); return LEVELS[l] ? l : "mix"; }
 function drawLevel(){
@@ -410,6 +410,37 @@ function pickLevel(set, size){
   const want = set.filter(q => l === "hard" ? isHard(q) : !isHard(q));
   const first = pick(want, size);
   return first.length >= size ? first : first.concat(pick(set.filter(q => !want.includes(q)), size - first.length));
+}
+// Škola po razredima: krug od 10 = 4 laka, 4 srednja i 2 teška (Lagano: 6 + 4 iz tez 1 i 2, Teško: 6 + 4 iz tez 3 i 2),
+// unutar težine što više različitih predmeta, i isti predmet ne dolazi dvaput zaredom kad ima izbora.
+function pickVaried(set, n){
+  const seen = loadSeen();
+  if(set.filter(q => !seen.has(qkey(q))).length < n) set.forEach(q => seen.delete(qkey(q)));
+  const fresh = shuffle(set.filter(q => !seen.has(qkey(q)))), out = [], subj = new Set();
+  fresh.forEach(q => { if(out.length < n && !subj.has(q.subj)){ out.push(q); subj.add(q.subj); } });
+  fresh.forEach(q => { if(out.length < n && !out.includes(q)) out.push(q); });
+  out.forEach(q => seen.add(qkey(q))); saveSeen(seen);
+  return out;
+}
+function pickSchool(set){
+  const l = level(), plan = l === "easy" ? [[1,6],[2,4]] : l === "hard" ? [[3,6],[2,4]] : [[1,4],[2,4],[3,2]];
+  let out = [];
+  plan.forEach(([t, n]) => { out = out.concat(pickVaried(set.filter(q => q.tez === t), n)); });
+  if(out.length < ROUND_MAX) out = out.concat(pickVaried(set.filter(q => !out.includes(q)), ROUND_MAX - out.length));
+  out = shuffle(out);
+  for(let i = 1; i < out.length; i++) if(out[i].subj === out[i-1].subj){
+    const j = out.findIndex((q, k) => k > i && q.subj !== out[i-1].subj);
+    if(j > 0) [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+// 1.–2. razred: najviše 3 ponuđena odgovora (točan + 2 nasumična netočna, u istom redu kao prije)
+const KID_TYPES = ["abc","uljez","slike","prebroji","sat"];
+function kidOpts(c){
+  if(!KID_TYPES.includes(c.type) || !c.opts || c.opts.length <= 3) return c;
+  const keep = new Set([c.opts.find(o => o.ok)].concat(shuffle(c.opts.filter(o => !o.ok)).slice(0, 2)));
+  c.opts = c.opts.filter(o => keep.has(o));
+  return c;
 }
 function start(key, subj, raz){
   isDaily = false; duelVs = null; lastSubj = subj || null; lastRaz = raz || null;
@@ -427,7 +458,8 @@ function start(key, subj, raz){
   if(!set.length) return;
   lastKey = key;
   if(key!=="mix" && key!=="review" && !isEvent){ const r = (store("kvizona_recent") || []).filter(k => k!==key); r.unshift(key); store("kvizona_recent", r.slice(0,3)); }
-  run = pickLevel(set,size).map(q=>prep(q));
+  run = (SCHOOL[key] && set.every(q => q.tez) ? pickSchool(set) : pickLevel(set,size)).map(q=>prep(q));
+  if(key === "s12") run = run.map(kidOpts);
   idx = 0; score = 0; show("game"); render();
 }
 
@@ -693,6 +725,9 @@ function render(){
   const hint = cur.label || HINTS[cur.type] || "";
   $("qhint").textContent = hint; $("qhint").classList.toggle("hidden", !hint);
   $("question").textContent = cur.q;
+  const kid = lastKey === "s12" && cur.cat === "s12" && !SRV;
+  $("game").classList.toggle("kid", kid); stopReading();
+  $("readBtn").classList.toggle("hidden", !(kid && hrVoice()));
   $("expl").classList.add("hidden"); $("next").classList.add("hidden"); $("reportBox").classList.add("hidden");
   $("visual")?.remove();
   const box = $("options"); box.replaceChildren(); box.className = "";
@@ -949,6 +984,26 @@ async function srvNext(){
   catch(e){ const vd = $("verdict"); vd.className = "verdict bad"; vd.replaceChildren(el("span","vic","⚠"), el("span", null, "Veza sa serverom je prekinuta. Pokušaj ponovno.")); }
   finally{ nb.disabled = false; }
 }
+// Čitanje naglas (1.–2. razred): govor ugrađen u preglednik, samo ako uređaj ima hrvatski glas
+let HR_VOICE = null;
+function hrVoice(){
+  if(!("speechSynthesis" in window)) return null;
+  if(!HR_VOICE) HR_VOICE = speechSynthesis.getVoices().find(v => /^hr([-_]|$)/i.test(v.lang)) || null;
+  return HR_VOICE;
+}
+if("speechSynthesis" in window) speechSynthesis.addEventListener?.("voiceschanged", () => {
+  HR_VOICE = null; const cur = run && run[idx];
+  if(cur && $("game").classList.contains("kid") && hrVoice()) $("readBtn").classList.remove("hidden");
+});
+function stopReading(){ if("speechSynthesis" in window) speechSynthesis.cancel(); }
+function readAloud(){
+  const cur = run && run[idx], v = hrVoice(); if(!cur || !v) return;
+  stopReading();
+  const opts = cur.type === "istina" ? ["Točno ili netočno?"] : (cur.opts || []).map(o => o.t).filter(t => !PICTURE(t));
+  const u = new SpeechSynthesisUtterance([cur.q].concat(opts).join(". "));
+  u.voice = v; u.lang = v.lang; u.rate = 0.9;
+  speechSynthesis.speak(u);
+}
 function next(){
   if(SRV) return srvNext();
   idx++;
@@ -1029,6 +1084,7 @@ $("dailyBtn").addEventListener("click",()=>{
 });
 $("mixBtn").addEventListener("click",()=>start("mix"));
 $("next").addEventListener("click",next);
+$("readBtn").addEventListener("click", readAloud);
 $("again").addEventListener("click",()=>start(isDaily ? "mix" : lastKey, isDaily ? null : lastSubj, isDaily ? null : lastRaz));
 $("homeTop").addEventListener("click",()=>$("homeBtn").click());
 $("homeBtn").addEventListener("click",()=>{ if(isEvent){ location.href = location.pathname; return; } drawDaily(); drawStreak(); show("home"); });
