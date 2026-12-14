@@ -13,11 +13,15 @@ const ERR = {
   dvoboj_nema_pitanja: "Dvoboj trenutačno nije dostupan. Pokušaj kasnije.",
   dvoboj_revans_postoji: "Revanš je već predložen.",
   igra_previse: "Trenutačno je otvoreno previše dvoboja. Pokušaj za nekoliko minuta.",
-  igra_nema_pokusaja: "Dvoboj je završen."
+  igra_nema_pokusaja: "Dvoboj je završen.",
+  ulaz_previse: "Previše pokušaja s pogrešnim kodom. Pričekaj nekoliko minuta."
 };
 async function call(name, body){
-  try{ return await G.rpcA(name, body); }
+  let r;
+  try{ r = await G.rpcA(name, body); }
   catch(e){ throw new Error(ERR[e.message] || (e.status ? "Veza sa serverom nije uspjela. Pokušaj ponovno." : "Nema veze s internetom.")); }
+  if(r && r.err) throw new Error(ERR[r.err] || "Pokušaj ponovno.");   // server vraća grešku kao podatak (npr. pogrešan kod sobe)
+  return r;
 }
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let D = null;   // {play, code, me, st, phase: "wait"|"game"|"end", mine: kod revanša koji sam ja predložio}
@@ -57,8 +61,8 @@ function create(){ const n = needName(); if(n) enter("duel_create", {nm: n}, $("
 function join(code){
   const n = needName(); if(!n) return;
   code = String(code || $("duCode").value).trim().toUpperCase();
-  if(!/^[A-Z0-9]{4}$/.test(code)){ msg("Kod sobe ima 4 znaka."); return; }
-  enter("duel_join", {c: code, nm: n}, $("duJoin"));
+  if(!/^[A-Z0-9]{4,6}$/.test(code)){ msg("Kod sobe ima 6 znakova."); return; }
+  enter("duel_enter", {c: code, nm: n}, $("duJoin"));
 }
 function link(code){ return location.origin + location.pathname.replace(/index\.html$/, "") + "?du=" + code; }
 async function share(){
@@ -165,7 +169,7 @@ $("duAccept").addEventListener("click", () => { const c = D && D.st && D.st.rema
 document.querySelectorAll("#dvu [data-home]").forEach(b => b.addEventListener("click", stop));
 // poveznica s pozivom: ?du=KOD
 const inv = new URLSearchParams(location.search).get("du");
-if(inv && /^[A-Za-z0-9]{4}$/.test(inv)){
+if(inv && /^[A-Za-z0-9]{4,6}$/.test(inv)){
   history.replaceState(null, "", location.pathname);
   setTimeout(() => open(inv.toUpperCase()), 300);
 }

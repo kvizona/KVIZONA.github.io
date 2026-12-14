@@ -439,6 +439,7 @@ async function loadReport(){
   $("rInfo").textContent = "Učitavam…"; $("rStats").replaceChildren(); $("rTab").replaceChildren(); $("rQs").replaceChildren();
   try{
     const r = await call("/rest/v1/rpc/teacher_report", {method: "POST", body: JSON.stringify({c: repEv.code})}, true);
+    if(r && r.err) throw new Error(r.err);
     const st = r.students, done = st.filter(s => s.done), n = r.n;
     $("rInfo").textContent = "Kod " + r.code + " · " + n + " pitanja · rok " + dateHr(r.expires) + (new Date(r.expires) < new Date() ? " (istekao)" : "");
     const avg = done.length ? Math.round(done.reduce((x, s) => x + s.correct, 0) / done.length / n * 100) : 0;

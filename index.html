@@ -225,7 +225,7 @@
       <label class="dulbl" id="bfNameRow">Tvoje ime ili nadimak <input id="bfName" maxlength="20" autocomplete="nickname"></label>
       <button class="primary" id="bfCreate" type="button">Otvori sobu</button>
       <p class="hint">ili uđi u sobu s kodom:</p>
-      <div class="durow"><input id="bfCode" maxlength="4" placeholder="KOD" autocomplete="off" autocapitalize="characters" aria-label="Kod sobe"><button class="ghost" id="bfJoin" type="button">Uđi</button></div>
+      <div class="durow"><input id="bfCode" maxlength="6" placeholder="KOD" autocomplete="off" autocapitalize="characters" aria-label="Kod sobe"><button class="ghost" id="bfJoin" type="button">Uđi</button></div>
     </div>
     <div id="bfLobby" class="hidden">
       <p class="sub">Kod sobe:</p>
@@ -235,6 +235,7 @@
       <ul class="bflist" id="bfLobbyList"></ul>
       <p class="sub" id="bfLobbyNote"></p>
       <button class="primary hidden" id="bfStart" type="button">▶ Pokreni igru</button>
+      <button class="ghost small hidden" id="bfLock" type="button">🔒 Zaključaj sobu</button>
     </div>
     <div id="bfWrite" class="hidden">
       <h2 class="kq" id="bfWQ"></h2>
@@ -272,7 +273,7 @@
       <label class="dulbl" id="duNameRow">Tvoje ime ili nadimak <input id="duName" maxlength="20" autocomplete="nickname"></label>
       <button class="primary" id="duCreate" type="button">Napravi sobu i pozovi prijatelja</button>
       <p class="hint">ili uđi u sobu s kodom koji si dobio:</p>
-      <div class="durow"><input id="duCode" maxlength="4" placeholder="KOD" autocomplete="off" autocapitalize="characters" aria-label="Kod sobe"><button class="ghost" id="duJoin" type="button">Uđi</button></div>
+      <div class="durow"><input id="duCode" maxlength="6" placeholder="KOD" autocomplete="off" autocapitalize="characters" aria-label="Kod sobe"><button class="ghost" id="duJoin" type="button">Uđi</button></div>
     </div>
     <div id="duWait" class="hidden">
       <p class="sub">Kod sobe:</p>

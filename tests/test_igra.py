@@ -427,7 +427,7 @@ def test_dvoboj_uzivo_ekran(page):
     page.fill("#duName", "Ana"); page.click("#duCreate")      # bez veze sa serverom: jasna poruka, bez rušenja
     page.wait_for_selector("#duMsg:has-text('veze')")
     page.fill("#duCode", "AB"); page.click("#duJoin")
-    assert "4 znaka" in page.inner_text("#duMsg")
+    assert "6 znakova" in page.inner_text("#duMsg")
     page.click("#dvu [data-home]")
     assert page.is_visible("#menu")
 

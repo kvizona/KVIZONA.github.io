@@ -22,11 +22,17 @@ const ERR = {
   blef_kasno: "Vrijeme je isteklo.",
   blef_svoja: "Ne možeš glasati za svoju laž.",
   blef_nema_odgovora: "Taj odgovor više ne postoji.",
-  igra_previse: "Trenutačno je otvoreno previše soba. Pokušaj za nekoliko minuta."
+  igra_previse: "Trenutačno je otvoreno previše soba. Pokušaj za nekoliko minuta.",
+  blef_zakljucano: "Domaćin je zaključao sobu.",
+  blef_izbacen: "Domaćin te izbacio iz sobe.",
+  ulaz_previse: "Previše pokušaja s pogrešnim kodom. Pričekaj nekoliko minuta."
 };
 async function call(name, body){
-  try{ return await G.rpcA(name, body); }
+  let r;
+  try{ r = await G.rpcA(name, body); }
   catch(e){ throw new Error(ERR[e.message] || (e.status ? "Veza sa serverom nije uspjela. Pokušaj ponovno." : "Nema veze s internetom.")); }
+  if(r && r.err) throw new Error(ERR[r.err] || "Pokušaj ponovno.");   // server vraća grešku kao podatak (npr. pogrešan kod sobe)
+  return r;
 }
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let B = null;   // {me, code, st}
@@ -54,8 +60,8 @@ async function enter(fn, args, btn){
 }
 function join(code){
   code = String(code || $("bfCode").value).trim().toUpperCase();
-  if(!/^[A-Z0-9]{4}$/.test(code)){ msg("Kod sobe ima 4 znaka."); return; }
-  enter("blef_join", {c: code}, $("bfJoin"));
+  if(!/^[A-Z0-9]{4,6}$/.test(code)){ msg("Kod sobe ima 6 znakova."); return; }
+  enter("blef_enter", {c: code}, $("bfJoin"));
 }
 const link = code => location.origin + location.pathname.replace(/index\.html$/, "") + "?blef=" + code;
 async function share(){
@@ -66,11 +72,16 @@ async function share(){
 }
 
 // ---------- prikaz stanja ----------
-function players(box, st, showDone){
+function players(box, st, showDone, kick){
   box.replaceChildren();
   (st.players || []).forEach(p => {
     const li = el("li", (p.me ? "me" : "") + (p.away ? " away" : ""));
     li.append(el("span", null, (showDone ? (p.done ? "✓ " : "… ") : "") + p.name + (p.me ? " (ti)" : "")), el("b", null, p.score + " b"));
+    if(kick && st.host && !p.me){   // domaćin može izbaciti igrača
+      const x = el("button", "bfkick", "✕"); x.type = "button"; x.setAttribute("aria-label", "Izbaci igrača " + p.name);
+      x.addEventListener("click", async () => { x.disabled = true; try{ await call("blef_kick", {me: B.me, nm: p.name}); }catch(e){ $("bfLobbyNote").textContent = e.message; } });
+      li.append(x);
+    }
     box.append(li);
   });
 }
@@ -80,7 +91,10 @@ function draw(){
   $("bfRound").textContent = st.phase === "lobby" || st.phase === "end" ? "" : "Runda " + st.round + " / " + st.rounds + (st.left != null ? " · ⏱ " + st.left + " s" : "");
   if(st.phase === "lobby"){
     part("bfLobby"); $("bfShowCode").textContent = st.code;
-    players($("bfLobbyList"), st, false);
+    players($("bfLobbyList"), st, false, true);
+    $("bfLock").classList.toggle("hidden", !st.host);
+    $("bfLock").textContent = st.locked ? "🔓 Otključaj sobu" : "🔒 Zaključaj sobu";
+    $("bfLock").dataset.on = st.locked ? "1" : "";
     const n = (st.players || []).filter(p => !p.away).length;
     $("bfStart").classList.toggle("hidden", !st.host); $("bfStart").disabled = n < 3;
     $("bfLobbyNote").textContent = st.host ? (n < 3 ? "Čeka se još " + (3 - n) + " igrač(a) da bi igra mogla početi." : "Svi su tu? Pokreni igru!") : "Čeka se da domaćin pokrene igru.";
@@ -122,11 +136,16 @@ async function loop(){
   while(B === me){
     if($("blef").classList.contains("hidden")){ B = null; return; }
     try{ B.st = await call("blef_state", {me: B.me}); draw(); }
-    catch(e){ if(/ne postoji/.test(e.message)){ msg(e.message); part("bfIntro"); B = null; return; } }
+    catch(e){ if(/ne postoji|izbacio/.test(e.message)){ msg(e.message); part("bfIntro"); B = null; return; } }
     if(B && B.st && B.st.phase === "end") return;
     await sleep(1000);
   }
 }
+$("bfLock").addEventListener("click", async () => {
+  const b = $("bfLock"); if(!B) return; b.disabled = true;
+  try{ await call("blef_lock", {me: B.me, zak: !b.dataset.on}); }catch(e){ $("bfLobbyNote").textContent = e.message; }
+  finally{ b.disabled = false; }
+});
 async function start(){ $("bfStart").disabled = true; try{ await call("blef_start", {me: B.me}); }catch(e){ $("bfLobbyNote").textContent = e.message; } }
 async function send(){
   const t = $("bfLie").value.trim(); if(!t){ $("bfWNote").textContent = ERR.blef_prazno; return; }
@@ -150,5 +169,5 @@ $("bfAgain").addEventListener("click", () => open(""));
 document.querySelectorAll("#blef [data-home]").forEach(b => b.addEventListener("click", () => { B = null; }));
 // poveznica s pozivom: ?blef=KOD
 const inv = new URLSearchParams(location.search).get("blef");
-if(inv && /^[A-Za-z0-9]{4}$/.test(inv)){ history.replaceState(null, "", location.pathname); setTimeout(() => open(inv.toUpperCase()), 300); }
+if(inv && /^[A-Za-z0-9]{4,6}$/.test(inv)){ history.replaceState(null, "", location.pathname); setTimeout(() => open(inv.toUpperCase()), 300); }
 })();

@@ -250,11 +250,11 @@ def _tocan_potez(play):
 def test_dvoboj_uzivo():
     a = j(anon("select public.duel_create('Ana')"))
     p1, code = a["play"], a["code"]
-    assert a["n"] == 10 and len(code) == 4
+    assert a["n"] == 10 and len(code) == 6
     assert j(anon(f"select public.duel_next('{p1}')"))["wait"]                     # nema protivnika
-    b = j(user(f"select public.duel_join('{code.lower()}', 'Ivo')"))
+    b = j(user(f"select public.duel_enter('{code.lower()}', 'Ivo')"))
     p2 = b["play"]                                                                # prijavljeni igrač igra pod nadimkom
-    assert "dvoboj_pun" in anon(f"select public.duel_join('{code}', 'Treći')")
+    assert "dvoboj_pun" in anon(f"select public.duel_enter('{code}', 'Treći')")
     assert j(anon(f"select public.duel_next('{p1}')"))["wait"]                     # odbrojavanje
     su(f"update public.duel_rooms set start_at = now() where code = '{code}'")
     q1 = j(anon(f"select public.duel_next('{p1}')")); q2 = j(user(f"select public.duel_next('{p2}')"))
@@ -277,7 +277,7 @@ def test_dvoboj_uzivo():
     assert j(anon(f"select public.duel_state('{p1}')"))["left"] == "on"
     rv = j(anon(f"select public.duel_rematch('{p1}')"))
     assert j(user(f"select public.duel_state('{p2}')"))["rematch"] == rv["code"]
-    assert "dvoboj_nema" in anon("select public.duel_join('ZZZZ', 'X')")
+    assert "dvoboj_nema" in anon("select public.duel_enter('ZZZZ', 'X')")
 
 
 def test_nastavnik_zadaca():
@@ -306,9 +306,9 @@ def blef_state(me):
 def test_blef_cijela_igra():
     a = j(anon("select public.blef_create('Ana')"))
     code, A = a["code"], a["me"]
-    B = j(anon(f"select public.blef_join('{code}', 'Ana')"))["me"]          # isto ime dobiva broj
+    B = j(anon(f"select public.blef_enter('{code}', 'Ana')"))["me"]          # isto ime dobiva broj
     assert "ERR" in anon(f"select public.blef_start('{A}')"), "igra s 2 igrača ne smije početi"
-    C = j(anon(f"select public.blef_join('{code}', 'Cvita')"))["me"]
+    C = j(anon(f"select public.blef_enter('{code}', 'Cvita')"))["me"]
     assert "blef_nisi_domacin" in anon(f"select public.blef_start('{B}')")
     names = sorted(p["name"] for p in blef_state(A)["players"])
     assert names == ["Ana", "Ana 2", "Cvita"], names
@@ -316,7 +316,7 @@ def test_blef_cijela_igra():
     anon(f"select public.blef_start('{A}')")
     s = blef_state(A)
     assert s["phase"] == "write" and s["round"] == 1 and "truth" not in s and "options" not in s
-    assert "blef_nema" in anon(f"select public.blef_join('{code}', 'Kasni')") or "blef_pocelo" in anon(f"select public.blef_join('{code}', 'Kasni')")
+    assert "blef_nema" in anon(f"select public.blef_enter('{code}', 'Kasni')") or "blef_pocelo" in anon(f"select public.blef_enter('{code}', 'Kasni')")
     # pravi odgovor kao laž se odbija, a poveznica i ružne riječi također
     truth = su(f"select p.odgovor from public.blef_rooms r join public.blef_pitanja p on p.id = r.qids[1] where r.code = '{code}'")
     assert "blef_istina" in anon(f"select public.blef_lie('{A}', $${truth}$$)")
@@ -340,3 +340,80 @@ def test_blef_cijela_igra():
     su(f"update public.blef_rooms set phase_end = now() - interval '1 second' where code = '{code}'")
     s = blef_state(A)
     assert s["phase"] == "write" and s["round"] == 2
+
+
+# ---------------- SQL 48: sigurnost soba, sigurnosni zapisi, ovlasti ----------------
+ABC = set("ABCDEFGHJKLMNPQRSTUVWXYZ23456789")
+
+
+def test_kodovi_soba_i_ogranicenje_ulaza():
+    su("delete from public.security_events")
+    d = j(anon("select public.duel_create('Ana')"))
+    assert len(d["code"]) == 6 and set(d["code"]) <= ABC
+    b = j(anon("select public.blef_create('Ana')"))
+    assert len(b["code"]) == 6 and set(b["code"]) <= ABC
+    # stare funkcije ulaska više se ne mogu pozvati izravno, samo preko duel_enter / blef_enter
+    assert "ERR" in anon(f"select public.duel_join('{d['code']}', 'X')")
+    assert "ERR" in anon(f"select public.blef_join('{b['code']}', 'X')")
+    # 10 pogrešnih kodova od istog igrača, zatim je ulaz privremeno blokiran (i s točnim kodom)
+    for i in range(10):
+        assert j(user(f"select public.duel_enter('KRIV{i:02d}', 'Ivo')"))["err"] == "dvoboj_nema"
+    assert j(user(f"select public.duel_enter('{d['code']}', 'Ivo')"))["err"] == "ulaz_previse"
+    assert j(user(f"select public.blef_enter('{b['code']}', 'Ivo')"))["err"] == "ulaz_previse"
+    # drugi igrač nije blokiran
+    assert j(user(f"select public.duel_enter('{d['code']}', 'Mia')", uid=ADMIN))["me"] == 2
+    # zapise vidi samo admin
+    assert int(user("select count(*) from public.security_events", uid=ADMIN)) >= 11
+    assert user("select count(*) from public.security_events") == "0"
+    assert "ERR" in anon("select count(*) from public.security_events")
+    # ukupno ograničenje: 300 neuspjelih pokušaja u 10 minuta blokira sve
+    su("insert into public.security_events (kind) select 'ulaz_neuspjeh' from generate_series(1, 300)")
+    assert j(anon(f"select public.blef_enter('{b['code']}', 'Gost')"))["err"] == "ulaz_previse"
+    su("delete from public.security_events")
+    assert j(anon(f"select public.blef_enter('{b['code']}', 'Gost')"))["code"] == b["code"]
+
+
+def test_blef_zakljucavanje_i_izbacivanje():
+    a = j(anon("select public.blef_create('Domaćin')")); code, A = a["code"], a["me"]
+    B = j(anon(f"select public.blef_enter('{code}', 'Gost')"))["me"]
+    C = j(anon(f"select public.blef_enter('{code}', 'Treći')"))["me"]
+    assert "blef_nisi_domacin" in anon(f"select public.blef_lock('{B}', true)")
+    assert "blef_nisi_domacin" in anon(f"select public.blef_kick('{B}', 'Treći')")
+    anon(f"select public.blef_lock('{A}', true)")
+    assert blef_state(A)["locked"] is True
+    assert j(anon(f"select public.blef_enter('{code}', 'Četvrti')"))["err"] == "blef_zakljucano"
+    anon(f"select public.blef_kick('{A}', 'Gost')")
+    assert "blef_izbacen" in anon(f"select public.blef_state('{B}')")
+    assert sorted(p["name"] for p in blef_state(A)["players"]) == ["Domaćin", "Treći"]
+    anon(f"select public.blef_kick('{A}', 'Domaćin')")                         # domaćin ne može izbaciti sebe
+    assert len(blef_state(C)["players"]) == 2
+    anon(f"select public.blef_lock('{A}', false)")
+    assert j(anon(f"select public.blef_enter('{code}', 'Četvrti')"))["code"] == code
+    assert su("select count(*) from public.security_events where kind = 'blef_izbacen'") == "1"
+
+
+def test_ovlasti_igraca():
+    # svaki igrač vidi samo svoje podatke
+    user("insert into public.results (day, mode, category, score, max, correct, total, answers) "
+         "values (current_date, 'kategorija', 'povijest', 10, 100, 1, 10, '[]')", uid=ADMIN)
+    assert user(f"select count(*) from public.results where user_id = '{ADMIN}'") == "0"
+    assert user("select count(*) from public.profiles") == "1"
+    assert user(f"select count(*) from public.events where owner_id = '{ADMIN}'") == "0"
+    # igrač ne može ono što smije samo admin
+    assert "ERR" in user("insert into public.questions (category, data) values ('povijest', '{\"question\":\"x\"}')")
+    assert user("update public.questions set status = 'rejected' where true returning 1") in ("", "0")
+    assert "ERR" in user(f"insert into public.admins (user_id) values ('{USER}')")
+    assert user("select count(*) from public.reports") == "0"
+    assert user("select count(*) from public.client_errors") == "0"
+    assert "ERR" in user("insert into public.tournament_override (week, category) values (date_trunc('week', current_date)::date, 'povijest')")
+    # rezultat dnevnog izazova upisuje samo server
+    assert "ERR" in user("insert into public.results (day, mode, category, score, max, correct, total, answers) "
+                         "values (current_date, 'dnevni', 'mix', 100, 100, 10, 10, '[]')")
+    # pomoćne funkcije nisu dostupne izvana
+    for fn in ("public.sec_log('x', 'y', 'z')", "public.room_code()", "public.room_join_blocked()", "public.sq_spoji('{}'::jsonb, 'x')"):
+        assert "ERR" in anon(f"select {fn}"), fn
+        assert "ERR" in user(f"select {fn}"), fn
+    # tuđi izvještaj nastavnika: odbijen i zabilježen
+    su("delete from public.security_events")
+    assert j(user("select public.teacher_report('TESTAB')"))["err"] == "nastavnik_nije_tvoje"
+    assert su("select count(*) from public.security_events where kind = 'tudi_izvjestaj'") == "1"

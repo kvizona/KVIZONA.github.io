@@ -63,7 +63,7 @@ $("logout").addEventListener("click", () => logout());
 // ---------- kartice ----------
 function tab(name){
   [...$("tabs").children].forEach(b => b.classList.toggle("on", b.dataset.t === name));
-  ["prijave","pitanja","novo","uvoz","sumnjivo","greske"].forEach(t => $("t-" + t).classList.toggle("hidden", t !== name));
+  ["prijave","pitanja","novo","uvoz","sumnjivo","greske","sigurnost"].forEach(t => $("t-" + t).classList.toggle("hidden", t !== name));
   window.scrollTo(0, 0);
 }
 $("tabs").addEventListener("click", e => {
@@ -73,6 +73,7 @@ $("tabs").addEventListener("click", e => {
   if(b.dataset.t === "prijave") loadReports();
   if(b.dataset.t === "greske") loadErrors();
   if(b.dataset.t === "sumnjivo") loadSus();
+  if(b.dataset.t === "sigurnost") loadSec();
 });
 
 // ---------- sigurnosna kopija svih pitanja (preuzimanje JSON datoteke) ----------
@@ -109,6 +110,26 @@ async function loadSus(){
       list.append(it);
     });
   }catch(ex){ if(quiet(ex)) $("susInfo").textContent = "Ne može se učitati: " + ex.message + " (je li pokrenut SQL 26?)"; }
+}
+
+// ---------- sigurnosni zapisi sa servera (SQL 48) ----------
+const SEC_N = {ulaz_neuspjeh: "🔑 Pogrešan kod sobe", ulaz_ograniceno: "⛔ Previše pokušaja ulaska", blef_izbacen: "🎭 Izbačen igrač (Blef)",
+  tudi_izvjestaj: "📊 Tuđi izvještaj nastavnika", racun_obrisan: "🗑️ Obrisan račun"};
+async function loadSec(){
+  const list = $("secList"), sum = $("secSum"); list.replaceChildren(); sum.replaceChildren(); $("secInfo").textContent = "Učitavam…";
+  try{
+    const rows = await api("/rest/v1/security_events?select=*&order=at.desc&limit=300");
+    $("secInfo").textContent = rows.length ? "Zadnjih " + rows.length + " zapisa (najviše 300)." : "Nema sigurnosnih zapisa. 👍";
+    const day = Date.now() - 864e5, cnt = {};
+    rows.filter(r => new Date(r.at) > day).forEach(r => { cnt[r.kind] = (cnt[r.kind] || 0) + 1; });
+    Object.entries(cnt).forEach(([k, n]) => sum.append(el("p", "qtitle", (SEC_N[k] || k) + ": " + n + " u zadnja 24 sata")));
+    rows.forEach(r => {
+      const it = el("div", "item");
+      it.append(el("small", null, new Date(r.at).toLocaleString("hr-HR") + (r.user_id ? " · prijavljeni igrač " + String(r.user_id).slice(0, 8) : " · neprijavljen")));
+      it.append(el("p", "qtitle", (SEC_N[r.kind] || r.kind) + (r.ref ? " · " + r.ref : "") + (r.detail ? " · " + r.detail : "")));
+      list.append(it);
+    });
+  }catch(ex){ if(quiet(ex)) $("secInfo").textContent = "Zapisi se ne mogu učitati: " + ex.message + " (je li pokrenut SQL 48?)"; }
 }
 
 // ---------- greške u aplikaciji (vlastita dojava grešaka) ----------
