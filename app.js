@@ -380,7 +380,7 @@ function drawDaily(){
   const done = store("kvizona_daily"), b = $("dailyBtn");
   const played = done && done.date===today();
   b.replaceChildren(el("span","dtxt"), el("em","dgo", played ? "📤 Podijeli" : "▶ Igraj"));
-  b.firstChild.append(el("b",null,"📅 Dnevni izazov · " + pretty(today())),
+  b.firstChild.append(el("b",null,"📅 Dnevni izazov · " + pretty(today()).replace(/ \d{4}\.$/, "").replace(/ /g, "\u00a0")),
     el("span",null, played ? "✅ Odigrano: " + done.score + "/100 · novi izazov sutra" : "Istih 10 pitanja za sve danas, jedan pokušaj."));
   b.classList.toggle("done", !!played);
 }

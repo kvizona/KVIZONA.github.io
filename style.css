@@ -219,7 +219,7 @@ h2 span{background:color-mix(in srgb,var(--card) 85%,transparent);padding:4px 12
 .ghost.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var(--line))}
 #saveNote{margin:8px 0 0}
 .foot{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 10px;margin:28px 0 40px;padding:12px 16px;font-size:.88rem;text-align:center}
-.foot a{color:var(--text);text-decoration:none}
+.foot a{color:var(--text);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
 .foot a:hover{text-decoration:underline}
 .foot span{color:var(--muted)}
 /* kviz za događaj */
@@ -667,7 +667,7 @@ html.hc a{text-decoration:underline}
 .udot{width:8px;height:8px;border-radius:50%;background:var(--line)}
 .udot.on{background:var(--red);width:22px;border-radius:4px}
 .ubtns{display:flex;gap:10px;justify-content:center}
-.ubtns button{flex:1}
+.ubtns button{flex:1;margin-top:0;padding:14px}
 body.modal{overflow:hidden}
 
 /* ===== Način voditelja (projektor) ===== */
@@ -860,13 +860,13 @@ a{color:var(--gold)}
 .q{font-family:var(--serif);font-weight:500;font-size:1.55rem;line-height:1.25}
 .opt{background:transparent;border:1px solid var(--line2);border-radius:2px;color:var(--text)}
 .opt:hover:not(:disabled){border-color:var(--gold);background:color-mix(in srgb,var(--gold) 5%,transparent)}
-.opt.ok{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent)}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}
 .opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,transparent)}
 .bar{height:3px;border-radius:0;background:var(--line)}
 .bar div,#tbar div{background:var(--gold)}
 #tbar.low div{background:var(--red)}
 .verdict{border-radius:0;background:transparent!important;border-left:2px solid var(--gold);padding:6px 0 6px 14px;font-family:var(--serif);font-weight:500}
-.verdict.ok{color:var(--gold)}
+.verdict.ok{border-left-color:var(--ok);color:var(--ok)}
 .verdict.bad{border-left-color:var(--bad);color:var(--bad)}
 .verdict .vic{display:none}
 .back{color:var(--muted)}

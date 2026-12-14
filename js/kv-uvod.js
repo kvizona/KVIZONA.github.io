@@ -14,7 +14,7 @@ function draw(){
   [...dots.children].forEach((d, k) => d.classList.toggle("on", k === i));
   $("uNext").textContent = i === slides.length - 1 ? "Kreni igrati!" : "Dalje";
   $("uSkip").classList.toggle("hidden", i === slides.length - 1);
-  $("uNext").focus();
+  $("uNext").focus({focusVisible: false});
 }
 function close(){ try{ localStorage.setItem(KEY, "1"); }catch{} box.classList.add("hidden"); document.body.classList.remove("modal"); }
 $("uNext").addEventListener("click", () => { if(i < slides.length - 1){ i++; draw(); } else close(); });
