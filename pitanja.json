@@ -93888,10 +93888,12 @@
   "category": "geografija",
   "question": "Koje je najdublje jezero u Europi?",
   "answers": [
-   "Hornindalsvatnet"
+   "Ladoško jezero",
+   "Hornindalsvatnet",
+   "Ženevsko jezero"
   ],
-  "explanation": "Hornindalsvatnet u Norveškoj dubok je 514 m.",
-  "type": "upis"
+  "correct": 1,
+  "explanation": "Hornindalsvatnet u Norveškoj dubok je 514 m."
  },
  {
   "category": "geografija",
