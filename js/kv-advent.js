@@ -1,6 +1,6 @@
 "use strict";
-// KVIZONA · Adventski kalendar: od 1. do 24. prosinca svaki dan se otvara jedno prozorče s blagdanskim pitanjem.
-// Propuštena prozorčića mogu se otvoriti i kasnije; svako se pitanje odgovara jednom. Napredak se pamti u pregledniku.
+// KVIZONA · Adventski kalendar: od 1. do 24. prosinca svaki dan se otvara jedan prozorčić s blagdanskim pitanjem.
+// Propušteni prozorčići mogu se otvoriti i kasnije; svako se pitanje odgovara jednom. Napredak se pamti u pregledniku.
 (() => {
 const $ = id => document.getElementById(id);
 const {el, store, matches} = window.KV;
@@ -41,7 +41,7 @@ function draw(){
   b.classList.toggle("hidden", !inSeason());
   if(!inSeason()) return;
   const st = load(), n = Object.keys(st).length;
-  $("advSub").textContent = n >= 24 ? "Otvorio si sva 24 prozorčića. Sretan Božić!" : "Danas se otvara prozorče br. " + openUpTo() + " · otvoreno " + n + "/24";
+  $("advSub").textContent = n >= 24 ? "Otvorio si sva 24 prozorčića. Sretan Božić!" : "Danas se otvara prozorčić br. " + openUpTo() + " · otvoreno " + n + "/24";
 }
 function grid(){
   const st = load(), box = $("advGrid"), upTo = openUpTo(); box.replaceChildren();
@@ -52,7 +52,7 @@ function grid(){
     b.addEventListener("click", () => openDay(d)); box.append(b);
   }
   const n = Object.keys(st).length, ok = Object.values(st).filter(Boolean).length;
-  $("advInfo").textContent = "Otvoreno " + n + "/24 · točno " + ok + (upTo < 24 ? " · sljedeće prozorče otvara se sutra" : "");
+  $("advInfo").textContent = "Otvoreno " + n + "/24 · točno " + ok + (upTo < 24 ? " · sljedeći prozorčić otvara se sutra" : "");
 }
 function open(){ $("advQ").classList.add("hidden"); grid(); window.KV.app.show("advent"); }
 function openDay(d){
