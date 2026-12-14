@@ -147,6 +147,23 @@ def test_matura(page):
     play_round(page)
 
 
+def test_fizika_tolerancija_i_cetiri_odgovora(page):
+    # pitanja s 4 ponuđena odgovora i oznakom „napredno” prolaze provjeru i ulaze u Maturu
+    n4, nap = page.evaluate("() => { const f = (window.KV.app.POOL.matura || []).filter(q => q.subj === 'fiz');"
+                            " return [f.filter(q => !q.type && q.answers.length === 4).length, f.filter(q => q.nap).length]; }")
+    assert n4 >= 43 and nap >= 37
+    # računski odgovor na upis: ±2 % oko zadanog broja, a oblik "~broj" sam ne vrijedi kao odgovor
+    ok = page.evaluate("""() => { const m = window.KV.matches, a = ["2,49 eV", "2,49", "~2.486"];
+      return [m("2,5 eV", a), m("2.44", a), m("2,3", a), m("2486", a), m("11 460", ["11 460 godina", "~11460"]),
+              m("pet", ["5 cm", "5", "~5"]), m("143", ["143"]), m("142", ["143"])]; }""")
+    assert ok == [True, True, False, False, True, False, True, False]
+    page.click("#maturaBtn")
+    page.wait_for_selector("#matura:not(.hidden)")
+    page.locator("#matIzb button", has_text="Fizika").click()
+    page.wait_for_selector("#game:not(.hidden)")
+    play_round(page)
+
+
 def test_osnovna_skola(page):
     page.click("#osnovnaBtn")
     page.wait_for_selector("#osnovna:not(.hidden)")

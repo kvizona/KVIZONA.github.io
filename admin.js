@@ -263,9 +263,9 @@ function check(q, cat){
       if(!strs(q.clues, 3, 6)) return "upiši 3–6 tragova, svaki u svom retku";
       return strs(q.answers, 1, 10) ? null : "upiši 1–10 prihvatljivih odgovora, svaki u svom retku";
     case undefined:
-      if(!strs(q.answers, 3, 3)) return "trebaju točno 3 odgovora, svaki u svom retku";
-      if(new Set(q.answers.map(a => a.trim().toLowerCase())).size !== 3) return "odgovori se ponavljaju";
-      return Number.isInteger(q.correct) && q.correct >= 0 && q.correct <= 2 ? null : "redni broj točnog odgovora mora biti 1–3";
+      if(!strs(q.answers, 3, 4)) return "trebaju 3 ili 4 odgovora, svaki u svom retku";
+      if(new Set(q.answers.map(a => a.trim().toLowerCase())).size !== q.answers.length) return "odgovori se ponavljaju";
+      return Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.answers.length ? null : "redni broj točnog odgovora mora biti 1–" + q.answers.length;
     case "slike": case "prebroji": case "sat": case "zastava": case "karta":
       if(!strs(q.answers, 2, 4)) return "trebaju 2–4 ponuđena odgovora (answers)";
       if(!(Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.answers.length)) return "correct mora biti redni broj od 0";

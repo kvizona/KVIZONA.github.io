@@ -90399,5 +90399,1634 @@
    "Gogol"
   ],
   "explanation": "Nikolaj Vasiljevič Gogolj objavio je „Revizora” 1836. U zabitom gradiću činovnici mladog varalicu Hlestakova zamijene za strogog revizora iz Petrograda i natječu se tko će ga više podmititi."
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Automobil vozi stalnom brzinom 72 km/h. Koliki put prijeđe za 5 minuta? (u km)",
+  "answers": [
+   "6 km",
+   "6",
+   "~6"
+  ],
+  "explanation": "5 min = 5/60 h = 1/12 h. s = v · t = 72 km/h · 1/12 h = 6 km.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Tijelo iz mirovanja jednoliko ubrzava akceleracijom 2 m/s². Kolika mu je brzina nakon 6 s? (u m/s)",
+  "answers": [
+   "12 m/s",
+   "12",
+   "~12"
+  ],
+  "explanation": "Tijelo kreće iz mirovanja, pa je početna brzina 0. v = a · t = 2 m/s² · 6 s = 12 m/s.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Tijelo iz mirovanja jednoliko ubrzava akceleracijom 2 m/s². Koliki put prijeđe u prvih 5 s? (u m)",
+  "answers": [
+   "25 m",
+   "25",
+   "~25"
+  ],
+  "explanation": "Bez početne brzine put je s = a · t² / 2. s = 2 m/s² · (5 s)² / 2 = 2 · 25 / 2 = 25 m.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kamen slobodno pada s visine 20 m. Koliko traje pad? Otpor zraka zanemari. Uzmi g = 9,81 m/s². (u s)",
+  "answers": [
+   "2,0 s",
+   "2,0",
+   "~2.02"
+  ],
+  "explanation": "Slobodni pad: h = g · t² / 2, pa je t = √(2h / g). t = √(2 · 20 m / 9,81 m/s²) = √4,08 s² ≈ 2,0 s.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Lopta je bačena okomito uvis početnom brzinom 15 m/s. Do koje se najveće visine popne? Otpor zraka zanemari. Uzmi g = 9,81 m/s². (u m)",
+  "answers": [
+   "11,5 m",
+   "11,5",
+   "~11.47"
+  ],
+  "explanation": "U najvišoj točki brzina je 0. Iz v₀² = 2 · g · h slijedi h = v₀² / (2g). h = (15 m/s)² / (2 · 9,81 m/s²) = 225 / 19,62 m ≈ 11,5 m.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "question": "Lopta je bačena vodoravno brzinom 8 m/s s visine 5 m. Na kojoj vodoravnoj udaljenosti od mjesta bacanja padne na tlo? Otpor zraka zanemari. Uzmi g = 9,81 m/s².",
+  "answers": [
+   "4,0 m",
+   "8,1 m",
+   "10,0 m",
+   "16,2 m"
+  ],
+  "correct": 1,
+  "explanation": "Vodoravno i okomito gibanje su neovisni. Okomito lopta slobodno pada s 5 m. Vrijeme pada: t = √(2 · 5 m / 9,81 m/s²) ≈ 1,01 s. Vodoravno se giba stalnom brzinom: x = v · t = 8 m/s · 1,01 s ≈ 8,1 m. Zamka: 16,2 m dobije se ako se vrijeme udvostruči, kao da lopta ide gore pa dolje.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Na tijelo mase 4 kg djeluje stalna ukupna sila pa ono ubrzava akceleracijom 3 m/s². Kolika je ta sila? (u N)",
+  "answers": [
+   "12 N",
+   "12",
+   "~12"
+  ],
+  "explanation": "Drugi Newtonov zakon: F = m · a. F = 4 kg · 3 m/s² = 12 N.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Automobil mase 1200 kg jednoliko koči od 20 m/s do zaustavljanja za 4 s. Kolika je sila kočenja? (u N)",
+  "answers": [
+   "6000 N",
+   "6000",
+   "~6000"
+  ],
+  "explanation": "Usporavanje: a = Δv / t = 20 m/s / 4 s = 5 m/s². Sila: F = m · a = 1200 kg · 5 m/s² = 6000 N.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "question": "Kamion i osobni automobil sudare se čeono. Koja je tvrdnja točna?",
+  "answers": [
+   "Kamion djeluje na automobil većom silom nego automobil na kamion.",
+   "Sile kojima djeluju jedno na drugo jednake su po iznosu i suprotnog smjera.",
+   "Automobil djeluje na kamion većom silom jer se brže giba.",
+   "Ne može se odrediti bez poznavanja brzina."
+  ],
+  "correct": 1,
+  "explanation": "Treći Newtonov zakon: sila akcije i sila reakcije uvijek su jednake po iznosu i suprotnog smjera. Automobil ipak prolazi gore jer ima manju masu, pa ista sila njemu daje veću akceleraciju (a = F / m).",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Sanduk mase 20 kg vuče se stalnom brzinom po vodoravnom podu vodoravnom silom. Faktor trenja između sanduka i poda je 0,3. Kolika je vučna sila? Uzmi g = 9,81 m/s². (u N)",
+  "answers": [
+   "59 N",
+   "59",
+   "~58.86"
+  ],
+  "explanation": "Stalna brzina znači da je ukupna sila nula, pa je vučna sila jednaka trenju. Na vodoravnom podu sila podloge jednaka je težini: N = m · g = 20 kg · 9,81 m/s² = 196,2 N. Trenje: F = μ · N = 0,3 · 196,2 N ≈ 59 N.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "question": "Tijelo klizi bez trenja niz kosinu nagnutu 30° prema vodoravnoj ravnini. Kolika je njegova akceleracija? Uzmi g = 9,81 m/s².",
+  "answers": [
+   "4,9 m/s²",
+   "8,5 m/s²",
+   "9,81 m/s²",
+   "2,5 m/s²"
+  ],
+  "correct": 0,
+  "explanation": "Težinu rastavljamo na dio okomit na kosinu i dio uzduž kosine. Okomiti dio poništava sila podloge, a tijelo ubrzava dio uzduž kosine: m · g · sin 30°. a = g · sin 30° = 9,81 m/s² · 0,5 ≈ 4,9 m/s². Zamka: 8,5 m/s² dobije se ako se umjesto sinusa uzme kosinus.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Tijelo se giba po kružnici polumjera 2 m stalnom brzinom iznosa 4 m/s. Kolika je njegova centripetalna akceleracija? (u m/s²)",
+  "answers": [
+   "8 m/s²",
+   "8",
+   "~8"
+  ],
+  "explanation": "Centripetalna akceleracija: a = v² / r. a = (4 m/s)² / 2 m = 16 / 2 m/s² = 8 m/s².",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "question": "Tijelo se giba jednoliko po kružnici. Koja je tvrdnja točna?",
+  "answers": [
+   "Akceleracija tijela je nula jer mu se iznos brzine ne mijenja.",
+   "Iznos brzine je stalan, a akceleracija je usmjerena prema središtu kružnice.",
+   "Akceleracija je usmjerena od središta prema van.",
+   "Ukupna sila na tijelo je nula."
+  ],
+  "correct": 1,
+  "explanation": "Brzina je vektor. Pri kružnom gibanju stalno joj se mijenja smjer, pa tijelo ima akceleraciju iako mu se iznos brzine ne mijenja. Ta akceleracija, a time i ukupna sila, usmjerena je prema središtu kružnice (centripetalna sila). Zamka: „centrifugalna sila” prema van nije stvarna sila na tijelo, nego se javlja samo u sustavu koji se vrti s tijelom.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kolica mase 2 kg gibaju se brzinom 3 m/s i udare u mirna kolica mase 1 kg. Nakon sudara kolica se spoje i gibaju zajedno. Kolika im je zajednička brzina? (u m/s)",
+  "answers": [
+   "2 m/s",
+   "2",
+   "~2"
+  ],
+  "explanation": "Količina gibanja je očuvana: m₁ · v₁ = (m₁ + m₂) · v. Prije sudara: 2 kg · 3 m/s = 6 kg·m/s. Poslije sudara: v = 6 kg·m/s / (2 kg + 1 kg) = 2 m/s.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se promijeni gravitacijska sila između dvaju tijela ako se udaljenost među njima udvostruči?",
+  "answers": [
+   "Udvostruči se.",
+   "Prepolovi se.",
+   "Smanji se četiri puta.",
+   "Ostane ista."
+  ],
+  "correct": 2,
+  "explanation": "Newtonov zakon gravitacije: F = G · m₁ · m₂ / r². Sila je obrnuto razmjerna kvadratu udaljenosti. Ako je r dvostruko veći, r² je četiri puta veći. Zato je sila četiri puta manja. Zamka: „prepolovi se” je odgovor onima koji zaborave kvadrat.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile"
+ },
+ {
+  "category": "matura",
+  "question": "Tijelo je bačeno s tla koso uvis. Pod kojim kutom prema tlu treba biti bačeno da mu domet bude jednak najvećoj visini? Otpor zraka zanemari.",
+  "answers": [
+   "45,0°",
+   "63,4°",
+   "76,0°",
+   "80,5°"
+  ],
+  "correct": 2,
+  "explanation": "Domet: D = v₀² · sin 2α / g. Najveća visina: H = v₀² · sin²α / (2g). Iz D = H slijedi 2 · sin α · cos α = sin²α / 2, odnosno 4 · cos α = sin α. tg α = 4, pa je α ≈ 76,0°. Zamka: 45° daje najveći domet, a tada je domet četiri puta veći od visine. Kut 63,4° (tg α = 2) daje domet dvostruko veći od visine.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Dva tijela, mase 3 kg i 2 kg, obješena su na krajeve lagane niti prebačene preko koloture bez trenja. Kolika je napetost niti dok se tijela gibaju? Uzmi g = 9,81 m/s².",
+  "answers": [
+   "19,6 N",
+   "23,5 N",
+   "29,4 N",
+   "49,1 N"
+  ],
+  "correct": 1,
+  "explanation": "Akceleracija sustava: a = (m₁ − m₂) · g / (m₁ + m₂) = 1 · 9,81 / 5 m/s² ≈ 1,96 m/s². Za lakše tijelo, koje ubrzava prema gore: T − m₂ · g = m₂ · a. T = m₂ · (g + a) = 2 kg · (9,81 + 1,96) m/s² ≈ 23,5 N. Zamka: 19,6 N i 29,4 N su težine tijela. Napetost mora biti između njih jer tijela ubrzavaju.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Tijelo dobije početnu brzinu 6 m/s uz kosinu nagnutu 30°. Faktor trenja je 0,2. Koliki put prijeđe uz kosinu do zaustavljanja? Uzmi g = 9,81 m/s².",
+  "answers": [
+   "1,8 m",
+   "2,7 m",
+   "3,7 m",
+   "5,6 m"
+  ],
+  "correct": 1,
+  "explanation": "Pri gibanju uz kosinu i dio težine uzduž kosine i trenje usmjereni su niz kosinu. a = g · (sin 30° + μ · cos 30°) = 9,81 · (0,5 + 0,2 · 0,866) m/s² ≈ 6,60 m/s². Put do zaustavljanja: s = v₀² / (2a) = 36 / 13,2 m ≈ 2,7 m. Zamka: 3,7 m dobije se bez trenja, a 5,6 m ako trenje pogrešno pomaže gibanju.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kolikom najvećom brzinom automobil smije proći zavoj polumjera 50 m na vodoravnoj cesti ako je faktor trenja između guma i ceste 0,6? Uzmi g = 9,81 m/s². (u km/h)",
+  "answers": [
+   "62 km/h",
+   "62",
+   "~61.9"
+  ],
+  "explanation": "Centripetalnu silu u zavoju daje trenje: m · v² / r ≤ μ · m · g. Masa se skrati: v = √(μ · g · r) = √(0,6 · 9,81 · 50) m/s ≈ 17,2 m/s. 17,2 m/s · 3,6 ≈ 62 km/h.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Na kojoj je visini iznad površine Zemlje akceleracija sile teže četiri puta manja nego na površini? R je polumjer Zemlje.",
+  "answers": [
+   "R/2",
+   "R",
+   "2R",
+   "3R"
+  ],
+  "correct": 1,
+  "explanation": "Akceleracija sile teže opada s kvadratom udaljenosti od središta Zemlje: g ∝ 1 / r². Četiri puta manja akceleracija znači dvostruko veću udaljenost od središta: r = 2R. Visina iznad površine je h = r − R = R, oko 6370 km. Zamka: 2R je udaljenost od središta, a ne visina iznad površine.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Čamac prelazi rijeku široku 80 m. Brzina čamca prema vodi je 4 m/s i usmjerena je okomito na obalu, a rijeka teče brzinom 3 m/s. Koliko će struja odnijeti čamac nizvodno dok ne stigne na drugu obalu? (u m)",
+  "answers": [
+   "60 m",
+   "60",
+   "~60"
+  ],
+  "explanation": "Gibanje preko rijeke i gibanje nizvodno su neovisni. Vrijeme prelaska ovisi samo o okomitoj brzini: t = 80 m / 4 m/s = 20 s. Za to vrijeme struja ga odnese: x = 3 m/s · 20 s = 60 m.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Kamen slobodno pada iz mirovanja i u zadnjoj sekundi pada prijeđe polovicu ukupne visine. S koje je visine pao? Otpor zraka zanemari. Uzmi g = 9,81 m/s².",
+  "answers": [
+   "29 m",
+   "45 m",
+   "57 m",
+   "78 m"
+  ],
+  "correct": 2,
+  "explanation": "Neka pad traje t sekundi. Ukupna visina je h = g · t² / 2. Do početka zadnje sekunde kamen je prešao polovicu visine: g · (t − 1)² / 2 = h / 2 = g · t² / 4. (t − 1)² = t² / 2, pa je t − 1 = t / √2 i t = √2 / (√2 − 1) ≈ 3,41 s. h = 9,81 · 3,41² / 2 m ≈ 57 m.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Gibanje i sile",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kolika je kinetička energija tijela mase 4 kg koje se giba brzinom 5 m/s? (u J)",
+  "answers": [
+   "50 J",
+   "50",
+   "~50"
+  ],
+  "explanation": "Kinetička energija: Ek = m · v² / 2. Ek = 4 kg · (5 m/s)² / 2 = 4 · 25 / 2 J = 50 J. Pazi da se kvadrira samo brzina, a ne i masa.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kolika je gravitacijska potencijalna energija tijela mase 5 kg na visini 10 m iznad tla? Za nultu razinu uzmi tlo, a g = 9,81 m/s². (u J)",
+  "answers": [
+   "490 J",
+   "490",
+   "~490.5"
+  ],
+  "explanation": "Gravitacijska potencijalna energija: Ep = m · g · h. Ep = 5 kg · 9,81 m/s² · 10 m = 490,5 J ≈ 490 J.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Stalna sila od 50 N vuče sanduk 4 m u smjeru sile. Koliki rad obavi ta sila? (u J)",
+  "answers": [
+   "200 J",
+   "200",
+   "~200"
+  ],
+  "explanation": "Kad sila djeluje u smjeru pomaka, rad je W = F · s. W = 50 N · 4 m = 200 J.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Sila od 50 N vuče sanduk 4 m po vodoravnom podu, a s podom zatvara kut od 60°. Koliki rad obavi ta sila? (u J)",
+  "answers": [
+   "100 J",
+   "100",
+   "~100"
+  ],
+  "explanation": "Rad obavlja samo dio sile u smjeru pomaka: W = F · s · cos α. W = 50 N · 4 m · cos 60° = 200 J · 0,5 = 100 J.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Dizalica stalnom brzinom podigne teret mase 200 kg na visinu 15 m za 30 s. Kolikom snagom diže teret? Uzmi g = 9,81 m/s². (u W)",
+  "answers": [
+   "981 W",
+   "981",
+   "~981"
+  ],
+  "explanation": "Pri stalnoj brzini dizalica obavi rad jednak porastu potencijalne energije: W = m · g · h = 200 · 9,81 · 15 J = 29 430 J. Snaga: P = W / t = 29 430 J / 30 s = 981 W.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Tijelo slobodno pada iz mirovanja s visine 5 m. Kolikom brzinom udari u tlo? Otpor zraka zanemari. Uzmi g = 9,81 m/s². (u m/s)",
+  "answers": [
+   "9,9 m/s",
+   "9,9",
+   "~9.905"
+  ],
+  "explanation": "Potencijalna energija prelazi u kinetičku: m · g · h = m · v² / 2. Masa se skrati: v = √(2 · g · h) = √(2 · 9,81 · 5) m/s ≈ 9,9 m/s.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Opruga konstante 200 N/m stisnuta je za 10 cm. Kolika je njezina elastična potencijalna energija? (u J)",
+  "answers": [
+   "1 J",
+   "1",
+   "~1"
+  ],
+  "explanation": "Elastična potencijalna energija: E = k · x² / 2. E = 200 N/m · (0,1 m)² / 2 = 1 J. Pazi na jedinice: 10 cm = 0,1 m.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija"
+ },
+ {
+  "category": "matura",
+  "question": "Nosiš torbu po vodoravnom hodniku stalnom brzinom. Koliki rad obavlja sila kojom držiš torbu?",
+  "answers": [
+   "Pozitivan.",
+   "Negativan.",
+   "Nula.",
+   "Jednak m · g · h."
+  ],
+  "correct": 2,
+  "explanation": "Sila kojom držiš torbu usmjerena je okomito uvis, a torba se giba vodoravno. Kut između sile i pomaka je 90°, a cos 90° = 0, pa je rad nula. Zamka: umor u ruci ne znači da sila obavlja rad u fizikalnom smislu.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Elektromotor primi 2000 J električne energije i obavi 1500 J korisnog rada. Kolika mu je korisnost? (u %)",
+  "answers": [
+   "75 %",
+   "75",
+   "~75"
+  ],
+  "explanation": "Korisnost je omjer korisnog rada i uložene energije: η = W / E. η = 1500 J / 2000 J = 0,75 = 75 %.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija"
+ },
+ {
+  "category": "matura",
+  "question": "Tijelo mase 2 kg klizi iz mirovanja niz kosinu visoku 3 m i na dnu ima brzinu 6 m/s. Koliko se mehaničke energije zbog trenja pretvorilo u toplinu? Uzmi g = 9,81 m/s².",
+  "answers": [
+   "22,9 J",
+   "36,0 J",
+   "58,9 J",
+   "94,9 J"
+  ],
+  "correct": 0,
+  "explanation": "Na vrhu tijelo ima potencijalnu energiju: Ep = m · g · h = 2 · 9,81 · 3 J ≈ 58,9 J. Na dnu ima kinetičku energiju: Ek = m · v² / 2 = 2 · 36 / 2 J = 36 J. Razlika je otišla na trenje: Q = 58,9 J − 36 J ≈ 22,9 J. Zamka: 94,9 J dobije se ako se energije zbroje umjesto oduzmu.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Kuglica klizi bez trenja niz žlijeb koji završava okomitom kružnom petljom polumjera R. S koje najmanje visine, mjereno od dna petlje, mora krenuti iz mirovanja da prođe petlju ne odvojivši se od žlijeba?",
+  "answers": [
+   "1,5R",
+   "2R",
+   "2,5R",
+   "3R"
+  ],
+  "correct": 2,
+  "explanation": "U najvišoj točki petlje teža mora biti dovoljna za kružno gibanje: m · g ≤ m · v² / R, pa je najmanje v² = g · R. Očuvanje energije od starta do vrha petlje, koji je na visini 2R: m · g · h = m · g · 2R + m · v² / 2. m · g · h = m · g · 2R + m · g · R / 2, pa je h = 2,5R. Zamka: 2R je visina vrha petlje, ali kuglica tamo ne smije imati brzinu nula.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Opruga konstante 400 N/m stisnuta je za 5 cm i okomito uvis izbaci kuglicu mase 20 g. Koliko se visoko kuglica popne iznad položaja iz kojeg je izbačena? Zanemari otpor zraka i masu opruge, a uzmi g = 9,81 m/s². (u m)",
+  "answers": [
+   "2,5 m",
+   "2,5",
+   "~2.55"
+  ],
+  "explanation": "Elastična energija opruge: E = k · x² / 2 = 400 · 0,05² / 2 J = 0,5 J. Sva ta energija prelazi u potencijalnu: m · g · h = 0,5 J. h = 0,5 J / (0,02 kg · 9,81 m/s²) ≈ 2,5 m. Pazi na jedinice: 5 cm = 0,05 m i 20 g = 0,02 kg.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Kolica mase 2 kg gibaju se brzinom 3 m/s i udare u mirna kolica mase 1 kg, nakon čega se spoje i gibaju zajedno. Koji se dio početne kinetičke energije pri sudaru izgubio?",
+  "answers": [
+   "Ništa",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "correct": 1,
+  "explanation": "Prije sudara: Ek = 2 · 3² / 2 J = 9 J. Očuvanje količine gibanja daje zajedničku brzinu: v = 2 · 3 / (2 + 1) m/s = 2 m/s. Poslije sudara: Ek = 3 · 2² / 2 J = 6 J. Izgubljeno je 3 J od 9 J, odnosno 1/3. Zamka: količina gibanja se pri sudaru čuva, ali kinetička energija pri neelastičnom sudaru ne.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Automobil mase 1000 kg vozi stalnom brzinom 72 km/h uz cestu nagnutu 5° prema vodoravnoj ravnini (sin 5° ≈ 0,087). Otpor zraka i trenje kotrljanja zajedno iznose 600 N. Kolika je snaga motora? Uzmi g = 9,81 m/s². (u kW)",
+  "answers": [
+   "29 kW",
+   "29",
+   "~29.07"
+  ],
+  "explanation": "Pri stalnoj brzini vučna sila jednaka je zbroju sila koje se protive gibanju. Dio težine niz cestu: m · g · sin 5° = 1000 · 9,81 · 0,087 N ≈ 853 N. Ukupna vučna sila: F = 853 N + 600 N ≈ 1453 N. 72 km/h = 20 m/s, pa je snaga P = F · v = 1453 N · 20 m/s ≈ 29 000 W = 29 kW.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Energija",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kolika je temperatura od 25 °C izražena u kelvinima? (u K)",
+  "answers": [
+   "298 K",
+   "298",
+   "~298.15"
+  ],
+  "explanation": "Termodinamička temperatura: T = t + 273,15. T = 25 + 273,15 = 298,15 K ≈ 298 K.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Koliko je topline potrebno da se 2 kg vode zagrije od 20 °C do 70 °C? Specifični toplinski kapacitet vode je 4190 J/(kg · K). (u kJ)",
+  "answers": [
+   "419 kJ",
+   "419",
+   "~419"
+  ],
+  "explanation": "Q = m · c · Δt, a Δt = 70 °C − 20 °C = 50 °C, što je i 50 K. Q = 2 kg · 4190 J/(kg · K) · 50 K = 419 000 J = 419 kJ.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Koliko je topline potrebno da se rastali 0,5 kg leda temperature 0 °C? Specifična toplina taljenja leda je 334 kJ/kg. (u kJ)",
+  "answers": [
+   "167 kJ",
+   "167",
+   "~167"
+  ],
+  "explanation": "Pri taljenju se temperatura ne mijenja, pa je Q = m · λ. Q = 0,5 kg · 334 kJ/kg = 167 kJ.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Čelična šipka duga 10 m zagrije se za 40 °C. Koeficijent linearnog rastezanja čelika je 1,2 · 10⁻⁵ K⁻¹. Za koliko se šipka produlji? (u mm)",
+  "answers": [
+   "4,8 mm",
+   "4,8",
+   "~4.8"
+  ],
+  "explanation": "Linearno rastezanje: Δl = l₀ · α · ΔT. Δl = 10 m · 1,2 · 10⁻⁵ K⁻¹ · 40 K = 4,8 · 10⁻³ m = 4,8 mm.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Plin pri stalnoj temperaturi ima volumen 6 L i tlak 100 kPa. Koliki mu je volumen kad se tlak poveća na 300 kPa? (u L)",
+  "answers": [
+   "2 L",
+   "2",
+   "~2"
+  ],
+  "explanation": "Pri stalnoj temperaturi vrijedi Boyle-Mariotteov zakon: p₁ · V₁ = p₂ · V₂. V₂ = 100 kPa · 6 L / 300 kPa = 2 L.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Plin volumena 3 L zagrije se pri stalnom tlaku s 27 °C na 127 °C. Koliki mu je novi volumen? (u L)",
+  "answers": [
+   "4 L",
+   "4",
+   "~4"
+  ],
+  "explanation": "Pri stalnom tlaku V / T je stalno, a temperatura mora biti u kelvinima. T₁ = 300 K i T₂ = 400 K, pa je V₂ = 3 L · 400 K / 300 K = 4 L. Zamka: računom u °C dobije se pogrešnih 14,1 L.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Plin primi 500 J topline i pri tome obavi 200 J rada. Kolika je promjena njegove unutarnje energije? (u J)",
+  "answers": [
+   "300 J",
+   "300",
+   "~300"
+  ],
+  "explanation": "Prvi zakon termodinamike: Q = ΔU + W. ΔU = Q − W = 500 J − 200 J = 300 J, pa se unutarnja energija povećala.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina"
+ },
+ {
+  "category": "matura",
+  "question": "Voda vrije pri stalnom tlaku, a mi joj i dalje dovodimo toplinu. Što se događa s temperaturom vode dok sva ne ispari?",
+  "answers": [
+   "Raste.",
+   "Ostaje stalna.",
+   "Pada.",
+   "Raste, a zatim pada."
+  ],
+  "correct": 1,
+  "explanation": "Tijekom promjene agregatnog stanja dovedena toplina troši se na prelazak tekućine u paru, a ne na povišenje temperature. Zato temperatura ostaje na vrelištu dok sva voda ne ispari.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina"
+ },
+ {
+  "category": "matura",
+  "question": "Kojim se načinom toplina može prenositi kroz vakuum, npr. od Sunca do Zemlje?",
+  "answers": [
+   "Vođenjem.",
+   "Strujanjem.",
+   "Zračenjem.",
+   "Nikako."
+  ],
+  "correct": 2,
+  "explanation": "Vođenje i strujanje trebaju tvar kroz koju se energija prenosi. Zračenje (elektromagnetski valovi) prenosi energiju i kroz vakuum.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Pomiješa se 1 kg vode temperature 80 °C i 3 kg vode temperature 20 °C. Kolika je konačna temperatura smjese? Gubitke topline zanemari. (u °C)",
+  "answers": [
+   "35 °C",
+   "35",
+   "~35"
+  ],
+  "explanation": "Toplina koju preda topla voda jednaka je toplini koju primi hladna: 1 · c · (80 − t) = 3 · c · (t − 20). c se skrati: 80 − t = 3t − 60, pa je 4t = 140 i t = 35 °C.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina"
+ },
+ {
+  "category": "matura",
+  "question": "U 1 kg vode temperature 50 °C ubaci se 0,2 kg leda temperature 0 °C. Kolika je konačna temperatura kad se sav led rastali? Specifični toplinski kapacitet vode je 4190 J/(kg · K), a specifična toplina taljenja leda 334 kJ/kg. Gubitke topline zanemari.",
+  "answers": [
+   "28 °C",
+   "34 °C",
+   "42 °C",
+   "0 °C"
+  ],
+  "correct": 0,
+  "explanation": "Led prvo primi toplinu za taljenje: 0,2 kg · 334 000 J/kg = 66 800 J. Zatim se otopljena voda zagrije od 0 °C do t: 0,2 · 4190 · t = 838 · t (u J). Topla voda preda: 1 · 4190 · (50 − t) = 209 500 − 4190 · t (u J). Izjednačavanje: 209 500 − 4190 · t = 66 800 + 838 · t, pa je 5028 · t = 142 700 i t ≈ 28 °C. Zamke: 42 °C dobije se ako se zanemari taljenje, a 34 °C ako se zaboravi zagrijati otopljenu vodu.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Toplinski stroj radi između spremnika temperatura 527 °C i 27 °C. Kolika je najveća moguća korisnost tog stroja?",
+  "answers": [
+   "37,5 %",
+   "62,5 %",
+   "94,9 %",
+   "100 %"
+  ],
+  "correct": 1,
+  "explanation": "Najveću korisnost ima Carnotov stroj: η = 1 − T₂ / T₁, s temperaturama u kelvinima. T₁ = 800 K i T₂ = 300 K, pa je η = 1 − 300 / 800 = 0,625 = 62,5 %. Zamka: 94,9 % dobije se uvrštavanjem temperatura u °C, a 37,5 % je omjer T₂ / T₁.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Plin se pri stalnom tlaku od 200 kPa proširi s 2 L na 5 L i pri tome primi 1500 J topline. Kolika je promjena njegove unutarnje energije? (u J)",
+  "answers": [
+   "900 J",
+   "900",
+   "~900"
+  ],
+  "explanation": "Rad plina pri stalnom tlaku: W = p · ΔV = 200 000 Pa · 0,003 m³ = 600 J. Prvi zakon termodinamike: ΔU = Q − W = 1500 J − 600 J = 900 J. Pazi na jedinice: 3 L = 0,003 m³.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Kako se promijeni srednja kvadratna brzina molekula idealnog plina ako mu se termodinamička temperatura učetverostruči?",
+  "answers": [
+   "Udvostruči se.",
+   "Učetverostruči se.",
+   "Ostane ista.",
+   "Poveća se 16 puta."
+  ],
+  "correct": 0,
+  "explanation": "Srednja kinetička energija molekule razmjerna je termodinamičkoj temperaturi: m · v² / 2 = 3 · k · T / 2. Zato je brzina razmjerna korijenu temperature: v ∝ √T. Četiri puta veća temperatura daje √4 = 2 puta veću brzinu. Zamka: učetverostruči se energija molekule, a ne brzina.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Čelična boca sadrži plin tlaka 1,5 MPa pri temperaturi 300 K. Iz boce se ispusti polovica plina, a temperatura preostalog plina zatim poraste na 330 K. Koliki je tada tlak u boci? (u kPa)",
+  "answers": [
+   "825 kPa",
+   "825",
+   "~825"
+  ],
+  "explanation": "Volumen boce se ne mijenja, pa iz p · V = n · R · T slijedi da je tlak razmjeran umnošku n · T. Polovica plina prepolovi tlak: 1,5 MPa / 2 = 750 kPa. Porast temperature s 300 K na 330 K poveća tlak 1,1 puta: 750 kPa · 1,1 = 825 kPa.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Toplina",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kroz otpornik otpora 20 Ω teče struja 0,5 A. Koliki je napon na otporniku? (u V)",
+  "answers": [
+   "10 V",
+   "10",
+   "~10"
+  ],
+  "explanation": "Ohmov zakon: U = R · I. U = 20 Ω · 0,5 A = 10 V.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Otpornici od 4 Ω i 6 Ω spojeni su serijski na napon 20 V. Kolika struja teče krugom? (u A)",
+  "answers": [
+   "2 A",
+   "2",
+   "~2"
+  ],
+  "explanation": "Pri serijskom spoju otpori se zbrajaju: R = 4 Ω + 6 Ω = 10 Ω. I = U / R = 20 V / 10 Ω = 2 A.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Otpornici od 6 Ω i 3 Ω spojeni su paralelno. Koliki je ukupni otpor? (u Ω)",
+  "answers": [
+   "2 Ω",
+   "2",
+   "~2"
+  ],
+  "explanation": "Pri paralelnom spoju zbrajaju se recipročne vrijednosti: 1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6. R = 6/3 Ω = 2 Ω. Provjera: ukupni otpor paralelnog spoja uvijek je manji od najmanjeg pojedinačnog otpora.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Žarulja snage 60 W spojena je na napon 230 V. Kolika struja teče kroz nju? (u A)",
+  "answers": [
+   "0,26 A",
+   "0,26",
+   "~0.261"
+  ],
+  "explanation": "Električna snaga: P = U · I. I = P / U = 60 W / 230 V ≈ 0,26 A.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Grijalica snage 2 kW radi 3 sata. Koliko električne energije potroši? (u kWh)",
+  "answers": [
+   "6 kWh",
+   "6",
+   "~6"
+  ],
+  "explanation": "Energija: E = P · t. E = 2 kW · 3 h = 6 kWh.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Dva točkasta naboja od po 2 μC nalaze se na udaljenosti 30 cm. Kolikom silom djeluju jedan na drugoga? Konstanta k = 9 · 10⁹ N · m²/C². (u N)",
+  "answers": [
+   "0,4 N",
+   "0,4",
+   "~0.4"
+  ],
+  "explanation": "Coulombov zakon: F = k · q₁ · q₂ / r². F = 9 · 10⁹ · (2 · 10⁻⁶)² / 0,3² N = 9 · 10⁹ · 4 · 10⁻¹² / 0,09 N = 0,4 N. Pazi na jedinice: 2 μC = 2 · 10⁻⁶ C i 30 cm = 0,3 m.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam"
+ },
+ {
+  "category": "matura",
+  "question": "Vodičem teče stalna struja 2 A tijekom 10 s. Koliko elektrona prođe presjekom vodiča? Naboj elektrona je 1,6 · 10⁻¹⁹ C.",
+  "answers": [
+   "1,25 · 10¹⁹",
+   "1,25 · 10²⁰",
+   "3,2 · 10⁻¹⁸",
+   "20"
+  ],
+  "correct": 1,
+  "explanation": "Ukupni naboj: Q = I · t = 2 A · 10 s = 20 C. Broj elektrona: N = Q / e = 20 C / 1,6 · 10⁻¹⁹ C = 1,25 · 10²⁰. Zamka: 20 je naboj u kulonima, a ne broj elektrona.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam"
+ },
+ {
+  "category": "matura",
+  "question": "Što se dogodi s ukupnim otporom strujnog kruga kad se postojećem otporniku paralelno doda još jedan otpornik?",
+  "answers": [
+   "Poveća se.",
+   "Smanji se.",
+   "Ostane isti.",
+   "Ovisi o otporu dodanog otpornika."
+  ],
+  "correct": 1,
+  "explanation": "Paralelno dodani otpornik otvara struji još jedan put. Zato ukupni otpor uvijek pada, bez obzira na otpor dodanog otpornika.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Ravni vodič duljine 0,5 m, kojim teče struja 4 A, nalazi se okomito na silnice homogenog magnetskog polja indukcije 0,2 T. Kolika magnetska sila djeluje na vodič? (u N)",
+  "answers": [
+   "0,4 N",
+   "0,4",
+   "~0.4"
+  ],
+  "explanation": "Kad je vodič okomit na silnice, sila je F = B · I · l. F = 0,2 T · 4 A · 0,5 m = 0,4 N.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam"
+ },
+ {
+  "category": "matura",
+  "question": "Kada se u zavojnici inducira napon?",
+  "answers": [
+   "Kad magnet miruje u zavojnici.",
+   "Kad se mijenja magnetski tok kroz zavojnicu.",
+   "Kad zavojnicom teče stalna struja.",
+   "Samo kad je zavojnica spojena na bateriju."
+  ],
+  "correct": 1,
+  "explanation": "Faradayev zakon: inducirani napon razmjeran je brzini promjene magnetskog toka. Magnet koji miruje i stalna struja daju stalan tok, pa nema induciranog napona.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam"
+ },
+ {
+  "category": "matura",
+  "question": "Otpornik od 3 Ω spojen je serijski s paralelnim spojem otpornika od 6 Ω i 12 Ω, a cijeli krug na napon 14 V. Kolika struja teče kroz otpornik od 12 Ω?",
+  "answers": [
+   "0,67 A",
+   "1,17 A",
+   "1,33 A",
+   "2,0 A"
+  ],
+  "correct": 0,
+  "explanation": "Paralelni dio: 1/R = 1/6 + 1/12 = 3/12, pa je R = 4 Ω. Ukupni otpor: 3 Ω + 4 Ω = 7 Ω, a ukupna struja I = 14 V / 7 Ω = 2 A. Napon na paralelnom dijelu: U = 2 A · 4 Ω = 8 V. Struja kroz 12 Ω: I = 8 V / 12 Ω ≈ 0,67 A. Zamke: 2,0 A je ukupna struja, 1,33 A teče kroz 6 Ω, a 1,17 A dobije se ako se cijeli napon stavi na 12 Ω.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Baterija elektromotornog napona 12 V i unutarnjeg otpora 0,5 Ω spojena je na otpornik od 5,5 Ω. Koliki je napon na polovima baterije? (u V)",
+  "answers": [
+   "11 V",
+   "11",
+   "~11"
+  ],
+  "explanation": "Struja ovisi o ukupnom otporu, s unutarnjim: I = ε / (R + r) = 12 V / 6 Ω = 2 A. Dio napona „izgubi se” u bateriji: I · r = 2 A · 0,5 Ω = 1 V. Napon na polovima: U = ε − I · r = 12 V − 1 V = 11 V.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Elektron brzinom 2 · 10⁶ m/s uleti okomito na silnice homogenog magnetskog polja indukcije 0,01 T. Koliki je polumjer njegove kružne putanje? Masa elektrona je 9,11 · 10⁻³¹ kg, a naboj 1,6 · 10⁻¹⁹ C.",
+  "answers": [
+   "0,11 mm",
+   "1,14 mm",
+   "2,28 mm",
+   "11,4 mm"
+  ],
+  "correct": 1,
+  "explanation": "Lorentzova sila daje centripetalnu silu: e · v · B = m · v² / r. r = m · v / (e · B) = 9,11 · 10⁻³¹ · 2 · 10⁶ / (1,6 · 10⁻¹⁹ · 0,01) m ≈ 1,14 · 10⁻³ m. r ≈ 1,14 mm. Zamka: 2,28 mm je promjer putanje.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Pločasti kondenzator kapaciteta 2 μF nabije se na napon 100 V i zatim odspoji od izvora. Nakon toga se razmak između ploča udvostruči. Kolika je tada energija kondenzatora?",
+  "answers": [
+   "5 mJ",
+   "10 mJ",
+   "20 mJ",
+   "40 mJ"
+  ],
+  "correct": 2,
+  "explanation": "Početna energija: E = C · U² / 2 = 2 · 10⁻⁶ · 100² / 2 J = 0,01 J = 10 mJ. Odspojeni kondenzator zadržava naboj Q, a dvostruki razmak prepolovi kapacitet (C = ε₀ · S / d). Uz stalan naboj energija je E = Q² / (2C), pa se s upola manjim C udvostruči: 20 mJ. Zamka: 5 mJ dobije se ako se pretpostavi stalan napon, kao da je kondenzator i dalje spojen na izvor.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kvadratna zavojnica stranice 10 cm s 50 zavoja stoji okomito na silnice magnetskog polja. Indukcija polja jednoliko se smanji s 0,4 T na nulu za 0,02 s. Koliki se napon inducira u zavojnici? (u V)",
+  "answers": [
+   "10 V",
+   "10",
+   "~10"
+  ],
+  "explanation": "Površina jednog zavoja: S = 0,1 m · 0,1 m = 0,01 m². Promjena toka kroz jedan zavoj: ΔΦ = ΔB · S = 0,4 T · 0,01 m² = 0,004 Wb. Faradayev zakon: ε = N · ΔΦ / Δt = 50 · 0,004 Wb / 0,02 s = 10 V.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Elektricitet i magnetizam",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Tijelo napravi 20 titraja za 5 s. Kolika je frekvencija titranja? (u Hz)",
+  "answers": [
+   "4 Hz",
+   "4",
+   "~4"
+  ],
+  "explanation": "Frekvencija je broj titraja u sekundi: f = N / t. f = 20 / 5 s = 4 Hz.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Frekvencija titranja je 50 Hz. Koliki je period? (u s)",
+  "answers": [
+   "0,02 s",
+   "0,02",
+   "~0.02"
+  ],
+  "explanation": "Period je recipročna vrijednost frekvencije: T = 1 / f. T = 1 / 50 Hz = 0,02 s.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Koliki je period matematičkog njihala duljine 1 m? Uzmi g = 9,81 m/s². (u s)",
+  "answers": [
+   "2,0 s",
+   "2,0",
+   "~2.006"
+  ],
+  "explanation": "Period matematičkog njihala: T = 2π · √(l / g). T = 2π · √(1 m / 9,81 m/s²) ≈ 2π · 0,319 s ≈ 2,0 s.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Uteg mase 0,5 kg titra na opruzi konstante 200 N/m. Koliki je period titranja? (u s)",
+  "answers": [
+   "0,31 s",
+   "0,31",
+   "~0.314"
+  ],
+  "explanation": "Period opružnog oscilatora: T = 2π · √(m / k). T = 2π · √(0,5 / 200) s = 2π · 0,05 s ≈ 0,31 s.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Tijelo titra između dviju krajnjih točaka udaljenih 10 cm. Kolika je amplituda? (u cm)",
+  "answers": [
+   "5 cm",
+   "5",
+   "~5"
+  ],
+  "explanation": "Amplituda je najveći otklon od ravnotežnog položaja, a ravnotežni položaj je na sredini. A = 10 cm / 2 = 5 cm.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Tijelo harmonijski titra amplitudom 0,1 m i frekvencijom 2 Hz. Kolika je njegova najveća brzina? (u m/s)",
+  "answers": [
+   "1,26 m/s",
+   "1,26",
+   "~1.2566"
+  ],
+  "explanation": "Najveća brzina: v = ω · A, a kružna frekvencija ω = 2π · f = 4π rad/s. v = 4π rad/s · 0,1 m ≈ 1,26 m/s.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje"
+ },
+ {
+  "category": "matura",
+  "question": "Kako se promijeni period matematičkog njihala ako se masa utega udvostruči?",
+  "answers": [
+   "Udvostruči se.",
+   "Poveća se √2 puta.",
+   "Ostane isti.",
+   "Prepolovi se."
+  ],
+  "correct": 2,
+  "explanation": "U formuli T = 2π · √(l / g) nema mase. Period ovisi samo o duljini njihala i akceleraciji sile teže. Zamka: √2 puta mijenja se period opružnog oscilatora, a ne njihala.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje"
+ },
+ {
+  "category": "matura",
+  "question": "U kojem je položaju brzina tijela koje harmonijski titra najveća?",
+  "answers": [
+   "U krajnjem položaju.",
+   "U ravnotežnom položaju.",
+   "Na pola amplitude.",
+   "Svugdje je ista."
+  ],
+  "correct": 1,
+  "explanation": "U krajnjem položaju tijelo se zaustavlja i okreće, pa je brzina nula. Prema ravnotežnom položaju tijelo ubrzava, pa je tamo brzina najveća, a akceleracija nula.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Uteg titra na opruzi konstante 100 N/m amplitudom 0,2 m. Kolika je ukupna energija titranja? (u J)",
+  "answers": [
+   "2 J",
+   "2",
+   "~2"
+  ],
+  "explanation": "U krajnjem položaju sva energija je elastična potencijalna: E = k · A² / 2. E = 100 N/m · (0,2 m)² / 2 = 2 J.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje"
+ },
+ {
+  "category": "matura",
+  "question": "Kada nastaje rezonancija?",
+  "answers": [
+   "Kad vanjska periodična sila djeluje frekvencijom jednakom vlastitoj frekvenciji sustava.",
+   "Kad je prigušenje veliko.",
+   "Kad je amplituda nula.",
+   "Kad je masa tijela velika."
+  ],
+  "correct": 0,
+  "explanation": "Pri rezonanciji sustav najbolje prima energiju od vanjske sile, pa amplituda naglo raste. Primjer: ljuljačka koju guramo u ritmu njezina njihanja.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje"
+ },
+ {
+  "category": "matura",
+  "question": "Akceleracija sile teže na Mjesecu šest je puta manja nego na Zemlji. Koliko je puta period istog matematičkog njihala na Mjesecu veći nego na Zemlji?",
+  "answers": [
+   "0,41",
+   "2,45",
+   "6",
+   "36"
+  ],
+  "correct": 1,
+  "explanation": "T = 2π · √(l / g), pa je period obrnuto razmjeran korijenu od g. Šest puta manji g daje √6 ≈ 2,45 puta veći period. Zamka: 6 dobije se ako se zaboravi korijen, a 0,41 ako se omjer okrene.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Tijelo harmonijski titra amplitudom 10 cm i kružnom frekvencijom 4 rad/s. Kolika mu je brzina kad je 6 cm udaljeno od ravnotežnog položaja? (u m/s)",
+  "answers": [
+   "0,32 m/s",
+   "0,32",
+   "~0.32"
+  ],
+  "explanation": "Iz očuvanja energije slijedi v = ω · √(A² − x²). √(0,1² − 0,06²) m = √(0,01 − 0,0036) m = √0,0064 m = 0,08 m. v = 4 rad/s · 0,08 m = 0,32 m/s.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Kad se uteg objesi na oprugu, opruga se u ravnoteži produlji za 2,45 cm. Koliki je period titranja utega na toj opruzi? Uzmi g = 9,81 m/s².",
+  "answers": [
+   "0,031 s",
+   "0,16 s",
+   "0,31 s",
+   "3,1 s"
+  ],
+  "correct": 2,
+  "explanation": "U ravnoteži je k · Δl = m · g, pa je m / k = Δl / g. T = 2π · √(m / k) = 2π · √(Δl / g) = 2π · √(0,0245 / 9,81) s ≈ 2π · 0,05 s ≈ 0,31 s. Masa ni konstanta opruge nisu potrebne: dovoljno je produljenje. Zamka: 0,031 s i 3,1 s dobiju se uvrštavanjem produljenja u pogrešnim jedinicama.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Dvije jednake opruge konstante 200 N/m spojene su jedna za drugom (serijski), a na njih je obješen uteg mase 1 kg. Koliki je period titranja?",
+  "answers": [
+   "0,31 s",
+   "0,44 s",
+   "0,63 s",
+   "0,89 s"
+  ],
+  "correct": 2,
+  "explanation": "Pri serijskom spoju opruga ukupna konstanta je 1/k = 1/200 + 1/200, pa je k = 100 N/m. T = 2π · √(1 kg / 100 N/m) = 2π · 0,1 s ≈ 0,63 s. Zamke: 0,44 s vrijedi za jednu oprugu, a 0,31 s za paralelni spoj (k = 400 N/m).",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Tijelo mase 0,2 kg harmonijski titra amplitudom 5 cm i frekvencijom 5 Hz. Kolika je najveća sila koja na njega djeluje? (u N)",
+  "answers": [
+   "9,9 N",
+   "9,9",
+   "~9.87"
+  ],
+  "explanation": "Kružna frekvencija: ω = 2π · f = 10π rad/s. Najveća akceleracija je u krajnjem položaju: a = ω² · A = (10π)² · 0,05 m/s² ≈ 49,3 m/s². Najveća sila: F = m · a = 0,2 kg · 49,3 m/s² ≈ 9,9 N.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Titranje",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Zvučni val frekvencije 440 Hz ima u zraku valnu duljinu 0,78 m. Kolika je brzina zvuka? (u m/s)",
+  "answers": [
+   "343 m/s",
+   "343",
+   "~343.2"
+  ],
+  "explanation": "Brzina vala: v = λ · f. v = 0,78 m · 440 Hz ≈ 343 m/s.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Radiopostaja emitira na frekvenciji 100 MHz. Kolika je valna duljina tih valova? Brzina svjetlosti je 3 · 10⁸ m/s. (u m)",
+  "answers": [
+   "3 m",
+   "3",
+   "~3"
+  ],
+  "explanation": "Iz c = λ · f slijedi λ = c / f. λ = 3 · 10⁸ m/s / 10⁸ Hz = 3 m. Pazi na jedinice: 100 MHz = 10⁸ Hz.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Zraka svjetlosti pada na ravno zrcalo pod kutom 30° prema okomici na zrcalo. Pod kojim se kutom prema okomici odbija? (u °)",
+  "answers": [
+   "30°",
+   "~30"
+  ],
+  "explanation": "Zakon odbijanja: kut odbijanja jednak je kutu upada. Oba se kuta mjere prema okomici na plohu, a ne prema samoj plohi.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika"
+ },
+ {
+  "category": "matura",
+  "question": "Kolika je brzina svjetlosti u staklu indeksa loma 1,5? Brzina svjetlosti u vakuumu je 3 · 10⁸ m/s.",
+  "answers": [
+   "1,5 · 10⁸ m/s",
+   "2 · 10⁸ m/s",
+   "3 · 10⁸ m/s",
+   "4,5 · 10⁸ m/s"
+  ],
+  "correct": 1,
+  "explanation": "Indeks loma je omjer brzina: n = c / v. v = c / n = 3 · 10⁸ m/s / 1,5 = 2 · 10⁸ m/s. Zamka: 4,5 · 10⁸ m/s dobije se množenjem umjesto dijeljenja, a ništa ne može biti brže od svjetlosti u vakuumu.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Svjetlost iz zraka pada na površinu vode pod kutom 30° prema okomici. Indeks loma vode je 1,33. Koliki je kut loma? (u °)",
+  "answers": [
+   "22°",
+   "~22.08"
+  ],
+  "explanation": "Snellov zakon: n₁ · sin α = n₂ · sin β. sin β = 1 · sin 30° / 1,33 = 0,5 / 1,33 ≈ 0,376. β ≈ 22°. Zraka se pri ulasku u optički gušće sredstvo lomi prema okomici.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Predmet se nalazi 30 cm ispred konvergentne leće žarišne daljine 10 cm. Na kojoj udaljenosti od leće nastaje slika? (u cm)",
+  "answers": [
+   "15 cm",
+   "15",
+   "~15"
+  ],
+  "explanation": "Jednadžba leće: 1/f = 1/a + 1/b. 1/b = 1/10 − 1/30 = 3/30 − 1/30 = 2/30, pa je b = 15 cm. Slika je realna, obrnuta i umanjena jer je predmet dalje od dvostruke žarišne daljine.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kolika je jakost konvergentne leće žarišne daljine 50 cm? (u dpt)",
+  "answers": [
+   "2 dpt",
+   "2",
+   "~2"
+  ],
+  "explanation": "Jakost leće je recipročna vrijednost žarišne daljine u metrima: j = 1 / f. j = 1 / 0,5 m = 2 dpt.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika"
+ },
+ {
+  "category": "matura",
+  "question": "Koja se veličina NE mijenja kad svjetlost prelazi iz zraka u vodu?",
+  "answers": [
+   "Brzina.",
+   "Valna duljina.",
+   "Frekvencija.",
+   "Ni jedna se ne mijenja."
+  ],
+  "correct": 2,
+  "explanation": "Frekvenciju određuje izvor, pa ostaje ista u svakom sredstvu. U vodi se smanjuju brzina i valna duljina, jer je v = λ · f.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika"
+ },
+ {
+  "category": "matura",
+  "question": "Kroz što se zvuk NE može širiti?",
+  "answers": [
+   "Kroz zrak.",
+   "Kroz vodu.",
+   "Kroz čelik.",
+   "Kroz vakuum."
+  ],
+  "correct": 3,
+  "explanation": "Zvuk je mehanički val: širi se titranjem čestica sredstva. U vakuumu nema čestica, pa se zvuk ne može širiti. Svjetlost može, jer je elektromagnetski val.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Jeka od zida vrati se 0,6 s nakon povika. Brzina zvuka je 340 m/s. Koliko je zid udaljen? (u m)",
+  "answers": [
+   "102 m",
+   "102",
+   "~102"
+  ],
+  "explanation": "Zvuk za 0,6 s prijeđe put do zida i natrag: s = 340 m/s · 0,6 s = 204 m. Udaljenost zida je polovica tog puta: 204 m / 2 = 102 m. Zamka: 204 m je cijeli put zvuka, a ne udaljenost zida.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika"
+ },
+ {
+  "category": "matura",
+  "question": "Koliki je granični kut totalne refleksije za svjetlost koja iz stakla indeksa loma 1,5 pada na granicu sa zrakom?",
+  "answers": [
+   "33,7°",
+   "41,8°",
+   "48,2°",
+   "90°"
+  ],
+  "correct": 1,
+  "explanation": "Pri graničnom kutu lomljena zraka ide uz samu granicu, pod 90°: 1,5 · sin α = 1 · sin 90°. sin α = 1 / 1,5 ≈ 0,667, pa je α ≈ 41,8°. Totalna refleksija moguća je samo pri prijelazu iz optički gušćeg u rjeđe sredstvo. Zamke: 48,2° dobije se s kosinusom, a 33,7° s tangensom umjesto sinusa.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "U Youngovu pokusu svjetlost valne duljine 600 nm pada na dvije pukotine međusobno udaljene 0,2 mm. Zastor je 2 m od pukotina. Koliki je razmak susjednih svijetlih pruga na zastoru? (u mm)",
+  "answers": [
+   "6 mm",
+   "6",
+   "~6"
+  ],
+  "explanation": "Za male kutove razmak pruga je Δy = λ · L / d. Δy = 600 · 10⁻⁹ m · 2 m / (0,2 · 10⁻³ m) = 6 · 10⁻³ m = 6 mm. Pazi na jedinice: 600 nm = 6 · 10⁻⁷ m i 0,2 mm = 2 · 10⁻⁴ m.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Optička rešetka ima 500 zareza po milimetru, a na nju okomito pada svjetlost valne duljine 500 nm. Koji je najviši red maksimuma koji se može vidjeti?",
+  "answers": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 1,
+  "explanation": "Konstanta rešetke: d = 1 mm / 500 = 2 · 10⁻⁶ m. Uvjet za maksimum: d · sin θ = n · λ, a sin θ ne može biti veći od 1, pa je n ≤ d / λ = 4. Za n = 4 bilo bi sin θ = 1, odnosno θ = 90°: ta svjetlost ide uz samu rešetku i ne pada na zastor. Zato je najviši vidljivi red 3. Zamka: 4 je granica, ali se taj red ne vidi.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Izvor zvuka frekvencije 500 Hz približava se mirnom promatraču brzinom 20 m/s. Brzina zvuka je 340 m/s. Koju frekvenciju čuje promatrač? (u Hz)",
+  "answers": [
+   "531 Hz",
+   "531",
+   "~531.25"
+  ],
+  "explanation": "Kad se izvor približava, valovi su zbijeni ispred njega: f' = f · v / (v − v_izvora). f' = 500 Hz · 340 / (340 − 20) = 500 Hz · 340 / 320 ≈ 531 Hz. Promatrač čuje višu frekvenciju dok mu se izvor približava, a nižu dok se udaljava.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Žica duga 0,6 m učvršćena je na oba kraja, a brzina vala na žici je 240 m/s. Kolika je frekvencija kad žica titra sa stojnim valom koji ima tri trbuha?",
+  "answers": [
+   "200 Hz",
+   "400 Hz",
+   "600 Hz",
+   "1200 Hz"
+  ],
+  "correct": 2,
+  "explanation": "Između dva čvora stane pola valne duljine, pa tri trbuha znače L = 3 · λ / 2. λ = 2 · 0,6 m / 3 = 0,4 m. f = v / λ = 240 m/s / 0,4 m = 600 Hz. Zamka: 200 Hz je osnovna frekvencija, s jednim trbuhom.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Valovi i optika",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kolika je energija fotona svjetlosti valne duljine 500 nm? Planckova konstanta je 6,63 · 10⁻³⁴ J s, brzina svjetlosti 3 · 10⁸ m/s, a 1 eV = 1,6 · 10⁻¹⁹ J. (u eV)",
+  "answers": [
+   "2,49 eV",
+   "2,49",
+   "~2.486"
+  ],
+  "explanation": "Energija fotona: E = h · c / λ. E = 6,63 · 10⁻³⁴ J s · 3 · 10⁸ m/s / (5 · 10⁻⁷ m) ≈ 3,98 · 10⁻¹⁹ J. U elektronvoltima: 3,98 · 10⁻¹⁹ J / 1,6 · 10⁻¹⁹ J/eV ≈ 2,49 eV. Pazi na jedinice: 500 nm = 5 · 10⁻⁷ m.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Uzorak sadrži 80 g radioaktivnog izotopa s vremenom poluraspada 8 dana. Koliko tog izotopa ostane nakon 24 dana? (u g)",
+  "answers": [
+   "10 g",
+   "10",
+   "~10"
+  ],
+  "explanation": "24 dana su tri vremena poluraspada (24 / 8 = 3). Svaki poluraspad prepolovi količinu: 80 g → 40 g → 20 g → 10 g. Općenito: m = m₀ · (1/2)^(t / T), pa je m = 80 g · (1/2)³ = 10 g.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Fotoni energije 4,5 eV padaju na metal izlaznog rada 2,3 eV. Kolika je najveća kinetička energija izbijenih elektrona? (u eV)",
+  "answers": [
+   "2,2 eV",
+   "2,2",
+   "~2.2"
+  ],
+  "explanation": "Einsteinova jednadžba fotoelektričnog učinka: h · f = W + E_k,max. E_k,max = 4,5 eV − 2,3 eV = 2,2 eV. Dio energije fotona troši se na izlazak elektrona iz metala, a ostatak mu ostaje kao kinetička energija.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Jezgra urana ²³⁵U ima 92 protona. Koliko neutrona ima ta jezgra?",
+  "answers": [
+   "143"
+  ],
+  "explanation": "Maseni broj A je ukupan broj nukleona (protona i neutrona) u jezgri. Broj neutrona: N = A − Z = 235 − 92 = 143.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Jezgra ²³⁸U (Z = 92) raspada se alfa-raspadom. Kakva jezgra nastaje?",
+  "answers": [
+   "A = 234, Z = 90",
+   "A = 238, Z = 90",
+   "A = 234, Z = 92",
+   "A = 236, Z = 91"
+  ],
+  "correct": 0,
+  "explanation": "Alfa-čestica je jezgra helija ⁴He: dva protona i dva neutrona. Maseni broj smanji se za 4 (238 − 4 = 234), a redni broj za 2 (92 − 2 = 90). Nastaje torij ²³⁴Th.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Što se događa u jezgri pri beta-minus raspadu?",
+  "answers": [
+   "Proton prelazi u neutron.",
+   "Neutron prelazi u proton, a izlijeću elektron i antineutrino.",
+   "Jezgra izbacuje elektron iz omotača.",
+   "Jezgra izbacuje alfa-česticu."
+  ],
+  "correct": 1,
+  "explanation": "Pri beta-minus raspadu neutron u jezgri prelazi u proton, a nastali elektron i antineutrino napuštaju jezgru. Zato redni broj poraste za 1, a maseni broj ostaje isti. Zamka: elektron ne dolazi iz omotača, nego nastaje u samoj jezgri.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Energija elektrona u atomu vodika na n-toj razini je E_n = −13,6 eV / n². Kolika je energija fotona koji se emitira kad elektron prijeđe s treće na drugu razinu? (u eV)",
+  "answers": [
+   "1,89 eV",
+   "1,89",
+   "~1.889"
+  ],
+  "explanation": "E₃ = −13,6 eV / 9 ≈ −1,51 eV, a E₂ = −13,6 eV / 4 = −3,40 eV. Energija fotona jednaka je razlici razina: E = E₃ − E₂ ≈ −1,51 eV − (−3,40 eV) ≈ 1,89 eV. To je crvena linija vodika (oko 656 nm), prva linija Balmerove serije.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kolika energija odgovara masi od 1 g? Brzina svjetlosti je 3 · 10⁸ m/s. (u TJ)",
+  "answers": [
+   "90 TJ",
+   "90",
+   "~90"
+  ],
+  "explanation": "Einsteinova relacija: E = m · c². E = 10⁻³ kg · (3 · 10⁸ m/s)² = 10⁻³ kg · 9 · 10¹⁶ m²/s² = 9 · 10¹³ J. 1 TJ = 10¹² J, pa je E = 90 TJ. Pazi na jedinice: masa mora biti u kilogramima (1 g = 10⁻³ kg).",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Svjetlost obasjava metal i izbija elektrone. Što se poveća ako povećamo jakost (intenzitet) svjetlosti, a frekvenciju ostavimo istom?",
+  "answers": [
+   "Najveća kinetička energija elektrona.",
+   "Broj izbijenih elektrona u sekundi.",
+   "Granična frekvencija metala.",
+   "Izlazni rad metala."
+  ],
+  "correct": 1,
+  "explanation": "Jača svjetlost iste frekvencije znači više fotona u sekundi, a ne energičnije fotone. Više fotona izbija više elektrona, ali svaki foton ima istu energiju h · f, pa najveća kinetička energija ostaje ista. Granična frekvencija i izlazni rad svojstva su metala i ne ovise o svjetlosti.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika"
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "U ostacima drva preostalo je 25 % izvorne količine ugljika ¹⁴C. Vrijeme poluraspada ¹⁴C je 5730 godina. Koliko je star uzorak? (u godinama)",
+  "answers": [
+   "11 460 godina",
+   "~11460"
+  ],
+  "explanation": "25 % = 1/4 = (1/2)², pa su prošla dva vremena poluraspada. t = 2 · 5730 godina = 11 460 godina. Na tom se načelu temelji radiougljično datiranje.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika"
+ },
+ {
+  "category": "matura",
+  "question": "Ultraljubičasta svjetlost valne duljine 200 nm pada na metal izlaznog rada 4,5 eV. Koliki je zaustavni napon? Planckova konstanta je 6,63 · 10⁻³⁴ J s, brzina svjetlosti 3 · 10⁸ m/s, a e = 1,6 · 10⁻¹⁹ C.",
+  "answers": [
+   "1,72 V",
+   "4,50 V",
+   "6,22 V",
+   "10,7 V"
+  ],
+  "correct": 0,
+  "explanation": "Energija fotona: E = h · c / λ = 6,63 · 10⁻³⁴ J s · 3 · 10⁸ m/s / (2 · 10⁻⁷ m) ≈ 9,95 · 10⁻¹⁹ J ≈ 6,22 eV. Najveća kinetička energija elektrona: E_k = 6,22 eV − 4,5 eV ≈ 1,72 eV. Zaustavni napon zaustavlja i najbrže elektrone: e · U = E_k, pa je U ≈ 1,72 V. Zamke: 6,22 V dobije se kad se zaboravi izlazni rad, a 10,7 V kad se izlazni rad zbroji umjesto oduzme.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Elektron, u početku u mirovanju, ubrzan je naponom 100 V. Kolika je njegova de Broglieva valna duljina? Masa elektrona je 9,11 · 10⁻³¹ kg, e = 1,6 · 10⁻¹⁹ C, a Planckova konstanta 6,63 · 10⁻³⁴ J s. (u nm)",
+  "answers": [
+   "0,123 nm",
+   "0,123",
+   "~0.1228"
+  ],
+  "explanation": "Elektron dobije kinetičku energiju E_k = e · U = 1,6 · 10⁻¹⁹ C · 100 V = 1,6 · 10⁻¹⁷ J. Količina gibanja: p = √(2 · m · E_k) = √(2 · 9,11 · 10⁻³¹ kg · 1,6 · 10⁻¹⁷ J) ≈ 5,40 · 10⁻²⁴ kg m/s. De Broglieva valna duljina: λ = h / p = 6,63 · 10⁻³⁴ J s / 5,40 · 10⁻²⁴ kg m/s ≈ 1,23 · 10⁻¹⁰ m = 0,123 nm. To je red veličine razmaka atoma u kristalu, pa elektroni na kristalu pokazuju difrakciju.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Elektron u atomu vodika nalazi se na četvrtoj energijskoj razini (n = 4). Koliko se različitih spektralnih linija može pojaviti dok se vraća u osnovno stanje?",
+  "answers": [
+   "3",
+   "4",
+   "6",
+   "10"
+  ],
+  "correct": 2,
+  "explanation": "Elektron može prelaziti između bilo koje dvije razine od 4 do 1, ne samo korak po korak. Mogući prijelazi: 4→3, 4→2, 4→1, 3→2, 3→1 i 2→1, ukupno 6. Općenito: broj linija je n · (n − 1) / 2 = 4 · 3 / 2 = 6. Zamka: 3 linije dobiju se samo za prijelaze korak po korak (4→3→2→1).",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "type": "upis",
+  "question": "Kolika je energija vezanja jezgre helija ⁴He? Masa protona je 1,00728 u, masa neutrona 1,00866 u, a masa jezgre ⁴He 4,00151 u. Uzmi da 1 u odgovara energiji 931,5 MeV. (u MeV)",
+  "answers": [
+   "28,3 MeV",
+   "28,3",
+   "~28.29"
+  ],
+  "explanation": "Jezgra ⁴He ima 2 protona i 2 neutrona. Njihova ukupna masa: 2 · 1,00728 u + 2 · 1,00866 u = 4,03188 u. Defekt mase: Δm = 4,03188 u − 4,00151 u = 0,03037 u. Energija vezanja: E = Δm · c² = 0,03037 · 931,5 MeV ≈ 28,3 MeV. Jezgra ima manju masu od svojih nukleona jer se pri njezinu nastanku ta energija oslobodila.",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika",
+  "nap": true
+ },
+ {
+  "category": "matura",
+  "question": "Sat u svemirskom brodu koji se giba brzinom 0,8 c izmjeri 10 s. Koliko je vremena za to prošlo prema promatraču na Zemlji?",
+  "answers": [
+   "6 s",
+   "10 s",
+   "16,7 s",
+   "27,8 s"
+  ],
+  "correct": 2,
+  "explanation": "Dilatacija vremena: t = t₀ · γ, gdje je γ = 1 / √(1 − v²/c²). γ = 1 / √(1 − 0,64) = 1 / 0,6 ≈ 1,667. t = 10 s · 1,667 ≈ 16,7 s. Sat koji se giba ide sporije, pa promatrač na Zemlji izmjeri dulje vrijeme. Zamke: 6 s dobije se množenjem s 0,6 umjesto dijeljenja, a 27,8 s množenjem s γ².",
+  "label": "🎓 Matura",
+  "subj": "fiz",
+  "tema": "Moderna fizika",
+  "nap": true
  }
 ]

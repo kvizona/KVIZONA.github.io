@@ -54,7 +54,7 @@ function valid(q, anyCat){
     case "vise":    return strs(q.answers,2,2) && (q.correct===0 || q.correct===1) && (q.vals===undefined || strs(q.vals,2,2));
     case "asocijacija": return strs(q.answers,1,10) && Array.isArray(q.cols) && q.cols.length===4 && q.cols.every(c => c && strs(c.clues,4,4) && strs(c.answers,1,10));
     case undefined: case "abc": { const n = anyCat ? 2 : 3;
-      return strs(q.answers,n,anyCat ? 4 : 3) && Number.isInteger(q.correct) && q.correct>=0 && q.correct<q.answers.length; }
+      return strs(q.answers,n,4) && Number.isInteger(q.correct) && q.correct>=0 && q.correct<q.answers.length; }
     default: return false;
   }
 }
@@ -94,9 +94,19 @@ function normMath(s){
     .replace(/(^|[^0-9])\.+/g,"$1").replace(/\.+(?=[^0-9]|$)/g,"")
     .replace(/[^a-z0-9+\-\/().:=<>]/g,"");
 }
+// Računski odgovor s tolerancijom: u popisu odgovora oblik "~2.49" (±2 %) ili "~2.49±5%".
+// Prvi broj u upisu (npr. "2,5 eV" → 2.5) smije odstupati od zadanog najviše za toliko posto.
+const TOL = /^~(-?\d+(?:\.\d+)?(?:e-?\d+)?)(?:±(\d+(?:\.\d+)?)%)?$/;
+function tolOk(input, a){
+  const t = TOL.exec(a); if(!t) return null;
+  const m = normMath(input).match(/^-?\d+(?:\.\d+)?/); if(!m) return false;
+  const c = Number(t[1]), p = t[2] ? Number(t[2]) : 2;
+  return Math.abs(Number(m[0]) - c) <= Math.abs(c) * p / 100 + 1e-9;
+}
 function matches(input, accepted){
   const x = norm(input); if(!x) return false;
   return accepted.some(a => {
+    const t = tolOk(input, a); if(t !== null) return t;
     if(/\d/.test(a)) return normMath(input) === normMath(a);   // broj u odgovoru: točno podudaranje
     const y = norm(a); if(x===y) return true;
     if(y.length<5 || /^\d+$/.test(y)) return false;
