@@ -105,8 +105,23 @@ def start_category(pg, key):
 # ---------------- testovi ----------------
 def test_pocetna(page):
     assert page.locator("[data-key]").count() > 40, "Na početnoj nedostaju kategorije"
-    for sel in ["#dailyBtn", "#mixBtn", "#blitzBtn", "#wordBtn", "#kartaBtn"]:
+    for sel in ["#dailyBtn", "#mixBtn", "#blitzBtn", "#wordBtn", "#kartePick", "#lanacBtn", "#kalBtn", "#vodBtn"]:
         assert page.is_visible(sel), sel + " nije vidljiv"
+    # početna po cjelinama: nema više numeriranih velikih stavki, karte se biraju na jednoj pločici
+    assert page.locator("#menu .hero:not(.hidden)").count() == 0
+    assert not page.is_visible("#kartaBtn")
+    page.click("#kartePick")
+    assert page.is_visible("#kartaBtn") and page.is_visible("#hrkBtn")
+    # skupine kategorija: Hrvatska i moj kraj zajedno, Matura i nacionalni ispiti kao skupina
+    assert page.locator('[data-id="kraj"]').count() == 0
+    assert page.locator('[data-id="hr"] [data-key="zagreb"]').count() == 1
+    assert page.locator('[data-id="ispiti"] [data-key="matura"]').count() == 1
+
+
+def test_matura_iz_skupine_kategorija(page):
+    page.evaluate("document.querySelector('[data-id=\"ispiti\"]').open = true")
+    page.click('[data-id="ispiti"] [data-key="matura"]')
+    page.wait_for_selector("#matura:not(.hidden)")
 
 
 @pytest.mark.parametrize("key", ["povijest", "geografija", "s12", "s56", "znanost", "nogomet"])
@@ -206,7 +221,7 @@ def test_brzalica(page):
 
 
 def test_karta(page):
-    page.click("#kartaBtn")
+    page.click("#kartePick"); page.click("#kartaBtn")
     page.wait_for_selector("#kMenu button", timeout=10000)
     page.locator("#kMenu button").first.click()
     page.wait_for_timeout(500)
@@ -378,7 +393,7 @@ def test_karta_hrvatske(page):
     """Karta Hrvatske: klik na točno mjesto daje 10 bodova, klik daleko 0; na kraju značka."""
     import math
     lon0, lat1, c = 13.30, 46.62, math.cos(math.radians(44.4)); k = 1000 / ((19.55 - 13.30) * c)
-    page.click("#hrkBtn"); page.locator(".hklevel").nth(1).click()
+    page.click("#kartePick"); page.click("#hrkBtn"); page.locator(".hklevel").nth(1).click()
     for i in range(10):
         name = page.inner_text("#hkTarget")
         la, lo = page.evaluate("n => window.KVIZONA_HR_MJESTA.find(m => m[0] === n)[3][0]", name)

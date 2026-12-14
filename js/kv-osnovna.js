@@ -15,7 +15,7 @@ const brP = n => n + " " + hrN(n, "pitanje", "pitanja", "pitanja");
 function draw(){
   const n = all().length;
   $("osnovnaBtn").classList.toggle("hidden", !n);
-  if(n) $("osnovnaSub").textContent = "Od 5. do 8. razreda, po predmetima · priprema za nacionalne ispite · " + brP(n);
+  if(n) $("osnovnaSub").textContent = "Nacionalni ispiti, 5.–8. razred · " + brP(n);
 }
 function open(){
   $("osNoTimer").checked = store("kvizona_notimer") !== false;

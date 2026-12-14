@@ -17,7 +17,7 @@ $("matNoTimer").addEventListener("change", e => store("kvizona_notimer", e.targe
 function drawMaturaBtn(){
   const n = (A().POOL.matura||[]).length;
   $("maturaBtn").classList.toggle("hidden", !n);
-  if(n) $("maturaSub").textContent = "Vježbaj po predmetima · " + n + " " + hrN(n, "pitanje", "pitanja", "pitanja") + " iz matematike, hrvatskog, engleskog i izbornih predmeta";
+  if(n) $("maturaSub").textContent = "Po predmetima · " + n + " " + hrN(n, "pitanje", "pitanja", "pitanja");
 }
 function openMatura(){
   const all = A().POOL.matura || [];

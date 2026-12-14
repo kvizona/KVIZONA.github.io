@@ -76,7 +76,7 @@ async function load(){
 
 const NEW_CATS = {olimpijske: "Novo", automoto: "Novo", f1: "Novo"};
 const HARD_CATS = new Set(["automoto","hp","tolkien","domace","marvel","starwars","pokemon","ww2","disney","got","mozgalice"]);
-const GROUP_COL = {opce:"#1e2a5e", znanost:"#0f766e", zabava:"#7c3aed", sportfan:"#c2410c", fan:"#9d174d", hr:"#c8102e", jezici:"#0369a1", kraj:"#15803d", blagdani:"#b45309", zivot:"#a16207", skola:"#2563eb", ostalo:"#6b7280"};
+const GROUP_COL = {ispiti:"#7c2d12", opce:"#1e2a5e", znanost:"#0f766e", zabava:"#7c3aed", sportfan:"#c2410c", fan:"#9d174d", hr:"#c8102e", jezici:"#0369a1", kraj:"#15803d", blagdani:"#b45309", zivot:"#a16207", skola:"#2563eb", ostalo:"#6b7280"};
 function tile(box,key,c){
   const n = (POOL[key]||[]).length; if(!n) return;
   const b = el("button","cat"); b.type = "button"; b.dataset.key = key;
@@ -84,7 +84,7 @@ function tile(box,key,c){
   const pl = progLine(key); if(pl) b.append(el("small","prog", pl));
   if(NEW_CATS[key]) b.append(el("em","ctag new", NEW_CATS[key]));
   else if(HARD_CATS.has(key)) b.append(el("em","ctag hard","Teško"));
-  b.addEventListener("click",()=>start(key)); box.appendChild(b);
+  b.addEventListener("click",()=> key==="matura" ? openMatura() : key==="osnovna" ? window.KV.osnovna.open() : start(key)); box.appendChild(b);
 }
 // ===== Ponovi i zapamti: pogrešno odgovorena pitanja vraćaju se nakon 1, 3, 7 i 14 dana =====
 const REV_KEY = "kvizona_review", REV_DAYS = [1, 3, 7, 14];
@@ -182,6 +182,8 @@ $("progBtn").addEventListener("click", openProgress);
 // Vježba bez štoperice za Maturu (uključena dok je igrač ne isključi; izbor se pamti).
 const noTimerNow = () => (lastKey==="matura" || lastKey==="osnovna") && !isDaily && !duelVs && !isEvent && store("kvizona_notimer") !== false;
 // Početna stranica: kategorije su u sklopivim skupinama (window.KVIZONA_GROUPS u categories.js).
+// Karte: jedna pločica otvara izbor između karte svijeta i karte Hrvatske
+$("kartePick").addEventListener("click", () => { const r = $("karteRow"), open = r.classList.toggle("hidden") === false; $("kartePick").setAttribute("aria-expanded", String(open)); });
 function groupState(){ return Object.fromEntries([...$("groups").children].map(d => [d.dataset.id, d.open])); }
 function buildMenu(){
   const wrap = $("groups"); wrap.replaceChildren();

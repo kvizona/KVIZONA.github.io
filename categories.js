@@ -35,10 +35,10 @@ window.KVIZONA_GROUPS = [
   {id:"zabava", n:"Zabava", i:"🎭", cats:["crtici","igre","domglazba","cinjenice","mozgalice"]},
   {id:"sportfan", n:"Sport za fanove", i:"🏆", cats:["olimpijske","nogomet","kosarka","rukomet","f1","automoto"]},
   {id:"fan", n:"Za prave fanove", i:"🔮", cats:["hp","tolkien","got","marvel","starwars","pokemon","disney","domace","ww2"]},
-  {id:"hr", n:"Hrvatska", i:"🇭🇷", cats:["domovina","gastro"]},
+  {id:"hr", n:"Hrvatska i moj kraj", i:"🇭🇷", cats:["domovina","gastro","zagreb","dalmacija","slavonija","istra","zagorje","lika"]},
   {id:"jezici", n:"Jezici", i:"🗣️", cats:["jezik","engleski","jezici"]},
-  {id:"kraj", n:"Moj kraj", i:"🗺️", cats:["zagreb","dalmacija","slavonija","istra","zagorje","lika"]},
   {id:"blagdani", n:"Blagdani", i:"🎄", cats:["bozic","uskrs"]},
   {id:"zivot", n:"Život i hobiji", i:"💼", cats:["zenski","majstori","novac"]},
-  {id:"skola", n:"Škola", i:"🎒", cats:["s12","s34","s56","s78","ss12","ss34"]}
+  {id:"ispiti", n:"Matura i nacionalni ispiti", i:"🎓", cats:["matura","osnovna"]},
+  {id:"skola", n:"Škola po razredima", i:"🎒", cats:["s12","s34","s56","s78","ss12","ss34"]}
 ];
