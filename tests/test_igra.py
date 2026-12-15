@@ -118,6 +118,26 @@ def test_pocetna(page):
     assert page.locator('[data-id="ispiti"] [data-key="matura"]').count() == 1
 
 
+def test_tri_ulaza_na_pocetnoj(page):
+    # tri ulaza vode do svojih cjelina; svi dosadašnji gumbi ostaju
+    assert page.locator("nav.entries .entry").count() == 3
+    for sec, btn in [("secSam", "#mixBtn"), ("secOrg", "#vodBtn")]:
+        assert page.locator("#" + sec + " " + btn).count() == 1
+    page.click('.entry[data-go="secOrg"]')
+    page.wait_for_timeout(700)
+    assert page.evaluate("() => Math.abs(document.getElementById('secOrg').getBoundingClientRect().top) < 40")
+    page.click('#secSam [data-go="catHead"]')
+    page.wait_for_timeout(700)
+    assert page.evaluate("() => Math.abs(document.getElementById('catHead').getBoundingClientRect().top) < 40")
+    # bez Dvoboja, Blefa i Turnira skriva se cjelina i njezin ulaz
+    page.evaluate("() => ['dvuBtn','blefBtn','turBtn'].forEach(id => document.getElementById(id).classList.add('hidden'))")
+    page.wait_for_timeout(100)
+    assert not page.is_visible("#secDruzi") and not page.is_visible('.entry[data-go="secDruzi"]')
+    page.evaluate("() => document.getElementById('dvuBtn').classList.remove('hidden')")
+    page.wait_for_timeout(100)
+    assert page.is_visible("#secDruzi") and page.is_visible('.entry[data-go="secDruzi"]')
+
+
 def test_matura_iz_skupine_kategorija(page):
     page.evaluate("document.querySelector('[data-id=\"ispiti\"]').open = true")
     page.click('[data-id="ispiti"] [data-key="matura"]')
