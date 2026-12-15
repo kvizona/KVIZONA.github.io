@@ -47,7 +47,7 @@
       <button class="advstrip hidden" id="advBtn" type="button"><b>🎄 Adventski kalendar</b><span id="advSub">Svaki dan do Božića otvori jedan prozorčić s blagdanskim pitanjem</span></button>
       <nav class="entries" aria-label="Što želiš raditi?">
         <button class="entry" type="button" data-go="secSam"><b>Igram sam</b><span>Brze igre, kategorije, Matura i nacionalni ispiti</span></button>
-        <button class="entry" type="button" data-go="secDruzi"><b>Igram s obitelji i prijateljima</b><span>Dvoboj uživo, Blef, tjedni turnir</span></button>
+        <button class="entry" type="button" data-go="secDruzi"><b>Igram s obitelji i prijateljima</b><span>Kvizaške večeri, Dvoboj uživo, Blef, tjedni turnir</span></button>
         <button class="entry" type="button" data-go="secOrg"><b>Organiziram kviz</b><span>Način voditelja, zadaće za razred, kviz za događaj</span></button>
       </nav>
       <div class="quick">
@@ -81,6 +81,7 @@
       <div class="mgroup" id="secDruzi">
       <h2 class="mhead" id="friendsHead">Igram s obitelji i prijateljima</h2>
       <div class="modes">
+        <button class="mode" id="vecBtn" type="button"><b>🎉 Kvizaške večeri</b><span>Gotove večeri za ekipe na jednom ekranu</span></button>
         <button class="mode hidden" id="dvuBtn" type="button"><b>⚔️ Dvoboj uživo</b><span>Ti protiv prijatelja</span></button>
         <button class="mode hidden" id="blefBtn" type="button"><b>🎭 Blef</b><span>3–8 igrača, laži i istina</span></button>
         <button class="mode wide hidden" id="turBtn" type="button"><b>🏆 Tjedni turnir</b><span id="turSub">Ista pitanja za sve, jedan pokušaj tjedno</span></button>
@@ -451,6 +452,32 @@
       <button class="primary" id="vStart" type="button">Kreni</button>
       <p class="hint">Tipkovnica: <b>razmaknica</b> otkriva rješenje, <b>Enter</b> ide na sljedeće pitanje (kod tragova otkriva sljedeći trag).</p>
     </div>
+    <div id="vVecer" class="hidden">
+      <h2 class="h0">🎉 Kvizaške večeri</h2>
+      <p class="sub">Spoji računalo na TV ili projektor. Ti vodiš i otkrivaš rješenja, a ekipe odgovaraju naglas ili na papir. Pitanja se biraju iz baze, svaki put druga.</p>
+      <div id="vvList" class="vvlist"></div>
+      <div id="vvSet" class="hidden">
+        <h3 class="h3 vvname" id="vvName"></h3>
+        <div class="vvver" id="vvVer" role="group" aria-label="Trajanje večeri"><button type="button" data-v="kratka">Kratka</button><button type="button" data-v="puna">Puna</button></div>
+        <p class="vsmall" id="vvMin"></p>
+        <h3 class="h3">Ekipe</h3>
+        <div id="vvTeams"></div>
+        <button class="ghost small" id="vvAdd" type="button">+ Dodaj ekipu</button>
+        <h3 class="h3">Runde</h3>
+        <ol class="vvrunde" id="vvRunde"></ol>
+        <p class="err" id="vvMsg" role="alert"></p>
+        <button class="primary" id="vvGo" type="button">Pokreni večer</button>
+        <button class="ghost small" id="vvBack" type="button">← Druge večeri</button>
+      </div>
+    </div>
+    <div id="vRound" class="hidden vround">
+      <p class="vrnum" id="vrNum"></p>
+      <h2 class="vrtitle" id="vrTitle" aria-live="polite"></h2>
+      <p class="vropis" id="vrOpis"></p>
+      <p class="vrmeta" id="vrMeta"></p>
+      <div class="vscores" id="vrScores"></div>
+      <button class="primary" id="vrGo" type="button">Kreni</button>
+    </div>
     <div id="vPlay" class="hidden">
       <div class="vtop"><span id="vInfo"></span><span class="vtime" id="vTime"></span>
         <span class="vtools"><button class="ghost small" id="vFull" type="button" aria-label="Cijeli zaslon">⛶</button><button class="ghost small" id="vStop" type="button">Završi</button></span></div>
@@ -462,7 +489,7 @@
         <button class="ghost" id="vClue" type="button">Sljedeći trag</button>
         <button class="primary" id="vReveal" type="button">Otkrij rješenje</button>
       </div>
-      <div class="vwhobox hidden" id="vWho"><p class="vsmall">Koje su ekipe točno odgovorile? (+10 bodova)</p><div id="vWhoBtns" class="vwhos"></div></div>
+      <div class="vwhobox hidden" id="vWho"><p class="vsmall" id="vWhoTxt">Koje su ekipe točno odgovorile? (+10 bodova)</p><div id="vWhoBtns" class="vwhos"></div></div>
       <button class="primary hidden" id="vNext" type="button">Sljedeće pitanje →</button>
       <div class="vscores" id="vScores"></div>
     </div>
@@ -471,6 +498,8 @@
       <p class="vwin" id="vWin"></p>
       <ol class="vrank" id="vRank"></ol>
       <button class="primary" id="vAgain" type="button">Nova igra</button>
+      <button class="primary hidden" id="vSame" type="button">Ista večer ponovno</button>
+      <button class="ghost hidden" id="vOther" type="button">Druga večer</button>
     </div>
   </section>
 
@@ -684,6 +713,7 @@
 <script src="turnir.js"></script>
 <script src="games.js"></script>
 <script src="js/kv-uvod.js"></script>
+<script src="js/kv-veceri.js"></script>
 <script src="js/kv-voditelj.js"></script>
 <script src="js/kv-kaladont.js"></script>
 <script src="js/kv-lanac-podaci.js"></script>

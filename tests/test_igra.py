@@ -129,13 +129,13 @@ def test_tri_ulaza_na_pocetnoj(page):
     page.click('#secSam [data-go="catHead"]')
     page.wait_for_timeout(700)
     assert page.evaluate("() => Math.abs(document.getElementById('catHead').getBoundingClientRect().top) < 40")
-    # bez Dvoboja, Blefa i Turnira skriva se cjelina i njezin ulaz
+    # bez Dvoboja, Blefa i Turnira (npr. bez interneta) cjelina ostaje zbog Kvizaških večeri; bez ijednog gumba se skriva
     page.evaluate("() => ['dvuBtn','blefBtn','turBtn'].forEach(id => document.getElementById(id).classList.add('hidden'))")
     page.wait_for_timeout(100)
-    assert not page.is_visible("#secDruzi") and not page.is_visible('.entry[data-go="secDruzi"]')
-    page.evaluate("() => document.getElementById('dvuBtn').classList.remove('hidden')")
+    assert page.is_visible("#secDruzi") and page.is_visible("#vecBtn")
+    page.evaluate("() => document.getElementById('vecBtn').classList.add('hidden')")
     page.wait_for_timeout(100)
-    assert page.is_visible("#secDruzi") and page.is_visible('.entry[data-go="secDruzi"]')
+    assert not page.is_visible("#secDruzi") and not page.is_visible('.entry[data-go="secDruzi"]')
 
 
 def test_matura_iz_skupine_kategorija(page):
@@ -415,6 +415,39 @@ def test_nacin_voditelja(page):
     assert page.is_visible("#vEnd"), "nema konačnog rezultata"
     total = sum(int(t.split()[0]) for t in page.locator("#vRank b").all_inner_texts())
     assert total == 100, "zbroj bodova ekipa trebao bi biti 100"
+
+
+def test_kvizaska_vecer(page):
+    """Kratka Obiteljska večer: ekran runde, pitanja, bodovi (finale 20), pobjednik."""
+    page.click("#vecBtn")
+    page.wait_for_selector("#vVecer:not(.hidden)")
+    assert page.locator("#vvList .vvcard").count() == 3
+    page.locator("#vvList .vvcard", has_text="Obiteljska").click()
+    page.click('#vvVer button[data-v="kratka"]')
+    assert page.locator("#vvRunde li").count() == 5
+    page.click("#vvGo")
+    seen = []
+    for _ in range(40):
+        if page.is_visible("#vEnd"):
+            break
+        if page.is_visible("#vRound"):
+            seen.append(page.inner_text("#vrTitle"))
+            page.keyboard.press("Enter")                       # Enter pokreće rundu
+            page.wait_for_selector("#vPlay:not(.hidden)")
+            continue
+        page.click("#vReveal")
+        fin = "Finale" in page.inner_text("#vInfo")
+        assert ("+20" if fin else "+10") in page.inner_text("#vWhoTxt")
+        page.locator("#vWhoBtns button").first.click()            # prva ekipa uvijek točno
+        page.click("#vNext")
+    assert page.is_visible("#vEnd"), "nema konačnog rezultata"
+    assert len(seen) == 5 and seen[-1].startswith("Finale")
+    pts = [int(t.split()[0]) for t in page.locator("#vRank b").all_inner_texts()]
+    assert max(pts) == 12 * 10 + 2 * 20, pts                        # kratka: 3+4+2+3 pitanja po 10 b i 2 u finalu po 20 b
+    assert "Pobjednik" in page.inner_text("#vWin")
+    assert page.is_visible("#vSame") and page.is_visible("#vOther") and not page.is_visible("#vAgain")
+    page.click("#vSame")
+    page.wait_for_selector("#vRound:not(.hidden)")
 
 
 def test_kaladont(page):

@@ -22,7 +22,7 @@ const {shuffle, spojiOrder, seeded, ymd, today, yesterday, pretty, store, isStr,
        loadRemote, mergeRows, loadCached, remoteMeta, readMeta, writeMeta, saveCached, loadLocal, rpc,
        clockSvg, svgEl, flagSvg, mapSvg, flagSprite, Snd, SUBJ, RAZ_N, drawMaturaBtn, openMatura, cardImage, openWeek} = window.KV;
 // Dijelovi koje koriste moduli (js/kv-matura.js, js/kv-ljestvica.js…)
-window.KV.app = {POOL, start, show, progLine, badge: (...a) => badge(...a), get run(){ return run; }};
+window.KV.app = {POOL, start, show, progLine, badge: (...a) => badge(...a), get run(){ return run; }, isHard: q => isHard(q)};
 
 
 function usePool(rows){
@@ -893,9 +893,9 @@ $("menu").addEventListener("click", e => {
   const still = document.documentElement.classList.contains("still") || matchMedia("(prefers-reduced-motion: reduce)").matches;
   t.scrollIntoView({behavior: still ? "auto" : "smooth", block: "start"});
 });
-// „Igram s obitelji i prijateljima”: ako su Dvoboj, Blef i Turnir svi skriveni (npr. bez interneta), skrij cjelinu i njezin ulaz
+// „Igram s obitelji i prijateljima”: ako su svi gumbi skriveni, skrij cjelinu i njezin ulaz (Kvizaške večeri rade i bez interneta, pa je cjelina obično vidljiva)
 (() => {
-  const btns = ["dvuBtn","blefBtn","turBtn"].map(id => $(id)).filter(Boolean);
+  const btns = ["vecBtn","dvuBtn","blefBtn","turBtn"].map(id => $(id)).filter(Boolean);
   const sync = () => { const none = btns.every(b => b.classList.contains("hidden"));
     $("secDruzi").classList.toggle("hidden", none);
     document.querySelector('.entry[data-go="secDruzi"]')?.classList.toggle("hidden", none); };

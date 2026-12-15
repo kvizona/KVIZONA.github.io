@@ -1072,3 +1072,33 @@ body.xmas .daily::after{display:block!important;left:auto;bottom:auto;top:0;righ
 .mjump{margin:8px 2px 0;text-align:right}
 .entries:has(.entry.hidden){grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (max-width:600px){.entries:has(.entry.hidden){grid-template-columns:1fr}}
+
+/* v114: kvizaške večeri */
+.vvlist{display:grid;gap:12px;margin-top:14px}
+.vvcard{display:block;width:100%;text-align:left;margin:0;padding:16px 18px;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--text);cursor:pointer}
+.vvcard:hover{border-color:var(--gold)}
+.vvcard b{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:600;font-size:1.2rem}
+.vvcard .vvopis{display:block;margin-top:4px}
+.vvcard small{display:block;margin-top:6px;color:var(--muted);font-size:.85rem}
+.vvtag{font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:999px;border:1px solid var(--gold);color:var(--gold)}
+.vvname{font-family:var(--serif);font-size:1.3rem}
+.vvver{display:flex;gap:8px;margin-top:8px}
+.vvver button{flex:1;margin:0;min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:transparent;color:var(--text);font-weight:600}
+.vvver button.on{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent)}
+.vvrunde{margin:6px 0 0;padding-left:1.4em}
+.vvrunde li{padding:6px 0;border-bottom:1px solid var(--line)}
+.vvrunde li span{display:block;font-size:.88rem;color:var(--muted)}
+.vvrunde li.fin b{color:var(--gold)}
+#vvBack{margin-top:10px}
+.vround{text-align:center;padding:24px 0}
+.vrnum{text-transform:uppercase;letter-spacing:.12em;font-size:1rem;opacity:.75;margin:0}
+.vrtitle{font-family:var(--serif);font-size:clamp(2rem,5vw,3.6rem);line-height:1.15;margin:10px 0 12px}
+.vropis{font-size:clamp(1.1rem,2vw,1.5rem);opacity:.9;margin:0 0 8px}
+.vrmeta{font-size:clamp(1rem,1.8vw,1.3rem);font-weight:600;margin:0}
+.vround .vscores{text-align:left}
+#vrGo{max-width:360px;margin:22px auto 0;min-height:52px;font-size:1.2rem}
+.vround.fin .vrnum,.vround.fin .vrtitle{color:var(--gold)}
+#vPlay.fin .vtop #vInfo{color:var(--gold);font-weight:700}
+#vEnd #vSame,#vEnd #vOther{margin-top:10px}
+.vrtitle{display:block}
+.vrtitle::before,.vrtitle::after{display:none}

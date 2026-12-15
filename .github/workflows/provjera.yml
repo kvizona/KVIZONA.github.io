@@ -31,6 +31,9 @@ jobs:
       - name: Provjera svih pitanja
         run: node tests/provjera-pitanja.js
 
+      - name: Provjera kvizaških večeri
+        run: node tests/provjera-veceri.js
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
