@@ -1056,19 +1056,3 @@ body.xmas .daily::after{display:block!important;left:auto;bottom:auto;top:0;righ
 #game.kid .upis input{font-size:1.35rem}
 .readbtn{display:inline-flex;align-items:center;gap:6px;margin:4px 0 6px;padding:8px 14px;min-height:44px;border:1.5px solid var(--line2);border-radius:999px;background:transparent;font-size:1rem;cursor:pointer}
 .readbtn:hover{border-color:var(--navy)}
-
-/* v112: tri ulaza na početnoj */
-.entries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);margin:4px 0 14px}
-.entry{text-align:left;background:transparent;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:16px 14px;min-height:44px;color:var(--text);cursor:pointer}
-.entry:hover{background:color-mix(in srgb,var(--gold) 6%,transparent)}
-.entry:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
-.entry b{display:block;font-family:var(--serif);font-weight:500;font-size:1.08rem;color:var(--text)}
-.entry b::after{content:" →";color:var(--gold)}
-.entry span{display:block;font-size:.82rem;color:var(--muted);margin-top:4px}
-@media (max-width:600px){.entries{grid-template-columns:1fr}.entry{padding:14px}}
-.mgroup,#catHead{scroll-margin-top:12px}
-.mhead{font-size:1.3rem;margin:34px 0 6px}
-.mgroup > .msec:first-of-type{margin-top:8px}
-.mjump{margin:8px 2px 0;text-align:right}
-.entries:has(.entry.hidden){grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (max-width:600px){.entries:has(.entry.hidden){grid-template-columns:1fr}}

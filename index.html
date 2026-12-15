@@ -34,7 +34,7 @@
       <button class="themebtn" id="themeBtn" type="button" aria-label="Promijeni temu"></button>
       <h1>Kviz<span class="gold">ona</span></h1>
       <p class="tag">Svaki dan nauči nešto novo.</p>
-      <p class="sub">Igraj sam, s obitelji i prijateljima ili organiziraj vlastiti kviz.</p>
+      <p class="sub">Odaberi kategoriju i provjeri što znaš. Čekaju te klasična pitanja, pet tragova, uljezi i pitanja točno ili netočno.</p>
       <p class="streak hidden" id="streak"></p>
       <button class="ghost small hidden" id="accBtn" type="button">👤 Prijava</button>
       <button class="ghost small" id="prikazBtn" type="button" aria-label="Prikaz: veličina slova, kontrast i animacije" title="Prikaz: veličina slova, kontrast i animacije">Aa</button>
@@ -45,19 +45,12 @@
     <div id="menu" class="hidden">
       <button class="daily" id="dailyBtn" type="button"></button>
       <button class="advstrip hidden" id="advBtn" type="button"><b>🎄 Adventski kalendar</b><span id="advSub">Svaki dan do Božića otvori jedan prozorčić s blagdanskim pitanjem</span></button>
-      <nav class="entries" aria-label="Što želiš raditi?">
-        <button class="entry" type="button" data-go="secSam"><b>Igram sam</b><span>Brze igre, kategorije, Matura i nacionalni ispiti</span></button>
-        <button class="entry" type="button" data-go="secDruzi"><b>Igram s obitelji i prijateljima</b><span>Dvoboj uživo, Blef, tjedni turnir</span></button>
-        <button class="entry" type="button" data-go="secOrg"><b>Organiziram kviz</b><span>Način voditelja, zadaće za razred, kviz za događaj</span></button>
-      </nav>
       <div class="quick">
         <button class="ghost small hidden" id="weekBtn" type="button">🏆 Tjedna ljestvica</button>
         <button class="ghost small" id="badgeBtn" type="button">🏅 Moje značke</button>
         <button class="ghost small" id="progBtn" type="button">📊 Moj napredak</button>
         <button class="ghost small hidden" id="reviewBtn" type="button">🔁 Ponovi i zapamti</button>
       </div>
-      <div class="mgroup" id="secSam">
-      <h2 class="mhead">Igram sam</h2>
       <h3 class="msec">Brze igre</h3>
       <div class="modes six">
         <button class="mode mix" id="mixBtn" type="button"><b>🎲 Miks</b><span>10 pitanja iz svega</span></button>
@@ -76,25 +69,19 @@
         <button class="mode hidden" id="maturaBtn" type="button"><b>🎓 Državna matura</b><span id="maturaSub">Po predmetima</span></button>
         <button class="mode hidden" id="osnovnaBtn" type="button"><b>🏫 Osnovna škola</b><span id="osnovnaSub">Vježba po predmetima i nacionalni ispiti, 4.–8. razred</span></button>
       </div>
-      <p class="mjump"><button class="linkbtn" type="button" data-go="catHead">Sve kategorije ↓</button></p>
-      </div>
-      <div class="mgroup" id="secDruzi">
-      <h2 class="mhead" id="friendsHead">Igram s obitelji i prijateljima</h2>
+      <h3 class="msec" id="friendsHead">S prijateljima</h3>
       <div class="modes">
         <button class="mode hidden" id="dvuBtn" type="button"><b>⚔️ Dvoboj uživo</b><span>Ti protiv prijatelja</span></button>
         <button class="mode hidden" id="blefBtn" type="button"><b>🎭 Blef</b><span>3–8 igrača, laži i istina</span></button>
         <button class="mode wide hidden" id="turBtn" type="button"><b>🏆 Tjedni turnir</b><span id="turSub">Ista pitanja za sve, jedan pokušaj tjedno</span></button>
       </div>
-      </div>
-      <div class="mgroup" id="secOrg">
-      <h2 class="mhead">Organiziram kviz</h2>
+      <h3 class="msec">Za razred i događaje</h3>
       <div class="modes">
         <button class="mode" id="vodBtn" type="button"><b>👩‍🏫 Način voditelja</b><span>Kviz na projektoru, ekipe i bodovi</span></button>
         <a class="mode" href="dogadjaj.html#zadaca"><b>📚 Zadaće za razred</b><span>Izvještaj po učeniku i pitanju</span></a>
         <a class="mode wide" href="dogadjaj.html"><b>🎉 Kviz za događaj</b><span>Vlastita pitanja, igrači ulaze preko QR koda</span></a>
       </div>
-      </div>
-      <h3 class="msec" id="catHead">Kategorije</h3>
+      <h3 class="msec">Kategorije</h3>
       <div class="recent hidden" id="recent"></div>
       <div class="levelbox" id="levelBox" role="group" aria-label="Težina pitanja"><span>Težina:</span><button type="button" data-l="easy">🌱 Lagano</button><button type="button" data-l="mix">🎯 Mješovito</button><button type="button" data-l="hard">🧠 Teško</button></div>
       <div class="catsearch">

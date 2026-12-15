@@ -886,21 +886,6 @@ function drawSnd(){ const b = $("sndBtn"); if(!b) return; b.textContent = Snd.on
 $("sndBtn").addEventListener("click", () => { Snd.toggle(); drawSnd(); });
 $("jk50").addEventListener("click", useHalf);
 $("levelBox").addEventListener("click", e => { const b = e.target.closest("button[data-l]"); if(!b) return; store("kvizona_level", b.dataset.l); drawLevel(); });
-// tri ulaza na početnoj (i „Sve kategorije”): pomak do odabrane cjeline
-$("menu").addEventListener("click", e => {
-  const b = e.target.closest("button[data-go]"); if(!b) return;
-  const t = $(b.dataset.go); if(!t) return;
-  const still = document.documentElement.classList.contains("still") || matchMedia("(prefers-reduced-motion: reduce)").matches;
-  t.scrollIntoView({behavior: still ? "auto" : "smooth", block: "start"});
-});
-// „Igram s obitelji i prijateljima”: ako su Dvoboj, Blef i Turnir svi skriveni (npr. bez interneta), skrij cjelinu i njezin ulaz
-(() => {
-  const btns = ["dvuBtn","blefBtn","turBtn"].map(id => $(id)).filter(Boolean);
-  const sync = () => { const none = btns.every(b => b.classList.contains("hidden"));
-    $("secDruzi").classList.toggle("hidden", none);
-    document.querySelector('.entry[data-go="secDruzi"]')?.classList.toggle("hidden", none); };
-  const mo = new MutationObserver(sync); btns.forEach(b => mo.observe(b, {attributes: true, attributeFilter: ["class"]})); sync();
-})();
 drawLevel();
 $("jkTime").addEventListener("click", useTime);
 drawSnd();
