@@ -420,15 +420,17 @@ def test_ovlasti_igraca():
 
 
 def test_sql54_predmet_i_tezina_skole():
-    # SQL 54 dodaje subj i tez školskim pitanjima; pokretanje dvaput ne mijenja ništa više
+    # SQL 54 dodaje subj i tez školskim pitanjima; pokretanje dvaput ne mijenja ništa više.
+    # Pitanja dodana ili ispravljena poslije SQL-a 54 on ne dira, pa se na kraju vraća spremljeno stanje.
     skola = "('s12','s34','s56','s78','ss12','ss34')"
+    su("drop table if exists public.t54; create table public.t54 as select id, data from public.questions where category in " + skola)
     su(f"update public.questions set data = data - 'subj' - 'tez' where category in {skola}")
     assert su(f"select count(*) from public.questions where category in {skola} and data ? 'tez'") == "0"
     psql_file(ROOT / "sql" / "54-skola-predmet-tezina.sql")
     prije = su(f"select max(updated_at) from public.questions where category in {skola}")
     psql_file(ROOT / "sql" / "54-skola-predmet-tezina.sql")
     assert su(f"select max(updated_at) from public.questions where category in {skola}") == prije
-    qs = json.loads((ROOT / "pitanja.json").read_text(encoding="utf-8"))
-    for c in ("s12", "s34", "s56", "s78", "ss12", "ss34"):
-        n = sum(1 for q in qs if q["category"] == c)
-        assert su(f"select count(*) from public.questions where category = '{c}' and data ? 'subj' and data->>'tez' in ('1','2','3')") == str(n), c
+    vraceno = int(su(f"select count(*) from public.questions where category in {skola} and data ? 'tez'"))
+    assert vraceno >= 895, vraceno                       # 903 pitanja iz SQL-a 54, osim kasnije ispravljenih
+    assert su("select count(*) from public.questions q join public.t54 t using (id) where q.data ? 'tez' and q.data <> t.data") == "0"
+    su("update public.questions q set data = t.data from public.t54 t where q.id = t.id; drop table public.t54;")
