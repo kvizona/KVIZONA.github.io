@@ -204,8 +204,8 @@ def test_osnovna_skola(page):
     page.wait_for_selector("#osnovna:not(.hidden)")
     n4 = page.evaluate("() => (window.KV.app.POOL.osnovna || []).filter(q => q.raz === '4').length")
     assert page.locator("#osRaz button").count() == (5 if n4 else 4)        # 4. razred tek kad ima pitanja
-    page.locator("#osRaz button").first.click()
-    assert not page.is_visible("#osNi")                                      # nacionalni ispit samo uz 8. razred
+    page.locator("#osRaz button", has_text="5.").click()
+    assert not page.is_visible("#osNi")                                      # nacionalni ispit samo uz 4. i 8. razred
     page.locator("#osPred button").first.click()
     page.wait_for_selector("#game:not(.hidden)")
     play_round(page)
@@ -566,3 +566,14 @@ def test_adventski_kalendar(browser, site):
     assert "otvoreno 2/24" in pg.inner_text("#advSub")
     assert not errs, errs
     ctx.close()
+
+
+def test_osnovna_cetvrti_razred_iz_baze(page):
+    # pitanja za 4. razred iz SQL-a 58 (bez umetanja): gumb 4. razreda s Hrvatskim, Matematikom i Prirodom i društvom
+    page.click("#osnovnaBtn")
+    page.wait_for_selector("#osnovna:not(.hidden)")
+    assert page.locator("#osRaz button").first.inner_text().startswith("4.")
+    page.locator("#osRaz button").first.click()
+    for p in ("Hrvatski jezik", "Matematika", "Priroda i društvo"):
+        assert page.locator("#osPred button", has_text=p).count() == 1, p
+    assert page.is_visible("#osNi")
