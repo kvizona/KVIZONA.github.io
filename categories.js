@@ -19,7 +19,7 @@ window.KVIZONA_THEME = {
   jezik:{n:"Hrvatski jezik",i:"🗣️"}, zivotinje:{n:"Životinje",i:"🐾"}, svemir:{n:"Svemir",i:"🚀"}, crtici:{n:"Crtići i djetinjstvo",i:"📺"},
   tech:{n:"Tehnologija i internet",i:"💻"}, dino:{n:"Dinosauri",i:"🦖"}, domglazba:{n:"Domaća glazba",i:"🎤"}, mozgalice:{n:"Mozgalice",i:"🧩"},
   biljke:{n:"Biljke i priroda",i:"🌱"}, igre:{n:"Videoigre",i:"🎮"}, cinjenice:{n:"Neobične činjenice",i:"😲"}, zenski:{n:"Ženski kutak",i:"👗"},
-  novac:{n:"Novac i ekonomija",i:"💶"}, zdravlje:{n:"Zdravlje i tijelo",i:"🩺"}, jezici:{n:"Strani jezici",i:"🌍"}, engleski:{n:"Engleski jezik",i:"🇬🇧"}, matura:{n:"Državna matura",i:"🎓"}, osnovna:{n:"Osnovna škola",i:"🏫"}, automoto:{n:"Auto-moto",i:"🚗"}, olimpijske:{n:"Olimpijske igre",i:"🏅"}, gastro:{n:"Hrvatska vina i gastronomija",i:"🍷"}
+  novac:{n:"Novac i ekonomija",i:"💶"}, zdravlje:{n:"Zdravlje i tijelo",i:"🩺"}, jezici:{n:"Strani jezici",i:"🌍"}, engleski:{n:"Engleski jezik",i:"🇬🇧"}, matura:{n:"Državna matura",i:"🎓"}, osnovna:{n:"Osnovna škola",i:"🏫"}, automoto:{n:"Auto-moto",i:"🚗"}, povezano:{n:"Sve je povezano",i:"🔗"}, olimpijske:{n:"Olimpijske igre",i:"🏅"}, gastro:{n:"Hrvatska vina i gastronomija",i:"🍷"}
 };
 // Moj kraj: lokalne kategorije.
 window.KVIZONA_LOCAL = {
@@ -30,7 +30,7 @@ window.KVIZONA_LOCAL = {
 // Skupine (podkategorije) na početnoj stranici. Redoslijed ovdje = redoslijed na stranici.
 // Kategorija koja nije ni u jednoj skupini prikazuje se u skupini „Ostalo”.
 window.KVIZONA_GROUPS = [
-  {id:"opce", n:"Opće znanje", i:"🧠", open:true, cats:["povijest","geografija","umjetnost","sport","znanost","hrvatska","film","glazba","mitologija","hrana","zastave"]},
+  {id:"opce", n:"Opće znanje", i:"🧠", open:true, cats:["povijest","geografija","umjetnost","sport","znanost","hrvatska","film","glazba","mitologija","hrana","zastave","povezano"]},
   {id:"znanost", n:"Znanost i priroda", i:"🔬", cats:["svemir","zivotinje","biljke","dino","tech","zdravlje"]},
   {id:"zabava", n:"Zabava", i:"🎭", cats:["crtici","igre","domglazba","cinjenice","mozgalice"]},
   {id:"sportfan", n:"Sport za fanove", i:"🏆", cats:["olimpijske","nogomet","kosarka","rukomet","f1","automoto"]},

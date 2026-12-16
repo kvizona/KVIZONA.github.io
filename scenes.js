@@ -37,7 +37,7 @@
     nogomet: "srebrni", f1: "pista", automoto: "pista",
     domovina: "vodotoranj", gastro: "more", jezik: "bascanska", jezici: "skola", engleski: "skola",
     dalmacija: "more", slavonija: "vodotoranj", istra: "arena", zagorje: "dvorac", lika: "velebit",
-    cinjenice: "svemir", mozgalice: "skola",
+    cinjenice: "svemir", mozgalice: "skola", povezano: "skola",
     zagreb: "zagreb", novac: "zagreb", kosarka: "dvorana", rukomet: "dvorana",
     film: "pozornica", domace: "pozornica", glazba: "pozornica", domglazba: "pozornica", disney: "pozornica",
     bozic: "advent", uskrs: "proljece", zdravlje: "proljece", hrana: "dolac", zenski: "dolac",
