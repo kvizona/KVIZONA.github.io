@@ -104107,5 +104107,191 @@
   "correct": 0,
   "question": "Po čemu se neke ptice selice orijentiraju noću?",
   "explanation": "Neke vrste koriste nebeske uzorke kao kompas, uz magnetsko polje i vizualne orijentire."
+ },
+ {
+  "category": "s34",
+  "subj": "hrv",
+  "tez": 1,
+  "answers": [
+   "spava",
+   "mačka",
+   "nijedna"
+  ],
+  "correct": 0,
+  "question": "Koja je riječ glagol u rečenici „Mačka spava.”?",
+  "explanation": "Glagol kazuje što tko radi: mačka spava."
+ },
+ {
+  "category": "s34",
+  "subj": "hrv",
+  "tez": 3,
+  "answers": [
+   "cvjetić",
+   "cvijetić",
+   "cvetić"
+  ],
+  "correct": 0,
+  "question": "Kako glasi umanjenica riječi „cvijet”?",
+  "explanation": "U riječi cvijet slog je dug, pa pišemo ije. U umanjenici cvjetić slog je kratak, pa pišemo je."
+ },
+ {
+  "category": "s34",
+  "subj": "eng",
+  "tez": 1,
+  "answers": [
+   "sretan",
+   "tužan",
+   "umoran"
+  ],
+  "correct": 0,
+  "question": "Što znači „happy”?",
+  "explanation": "Tužan je sad, a umoran tired."
+ },
+ {
+  "category": "s34",
+  "subj": "eng",
+  "tez": 1,
+  "answers": [
+   "velik",
+   "malen",
+   "brz"
+  ],
+  "correct": 0,
+  "question": "Što znači „big”?",
+  "explanation": "Malen je small, a brz fast."
+ },
+ {
+  "category": "s34",
+  "subj": "eng",
+  "tez": 2,
+  "answers": [
+   "prosinac",
+   "studeni",
+   "listopad"
+  ],
+  "correct": 0,
+  "question": "Koji je mjesec „December”?",
+  "explanation": "Studeni je November, a listopad October."
+ },
+ {
+  "category": "povezano",
+  "label": "🧠 Teže pitanje",
+  "answers": [
+   "temperaturna inverzija",
+   "urbani toplinski otok",
+   "fen"
+  ],
+  "correct": 0,
+  "question": "Kako se zove pojava kad je zimi u dolini magla i hladno, a na vrhu brda sunčano i toplije?",
+  "explanation": "Hladan i težak zrak zadržava se u dolini ispod toplijeg sloja, pa se ondje skuplja magla, a vrhovi su iznad nje na suncu."
+ },
+ {
+  "category": "povezano",
+  "label": "🧠 Teže pitanje",
+  "answers": [
+   "udvostruči se",
+   "utrostruči se",
+   "poveća se za 10 %"
+  ],
+  "correct": 0,
+  "question": "Što se dogodi s frekvencijom tona kad ga podignemo za jednu oktavu?",
+  "explanation": "Glazba i fizika: ton a¹ ima 440 Hz, a a² oktavu više 880 Hz. Zato dva tona u razmaku oktave zvuče kao ista nota."
+ },
+ {
+  "category": "povezano",
+  "label": "🧠 Teže pitanje",
+  "answers": [
+   "ultramarin od lapis lazulija",
+   "indigo",
+   "kobaltno plavo"
+  ],
+  "correct": 0,
+  "question": "Koji je plavi pigment u srednjem vijeku bio skuplji od zlata?",
+  "explanation": "Ultramarin se dobivao mljevenjem poludragog kamena lapis lazulija iz Afganistana, pa su ga slikari čuvali za ogrtač Bogorodice. Kobaltno plavo izumljeno je tek 1802."
+ },
+ {
+  "category": "povezano",
+  "label": "🧠 Teže pitanje",
+  "answers": [
+   "Fibonaccijev",
+   "niz prostih brojeva",
+   "niz kvadrata"
+  ],
+  "correct": 0,
+  "question": "Koji se niz brojeva krije u rasporedu sjemenki u cvjetu suncokreta?",
+  "explanation": "Broj spirala sjemenki obično je uzastopan Fibonaccijev broj, npr. 34 i 55. Takav raspored omogućuje najgušće pakiranje sjemenki."
+ },
+ {
+  "category": "povezano",
+  "label": "🧠 Teže pitanje",
+  "answers": [
+   "manji je otpor zraka pa leti dalje",
+   "lakše se drži",
+   "stabilnija je na travi"
+  ],
+  "correct": 0,
+  "question": "Zašto loptica za golf ima udubljenja?",
+  "explanation": "Udubljenja stvaraju tanak vrtložni sloj uz lopticu, pa se zrak kasnije odvaja od nje i otpor se smanji. Glatka loptica preletjela bi znatno kraću udaljenost."
+ },
+ {
+  "category": "povezano",
+  "label": "🧠 Teže pitanje",
+  "answers": [
+   "zbog oksidacije",
+   "zbog fermentacije",
+   "zbog isparavanja vode"
+  ],
+  "correct": 0,
+  "question": "Zašto prerezana jabuka posmeđi?",
+  "explanation": "Enzimi u jabuci uz kisik iz zraka stvaraju smeđe tvari. Limunov sok usporava tu reakciju."
+ },
+ {
+  "category": "povezano",
+  "label": "🧠 Teže pitanje",
+  "answers": [
+   "Sirijusa",
+   "Polarnice",
+   "Vege"
+  ],
+  "correct": 0,
+  "question": "Pojava koje su zvijezde starim Egipćanima najavljivala poplavu Nila?",
+  "explanation": "Prvi jutarnji izlazak Sirijusa nakon razdoblja nevidljivosti padao je oko početka poplave, pa su Egipćani po njemu određivali i početak godine."
+ },
+ {
+  "category": "povezano",
+  "label": "🧠 Teže pitanje",
+  "answers": [
+   "čičak-traka",
+   "patentni zatvarač",
+   "ljepljiva traka"
+  ],
+  "correct": 0,
+  "question": "Koji je izum nastao oponašanjem plodova čička?",
+  "explanation": "Švicarski inženjer George de Mestral 1941. pod mikroskopom je vidio sitne kukice na čičku zapetom za psa i po njima smislio čičak-traku."
+ },
+ {
+  "category": "povezano",
+  "label": "🧠 Teže pitanje",
+  "answers": [
+   "bakreno doba",
+   "brončano doba",
+   "željezno doba"
+  ],
+  "correct": 0,
+  "question": "Koje razdoblje slijedi neposredno nakon kamenog doba?",
+  "explanation": "Bakar je bio prvi metal od kojeg su ljudi izrađivali oruđe. Tek kasnije, miješanjem bakra i kositra, nastala je bronca."
+ },
+ {
+  "category": "osnovna",
+  "subj": "hrv",
+  "answers": [
+   "cvjetić",
+   "cvijetić",
+   "cvetić"
+  ],
+  "correct": 0,
+  "question": "Kako glasi umanjenica riječi „cvijet”?",
+  "explanation": "U riječi cvijet slog je dug, pa pišemo ije. U umanjenici cvjetić slog je kratak, pa pišemo je.",
+  "raz": "4"
  }
 ]
