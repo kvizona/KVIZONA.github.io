@@ -582,7 +582,7 @@
   "tez": 1
  },
  {
-  "category": "s12",
+  "category": "crtici",
   "question": "Što Medvjedić Winnie najviše voli jesti?",
   "answers": [
    "Sir",
@@ -590,9 +590,7 @@
    "Ribu"
   ],
   "correct": 1,
-  "explanation": "Winnie obožava med.",
-  "subj": "pid",
-  "tez": 1
+  "explanation": "Winnie obožava med."
  },
  {
   "category": "s12",
@@ -668,9 +666,7 @@
   ],
   "explanation": "Ugrizao ga je radioaktivni pauk.",
   "type": "upis",
-  "category": "s34",
-  "subj": "pid",
-  "tez": 1
+  "category": "marvel"
  },
  {
   "category": "s34",
@@ -815,7 +811,7 @@
   "tez": 1
  },
  {
-  "category": "s78",
+  "category": "glazba",
   "question": "Koliko žica ima standardna gitara?",
   "answers": [
    "4",
@@ -823,9 +819,7 @@
    "8"
   ],
   "correct": 1,
-  "explanation": "Ugođena je E-A-D-G-B-E.",
-  "subj": "glaz",
-  "tez": 1
+  "explanation": "Ugođena je E-A-D-G-B-E."
  },
  {
   "category": "s78",
@@ -839,19 +833,6 @@
   "explanation": "3² + 4² = 25, korijen je 5.",
   "subj": "mat",
   "tez": 1
- },
- {
-  "category": "ss12",
-  "question": "Kolika je derivacija funkcije f(x) = x²?",
-  "answers": [
-   "x",
-   "2x",
-   "x²"
-  ],
-  "correct": 1,
-  "explanation": "Derivacija potencije: (xⁿ)′ = n·xⁿ⁻¹.",
-  "subj": "mat",
-  "tez": 3
  },
  {
   "category": "ss12",
@@ -880,19 +861,7 @@
   "tez": 2
  },
  {
-  "question": "Tko je autor romana „Na Drini ćuprija“?",
-  "answers": [
-   "Ivo Andrić",
-   "Andrić"
-  ],
-  "explanation": "Andrić je 1961. dobio Nobelovu nagradu.",
-  "type": "upis",
-  "category": "ss12",
-  "subj": "hrv",
-  "tez": 2
- },
- {
-  "category": "ss12",
+  "category": "tech",
   "question": "Koja je društvena mreža poznata po kratkim videima i vlasnik joj je ByteDance?",
   "answers": [
    "Snapchat",
@@ -900,9 +869,7 @@
    "TikTok"
   ],
   "correct": 2,
-  "explanation": "U Kini je pokrenuta 2016. pod imenom Douyin.",
-  "subj": "inf",
-  "tez": 1
+  "explanation": "U Kini je pokrenuta 2016. pod imenom Douyin."
  },
  {
   "category": "ss12",
@@ -957,7 +924,7 @@
   "tez": 1
  },
  {
-  "category": "ss34",
+  "category": "tech",
   "question": "Po čemu je programski jezik Python dobio ime?",
   "answers": [
    "Po zmiji",
@@ -965,9 +932,7 @@
    "Po skupini Monty Python"
   ],
   "correct": 2,
-  "explanation": "Tvorac je bio obožavatelj te humorističke skupine.",
-  "subj": "inf",
-  "tez": 2
+  "explanation": "Tvorac je bio obožavatelj te humorističke skupine."
  },
  {
   "category": "ss34",
@@ -2426,7 +2391,7 @@
   "tez": 1
  },
  {
-  "category": "s56",
+  "category": "igre",
   "question": "U kojoj se igri grade svjetovi od kocaka i susreću Creeperi?",
   "answers": [
    "Minecraft",
@@ -2434,9 +2399,7 @@
    "Tetris"
   ],
   "correct": 0,
-  "explanation": "Minecraft je jedna od najprodavanijih igara svih vremena.",
-  "subj": "inf",
-  "tez": 1
+  "explanation": "Minecraft je jedna od najprodavanijih igara svih vremena."
  },
  {
   "category": "s56",
@@ -2553,7 +2516,7 @@
   "tez": 1
  },
  {
-  "category": "s78",
+  "category": "tech",
   "question": "Koja je društvena mreža za fotografije pokrenuta 2010.?",
   "answers": [
    "Instagram",
@@ -2561,9 +2524,7 @@
    "LinkedIn"
   ],
   "correct": 0,
-  "explanation": "Instagram danas pripada Meti.",
-  "subj": "inf",
-  "tez": 1
+  "explanation": "Instagram danas pripada Meti."
  },
  {
   "category": "s78",
@@ -10614,19 +10575,6 @@
   "tez": 2
  },
  {
-  "category": "s34",
-  "question": "Koji Asterixov prijatelj nosi menhir?",
-  "answers": [
-   "Obelix",
-   "Panoramix",
-   "Idefix"
-  ],
-  "correct": 0,
-  "explanation": "Obelix je kao mali upao u čarobni napitak.",
-  "subj": "pid",
-  "tez": 1
- },
- {
   "question": "Kako se zove kocka sa šest strana različitih boja koju treba složiti?",
   "answers": [
    "Rubikova kocka",
@@ -10635,9 +10583,7 @@
   ],
   "explanation": "Izumio ju je Ernő Rubik 1974.",
   "type": "upis",
-  "category": "s34",
-  "subj": "pid",
-  "tez": 1
+  "category": "igre"
  },
  {
   "category": "s34",
@@ -11835,19 +11781,6 @@
  },
  {
   "category": "s56",
-  "question": "Kako se zove pas Charlieja Browna iz stripa?",
-  "answers": [
-   "Snoopy",
-   "Pluton",
-   "Lassie"
-  ],
-  "correct": 0,
-  "explanation": "Snoopy rado spava na krovu kućice.",
-  "subj": "hrv",
-  "tez": 1
- },
- {
-  "category": "s56",
   "type": "istina",
   "question": "1/3 je veće od 1/2.",
   "correct": false,
@@ -11937,13 +11870,13 @@
   "tez": 1
  },
  {
-  "category": "s56",
+  "category": "s78",
   "type": "istina",
   "question": "Ljudi i čimpanze imaju zajedničke pretke.",
   "correct": true,
   "explanation": "Točno. Razdvojili su se prije nekoliko milijuna godina.",
-  "subj": "pri",
-  "tez": 2
+  "subj": "bio",
+  "tez": 1
  },
  {
   "category": "s56",
@@ -13049,7 +12982,7 @@
   "tez": 2
  },
  {
-  "category": "s78",
+  "category": "igre",
   "question": "U kojoj se igri igrači bore na otoku dok se oluja sužava?",
   "answers": [
    "Fortnite",
@@ -13057,9 +12990,7 @@
    "Tetris"
   ],
   "correct": 0,
-  "explanation": "Takve igre zovu se battle royale.",
-  "subj": "inf",
-  "tez": 1
+  "explanation": "Takve igre zovu se battle royale."
  },
  {
   "category": "s78",
@@ -13765,7 +13696,7 @@
   "tez": 2
  },
  {
-  "category": "s78",
+  "category": "tech",
   "type": "tragovi",
   "question": "Što sam ja?",
   "clues": [
@@ -13779,9 +13710,7 @@
    "Youtube",
    "Jutjub"
   ],
-  "explanation": "Svake minute na njega se učitaju stotine sati videa.",
-  "subj": "inf",
-  "tez": 1
+  "explanation": "Svake minute na njega se učitaju stotine sati videa."
  },
  {
   "category": "ss12",
@@ -14324,7 +14253,7 @@
   "tez": 2
  },
  {
-  "category": "ss12",
+  "category": "tech",
   "question": "Koja se društvena mreža nekad prepoznavala po plavoj ptici?",
   "answers": [
    "Twitter",
@@ -14332,12 +14261,10 @@
    "Snapchat"
   ],
   "correct": 0,
-  "explanation": "Danas se zove X.",
-  "subj": "inf",
-  "tez": 1
+  "explanation": "Danas se zove X."
  },
  {
-  "category": "ss12",
+  "category": "mozgalice",
   "question": "Koliko polja ima jedna strana Rubikove kocke?",
   "answers": [
    "9",
@@ -14345,9 +14272,7 @@
    "16"
   ],
   "correct": 0,
-  "explanation": "Kocka 3 × 3 × 3.",
-  "subj": "mat",
-  "tez": 1
+  "explanation": "Kocka 3 × 3 × 3."
  },
  {
   "question": "Tko u Hrvatskoj vodi izvršnu vlast i predlaže većinu zakona?",
@@ -15600,7 +15525,7 @@
   "tez": 2
  },
  {
-  "category": "ss34",
+  "category": "tech",
   "question": "Koja je društvena mreža namijenjena poslovnom umrežavanju?",
   "answers": [
    "LinkedIn",
@@ -15608,9 +15533,7 @@
    "Snapchat"
   ],
   "correct": 0,
-  "explanation": "Tamo se objavljuju životopisi i poslovi.",
-  "subj": "inf",
-  "tez": 1
+  "explanation": "Tamo se objavljuju životopisi i poslovi."
  },
  {
   "category": "ss34",
@@ -19066,9 +18989,9 @@
   ],
   "correct": 0,
   "explanation": "Velika kazaljka na 3 znači 15 minuta. Mala je kod 9: 9 i 15.",
-  "category": "s12",
+  "category": "s34",
   "subj": "mat",
-  "tez": 3
+  "tez": 2
  },
  {
   "type": "sat",
@@ -19082,9 +19005,9 @@
   ],
   "correct": 0,
   "explanation": "Velika kazaljka na 9 znači 45 minuta. Mala je skoro na 5, ali još nije: 4:45.",
-  "category": "s12",
+  "category": "s34",
   "subj": "mat",
-  "tez": 3
+  "tez": 2
  },
  {
   "type": "sat",
@@ -83682,7 +83605,7 @@
   "tez": 2
  },
  {
-  "category": "ss12",
+  "category": "ss34",
   "type": "upis",
   "question": "Tko je napisao roman „Gospođa Bovary”?",
   "answers": [
@@ -83690,17 +83613,6 @@
    "Gustave Flaubert"
   ],
   "explanation": "Roman je objavljen 1856., a autor je zbog njega bio na sudu.",
-  "subj": "hrv",
-  "tez": 3
- },
- {
-  "category": "ss12",
-  "type": "upis",
-  "question": "Kako se zove književni pravac 19. stoljeća koji je došao nakon romantizma?",
-  "answers": [
-   "realizam"
-  ],
-  "explanation": "Realisti su nastojali vjerno prikazati stvarni život.",
   "subj": "hrv",
   "tez": 2
  },
@@ -83764,7 +83676,7 @@
   "tez": 1
  },
  {
-  "category": "ss12",
+  "category": "ss34",
   "type": "upis",
   "question": "Kako se zove hrvatski nacionalni pokret iz prve polovice 19. stoljeća koji je predvodio Ljudevit Gaj?",
   "answers": [
@@ -83773,7 +83685,7 @@
   ],
   "explanation": "Pokret je nazvan po Ilirima, za koje se tada mislilo da su preci Južnih Slavena.",
   "subj": "pov",
-  "tez": 2
+  "tez": 1
  },
  {
   "category": "ss12",

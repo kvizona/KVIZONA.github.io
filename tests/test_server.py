@@ -431,6 +431,26 @@ def test_sql54_predmet_i_tezina_skole():
     psql_file(ROOT / "sql" / "54-skola-predmet-tezina.sql")
     assert su(f"select max(updated_at) from public.questions where category in {skola}") == prije
     vraceno = int(su(f"select count(*) from public.questions where category in {skola} and data ? 'tez'"))
-    assert vraceno >= 895, vraceno                       # 903 pitanja iz SQL-a 54, osim kasnije ispravljenih
+    assert vraceno >= 870, vraceno                       # 903 pitanja iz SQL-a 54, osim kasnije ispravljenih, premještenih (SQL 56) i obrisanih
     assert su("select count(*) from public.questions q join public.t54 t using (id) where q.data ? 'tez' and q.data <> t.data") == "0"
     su("update public.questions q set data = t.data from public.t54 t where q.id = t.id; drop table public.t54;")
+
+
+def test_sql56_premjestanje_skolskih_pitanja():
+    # SQL 56 briše 5 školskih pitanja i premješta 18 (u zabavne kategorije ili drugi razred).
+    # Baza iz pitanja.json već je u stanju nakon SQL-a 56: vrati se staro stanje, pokrene SQL 56 dvaput i usporedi.
+    sql = (ROOT / "sql" / "56-skola-premjestanje.sql").read_text(encoding="utf-8")
+    dele = sql.split("delete from public.questions q")[1].split(") as v(c, d)")[0].split("(values")[1]
+    mv = sql.split("update public.questions q")[1].split(") as v(c, d, nc, nd)")[0].split("(values")[1]
+    su("drop table if exists public.t56; create table public.t56 as select category, data from public.questions")
+    su(f"update public.questions q set category = v.c, data = v.d from (values {mv}) as v(c, d, nc, nd) where q.category = v.nc and q.data = v.nd")
+    su(f"insert into public.questions (category, data) select c, d from (values {dele}) as v(c, d)")
+    assert su("select count(*) from public.questions") == str(int(su("select count(*) from public.t56")) + 5)
+    psql_file(ROOT / "sql" / "56-skola-premjestanje.sql")
+    psql_file(ROOT / "sql" / "56-skola-premjestanje.sql")
+    r = subprocess.run(["psql", "-d", DB, "-tAq", "-f", str(ROOT / "sql" / "56-skola-premjestanje.sql")], capture_output=True, text=True)
+    assert r.stdout.strip().splitlines()[-1] == "18|0|0", r.stdout
+    razlika = ("select count(*) from ((select category, data from public.questions except all select category, data from public.t56)"
+               " union all (select category, data from public.t56 except all select category, data from public.questions)) x")
+    assert su(razlika) == "0"
+    su("drop table public.t56")
