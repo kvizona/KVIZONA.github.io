@@ -98515,5 +98515,809 @@
   "explanation": "Autoportret je slika samoga sebe. Pejzaž je slika krajolika.",
   "subj": "umj",
   "tez": 3
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "4",
+   "5",
+   "3"
+  ],
+  "correct": 0,
+  "question": "Koliko svijeća ima adventski vijenac?",
+  "explanation": "Po jedna svijeća za svaku od četiri nedjelje došašća."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Sveti Franjo Asiški",
+   "Sveti Antun Padovanski",
+   "Sveti Benedikt"
+  ],
+  "correct": 0,
+  "question": "Tko je prema predaji 1223. u Grecciju postavio prve žive jaslice?",
+  "explanation": "Franjo je jaslice s pravim volom i magarcem postavio u špilji kraj talijanskog mjesta Greccio.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Njemačke",
+   "Austrije",
+   "Švedske"
+  ],
+  "correct": 0,
+  "question": "Iz koje zemlje potječe adventski vijenac?",
+  "explanation": "Prvi je 1839. u Hamburgu napravio Johann Hinrich Wichern, za djecu u svom domu.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "rođenje",
+   "svjetlo",
+   "dar"
+  ],
+  "correct": 0,
+  "question": "Talijanski naziv za Božić, Natale, dolazi od latinske riječi koja znači…",
+  "explanation": "Latinski dies natalis znači dan rođenja."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "zlato, tamjan i smirnu",
+   "zlato, srebro i bisere",
+   "tamjan, med i vino"
+  ],
+  "correct": 0,
+  "question": "Koje su darove Sveta tri kralja donijela Isusu?",
+  "explanation": "Darove spominje Evanđelje po Mateju."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "u jasle",
+   "u kolijevku",
+   "u košaru"
+  ],
+  "correct": 0,
+  "question": "Gdje je prema Evanđelju položen novorođeni Isus?",
+  "explanation": "Jasle su korito iz kojeg jede stoka, a po njima su jaslice dobile ime."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "pastiri",
+   "kraljevi",
+   "rimski vojnici"
+  ],
+  "correct": 0,
+  "question": "Tko je prema Evanđelju po Luki prvi došao pokloniti se Isusu?",
+  "explanation": "Pastirima je anđeo javio radosnu vijest, a mudraci s istoka dolaze kasnije."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Slava Bogu na visini",
+   "Mir ljudima dobre volje",
+   "Rodio se kralj"
+  ],
+  "correct": 0,
+  "question": "Što znači „Gloria in excelsis Deo“?",
+  "explanation": "To je pjesma anđela iz Evanđelja po Luki."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Christmas",
+   "Easter",
+   "Halloween"
+  ],
+  "correct": 0,
+  "question": "Kako se Božić kaže na engleskom?",
+  "explanation": "Easter je Uskrs, a Halloween večer uoči Svih svetih."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Boxing Day",
+   "Black Friday",
+   "Thanksgiving"
+  ],
+  "correct": 0,
+  "question": "Kako se u Engleskoj zove dan nakon Božića?",
+  "explanation": "Ime dolazi od kutija s darovima koje su se toga dana davale posluzi i siromašnima."
+ },
+ {
+  "category": "bozic",
+  "type": "upis",
+  "answers": [
+   "imela"
+  ],
+  "question": "Kako se zove biljka s bijelim bobicama pod kojom se ljubi za Božić?",
+  "explanation": "Imela raste na granama drveća, a običaj ljubljenja pod njom potječe iz Engleske."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Sveta Lucija",
+   "Sveta Barbara",
+   "Sveta Katarina"
+  ],
+  "correct": 0,
+  "question": "Koja se svetica u Švedskoj 13. prosinca slavi povorkom djevojaka sa svijećama na glavi?",
+  "explanation": "Ime Lucija povezuje se sa svjetlom, a njezin blagdan pada u najmračnije doba godine."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Norveška",
+   "Švedska",
+   "Danska"
+  ],
+  "correct": 0,
+  "question": "Koja zemlja svake godine Londonu daruje božićno drvce za Trafalgar Square?",
+  "explanation": "Oslo ga šalje od 1947., kao zahvalu za pomoć u Drugom svjetskom ratu.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "New Yorku",
+   "Chicagu",
+   "Bostonu"
+  ],
+  "correct": 0,
+  "question": "U kojem gradu stoji poznato božićno drvce ispred Rockefeller Centra?",
+  "explanation": "Drvce se tamo postavlja od 1930-ih i ukrašeno je s desecima tisuća žaruljica."
+ },
+ {
+  "category": "bozic",
+  "type": "istina",
+  "correct": true,
+  "question": "Prvo božićno drvce s električnim žaruljicama ukrasio je 1882. suradnik Thomasa Edisona.",
+  "explanation": "Edward H. Johnson ukrasio je drvce s 80 crvenih, bijelih i plavih žaruljica.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Lauschi",
+   "Dresdenu",
+   "Kölnu"
+  ],
+  "correct": 0,
+  "question": "U kojem su se njemačkom mjestu sredinom 19. stoljeća počele izrađivati staklene božićne kugle?",
+  "explanation": "Puhači stakla iz Lausche u Tiringiji izrađivali su ih od 1840-ih.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Nürnberg",
+   "München",
+   "Köln"
+  ],
+  "correct": 0,
+  "question": "Koji je njemački grad poznat po sajmu Christkindlesmarkt i medenjacima Lebkuchen?",
+  "explanation": "Nürnberški sajam jedan je od najvećih božićnih sajmova u Njemačkoj.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Glühwein",
+   "Sekt",
+   "Riesling"
+  ],
+  "correct": 0,
+  "question": "Kako se na njemačkom zove kuhano vino?",
+  "explanation": "Riječ doslovno znači „vino koje žari”."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "cimet",
+   "origano",
+   "kurkuma"
+  ],
+  "correct": 0,
+  "question": "Koji se začin najčešće stavlja u kuhano vino?",
+  "explanation": "Uz cimet se dodaju klinčići, naranča i šećer."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "kekse",
+   "kroasane",
+   "krafne"
+  ],
+  "correct": 0,
+  "question": "Što djeca u Engleskoj i SAD-u na Badnjak ostavljaju Djedu Božićnjaku uz čašu mlijeka?",
+  "explanation": "Uz kekse se ostavlja i mrkva za sobove."
+ },
+ {
+  "category": "bozic",
+  "type": "upis",
+  "answers": [
+   "orahnjača",
+   "orehnjača"
+  ],
+  "question": "Kako se zove kolač od dizanog tijesta punjen mljevenim orasima?",
+  "explanation": "Uz makovnjaču je jedan od najčešćih kolača na božićnom stolu."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "kolačići od meda i začina",
+   "pečeni kesteni",
+   "bomboni od šećera"
+  ],
+  "correct": 0,
+  "question": "Što su medenjaci?",
+  "explanation": "Pečeni su od medenog tijesta i često ukrašeni glazurom."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "purica",
+   "patka",
+   "fazan"
+  ],
+  "correct": 0,
+  "question": "Koja se ptica tradicionalno peče za božićni ručak u Engleskoj?",
+  "explanation": "Purica je u 20. stoljeću istisnula gusku s božićnog stola."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "jabukama",
+   "bananama",
+   "limunima"
+  ],
+  "correct": 0,
+  "question": "Kojim su voćem bila ukrašena prva božićna drvca?",
+  "explanation": "Jabuke su podsjećale na rajsko drvo, a od njih su se kasnije razvile božićne kugle."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "šibu",
+   "krumpir",
+   "kamenčić"
+  ],
+  "correct": 0,
+  "question": "Što prema običaju Krampus ostavlja zločestoj djeci?",
+  "explanation": "Šiba je često pozlaćena i stoji uz darove kao opomena."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "u Japanu",
+   "u Kanadi",
+   "u Brazilu"
+  ],
+  "correct": 0,
+  "question": "U kojoj se zemlji za Božić tradicionalno jede pohana piletina iz KFC-a?",
+  "explanation": "Običaj je nastao nakon reklamne kampanje iz 1974."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "crvendaća",
+   "vrapca",
+   "goluba"
+  ],
+  "correct": 0,
+  "question": "Koju pticu Englezi najčešće prikazuju na božićnim čestitkama?",
+  "explanation": "Poštari u 19. stoljeću nosili su crvene kapute, pa su ih zvali robins (crvendaći)."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Snjeguročka",
+   "Maša",
+   "Nastja"
+  ],
+  "correct": 0,
+  "question": "Kako se zove unuka koja prati ruskog Deda Moroza?",
+  "explanation": "Snjeguročka je djevojka od snijega iz ruskih bajki.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "type": "spoji",
+  "pairs": [
+   [
+    "Sinterklaas",
+    "Nizozemska"
+   ],
+   [
+    "Père Noël",
+    "Francuska"
+   ],
+   [
+    "Ded Moroz",
+    "Rusija"
+   ],
+   [
+    "Befana",
+    "Italija"
+   ]
+  ],
+  "question": "Spoji darivatelja i zemlju.",
+  "explanation": "Befana je dobra vještica koja darove donosi uoči Sveta tri kralja."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "James Lord Pierpont",
+   "Irving Berlin",
+   "Bing Crosby"
+  ],
+  "correct": 0,
+  "question": "Tko je napisao pjesmu „Jingle Bells“?",
+  "explanation": "Objavljena je 1857. pod naslovom „One Horse Open Sleigh“.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "type": "istina",
+  "correct": true,
+  "question": "„Jingle Bells“ je prva pjesma izvedena u svemiru.",
+  "explanation": "Posada Geminija 6 odsvirala ju je u prosincu 1965. na usnoj harmonici i praporcima.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Irving Berlin",
+   "Frank Sinatra",
+   "Elvis Presley"
+  ],
+  "correct": 0,
+  "question": "Tko je napisao pjesmu „White Christmas“?",
+  "explanation": "Najpoznatiju izvedbu snimio je Bing Crosby 1942."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "New Yorku",
+   "Chicagu",
+   "Los Angelesu"
+  ],
+  "correct": 0,
+  "question": "U kojem gradu Kevin provodi Božić u filmu „Sam u kući 2“?",
+  "explanation": "Na aerodromu uđe u pogrešan zrakoplov i odvoji se od obitelji."
+ },
+ {
+  "category": "bozic",
+  "type": "tragovi",
+  "clues": [
+   "Živim u špilji na planini iznad Whovillea.",
+   "Pas mi se zove Max.",
+   "Srce mi je dvije veličine premalo.",
+   "Prerušio sam se u Djeda Božićnjaka.",
+   "Izmislio me dr. Seuss."
+  ],
+  "answers": [
+   "Grinch",
+   "Grinč"
+  ],
+  "question": "Tko sam ja?",
+  "explanation": "Grinch je lik iz slikovnice dr. Seussa iz 1957."
+ },
+ {
+  "category": "bozic",
+  "type": "redom",
+  "label": "🧠 Teže pitanje",
+  "items": [
+   "Božićna priča",
+   "Orašar",
+   "White Christmas",
+   "Last Christmas",
+   "Sam u kući"
+  ],
+  "question": "Poredaj prema godini nastanka.",
+  "explanation": "1843., 1892., 1942., 1984. i 1990."
+ },
+ {
+  "category": "bozic",
+  "type": "uljez",
+  "answers": [
+   "Comet",
+   "Cupid",
+   "Blitzen",
+   "Bambi"
+  ],
+  "correct": 3,
+  "question": "Koje ime nije ime nekog od sobova Djeda Božićnjaka?",
+  "explanation": "Bambi je mladi jelen iz Disneyjeva filma."
+ },
+ {
+  "category": "bozic",
+  "type": "istina",
+  "correct": false,
+  "question": "Biljka božićna zvijezda smrtonosno je otrovna.",
+  "explanation": "Može nadražiti kožu ili želudac, ali nije smrtonosna.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "type": "istina",
+  "correct": true,
+  "question": "U Australiji je Božić usred ljeta.",
+  "explanation": "Na južnoj polutki prosinac je ljetni mjesec."
+ },
+ {
+  "category": "bozic",
+  "type": "slike",
+  "show": "🔔 ⭐ 🔔 ⭐ 🔔 ❓",
+  "answers": [
+   "⭐",
+   "🔔",
+   "🎁"
+  ],
+  "correct": 0,
+  "question": "Što dolazi sljedeće?",
+  "explanation": "Niz ide: zvono, zvijezda, zvono, zvijezda…"
+ },
+ {
+  "category": "bozic",
+  "type": "slike",
+  "answers": [
+   "🎅",
+   "🧙",
+   "👮"
+  ],
+  "correct": 0,
+  "question": "Koja sličica prikazuje Djeda Božićnjaka?",
+  "explanation": "Djed Božićnjak ima crveno odijelo i bijelu bradu."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "zimski solsticij",
+   "proljetni ekvinocij",
+   "perihel"
+  ],
+  "correct": 0,
+  "question": "Kako se zove dan kad je na sjevernoj polutki dan najkraći?",
+  "explanation": "Zimski solsticij pada oko 21. prosinca."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "6",
+   "4",
+   "8"
+  ],
+  "correct": 0,
+  "question": "Koliko krakova ima snježna pahulja?",
+  "explanation": "Molekule vode u ledu slažu se u šesterokutnu rešetku."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "jež",
+   "lisica",
+   "zec"
+  ],
+  "correct": 0,
+  "question": "Koja od ovih životinja spava zimski san?",
+  "explanation": "Jež zimu prespava u gnijezdu od lišća."
+ },
+ {
+  "category": "bozic",
+  "type": "upis",
+  "answers": [
+   "iglu"
+  ],
+  "question": "Kako se zove kuća od snijega koju grade Inuiti?",
+  "explanation": "Iglu se gradi od blokova zbijenog snijega."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Ojmjakon",
+   "Norilsk",
+   "Murmansk"
+  ],
+  "correct": 0,
+  "question": "Koje se sibirsko selo često naziva najhladnijim naseljenim mjestom na svijetu?",
+  "explanation": "Ondje je izmjereno gotovo −68 °C.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "type": "tragovi",
+  "clues": [
+   "Najhladniji sam kontinent.",
+   "Nemam stalnih stanovnika.",
+   "Na meni je Južni pol.",
+   "Led na meni mjestimice je debeo više od 4 km.",
+   "Carski pingvini ovdje odgajaju mlade."
+  ],
+  "answers": [
+   "Antarktika",
+   "Antarktida"
+  ],
+  "question": "Što sam ja?",
+  "explanation": "Na Antarktici je izmjerena najniža temperatura na Zemlji, −89,2 °C."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "mećava",
+   "tuča",
+   "rosa"
+  ],
+  "correct": 0,
+  "question": "Kako se zove snježna oluja s jakim vjetrom?",
+  "explanation": "Za mećave vjetar nosi snijeg, pa se često vidi tek nekoliko metara."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "oko −2 °C",
+   "0 °C",
+   "oko −10 °C"
+  ],
+  "correct": 0,
+  "question": "Na kojoj se temperaturi otprilike smrzava morska voda?",
+  "explanation": "Sol snižava ledište, pa se more smrzava na nižoj temperaturi od slatke vode.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "led nastao izravno iz vodene pare na granama i predmetima",
+   "snijeg pomiješan s kišom",
+   "led na cesti"
+  ],
+  "correct": 0,
+  "question": "Što je inje?",
+  "explanation": "Inje nastaje u hladnim i vedrim noćima."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "poledica",
+   "inje",
+   "tuča"
+  ],
+  "correct": 0,
+  "question": "Kako se zove tanak sloj leda na cesti?",
+  "explanation": "Poledica nastaje kad se kiša ili otopljeni snijeg smrznu na tlu."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "polarna lisica",
+   "smeđi medvjed",
+   "vuk"
+  ],
+  "correct": 0,
+  "question": "Koja životinja zimi promijeni krzno u bijelo?",
+  "explanation": "Bijelo krzno skriva je u snijegu, a ljeti postane smeđe-sivo."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "kesteni",
+   "orasi",
+   "bademi"
+  ],
+  "correct": 0,
+  "question": "Što se zimi prodaje pečeno na ulici u papirnatim kornetima?",
+  "explanation": "Pečeni kesteni stari su zimski zalogaj na trgovima i sajmovima."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Hans Christian Andersen",
+   "braća Grimm",
+   "Charles Perrault"
+  ],
+  "correct": 0,
+  "question": "Tko je napisao bajku „Snježna kraljica”?",
+  "explanation": "Andersen ju je objavio 1844."
+ },
+ {
+  "category": "bozic",
+  "type": "spoji",
+  "pairs": [
+   [
+    "skijanje",
+    "štapovi"
+   ],
+   [
+    "hokej",
+    "pak"
+   ],
+   [
+    "klizanje",
+    "klizaljke"
+   ],
+   [
+    "sanjkanje",
+    "sanjke"
+   ]
+  ],
+  "question": "Spoji zimski sport i opremu.",
+  "explanation": "Pak je gumena pločica koju hokejaši udaraju palicom."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "6",
+   "5",
+   "11"
+  ],
+  "correct": 0,
+  "question": "Koliko je igrača jedne momčadi istodobno na ledu u hokeju, s vratarom?",
+  "explanation": "Na ledu je pet igrača i vratar."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "slalom",
+   "spust",
+   "skijaški skokovi"
+  ],
+  "correct": 0,
+  "question": "Kako se zove skijaška disciplina s najviše vrata i najkraćim zavojima?",
+  "explanation": "U slalomu su vrata najbliže jedna drugima, a spust je najbrža disciplina."
+ },
+ {
+  "category": "bozic",
+  "type": "istina",
+  "correct": true,
+  "question": "Za zime na sjevernoj polutki Zemlja je bliže Suncu nego ljeti.",
+  "explanation": "Najbliža je početkom siječnja. Godišnja doba uzrokuje nagib Zemljine osi, a ne udaljenost.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "type": "slike",
+  "show": "❄️ ⛄ ❄️ ⛄ ❄️ ❓",
+  "answers": [
+   "⛄",
+   "❄️",
+   "☀️"
+  ],
+  "correct": 0,
+  "question": "Što dolazi sljedeće?",
+  "explanation": "Niz ide: pahulja, snjegović, pahulja, snjegović…"
+ },
+ {
+  "category": "bozic",
+  "type": "upis",
+  "answers": [
+   "snow"
+  ],
+  "question": "Kako se na engleskom kaže snijeg?",
+  "explanation": "Snjegović je na engleskom snowman."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Svijećnica",
+   "Valentinovo",
+   "Pepelnica"
+  ],
+  "correct": 0,
+  "question": "Koji se blagdan slavi 2. veljače?",
+  "explanation": "Na Svijećnicu se u crkvama blagoslivljaju svijeće."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "mrmot",
+   "medvjed",
+   "jazavac"
+  ],
+  "correct": 0,
+  "question": "Koja životinja prema američkoj predaji 2. veljače „predviđa” koliko će još trajati zima?",
+  "explanation": "Ako mrmot vidi svoju sjenu, zima navodno traje još šest tjedana."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Auckland",
+   "Tokio",
+   "Sydney"
+  ],
+  "correct": 0,
+  "question": "Koji veliki grad među prvima na svijetu dočekuje Novu godinu?",
+  "explanation": "Novi Zeland je blizu datumske granice, pa Sydney Novu godinu dočeka dva sata kasnije."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Grgur XIII.",
+   "Pio V.",
+   "Siksto V."
+  ],
+  "correct": 0,
+  "question": "Koji je papa 1582. uveo kalendar koji danas koristimo?",
+  "explanation": "Gregorijanski kalendar ispravio je pogrešku julijanskog.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Janusu",
+   "Jupiteru",
+   "Marsu"
+  ],
+  "correct": 0,
+  "question": "Po kojem je rimskom bogu s dva lica siječanj dobio ime u mnogim jezicima?",
+  "explanation": "Janus gleda istodobno u prošlost i u budućnost (engl. January).",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Times Squareu",
+   "Union Squareu",
+   "Washington Squareu"
+  ],
+  "correct": 0,
+  "question": "Na kojem se njujorškom trgu u ponoć spušta velika svjetleća kugla?",
+  "explanation": "Kugla se spušta od 1907."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "zrna grožđa",
+   "masline",
+   "bademe"
+  ],
+  "correct": 0,
+  "question": "Što Španjolci jedu u ponoć, po jedno uz svaki otkucaj sata?",
+  "explanation": "Dvanaest zrna donosi sreću za dvanaest mjeseci."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Hogmanay",
+   "Burns Night",
+   "Halloween"
+  ],
+  "correct": 0,
+  "question": "Kako se zove škotski doček Nove godine?",
+  "explanation": "Burns Night slavi se 25. siječnja, na rođendan pjesnika Roberta Burnsa.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "Radetzkyjevim maršem",
+   "Na lijepom plavom Dunavu",
+   "Bolerom"
+  ],
+  "correct": 0,
+  "question": "Kojom skladbom tradicionalno završava Novogodišnji koncert Bečke filharmonije?",
+  "explanation": "Publika uz Radetzkyjev marš plješće u ritmu.",
+  "label": "🧠 Teže pitanje"
+ },
+ {
+  "category": "bozic",
+  "type": "istina",
+  "correct": false,
+  "question": "Kineska Nova godina uvijek pada 1. siječnja.",
+  "explanation": "Ravna se prema Mjesecu i pada između 21. siječnja i 20. veljače."
+ },
+ {
+  "category": "bozic",
+  "answers": [
+   "u Kini",
+   "u Italiji",
+   "u Indiji"
+  ],
+  "correct": 0,
+  "question": "U kojoj su zemlji izumljeni vatrometi?",
+  "explanation": "Kinezi su vatromete radili od baruta prije više od tisuću godina."
  }
 ]
