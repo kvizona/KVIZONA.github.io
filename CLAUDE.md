@@ -19,8 +19,11 @@ Glavna rekapitulacija: https://claude.ai/artifact/AcHwzxMuPmtcc9fkWcJN98
    Alati koje aplikacija ne učitava (testovi, CLAUDE.md) ne traže novu verziju.
 2. Testovi prolaze (dolje), commit na main, `git -c push.negotiate=true push origin main`.
 3. Provjeri GitHub: `gh run list -R kvizona/kvizona.github.io` (Provjera Kvizone + Pages = success).
-4. SQL datoteku pošalji Antonu u chat (SendUserFile) + poveznicu na GitHub. Anton je pokreće u
-   Supabase → SQL Editor i javlja rezultat zadnjeg upita.
+4. SQL datoteku pošalji Antonu u chat (SendUserFile) + poveznicu na GitHub. Tek nakon njegova
+   „odobravam“ pokreni je preko Supabase konektora (projekt kvizona, id ixyyuqtpzjthxxagdert)
+   i javi rezultat zadnjeg upita. Anton je može pokrenuti i sam u Supabase → SQL Editor.
+   Čitanje baze (brojanje, provjera duplikata) smije bez pitanja; pisanje nikad bez odobrenja.
+   Supabase na claude.ai služi samo za čitanje.
 5. Kratko izvješće na hrvatskom: što je napravljeno, testovi, što Anton treba napraviti.
 
 ## Baza i pitanja
