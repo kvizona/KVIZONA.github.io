@@ -433,9 +433,11 @@ def test_kvizaska_vecer(page):
             break
         if page.is_visible("#vRound"):
             seen.append(page.inner_text("#vrTitle"))
+            assert page.is_visible("#vrScores") != seen[-1].startswith("Finale")   # poredak prije runde, prije finala ne
             page.keyboard.press("Enter")                       # Enter pokreće rundu
             page.wait_for_selector("#vPlay:not(.hidden)")
             continue
+        assert not page.is_visible("#vScores")                     # bodovi su skriveni tijekom pitanja
         page.click("#vReveal")
         fin = "Finale" in page.inner_text("#vInfo")
         assert ("+20" if fin else "+10") in page.inner_text("#vWhoTxt")
@@ -443,6 +445,12 @@ def test_kvizaska_vecer(page):
         page.click("#vNext")
     assert page.is_visible("#vEnd"), "nema konačnog rezultata"
     assert len(seen) == 5 and seen[-1].startswith("Finale")
+    # poredak se otkriva od zadnjeg mjesta: najprije je vidljiva samo zadnja ekipa
+    assert page.locator("#vRank li:visible").count() == 1 and page.inner_text("#vWin") == ""
+    assert not page.is_visible("#vSame")
+    while page.is_visible("#vRankNext"):
+        page.click("#vRankNext")
+    assert page.locator("#vRank li:visible").count() == 3
     pts = [int(t.split()[0]) for t in page.locator("#vRank b").all_inner_texts()]
     assert max(pts) == 12 * 10 + 2 * 20, pts                        # kratka: 3+4+2+3 pitanja po 10 b i 2 u finalu po 20 b
     assert "Pobjednik" in page.inner_text("#vWin")
@@ -469,6 +477,8 @@ def test_vecer_bozicna_i_skolska(page):
     cat = page.evaluate("""q => { const P = window.KV.app.POOL; for(const c in P) for(const x of P[c]) if(x.question === q) return c; return ""; }""", q)
     assert cat == "bozic", (q, cat)
     page.click("#vStop")
+    while page.is_visible("#vRankNext"):
+        page.click("#vRankNext")
     page.click("#vOther")
     page.locator("#vvList .vvcard", has_text="Školska").click()
     assert page.is_visible("#vvUz") and page.locator("#vvUz button").count() == 4
