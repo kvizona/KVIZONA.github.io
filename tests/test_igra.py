@@ -424,6 +424,7 @@ def test_kvizaska_vecer(page):
     assert page.locator("#vvList .vvcard").count() == 3
     page.locator("#vvList .vvcard", has_text="Obiteljska").click()
     page.click('#vvVer button[data-v="kratka"]')
+    page.click('#vvBoz button[data-b="0"]')                      # obična verzija (u prosincu je zadana božićna)
     assert page.locator("#vvRunde li").count() == 5
     page.click("#vvGo")
     seen = []
@@ -448,6 +449,40 @@ def test_kvizaska_vecer(page):
     assert page.is_visible("#vSame") and page.is_visible("#vOther") and not page.is_visible("#vAgain")
     page.click("#vSame")
     page.wait_for_selector("#vRound:not(.hidden)")
+
+
+def test_vecer_bozicna_i_skolska(page):
+    """Božićna verzija Obiteljske večeri bira božićna pitanja; Školska večer bira pitanja uzrasta i predmeta."""
+    page.click("#vecBtn")
+    page.wait_for_selector("#vVecer:not(.hidden)")
+    page.locator("#vvList .vvcard", has_text="Obiteljska").click()
+    assert page.is_visible("#vvBoz") and not page.is_visible("#vvUz")
+    page.click('#vvVer button[data-v="kratka"]')
+    page.click('#vvBoz button[data-b="1"]')
+    assert "Blagdanski običaji" in page.inner_text("#vvRunde")
+    page.click("#vvGo")
+    page.wait_for_selector("#vRound:not(.hidden)")
+    assert "bz" in page.get_attribute("#vRound", "class")             # božićni izgled (❄ se prikazuje kao ikona)
+    page.keyboard.press("Enter")
+    page.wait_for_selector("#vPlay:not(.hidden)")
+    q = page.inner_text("#vQ")
+    cat = page.evaluate("""q => { const P = window.KV.app.POOL; for(const c in P) for(const x of P[c]) if(x.question === q) return c; return ""; }""", q)
+    assert cat == "bozic", (q, cat)
+    page.click("#vStop")
+    page.click("#vOther")
+    page.locator("#vvList .vvcard", has_text="Školska").click()
+    assert page.is_visible("#vvUz") and page.locator("#vvUz button").count() == 4
+    page.click('#vvBoz button[data-b="0"]')
+    page.click('#vvUz button[data-u="s34"]')
+    assert "Matematika" in page.inner_text("#vvRunde")
+    page.click("#vvGo")
+    page.wait_for_selector("#vRound:not(.hidden)")
+    assert "Hrvatski jezik" in page.inner_text("#vrTitle")
+    page.keyboard.press("Enter")
+    page.wait_for_selector("#vPlay:not(.hidden)")
+    q = page.inner_text("#vQ")
+    got = page.evaluate("""q => { const P = window.KV.app.POOL; for(const x of (P.s34 || [])) if(x.question === q) return x.subj; return ""; }""", q)
+    assert got == "hrv", (q, got)
 
 
 def test_kaladont(page):

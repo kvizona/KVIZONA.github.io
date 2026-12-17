@@ -86,38 +86,49 @@ function begin(){
 
 // ---------- kvizaške večeri ----------
 const VEC = () => window.KV.veceri || [];
-const inSeason = v => { if(!v.sezona) return false; const d = new Date(), m = d.getMonth() + 1, day = d.getDate(), x = m * 100 + day;
-  return x >= v.sezona.od[0] * 100 + v.sezona.od[1] && x <= v.sezona.do[0] * 100 + v.sezona.do[1]; };
-// blagdanska večer je prva u sezoni, a ostatak godine posljednja
-const ordered = () => { const a = VEC().filter(v => !v.sezona), b = VEC().filter(v => v.sezona); return b.some(inSeason) ? b.concat(a) : a.concat(b); };
+// božićna sezona (npr. 1. 12. – 6. 1., preko Nove godine): tada je zadana božićna verzija
+const inSeason = () => { const z = window.KV.veceriSezona; if(!z) return false;
+  const d = new Date(), x = (d.getMonth() + 1) * 100 + d.getDate(), a = z.od[0] * 100 + z.od[1], b = z.do[0] * 100 + z.do[1];
+  return a <= b ? x >= a && x <= b : x >= a || x <= b; };
+const ordered = () => VEC();
+// runde večeri za odabranu verziju i uzrast ("@" = kategorija uzrasta, subj po uzrastu)
+const rundeOf = (v, boz, uz) => ((boz && v.bozic) || v.runde).map(rd => Object.assign({}, rd, {
+  kat: rd.kat.map(k => k === "@" ? uz : k),
+  subj: rd.subj ? (Array.isArray(rd.subj) ? rd.subj : rd.subj[uz] || null) : null,
+  dop: rd.dop && rd.dop[uz] ? rd.dop[uz] : []}));
 const brP = n => n + (n % 10 === 1 && n % 100 !== 11 ? " pitanje" : " pitanja");
 // pitanja za rundu: kategorije, vrste i težina runde; prvo neprikazana, zatim dopuna bilo koje težine; nikad dvaput u istoj večeri
 function pickRound(rd, ver, used, seen){
   const P = pool(), H = window.KV.app.isHard, n = rd.broj[ver], vrste = rd.vrste ? new Set(rd.vrste) : OK_TYPES;
-  const base = [...new Set(rd.kat.flatMap(k => P[k] || []))].filter(q => vrste.has(q.type || "abc") && !used.has(vk(q)));
+  const from = kat => [...new Set(kat.flatMap(k => P[k] || []))].filter(q => vrste.has(q.type || "abc") && !used.has(vk(q)) && (!rd.subj || rd.subj.includes(q.subj)));
+  const base = from(rd.kat);
   const okT = q => rd.tez === "lako" ? !H(q) : rd.tez === "tesko" ? H(q) : true;
   const order = arr => shuffle(arr.filter(q => !seen.has(vk(q)))).concat(shuffle(arr.filter(q => seen.has(vk(q)))));
   let out = order(base.filter(okT)).slice(0, n);
   if(out.length < n) out = out.concat(order(base.filter(q => !out.includes(q))).slice(0, n - out.length));
+  // premalo pitanja u uzrastu: dopuna iz susjednog uzrasta (npr. hrvatski za 7.–8. iz 5.–6.)
+  if(out.length < n && rd.dop && rd.dop.length) out = out.concat(order(from(rd.dop).filter(okT)).concat(order(from(rd.dop).filter(q => !okT(q)))).slice(0, n - out.length));
   out.forEach(q => used.add(vk(q)));
   return out;
 }
-let VV = null;   // odabrana večer na ekranu postavki: {v, ver}
+let VV = null;   // odabrana večer na ekranu postavki: {v, ver, boz, uz}
 function vecerList(){
   stop(); G = null; document.documentElement.classList.remove("vodon");
   const box = $("vvList"); box.replaceChildren();
   ordered().forEach(v => {
     const b = el("button", "vvcard"); b.type = "button";
-    const h = el("b", null, v.i + " " + v.n); if(v.oznaka) h.append(el("span", "vvtag", v.oznaka));
+    const h = el("b", null, v.i + " " + v.n); if(v.bozic && inSeason()) h.append(el("span", "vvtag", "❄ Ima božićnu verziju"));
     b.append(h, el("span", "vvopis", v.opis),
       el("small", null, "Kratka " + v.min.kratka + " min · puna " + v.min.puna + " min · " + v.runde.length + " rundi · " + v.ekipe + " ekipa · " + v.tezina));
+    b.dataset.id = v.id;
     b.addEventListener("click", () => vecerSet(v)); box.append(b);
   });
   $("vvList").classList.remove("hidden"); $("vvSet").classList.add("hidden");
   part("vVecer"); window.KV.app.show("voditelj"); window.scrollTo(0, 0);
 }
 function vecerSet(v){
-  const s = read(); VV = {v, ver: s.ver === "kratka" ? "kratka" : "puna"};
+  const s = read(), uz = v.uzrast ? (v.uzrast.some(u => u.k === s.uz) ? s.uz : v.uzrast[0].k) : null;
+  VV = {v, ver: s.ver === "kratka" ? "kratka" : "puna", boz: !!v.bozic && inSeason(), uz};
   $("vvName").textContent = v.i + " " + v.n;
   const box = $("vvTeams"); box.replaceChildren();
   (s.teams && s.teams.length >= 2 ? s.teams : ["Ekipa 1", "Ekipa 2", "Ekipa 3"]).slice(0, 8).forEach(n => box.append(teamRow(n, "vvTeams", "vvAdd")));
@@ -126,31 +137,38 @@ function vecerSet(v){
   $("vvList").classList.add("hidden"); $("vvSet").classList.remove("hidden"); window.scrollTo(0, 0);
 }
 function drawVer(){
-  $("vvVer").querySelectorAll("button").forEach(b => { const on = b.dataset.v === VV.ver; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); });
+  const mark = (box, on) => box.querySelectorAll("button").forEach(b => { const x = on(b); b.classList.toggle("on", x); b.setAttribute("aria-pressed", String(x)); });
+  mark($("vvVer"), b => b.dataset.v === VV.ver);
+  $("vvBoz").classList.toggle("hidden", !VV.v.bozic);
+  mark($("vvBoz"), b => (b.dataset.b === "1") === VV.boz);
+  const uz = $("vvUz"); uz.classList.toggle("hidden", !VV.v.uzrast);
+  if(VV.v.uzrast && uz.children.length !== VV.v.uzrast.length){ uz.replaceChildren(); VV.v.uzrast.forEach(u => { const b = el("button", null, u.n); b.type = "button"; b.dataset.u = u.k; uz.append(b); }); }
+  mark(uz, b => b.dataset.u === VV.uz);
   const ol = $("vvRunde"); ol.replaceChildren();
-  VV.v.runde.forEach(rd => { const li = el("li", rd.fin ? "fin" : null); li.append(el("b", null, rd.n), el("span", null, brP(rd.broj[VV.ver]) + " · " + rd.bod + " bodova")); ol.append(li); });
+  rundeOf(VV.v, VV.boz, VV.uz).forEach(rd => { const li = el("li", rd.fin ? "fin" : null); li.append(el("b", null, rd.n), el("span", null, brP(rd.broj[VV.ver]) + " · " + rd.bod + " bodova")); ol.append(li); });
   $("vvMin").textContent = "Otprilike " + VV.v.min[VV.ver] + " minuta.";
 }
-function beginVecer(v, ver, names){
+function beginVecer(v, ver, names, boz, uz){
   const used = new Set(), seen = readSeen();
-  const rounds = v.runde.map(rd => ({n: rd.n, opis: rd.opis, bod: rd.bod, fin: !!rd.fin, qs: pickRound(rd, ver, used, seen)})).filter(r => r.qs.length);
+  const rounds = rundeOf(v, boz, uz).map(rd => ({n: rd.n, opis: rd.opis, bod: rd.bod, fin: !!rd.fin, qs: pickRound(rd, ver, used, seen)})).filter(r => r.qs.length);
   if(!rounds.length){ $("vvMsg").textContent = "Za ovu večer nema dovoljno pitanja."; return; }
   rounds.forEach(r => r.qs.forEach(q => seen.add(vk(q)))); saveSeen(seen);
-  G = {teams: names.map(n => ({n, s: 0})), rounds, r: 0, i: 0, vecer: v.id, ver};
+  G = {teams: names.map(n => ({n, s: 0})), rounds, r: 0, i: 0, vecer: v.id, ver, boz: !!boz, uz};
   document.documentElement.classList.add("vodon");
   roundScreen();
 }
 function startVecer(){
   const names = readTeams("vvTeams");
   if(typeof names === "string"){ $("vvMsg").textContent = names; return; }
-  save(Object.assign(read(), {teams: names, vecer: VV.v.id, ver: VV.ver}));
-  beginVecer(VV.v, VV.ver, names);
+  save(Object.assign(read(), {teams: names, vecer: VV.v.id, ver: VV.ver}, VV.uz ? {uz: VV.uz} : {}));
+  beginVecer(VV.v, VV.ver, names, VV.boz, VV.uz);
 }
 function roundScreen(){
   stop(); const R = G.rounds[G.r];
   part("vRound");
   $("vRound").classList.toggle("fin", R.fin);
-  $("vrNum").textContent = "Runda " + (G.r + 1) + " od " + G.rounds.length;
+  $("vRound").classList.toggle("bz", !!G.boz);
+  $("vrNum").textContent = (G.boz ? "❄ " : "") + "Runda " + (G.r + 1) + " od " + G.rounds.length;
   $("vrTitle").textContent = R.fin ? "Finale · " + R.bod + " bodova po pitanju" : R.n;
   $("vrOpis").textContent = R.opis || "";
   $("vrMeta").textContent = brP(R.qs.length) + " · " + R.bod + " bodova";
@@ -175,6 +193,7 @@ function question(){
     : "Pitanje " + (G.i + 1) + " / " + QS().length + (c ? " · " + c.i + " " + c.n : "");
   $("vWhoTxt").textContent = "Koje su ekipe točno odgovorile? (+" + RD().bod + " bodova)";
   $("vPlay").classList.toggle("fin", !!RD().fin);
+  $("vPlay").classList.toggle("bz", !!G.boz);
   $("vHint").textContent = HINT[t] || "";
   $("vQ").textContent = q.question;
   $("vReveal").classList.remove("hidden"); $("vNext").classList.add("hidden");
@@ -301,10 +320,12 @@ document.addEventListener("DOMContentLoaded", () => {
   $("vecBtn").addEventListener("click", vecerList);
   $("vvAdd").addEventListener("click", () => { const n = $("vvTeams").children.length; if(n < 8){ $("vvTeams").append(teamRow("Ekipa " + (n + 1), "vvTeams", "vvAdd")); drawAdd("vvTeams", "vvAdd"); } });
   $("vvVer").addEventListener("click", e => { const b = e.target.closest("button[data-v]"); if(b && VV){ VV.ver = b.dataset.v; drawVer(); } });
+  $("vvBoz").addEventListener("click", e => { const b = e.target.closest("button[data-b]"); if(b && VV){ VV.boz = b.dataset.b === "1"; drawVer(); } });
+  $("vvUz").addEventListener("click", e => { const b = e.target.closest("button[data-u]"); if(b && VV){ VV.uz = b.dataset.u; drawVer(); } });
   $("vvGo").addEventListener("click", startVecer);
   $("vvBack").addEventListener("click", vecerList);
   $("vrGo").addEventListener("click", roundGo);
-  $("vSame").addEventListener("click", () => { const v = VEC().find(x => x.id === G.vecer), ver = G.ver, names = G.teams.map(t => t.n); beginVecer(v, ver, names); });
+  $("vSame").addEventListener("click", () => { const v = VEC().find(x => x.id === G.vecer), names = G.teams.map(t => t.n); beginVecer(v, G.ver, names, G.boz, G.uz); });
   $("vOther").addEventListener("click", vecerList);
   $("voditelj").querySelectorAll("[data-home]").forEach(b => b.addEventListener("click", () => { stop(); G = null; document.documentElement.classList.remove("vodon"); if(document.fullscreenElement && document.exitFullscreen) document.exitFullscreen(); }));
 });
