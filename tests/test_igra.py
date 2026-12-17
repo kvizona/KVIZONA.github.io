@@ -151,6 +151,33 @@ def test_krug_kategorije(page, key):
     assert "/" in page.inner_text("#final")
 
 
+def test_nastavi_gdje_si_stao(page):
+    # krug riješen do kraja: kategorija nestaje s kartice
+    start_category(page, "povijest")
+    play_round(page)
+    page.click("#homeBtn")
+    assert page.locator('#recent [data-k="povijest"]').count() == 0
+    assert not page.is_visible("#recent")
+    # dva započeta kruga, izlaz bez završetka: obje kategorije na kartici
+    for key in ["geografija", "znanost"]:
+        start_category(page, key)
+        page.click("#backBtn")
+        page.wait_for_selector("#menu:not(.hidden)")
+    assert page.is_visible('#recent .rbtn[data-k="geografija"]') and page.is_visible('#recent .rbtn[data-k="znanost"]')
+    # ✕ briše samo tu jednu kategoriju, i nakon osvježavanja
+    page.click('#recent .rx[data-k="geografija"]')
+    assert page.locator('#recent [data-k="geografija"]').count() == 0
+    assert page.is_visible('#recent .rbtn[data-k="znanost"]')
+    page.reload()
+    page.wait_for_selector("#menu:not(.hidden)")
+    assert page.locator('#recent [data-k="geografija"]').count() == 0
+    assert page.is_visible('#recent .rbtn[data-k="znanost"]')
+    page.click('#recent .rx[data-k="znanost"]')
+    page.reload()
+    page.wait_for_selector("#menu:not(.hidden)")
+    assert not page.is_visible("#recent")
+
+
 def test_teska_pitanja(page):
     # Teško: tragovi, asocijacije, spajanje, poredaj, procjena…
     page.click("#levelBox button[data-l='hard']")

@@ -373,9 +373,17 @@ function drawRecent(){
   if(!keys.length) return;
   box.append(el("p","rtitle","↩️ Nastavi gdje si stao"));
   const row = el("div","rrow");
-  keys.forEach(k => { const b = el("button","rbtn"); b.type = "button"; b.append(el("span","ri",ALLC[k].i), el("span",null,ALLC[k].n)); b.addEventListener("click", () => k==="matura" ? openMatura() : k==="osnovna" ? window.KV.osnovna.open() : start(k)); row.append(b); });
+  keys.forEach(k => {
+    const item = el("div","ritem"), b = el("button","rbtn"); b.type = "button"; b.dataset.k = k;
+    b.append(el("span","ri",ALLC[k].i), el("span",null,ALLC[k].n)); b.addEventListener("click", () => k==="matura" ? openMatura() : k==="osnovna" ? window.KV.osnovna.open() : start(k));
+    // ✕ briše samo zapis za ovu kategoriju; bodovi, značke i statistika ostaju
+    const x = el("button","rx","✕"); x.type = "button"; x.dataset.k = k; x.setAttribute("aria-label", "Makni " + ALLC[k].n + " s popisa Nastavi gdje si stao");
+    x.addEventListener("click", () => { forgetRecent(k); drawRecent(); });
+    item.append(b, x); row.append(item);
+  });
   box.append(row);
 }
+function forgetRecent(k){ const r = store("kvizona_recent"); if(r && r.includes(k)) store("kvizona_recent", r.filter(x => x !== k)); }
 function drawDaily(){
   const done = store("kvizona_daily"), b = $("dailyBtn");
   const played = done && done.date===today();
@@ -1046,6 +1054,7 @@ function next(){
       correct: run.filter(r => r.res && r.res.ok).length, total: run.length,
       answers: run.map(r => ({c: r.cat, ok: !!(r.res && r.res.ok)}))
     });
+    if(!isDaily) forgetRecent(lastKey);   // krug je riješen do kraja: kategorija nestaje s kartice „Nastavi gdje si stao”
     $("again").textContent = isDaily ? "🎲 Igraj miks" : "Igraj ponovno";
     drawReview(); $("shareMsg").classList.add("hidden");
     endExtras(max);
