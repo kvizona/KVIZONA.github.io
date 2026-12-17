@@ -106328,5 +106328,1170 @@
   "correct": 0,
   "question": "Kako se zove pjesma u kojoj pjesnik tuguje, najčešće za nečijom smrću?",
   "explanation": "Oda slavi i veliča, a epigram je kratka šaljiva ili zajedljiva pjesma."
+ },
+ {
+  "category": "s56",
+  "subj": "mat",
+  "tez": 2,
+  "type": "upis",
+  "answers": [
+   "10"
+  ],
+  "question": "Koliko je 2,5 · 4?",
+  "explanation": "2,5 · 4 = 10, jer su četiri puta dva i pol deset."
+ },
+ {
+  "category": "s56",
+  "subj": "mat",
+  "tez": 3,
+  "answers": [
+   "5",
+   "10",
+   "3"
+  ],
+  "correct": 0,
+  "question": "Koliko dijagonala ima peterokut?",
+  "explanation": "Iz svakog vrha izlaze dvije dijagonale: 5 · 2 : 2 = 5."
+ },
+ {
+  "category": "s56",
+  "subj": "mat",
+  "tez": 2,
+  "type": "upis",
+  "answers": [
+   "25 %",
+   "25%",
+   "25"
+  ],
+  "question": "Koliko je 0,25 izraženo u postotcima?",
+  "explanation": "0,25 = 25/100 = 25 %."
+ },
+ {
+  "category": "s56",
+  "subj": "mat",
+  "tez": 3,
+  "answers": [
+   "42",
+   "62",
+   "38"
+  ],
+  "correct": 0,
+  "question": "Koji je broj zapisan rimskim brojkama XLII?",
+  "explanation": "XL je 40 (50 − 10), a II je 2."
+ },
+ {
+  "category": "s56",
+  "subj": "mat",
+  "tez": 2,
+  "type": "istina",
+  "correct": false,
+  "question": "Svaki prosti broj je neparan.",
+  "explanation": "Broj 2 je prost i paran: jedini je takav."
+ },
+ {
+  "category": "s56",
+  "subj": "mat",
+  "tez": 3,
+  "answers": [
+   "27",
+   "9",
+   "18"
+  ],
+  "correct": 0,
+  "question": "Od koliko malih kockica bi se sastojala puna kocka 3 × 3 × 3?",
+  "explanation": "3 · 3 · 3 = 27."
+ },
+ {
+  "category": "s56",
+  "subj": "mat",
+  "tez": 3,
+  "type": "upis",
+  "answers": [
+   "5"
+  ],
+  "question": "Koliko je −7 + 12?",
+  "explanation": "Od −7 do 0 je 7 koraka, a do 12 još 5."
+ },
+ {
+  "category": "s56",
+  "subj": "mat",
+  "tez": 2,
+  "type": "uljez",
+  "answers": [
+   "12",
+   "21",
+   "25",
+   "33"
+  ],
+  "correct": 2,
+  "question": "Koji broj nije djeljiv s 3?",
+  "explanation": "Zbroj znamenki broja 25 je 7, a 7 nije djeljiv s 3."
+ },
+ {
+  "category": "s56",
+  "subj": "geo",
+  "tez": 3,
+  "answers": [
+   "izohipse",
+   "izobare",
+   "meridijani"
+  ],
+  "correct": 0,
+  "question": "Kako se zovu crte na karti koje spajaju mjesta iste nadmorske visine?",
+  "explanation": "Izohipse pokazuju reljef: što su gušće, to je teren strmiji. Izobare spajaju mjesta jednakog tlaka."
+ },
+ {
+  "category": "s56",
+  "subj": "geo",
+  "tez": 2,
+  "answers": [
+   "od zapada prema istoku",
+   "od istoka prema zapadu",
+   "od sjevera prema jugu"
+  ],
+  "correct": 0,
+  "question": "U kojem se smjeru Zemlja okreće oko svoje osi?",
+  "explanation": "Zato Sunce izlazi na istoku i zalazi na zapadu."
+ },
+ {
+  "category": "s56",
+  "subj": "geo",
+  "tez": 3,
+  "answers": [
+   "1 cm na karti je 1 km u prirodi",
+   "1 cm na karti je 100 m u prirodi",
+   "1 cm na karti je 10 km u prirodi"
+  ],
+  "correct": 0,
+  "question": "Što znači mjerilo karte 1 : 100 000?",
+  "explanation": "100 000 cm = 1000 m = 1 km."
+ },
+ {
+  "category": "s56",
+  "subj": "geo",
+  "tez": 2,
+  "answers": [
+   "od razine mora",
+   "od središta Zemlje",
+   "od najniže točke u državi"
+  ],
+  "correct": 0,
+  "question": "Od čega se mjeri nadmorska visina?",
+  "explanation": "Nadmorska visina kaže koliko je mjesto iznad srednje razine mora."
+ },
+ {
+  "category": "s56",
+  "subj": "geo",
+  "tez": 3,
+  "answers": [
+   "kod Ploča",
+   "kod Metkovića",
+   "kod Makarske"
+  ],
+  "correct": 0,
+  "question": "Kod kojeg grada Neretva utječe u more?",
+  "explanation": "Neretva kroz plodnu deltu teče od Metkovića do mora kod Ploča."
+ },
+ {
+  "category": "s56",
+  "subj": "pov",
+  "tez": 3,
+  "answers": [
+   "babilonski zakoni uklesani u kamen",
+   "egipatska knjiga mrtvih",
+   "grčki ep"
+  ],
+  "correct": 0,
+  "question": "Što je bio Hamurabijev zakonik?",
+  "explanation": "Kralj Hamurabi dao je zakone uklesati u kameni stup oko 1750. pr. Kr."
+ },
+ {
+  "category": "s56",
+  "subj": "pov",
+  "tez": 2,
+  "answers": [
+   "Nil",
+   "Eufrat",
+   "Tigris"
+  ],
+  "correct": 0,
+  "question": "Koja je rijeka bila temelj života u starom Egiptu?",
+  "explanation": "Nil je svake godine poplavio i ostavio plodan mulj."
+ },
+ {
+  "category": "s56",
+  "subj": "pov",
+  "tez": 2,
+  "answers": [
+   "akvadukt",
+   "amfiteatar",
+   "forum"
+  ],
+  "correct": 0,
+  "question": "Kako se zove rimska građevina kojom se voda dovodila u gradove?",
+  "explanation": "Ostatke Dioklecijanova akvadukta i danas se može vidjeti kod Splita."
+ },
+ {
+  "category": "s56",
+  "subj": "pov",
+  "tez": 2,
+  "answers": [
+   "rimska cesta",
+   "rimski vodovod",
+   "rimska tvrđava"
+  ],
+  "correct": 0,
+  "question": "Što je bila Via Appia?",
+  "explanation": "Via Appia vodila je od Rima prema jugu Italije, a gradnja je počela 312. pr. Kr."
+ },
+ {
+  "category": "s56",
+  "subj": "pov",
+  "tez": 3,
+  "answers": [
+   "Feničana",
+   "Egipćana",
+   "Rimljana"
+  ],
+  "correct": 0,
+  "question": "Od pisma kojeg naroda potječe grčki alfabet?",
+  "explanation": "Feničani su bili pomorci i trgovci, a njihovo je pismo imalo samo suglasnike."
+ },
+ {
+  "category": "s56",
+  "subj": "pov",
+  "tez": 3,
+  "answers": [
+   "mlađe kameno doba",
+   "starije kameno doba",
+   "brončano doba"
+  ],
+  "correct": 0,
+  "question": "Kako se zove razdoblje prapovijesti u kojem su ljudi počeli uzgajati biljke i pripitomljavati životinje?",
+  "explanation": "Mlađe kameno doba (neolitik) donosi zemljoradnju, stočarstvo i stalna naselja."
+ },
+ {
+  "category": "s56",
+  "subj": "pri",
+  "tez": 2,
+  "answers": [
+   "korijenom",
+   "listom",
+   "cvijetom"
+  ],
+  "correct": 0,
+  "question": "Kojim dijelom biljka upija vodu iz tla?",
+  "explanation": "Korijen upija vodu i mineralne tvari i drži biljku u tlu."
+ },
+ {
+  "category": "s56",
+  "subj": "pri",
+  "tez": 3,
+  "answers": [
+   "u posebno carstvo",
+   "u biljke",
+   "u životinje"
+  ],
+  "correct": 0,
+  "question": "Kamo se danas svrstavaju gljive?",
+  "explanation": "Gljive nemaju klorofil i ne stvaraju hranu fotosintezom, pa nisu biljke."
+ },
+ {
+  "category": "s56",
+  "subj": "pri",
+  "tez": 2,
+  "type": "upis",
+  "answers": [
+   "taljenje",
+   "topljenje"
+  ],
+  "question": "Kako se zove prijelaz tvari iz krutog u tekuće stanje?",
+  "explanation": "Led se tali na 0 °C. Obrnuti proces zove se skrućivanje."
+ },
+ {
+  "category": "s56",
+  "subj": "pri",
+  "tez": 2,
+  "answers": [
+   "na Zemljinoj kori",
+   "na plaštu",
+   "na jezgri"
+  ],
+  "correct": 0,
+  "question": "Na kojem sloju Zemlje živimo?",
+  "explanation": "Kora je najtanji vanjski sloj, a ispod nje su plašt i jezgra."
+ },
+ {
+  "category": "s56",
+  "subj": "pri",
+  "tez": 3,
+  "type": "istina",
+  "correct": true,
+  "question": "Zrak je smjesa plinova.",
+  "explanation": "Zrak je većinom dušik (oko 78 %) i kisik (oko 21 %), uz malo drugih plinova."
+ },
+ {
+  "category": "s56",
+  "subj": "eng",
+  "tez": 2,
+  "answers": [
+   "goes",
+   "go",
+   "going"
+  ],
+  "correct": 0,
+  "question": "Dovrši rečenicu: „She ___ to school every day.”",
+  "explanation": "Uz he, she i it u present simpleu glagol dobiva nastavak -s ili -es."
+ },
+ {
+  "category": "s56",
+  "subj": "inf",
+  "tez": 2,
+  "answers": [
+   "Ctrl + C",
+   "Ctrl + V",
+   "Ctrl + X"
+  ],
+  "correct": 0,
+  "question": "Koja tipkovnička kratica kopira označeni tekst?",
+  "explanation": "Ctrl + V lijepi, a Ctrl + X izrezuje."
+ },
+ {
+  "category": "s56",
+  "subj": "inf",
+  "tez": 2,
+  "answers": [
+   "1 GB",
+   "1 MB",
+   "1 kB"
+  ],
+  "correct": 0,
+  "question": "Što je veće?",
+  "explanation": "Gigabajt je oko tisuću megabajta, a megabajt oko tisuću kilobajta."
+ },
+ {
+  "category": "s56",
+  "subj": "inf",
+  "tez": 2,
+  "type": "istina",
+  "correct": false,
+  "question": "Lozinku je sigurno reći najboljem prijatelju.",
+  "explanation": "Lozinka je samo tvoja. Smiješ je reći samo roditeljima ili skrbnicima."
+ },
+ {
+  "category": "s56",
+  "subj": "glaz",
+  "tez": 2,
+  "answers": [
+   "četiri",
+   "tri",
+   "pet"
+  ],
+  "correct": 0,
+  "question": "Koliko svirača ima gudački kvartet?",
+  "explanation": "Dvije violine, viola i violončelo."
+ },
+ {
+  "category": "s56",
+  "subj": "umj",
+  "tez": 3,
+  "answers": [
+   "komplementarne",
+   "osnovne",
+   "tople"
+  ],
+  "correct": 0,
+  "question": "Kako se zovu boje koje su u krugu boja jedna nasuprot drugoj, npr. crvena i zelena?",
+  "explanation": "Komplementarne boje jedna uz drugu jako se ističu."
+ },
+ {
+  "category": "s56",
+  "subj": "glaz",
+  "tez": 3,
+  "answers": [
+   "dva",
+   "jedan",
+   "četiri"
+  ],
+  "correct": 0,
+  "question": "Koliko otkucaja traje polovinka ako četvrtinka traje jedan?",
+  "explanation": "Polovinka traje dvije četvrtinke, a cijela nota četiri."
+ },
+ {
+  "category": "s78",
+  "subj": "mat",
+  "tez": 3,
+  "type": "upis",
+  "answers": [
+   "29"
+  ],
+  "question": "Koliko je 15² − 14²?",
+  "explanation": "225 − 196 = 29. Brže: (15 − 14) · (15 + 14) = 29."
+ },
+ {
+  "category": "s78",
+  "subj": "mat",
+  "tez": 3,
+  "answers": [
+   "4",
+   "12",
+   "6"
+  ],
+  "correct": 0,
+  "question": "Koliko prostornih dijagonala ima kocka?",
+  "explanation": "Prostorna dijagonala spaja suprotne vrhove kroz unutrašnjost kocke, a kocka ima 8 vrhova, pa 4 takva para."
+ },
+ {
+  "category": "s78",
+  "subj": "mat",
+  "tez": 2,
+  "type": "upis",
+  "answers": [
+   "4",
+   "x = 4",
+   "x=4"
+  ],
+  "question": "Riješi jednadžbu 2x + 6 = 14. Koliko je x?",
+  "explanation": "2x = 14 − 6 = 8, pa je x = 4."
+ },
+ {
+  "category": "s78",
+  "subj": "mat",
+  "tez": 2,
+  "type": "upis",
+  "answers": [
+   "32"
+  ],
+  "question": "Koliko je 2⁵?",
+  "explanation": "2 · 2 · 2 · 2 · 2 = 32."
+ },
+ {
+  "category": "s78",
+  "subj": "mat",
+  "tez": 3,
+  "type": "upis",
+  "answers": [
+   "0,375",
+   "0.375"
+  ],
+  "question": "Koliko je 3/8 zapisano decimalnim brojem?",
+  "explanation": "3 : 8 = 0,375."
+ },
+ {
+  "category": "s78",
+  "subj": "mat",
+  "tez": 2,
+  "answers": [
+   "9",
+   "−9",
+   "−6"
+  ],
+  "correct": 0,
+  "question": "Koliko je (−3)²?",
+  "explanation": "Umnožak dvaju negativnih brojeva je pozitivan: (−3) · (−3) = 9."
+ },
+ {
+  "category": "s78",
+  "subj": "mat",
+  "tez": 2,
+  "answers": [
+   "64 cm³",
+   "16 cm³",
+   "48 cm³"
+  ],
+  "correct": 0,
+  "question": "Koliki je obujam kocke brida 4 cm?",
+  "explanation": "V = a³ = 4 · 4 · 4 = 64 cm³. Zamka: 16 cm² je površina jedne strane."
+ },
+ {
+  "category": "s78",
+  "subj": "mat",
+  "tez": 3,
+  "answers": [
+   "10",
+   "100",
+   "1"
+  ],
+  "correct": 0,
+  "question": "Koliko je 10 % od 10 % od 1000?",
+  "explanation": "10 % od 1000 je 100, a 10 % od 100 je 10."
+ },
+ {
+  "category": "s78",
+  "subj": "mat",
+  "tez": 2,
+  "answers": [
+   "1/3",
+   "0,3",
+   "jednaki su"
+  ],
+  "correct": 0,
+  "question": "Što je veće?",
+  "explanation": "1/3 = 0,333…, što je više od 0,3."
+ },
+ {
+  "category": "s78",
+  "subj": "fiz",
+  "tez": 2,
+  "answers": [
+   "60 km/h",
+   "240 km/h",
+   "120 km/h"
+  ],
+  "correct": 0,
+  "question": "Automobil prijeđe 120 km za 2 sata. Kolika mu je srednja brzina?",
+  "explanation": "v = s / t = 120 km / 2 h = 60 km/h."
+ },
+ {
+  "category": "s78",
+  "subj": "fiz",
+  "tez": 3,
+  "answers": [
+   "jer ondje nema tvari kroz koju bi titrao",
+   "jer je ondje prehladno",
+   "jer ga Sunce prigušuje"
+  ],
+  "correct": 0,
+  "question": "Zašto se zvuk ne širi svemirom?",
+  "explanation": "Zvuk je titranje čestica tvari, a svemir je gotovo prazan."
+ },
+ {
+  "category": "s78",
+  "subj": "fiz",
+  "tez": 3,
+  "type": "upis",
+  "answers": [
+   "3",
+   "3 A"
+  ],
+  "question": "Napon je 12 V, a otpor 4 Ω. Kolika je jakost struje (u amperima)?",
+  "explanation": "Po Ohmovu zakonu I = U / R = 12 V / 4 Ω = 3 A."
+ },
+ {
+  "category": "s78",
+  "subj": "fiz",
+  "tez": 3,
+  "answers": [
+   "crvena",
+   "ljubičasta",
+   "zelena"
+  ],
+  "correct": 0,
+  "question": "Koja se boja svjetlosti u prizmi najmanje lomi?",
+  "explanation": "Ljubičasta se lomi najviše, pa je u dugi s unutarnje strane."
+ },
+ {
+  "category": "s78",
+  "subj": "fiz",
+  "tez": 2,
+  "answers": [
+   "kad mu je gustoća manja od gustoće vode",
+   "kad je lagano",
+   "kad je veliko"
+  ],
+  "correct": 0,
+  "question": "Kada tijelo pliva na vodi?",
+  "explanation": "Golem brod pliva jer je s praznim prostorom u trupu prosječno rjeđi od vode."
+ },
+ {
+  "category": "s78",
+  "subj": "fiz",
+  "tez": 2,
+  "answers": [
+   "jakost struje",
+   "napon",
+   "otpor"
+  ],
+  "correct": 0,
+  "question": "Što mjeri ampermetar?",
+  "explanation": "Napon mjeri voltmetar. Ampermetar se u strujni krug spaja serijski."
+ },
+ {
+  "category": "s78",
+  "subj": "fiz",
+  "tez": 3,
+  "answers": [
+   "udvostruči se",
+   "prepolovi se",
+   "ostane isti"
+  ],
+  "correct": 0,
+  "question": "Što se dogodi s otporom žice ako je dvostruko dulja, a jednako debela?",
+  "explanation": "Otpor žice raste razmjerno s njezinom duljinom."
+ },
+ {
+  "category": "s78",
+  "subj": "fiz",
+  "tez": 2,
+  "answers": [
+   "južni",
+   "sjeverni",
+   "oba jednako"
+  ],
+  "correct": 0,
+  "question": "Koji pol magneta privlači sjeverni pol drugog magneta?",
+  "explanation": "Istoimeni polovi se odbijaju, a raznoimeni privlače."
+ },
+ {
+  "category": "s78",
+  "subj": "kem",
+  "tez": 3,
+  "answers": [
+   "isparavanjem vode",
+   "filtriranjem",
+   "taloženjem pijeska"
+  ],
+  "correct": 0,
+  "question": "Kako se iz morske vode dobiva sol u solanama?",
+  "explanation": "Sunce i vjetar ispare vodu, a sol ostaje. Solane su u Stonu, Ninu i Pagu."
+ },
+ {
+  "category": "s78",
+  "subj": "kem",
+  "tez": 3,
+  "answers": [
+   "pocrveni",
+   "pozeleni",
+   "ostane plav"
+  ],
+  "correct": 0,
+  "question": "Kojom bojom plavi lakmus papir pokaže kiselinu?",
+  "explanation": "Kiseline boje plavi lakmus u crveno, a lužine crveni u plavo."
+ },
+ {
+  "category": "s78",
+  "subj": "kem",
+  "tez": 3,
+  "answers": [
+   "skupina",
+   "period",
+   "red"
+  ],
+  "correct": 0,
+  "question": "Kako se zovu elementi u istom stupcu periodnog sustava?",
+  "explanation": "Elementi iste skupine imaju slična svojstva. Redak se zove period."
+ },
+ {
+  "category": "s78",
+  "subj": "kem",
+  "tez": 2,
+  "answers": [
+   "3",
+   "2",
+   "4"
+  ],
+  "correct": 0,
+  "question": "Od koliko se atoma sastoji molekula vode?",
+  "explanation": "H₂O: dva atoma vodika i jedan atom kisika."
+ },
+ {
+  "category": "s78",
+  "subj": "kem",
+  "tez": 2,
+  "answers": [
+   "natrijev klorid",
+   "kalcijev karbonat",
+   "natrijev hidroksid"
+  ],
+  "correct": 0,
+  "question": "Kako se kemijski zove kuhinjska sol?",
+  "explanation": "Formula kuhinjske soli je NaCl."
+ },
+ {
+  "category": "s78",
+  "subj": "kem",
+  "tez": 3,
+  "answers": [
+   "kisik",
+   "ugljikov dioksid",
+   "dušik"
+  ],
+  "correct": 0,
+  "question": "Koji se plin dokazuje tinjajućom treščicom koja se u njemu rasplamsa?",
+  "explanation": "Kisik podržava gorenje, a ugljikov dioksid gasi plamen."
+ },
+ {
+  "category": "s78",
+  "subj": "kem",
+  "tez": 2,
+  "answers": [
+   "kemijska",
+   "fizikalna",
+   "nije promjena"
+  ],
+  "correct": 0,
+  "question": "Kakva je promjena hrđanje željeza?",
+  "explanation": "Pri hrđanju nastaje nova tvar, željezov oksid."
+ },
+ {
+  "category": "s78",
+  "subj": "kem",
+  "tez": 2,
+  "type": "uljez",
+  "answers": [
+   "zlato",
+   "kisik",
+   "ugljik",
+   "voda"
+  ],
+  "correct": 3,
+  "question": "Što nije kemijski element?",
+  "explanation": "Voda je spoj vodika i kisika, H₂O."
+ },
+ {
+  "category": "s78",
+  "subj": "bio",
+  "tez": 3,
+  "answers": [
+   "ošit",
+   "dvoglavi mišić",
+   "srčani mišić"
+  ],
+  "correct": 0,
+  "question": "Kako se zove mišić koji odvaja prsnu od trbušne šupljine?",
+  "explanation": "Ošit se pri udisaju spušta i tako pomaže disanju."
+ },
+ {
+  "category": "s78",
+  "subj": "bio",
+  "tez": 3,
+  "answers": [
+   "pročišćavaju krv i stvaraju mokraću",
+   "probavljaju masti",
+   "stvaraju inzulin"
+  ],
+  "correct": 0,
+  "question": "Koja je glavna zadaća bubrega?",
+  "explanation": "Bubrezi dnevno pročiste oko 180 litara krvne plazme."
+ },
+ {
+  "category": "s78",
+  "subj": "bio",
+  "tez": 3,
+  "answers": [
+   "na grašku",
+   "na kukuruzu",
+   "na ruži"
+  ],
+  "correct": 0,
+  "question": "Na kojoj je biljci Gregor Mendel proučavao nasljeđivanje?",
+  "explanation": "Mendel je u samostanskom vrtu uzgojio tisuće biljaka graška."
+ },
+ {
+  "category": "s78",
+  "subj": "bio",
+  "tez": 2,
+  "answers": [
+   "kapilare",
+   "arterije",
+   "vene"
+  ],
+  "correct": 0,
+  "question": "Kako se zovu najsitnije krvne žile?",
+  "explanation": "Kroz tanke stijenke kapilara kisik i hranjive tvari prelaze u tkiva."
+ },
+ {
+  "category": "s78",
+  "subj": "bio",
+  "tez": 2,
+  "type": "istina",
+  "correct": true,
+  "question": "Biljne stanice imaju staničnu stijenku, a životinjske nemaju.",
+  "explanation": "Stanična stijenka od celuloze daje biljnoj stanici čvrst oblik."
+ },
+ {
+  "category": "s78",
+  "subj": "geo",
+  "tez": 3,
+  "answers": [
+   "Nigerija",
+   "Egipat",
+   "Južnoafrička Republika"
+  ],
+  "correct": 0,
+  "question": "Koja afrička država ima najviše stanovnika?",
+  "explanation": "Nigerija ima više od 200 milijuna stanovnika."
+ },
+ {
+  "category": "s78",
+  "subj": "geo",
+  "tez": 3,
+  "answers": [
+   "Brazil",
+   "Kolumbija",
+   "Argentina"
+  ],
+  "correct": 0,
+  "question": "Kroz koju državu prolaze i ekvator i južna obratnica?",
+  "explanation": "Ekvator prolazi sjeverom Brazila, a južna obratnica kraj São Paula."
+ },
+ {
+  "category": "s78",
+  "subj": "geo",
+  "tez": 2,
+  "answers": [
+   "u Brazilu",
+   "u Peruu",
+   "u Kolumbiji"
+  ],
+  "correct": 0,
+  "question": "U kojoj se državi nalazi najveći dio Amazone?",
+  "explanation": "Amazona izvire u Peruu, a većim dijelom teče kroz Brazil."
+ },
+ {
+  "category": "s78",
+  "subj": "geo",
+  "tez": 2,
+  "answers": [
+   "Drava",
+   "Sava",
+   "Kupa"
+  ],
+  "correct": 0,
+  "question": "Koja rijeka čini velik dio granice Hrvatske i Mađarske?",
+  "explanation": "Drava se kod Osijeka ulijeva u Dunav."
+ },
+ {
+  "category": "s78",
+  "subj": "geo",
+  "tez": 3,
+  "answers": [
+   "Crvenim morem",
+   "Crnim morem",
+   "Arapskim zaljevom"
+  ],
+  "correct": 0,
+  "question": "Kojim se morem plovi od Sueskog kanala prema Indijskom oceanu?",
+  "explanation": "Sueski kanal spaja Sredozemno i Crveno more."
+ },
+ {
+  "category": "s78",
+  "subj": "pov",
+  "tez": 3,
+  "answers": [
+   "Santa María",
+   "Mayflower",
+   "Victoria"
+  ],
+  "correct": 0,
+  "question": "Kako se zvao najveći brod Kolumbova prvog putovanja?",
+  "explanation": "Ostala dva broda bila su Niña i Pinta."
+ },
+ {
+  "category": "s78",
+  "subj": "pov",
+  "tez": 2,
+  "answers": [
+   "George Washington",
+   "Thomas Jefferson",
+   "Abraham Lincoln"
+  ],
+  "correct": 0,
+  "question": "Tko je bio prvi predsjednik SAD-a?",
+  "explanation": "Washington je bio predsjednik od 1789. do 1797."
+ },
+ {
+  "category": "s78",
+  "subj": "pov",
+  "tez": 3,
+  "answers": [
+   "1848.",
+   "1868.",
+   "1790."
+  ],
+  "correct": 0,
+  "question": "Koje je godine ban Josip Jelačić ukinuo kmetstvo u Hrvatskoj?",
+  "explanation": "Kmetstvo je ukinuto u revolucionarnoj 1848. godini."
+ },
+ {
+  "category": "s78",
+  "subj": "pov",
+  "tez": 3,
+  "answers": [
+   "Austro-Ugarska",
+   "Sveto Rimsko Carstvo",
+   "Habsburška Monarhija Sjedinjenih Država"
+  ],
+  "correct": 0,
+  "question": "Kako se zvala država koju je 1867. stvorio savez Austrije i Ugarske?",
+  "explanation": "Austro-Ugarska je imala dva glavna grada, Beč i Budimpeštu."
+ },
+ {
+  "category": "s78",
+  "subj": "inf",
+  "tez": 2,
+  "answers": [
+   "binarni",
+   "dekadski",
+   "heksadecimalni"
+  ],
+  "correct": 0,
+  "question": "Kako se zove brojevni sustav koji koristi samo znamenke 0 i 1?",
+  "explanation": "Računala sve podatke spremaju kao nizove nula i jedinica."
+ },
+ {
+  "category": "s12",
+  "subj": "mat",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "5",
+   "6",
+   "7"
+  ],
+  "correct": 1,
+  "question": "Koliko je leptira?",
+  "explanation": "Prebroji polako, prstom po leptirima.",
+  "show": "🦋 🦋 🦋 🦋 🦋 🦋"
+ },
+ {
+  "category": "s12",
+  "subj": "mat",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "5",
+   "4",
+   "6"
+  ],
+  "correct": 0,
+  "question": "Koliko je to ukupno?",
+  "explanation": "Dvije jagode i tri jagode su pet jagoda.",
+  "show": "🍓🍓 + 🍓🍓🍓"
+ },
+ {
+  "category": "s12",
+  "subj": "mat",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "2",
+   "3",
+   "7"
+  ],
+  "correct": 1,
+  "question": "Koliko je balona ostalo?",
+  "explanation": "Od pet balona odletjela su dva, pa su ostala tri.",
+  "show": "🎈🎈🎈🎈🎈 − 🎈🎈"
+ },
+ {
+  "category": "s12",
+  "subj": "mat",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "3",
+   "4",
+   "2"
+  ],
+  "correct": 2,
+  "question": "Što dolazi sljedeće?",
+  "explanation": "Niz ide 1, 2, 3 pa opet od početka.",
+  "show": "1 2 3 1 2 3 1 ❓"
+ },
+ {
+  "category": "s12",
+  "subj": "mat",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "🟦",
+   "🔺",
+   "🟢"
+  ],
+  "correct": 0,
+  "question": "Što dolazi sljedeće?",
+  "explanation": "Niz ide: trokut, trokut, kvadrat.",
+  "show": "🔺 🔺 🟦 🔺 🔺 🟦 🔺 🔺 ❓"
+ },
+ {
+  "category": "s12",
+  "subj": "pid",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "🍂",
+   "🌷",
+   "🏖️",
+   "⛄"
+  ],
+  "correct": 0,
+  "question": "Što pripada jeseni?",
+  "explanation": "U jesen lišće žuti i pada s drveća."
+ },
+ {
+  "category": "s12",
+  "subj": "pid",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "🟢",
+   "🟡",
+   "🔴"
+  ],
+  "correct": 2,
+  "question": "Koje svjetlo na semaforu znači stani?",
+  "explanation": "Na crveno svjetlo stojimo, a na zeleno smijemo krenuti."
+ },
+ {
+  "category": "s12",
+  "subj": "pid",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "☂️",
+   "🕶️",
+   "🩳",
+   "🏖️"
+  ],
+  "correct": 0,
+  "question": "Što trebaš kad pada kiša?",
+  "explanation": "Kišobran nas štiti od kiše."
+ },
+ {
+  "category": "s12",
+  "subj": "pid",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "jutro",
+   "noć",
+   "podne"
+  ],
+  "correct": 1,
+  "question": "Koji dio dana prikazuje sličica?",
+  "explanation": "Mjesec i zvijezde vidimo noću.",
+  "show": "🌙 ⭐"
+ },
+ {
+  "category": "s12",
+  "subj": "pid",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "🌊",
+   "🌳",
+   "🏜️",
+   "🏔️"
+  ],
+  "correct": 0,
+  "question": "Gdje živi riba?",
+  "explanation": "Ribe žive u vodi: u moru, rijekama i jezerima."
+ },
+ {
+  "category": "s12",
+  "subj": "pid",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "🍓",
+   "🥕",
+   "🍌",
+   "🍒"
+  ],
+  "correct": 1,
+  "question": "Što je povrće?",
+  "explanation": "Mrkva je povrće, a jagoda, banana i trešnja su voće."
+ },
+ {
+  "category": "s12",
+  "subj": "eng",
+  "tez": 2,
+  "type": "slike",
+  "answers": [
+   "🐶",
+   "🐱",
+   "🐮"
+  ],
+  "correct": 0,
+  "question": "Što je „dog”?",
+  "explanation": "Dog je pas."
+ },
+ {
+  "category": "s12",
+  "subj": "eng",
+  "tez": 2,
+  "type": "slike",
+  "answers": [
+   "⚽",
+   "🚗",
+   "📚"
+  ],
+  "correct": 0,
+  "question": "Što je „ball”?",
+  "explanation": "Ball je lopta."
+ },
+ {
+  "category": "s12",
+  "subj": "eng",
+  "tez": 2,
+  "type": "slike",
+  "answers": [
+   "🌳",
+   "🏠",
+   "🚌"
+  ],
+  "correct": 1,
+  "question": "Što je „house”?",
+  "explanation": "House je kuća."
+ },
+ {
+  "category": "s12",
+  "subj": "eng",
+  "tez": 2,
+  "type": "slike",
+  "answers": [
+   "🐟",
+   "🐦",
+   "🐝"
+  ],
+  "correct": 1,
+  "question": "Što je „bird”?",
+  "explanation": "Bird je ptica."
+ },
+ {
+  "category": "s12",
+  "subj": "hrv",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "Z",
+   "S",
+   "Ž"
+  ],
+  "correct": 0,
+  "question": "Kojim slovom počinje riječ za ovu sličicu?",
+  "explanation": "Zmija počinje slovom Z.",
+  "show": "🐍"
+ },
+ {
+  "category": "s12",
+  "subj": "hrv",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "S",
+   "Z",
+   "Š"
+  ],
+  "correct": 0,
+  "question": "Kojim slovom počinje riječ za ovu sličicu?",
+  "explanation": "Sova počinje slovom S.",
+  "show": "🦉"
+ },
+ {
+  "category": "s12",
+  "subj": "hrv",
+  "tez": 1,
+  "type": "slike",
+  "answers": [
+   "Č",
+   "Ć",
+   "C"
+  ],
+  "correct": 0,
+  "question": "Kojim slovom počinje riječ za ovu sličicu?",
+  "explanation": "Čarapa počinje slovom Č.",
+  "show": "🧦"
  }
 ]
