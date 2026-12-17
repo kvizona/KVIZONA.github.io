@@ -1,4 +1,4 @@
--- KVIZONA · SQL 63: školska serija za 5.–8. razred i slikovna pitanja za 1.–2. razred (18. 12. 2026.)
+-- KVIZONA · SQL 63: školska serija za 5.–8. razred i slikovna pitanja za 1.–2. razred (17. 12. 2026.)
 -- Novih 89 pitanja: 5.–6. r. 31, 7.–8. r. 40, 1.–2. r. 18 (sličice, brojanje, nizovi, engleski, prvo slovo).
 -- Izostavljeno pitanje „Koliko je 3/4 od 20?” (već postoji u Osnovnoj školi).
 -- Smije se pokrenuti i više puta. Zalijepi cijeli sadržaj u Supabase → SQL Editor → New query → Run.
