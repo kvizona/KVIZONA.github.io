@@ -5,7 +5,8 @@ const fs = require("fs"), path = require("path");
 const root = path.join(__dirname, "..");
 global.window = {};
 eval(fs.readFileSync(path.join(root, "js/kv-osnova.js"), "utf8"));
-const {matches, nearMiss} = window.KV;
+const {matches, nearMiss, setKnown} = window.KV;
+setKnown(JSON.parse(fs.readFileSync(path.join(root, "pitanja.json"), "utf8")));   // poznati pojmovi, kao u aplikaciji
 const P = JSON.parse(fs.readFileSync(path.join(__dirname, "upis-primjeri.json"), "utf8"));
 let bad = 0;
 const chk = (name, list, fn, want) => list.forEach(([v, acc, cat]) => {

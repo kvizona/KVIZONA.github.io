@@ -28,6 +28,7 @@ window.KV.app = {POOL, start, show, progLine, badge: (...a) => badge(...a), get 
 function usePool(rows){
   Object.keys(POOL).forEach(k => delete POOL[k]);
   rows.filter(valid).forEach(q=>(POOL[q.category] ||= []).push(q));
+  window.KV.setKnown(rows);   // poznati pojmovi za provjeru upisa (isti popis kao known_answers u SQL-u 66)
   REV_INDEX = null; buildMenu(); drawMaturaBtn(); if(window.KV.osnovna) window.KV.osnovna.draw(); drawReviewBtn(); drawDaily(); drawStreak(); drawBadgeBtn(); drawRecent();
   if($("catSearch").value.trim()) filterCats();
 }

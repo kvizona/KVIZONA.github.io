@@ -354,9 +354,11 @@ def test_upis_blazi_i_engleski(page):
     r = page.evaluate("""() => [KV.matches('jelacica', ['Trg bana Jelačića'], 'povijest'),
                                 KV.matches('koreja', ['Južna Koreja'], 'geografija'),
                                 KV.matches('zeusa', ['Zeus'], 'mitologija'),
-                                KV.matches('dogs', ['dog'], 'zivotinje'),
-                                KV.matches('dogs', ['dog'], 'engleski')]""")
-    assert r == [True, False, True, True, False]   # engleski ostaje na staroj, strožoj provjeri
+                                KV.matches('blue whale', ['The blue whale'], 'zivotinje'),
+                                KV.matches('blue whale', ['The blue whale'], 'engleski'),
+                                KV.matches('Austrija', ['Australija'], 'geografija'),
+                                KV.matches('Iran', ['Irak'], 'geografija')]""")
+    assert r == [True, False, True, True, False, False, False]   # engleski ostaje na staroj, strožoj provjeri
 
 
 def test_karta(page):

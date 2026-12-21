@@ -127,14 +127,34 @@ function lev(a, b, cap){
   }
   return Math.min(d[a.length][b.length], cap + 1);
 }
-// Padeži: riječi se smiju razlikovati u zadnja 1–2 slova (Jelačić/Jelačića, Zeus/Zeusa, Pelješac/Pelješca).
+// Padeži: riječ od 5+ slova smije dobiti ili promijeniti padežni nastavak (Jelačić/Jelačića, Marija/Marije),
+// ali se ne smije promijeniti zadnji suglasnik (Irak ≠ Iran).
+const ENDS = new Set(["", "a", "e", "i", "u", "om", "em", "ima", "ama", "ovi", "evi"]);
 function stemEq(a, b){
   if(a === b) return true;
+  if(Math.min(a.length, b.length) < 5) return false;
   let p = 0; while(p < a.length && p < b.length && a[p] === b[p]) p++;
-  const ta = a.length - p, tb = b.length - p;
-  if(ta > 2 || tb > 2) return false;
-  return ta === 0 || tb === 0 ? p >= 3 : p >= 5;
+  for(; p >= 4; p--) if(ENDS.has(a.slice(p)) && ENDS.has(b.slice(p))) return true;
+  return false;
 }
+// Poznati pojmovi: svi odgovori iz baze (i ponuđeni), normalizirani. Upis koji je točno neki drugi poznati pojam
+// (Austrija za Australiju, Iran za Irak) ne priznaje se, osim ako je dio ovog odgovora (Jelačić za Trg bana Jelačića)
+// ili su oba oblika prihvaćena u istom pitanju (Zeus i Zeusa su isti pojam).
+let KNOWN = new Map();
+function knownFrom(questions){
+  const k = new Map();
+  const ok = a => typeof a === "string" && !/\d/.test(a) && !a.startsWith("~") && norm(a);
+  const group = (list, together) => {
+    const ns = [...new Set((Array.isArray(list) ? list : []).filter(ok).map(norm))];
+    ns.forEach(a => { const s = k.get(a) || new Set(); s.add(a); if(together) ns.forEach(b => s.add(b)); k.set(a, s); });
+  };
+  (questions || []).forEach(q => { if(!q) return;
+    group(q.answers, ["upis","veza","tragovi","asocijacija"].includes(q.type));   // ponuđeni odgovori su različiti pojmovi
+    (Array.isArray(q.cols) ? q.cols : []).forEach(c => c && group(c.answers, true)); });
+  return k;
+}
+function setKnown(questions){ KNOWN = knownFrom(questions); }
+const contained = (x, y) => { const Y = words(y); return words(x).every(w => Y.some(v => stemEq(w, v))); };
 function wordEq(x, y, extra){
   if(stemEq(x, y)) return true;
   if(/\d/.test(x) || /\d/.test(y)) return false;
@@ -152,6 +172,7 @@ function soft(input, raw, extra){
   if(!x || !y) return false;
   if(x === y) return !extra;
   if(x.replace(/ /g, "").length < 3) return false;              // upis kraći od 3 slova priznaje se samo kad je potpuno isti
+  if(KNOWN.has(x) && !KNOWN.get(x).has(y) && !contained(x, y)) return false;   // drugi poznati pojam (Austrija ≠ Australija)
   if(x.replace(/ /g, "") === y.replace(/ /g, "")) return !extra; // razmaci ne smetaju
   const X = words(x), Y = words(y), used = new Array(Y.length).fill(false);
   for(const w of X){
@@ -186,5 +207,5 @@ function nearMiss(input, accepted, cat){
 function el(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text!=null) e.textContent = text; return e; }
 // hrvatski oblik uz broj: 1 partiju, 2 partije, 5 partija (11–14 uvijek treći oblik)
 const hrN = (n, one, few, many) => { const t = n % 100, u = n % 10; return t >= 11 && t <= 14 ? many : u === 1 ? one : u >= 2 && u <= 4 ? few : many; };
-window.KV = Object.assign(window.KV || {}, {shuffle, spojiOrder, seeded, ymd, today, yesterday, pretty, store, isStr, strs, valid, validFlag, norm, normMath, dist, matches, nearMiss, el, hrN});
+window.KV = Object.assign(window.KV || {}, {shuffle, spojiOrder, seeded, ymd, today, yesterday, pretty, store, isStr, strs, valid, validFlag, norm, normMath, dist, matches, nearMiss, knownFrom, setKnown, el, hrN});
 })();

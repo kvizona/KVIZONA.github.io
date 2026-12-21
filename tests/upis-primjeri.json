@@ -1,5 +1,5 @@
 {
- "opis": "Primjeri za blažu provjeru upisa. Iste primjere provjeravaju aplikacija (node tests/provjera-upisa.js) i server (tests/test_server.py), pa se ponašanje mora slagati. [upis, prihvaćeni odgovori, kategorija, očekivano]",
+ "opis": "Primjeri za blažu provjeru upisa (SQL 65 i 66). Poznati pojmovi uzimaju se iz pitanja.json, kao u aplikaciji i u bazi. Iste primjere provjeravaju aplikacija (node tests/provjera-upisa.js) i server (tests/test_server.py), pa se ponašanje mora slagati. [upis, prihvaćeni odgovori, kategorija, očekivano]",
  "prolazi": [
   ["bana jelacica", ["Trg bana Jelačića"], null],
   ["jelacica", ["Trg bana Jelačića"], null],
@@ -21,7 +21,10 @@
   ["Jelacicc", ["Trg bana Jelačića"], null],
   ["1914", ["1914."], null],
   ["-8", ["−8"], null],
-  ["2,5", ["~2.49"], null]
+  ["2,5", ["~2.49"], null],
+  ["marije", ["Marija"], null],
+  ["jelacicem", ["Josip Jelačić"], null],
+  ["tesla", ["Nikola Tesla"], null]
  ],
  "pada": [
   ["koreja", ["Južna Koreja"], null],
@@ -38,7 +41,14 @@
   ["tesla edison", ["Nikola Tesla"], null],
   ["kow", ["cow"], "engleski"],
   ["dot", ["dog"], "engleski"],
-  ["8", ["−8"], null]
+  ["8", ["−8"], null],
+  ["Austrija", ["Australija"], null],
+  ["Australija", ["Austrija"], null],
+  ["Iran", ["Irak"], null],
+  ["kalcij", ["kalij"], null],
+  ["Mario", ["Marija"], null],
+  ["Slovenija", ["Slovačka"], null],
+  ["Zadar", ["Zagreb"], null]
  ],
  "skoro": [
   ["Zgrbbb", ["Zagreb"], null],
