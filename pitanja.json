@@ -328,17 +328,6 @@
  },
  {
   "category": "znanost",
-  "question": "Koliko iznosi brzina svjetlosti u vakuumu?",
-  "answers": [
-   "Oko 3 000 km/s",
-   "Oko 30 000 km/s",
-   "Oko 300 000 km/s"
-  ],
-  "correct": 2,
-  "explanation": "To je oko 299 792 km/s."
- },
- {
-  "category": "znanost",
   "question": "Koja se stanična organela naziva „elektranom stanice”?",
   "answers": [
    "Mitohondrij",
@@ -347,16 +336,6 @@
   ],
   "correct": 0,
   "explanation": "U njemu nastaje većina stanične energije."
- },
- {
-  "question": "Tko je formulirao zakon gravitacije?",
-  "answers": [
-   "Isaac Newton",
-   "Newton"
-  ],
-  "explanation": "Zakon je objavljen 1687.",
-  "type": "upis",
-  "category": "znanost"
  },
  {
   "category": "znanost",
@@ -390,17 +369,6 @@
   ],
   "correct": 1,
   "explanation": "Dušika ima oko 78 %."
- },
- {
-  "category": "znanost",
-  "question": "Što se mjeri Richterovom ljestvicom?",
-  "answers": [
-   "Jačina vjetra",
-   "Magnituda potresa",
-   "Temperatura"
-  ],
-  "correct": 1,
-  "explanation": "Razvijena je 1935."
  },
  {
   "category": "znanost",
@@ -1758,12 +1726,12 @@
  {
   "category": "znanost",
   "type": "upis",
-  "question": "Koliko planeta ima Sunčev sustav?",
   "answers": [
    "8",
    "osam"
   ],
-  "explanation": "Od 2006. Pluton se smatra patuljastim planetom."
+  "question": "Koliko planeta ima Sunčev sustav?",
+  "explanation": "Pluton se više ne ubraja u planete, nego u patuljaste planete."
  },
  {
   "category": "znanost",
@@ -7194,18 +7162,6 @@
  },
  {
   "category": "znanost",
-  "question": "Ova je znanstvenica jedina osoba koja je dobila Nobelovu nagradu u dvjema različitim prirodnim znanostima, fizici i kemiji. Tko je to?",
-  "answers": [
-   "Marie Curie",
-   "Lise Meitner",
-   "Dorothy Hodgkin"
-  ],
-  "correct": 0,
-  "explanation": "Otkrila je polonij i radij.",
-  "label": "📜 Pitanje s pričom"
- },
- {
-  "category": "znanost",
   "type": "upis",
   "question": "Koji je kemijski simbol vodika?",
   "answers": [
@@ -7370,13 +7326,6 @@
  {
   "category": "znanost",
   "type": "istina",
-  "question": "U svemiru se ne čuje zvuk.",
-  "correct": true,
-  "explanation": "Točno. Zvuku je potrebna tvar kroz koju putuje."
- },
- {
-  "category": "znanost",
-  "type": "istina",
   "question": "Hobotnice imaju plavu krv.",
   "correct": true,
   "explanation": "Točno. Kisik im prenosi bakar umjesto željeza."
@@ -7391,7 +7340,6 @@
  {
   "category": "znanost",
   "type": "uljez",
-  "question": "Što od ovoga nije planet?",
   "answers": [
    "Mars",
    "Venera",
@@ -7399,7 +7347,8 @@
    "Pluton"
   ],
   "correct": 3,
-  "explanation": "Pluton je od 2006. patuljasti planet."
+  "question": "Što od ovoga nije planet?",
+  "explanation": "Pluton je danas svrstan među patuljaste planete."
  },
  {
   "category": "znanost",
@@ -35457,18 +35406,6 @@
  },
  {
   "category": "znanost",
-  "question": "Koliko otprilike posto Zemljine atmosfere čini dušik?",
-  "answers": [
-   "78 %",
-   "21 %",
-   "50 %"
-  ],
-  "correct": 0,
-  "explanation": "Kisik čini oko 21 %.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "znanost",
   "question": "Koji su znanstvenici 1953. objavili model dvostruke uzvojnice DNK-a?",
   "answers": [
    "Watson i Crick",
@@ -35657,13 +35594,13 @@
  {
   "category": "znanost",
   "type": "upis",
-  "question": "Kako se zove čestica koja daje masu drugim česticama, otkrivena 2012.?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Higgsov bozon",
    "Higgs"
   ],
-  "explanation": "Mediji su je prozvali „Božja čestica”.",
-  "label": "🧠 Teže pitanje"
+  "question": "Kako se zove čestica koja daje masu drugim česticama, a postojanje joj je potvrđeno u CERN-u?",
+  "explanation": "Mediji su je prozvali „Božja čestica”."
  },
  {
   "category": "znanost",
@@ -43860,21 +43797,6 @@
   "unit": "km",
   "step": 1000,
   "explanation": "Prosječna udaljenost je 384.400 km."
- },
- {
-  "category": "znanost",
-  "type": "vise",
-  "question": "Što ima veću gustoću: led ili tekuća voda?",
-  "answers": [
-   "led",
-   "tekuća voda"
-  ],
-  "correct": 1,
-  "vals": [
-   "oko 0,92 g/cm³",
-   "oko 1,00 g/cm³"
-  ],
-  "explanation": "Zato led pluta na vodi."
  },
  {
   "category": "znanost",
@@ -63219,14 +63141,6 @@
  {
   "category": "znanost",
   "type": "istina",
-  "question": "Dijamant i grafit građeni su od istog elementa.",
-  "correct": true,
-  "explanation": "Oba su čisti ugljik, samo različito složen.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "znanost",
-  "type": "istina",
   "question": "Staklo je zapravo tekućina koja vrlo sporo teče.",
   "correct": false,
   "explanation": "Staklo je amorfna krutina; stara okna su deblja na dnu zbog načina izrade.",
@@ -82200,12 +82114,12 @@
  {
   "category": "znanost",
   "type": "upis",
-  "question": "Koja se fizikalna konstanta, oko 300 000 km/s, označava slovom c?",
   "answers": [
    "brzina svjetlosti",
    "svjetlosna brzina"
   ],
-  "explanation": "Svjetlost od Sunca do Zemlje putuje oko 8 minuta."
+  "question": "Koja se fizikalna konstanta, oko 300 000 km/s, označava slovom c?",
+  "explanation": "Ništa ne može putovati brže od svjetlosti u vakuumu."
  },
  {
   "category": "hrvatska",
@@ -96086,13 +96000,13 @@
  },
  {
   "category": "znanost",
-  "question": "Što je fosil?",
   "answers": [
    "Okamenjeni ostatak ili trag živog bića",
-   "Vrsta kristala",
-   "Komad meteorita"
+   "Kristal nastao hlađenjem lave",
+   "Komad stijene pao iz svemira"
   ],
   "correct": 0,
+  "question": "Što je fosil?",
   "explanation": "Fosili mogu biti kosti, ljušture, otisci lišća ili tragovi stopala."
  },
  {
@@ -96767,15 +96681,15 @@
  },
  {
   "category": "znanost",
-  "question": "Što opisuje Boyleov zakon?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Vezu napona i jakosti struje",
-   "Vezu tlaka i obujma plina pri stalnoj temperaturi",
+   "Vezu tlaka i obujma plina",
    "Vezu sile i ubrzanja"
   ],
   "correct": 1,
-  "explanation": "Ako se obujam plina prepolovi, tlak mu se udvostruči.",
-  "label": "🧠 Teže pitanje"
+  "question": "Što opisuje Boyleov zakon?",
+  "explanation": "Pri stalnoj temperaturi: ako se obujam plina prepolovi, tlak mu se udvostruči."
  },
  {
   "category": "znanost",
@@ -100827,19 +100741,7 @@
   ],
   "correct": 0,
   "question": "Kako se zove pojava da se bakrena žica pri zagrijavanju produlji?",
-  "explanation": "Povećana toplinska energija pojačava prosječno titranje atoma i povećava njihovu srednju udaljenost."
- },
- {
-  "category": "znanost",
-  "label": "🧠 Teže pitanje",
-  "answers": [
-   "proton",
-   "neutron",
-   "elektron"
-  ],
-  "correct": 0,
-  "question": "Koja čestica u jezgri određuje o kojem je kemijskom elementu riječ?",
-  "explanation": "Atomski broj jednak je broju protona u jezgri i definira element."
+  "explanation": "Zagrijani atomi jače titraju i razmiču se. Zato željezničke tračnice imaju male razmake na spojevima."
  },
  {
   "category": "znanost",
@@ -100851,7 +100753,7 @@
   ],
   "correct": 0,
   "question": "Kako povišenje temperature obično utječe na brzinu kemijske reakcije?",
-  "explanation": "Više čestica prelazi energijsku barijeru aktivacije, pa raste broj učinkovitih sudara."
+  "explanation": "Čestice se pri višoj temperaturi brže gibaju i češće sudaraju dovoljno snažno da reagiraju. Zato se hrana u hladnjaku sporije kvari."
  },
  {
   "category": "znanost",
@@ -100959,7 +100861,7 @@
   ],
   "correct": 0,
   "question": "Što pokazuje pH vrijednost otopine?",
-  "explanation": "pH je povezan s koncentracijom, preciznije aktivnošću, H₃O⁺ iona u otopini."
+  "explanation": "pH 7 je neutralan; manje od 7 znači kiselo, a više od 7 lužnato."
  },
  {
   "category": "znanost",
@@ -101025,18 +100927,6 @@
   "category": "znanost",
   "label": "🧠 Teže pitanje",
   "answers": [
-   "neon",
-   "argon",
-   "helij"
-  ],
-  "correct": 0,
-  "question": "Koji plin u svjetlećim natpisima svijetli crvenonarančasto?",
-  "explanation": "Pobuđeni atomi neona otpuštaju svjetlost točno određenih valnih duljina, pa svijetle crvenonarančasto. Drugi plinovi daju druge boje."
- },
- {
-  "category": "znanost",
-  "label": "🧠 Teže pitanje",
-  "answers": [
    "4 Ω",
    "1 Ω",
    "2 Ω"
@@ -101056,18 +100946,6 @@
   "correct": 0,
   "question": "Kojim se postupkom od vina ili komine dobiva rakija?",
   "explanation": "Alkohol ima niže vrelište od vode, pa prvi isparava, a para se zatim hladi i kondenzira."
- },
- {
-  "category": "znanost",
-  "label": "🧠 Teže pitanje",
-  "answers": [
-   "mitohondrij",
-   "ribosom",
-   "kloroplast"
-  ],
-  "correct": 0,
-  "question": "Koji se organel naziva energetskim središtem stanice?",
-  "explanation": "U mitohondrijima se energija hranjivih tvari pretvara u ATP, neposredno upotrebljiv oblik energije."
  },
  {
   "category": "znanost",
@@ -101145,18 +101023,6 @@
   "category": "znanost",
   "label": "🧠 Teže pitanje",
   "answers": [
-   "fotosinteza",
-   "stanično disanje",
-   "transpiracija"
-  ],
-  "correct": 0,
-  "question": "Kako se zove proces kojim biljke od ugljikova dioksida i vode stvaraju šećer?",
-  "explanation": "Svjetlosna energija pokreće reakcije kojima biljke stvaraju šećere i oslobađaju kisik."
- },
- {
-  "category": "znanost",
-  "label": "🧠 Teže pitanje",
-  "answers": [
    "znojenjem",
    "ježenjem",
    "drhtanjem"
@@ -101199,7 +101065,7 @@
   ],
   "correct": 0,
   "question": "Kako se zove zajednica mikroorganizama u našim crijevima?",
-  "explanation": "Mikroorganizmi u crijevima razgrađuju neke tvari i stvaraju metabolite koji djeluju na domaćina."
+  "explanation": "Crijevne bakterije pomažu u razgradnji hrane, stvaraju neke vitamine i sudjeluju u obrani od bolesti."
  },
  {
   "category": "znanost",
@@ -101211,7 +101077,7 @@
   ],
   "correct": 0,
   "question": "Što se obično dogodi s brojem vukova kad naglo opadne broj jelena?",
-  "explanation": "Predatori ovise o plijenu kao izvoru energije, pa promjena na nižoj trofičkoj razini utječe na njih."
+  "explanation": "Vukovi se hrane jelenima, pa kad ponestane plijena, preživi manje mladunaca."
  },
  {
   "category": "znanost",
@@ -101271,7 +101137,7 @@
   ],
   "correct": 0,
   "question": "Prema teoriji prirodne selekcije, koji jedinci ostavljaju najviše potomaka?",
-  "explanation": "Nositelji određenih nasljednih varijanti prosječno ostavljaju više potomaka u danom okolišu."
+  "explanation": "Jedinke s osobinama koje im pomažu preživjeti češće dožive odraslu dob i te osobine prenesu potomcima."
  },
  {
   "category": "znanost",
@@ -101320,18 +101186,6 @@
   "correct": 0,
   "question": "Koji proces objašnjava širenje bakterija otpornih na antibiotike?",
   "explanation": "Antibiotik stvara selekcijski pritisak, ali ne usmjerava bakterije da namjerno razviju otpornost."
- },
- {
-  "category": "znanost",
-  "label": "🧠 Teže pitanje",
-  "answers": [
-   "štitnjača",
-   "gušterača",
-   "hipofiza"
-  ],
-  "correct": 0,
-  "question": "Koja žlijezda za svoje hormone treba jod iz hrane?",
-  "explanation": "Hormoni T₃ i T₄ sadrže jod i reguliraju brojne metaboličke procese."
  },
  {
   "category": "znanost",
@@ -101415,7 +101269,7 @@
   ],
   "correct": 0,
   "question": "Kako se zove unesena vrsta koja se nekontrolirano širi i potiskuje domaće vrste?",
-  "explanation": "Invazivne vrste mogu nadmašiti lokalne vrste u natjecanju ili unijeti nove pritiske."
+  "explanation": "Primjer u Jadranu je zelena alga Caulerpa, koja prekriva morsko dno i potiskuje domaće vrste."
  },
  {
   "category": "povijest",
@@ -102063,7 +101917,7 @@
   ],
   "correct": 0,
   "question": "Cijena se poveća za 20 %, a zatim smanji za 20 %. Kolika je ukupna promjena?",
-  "explanation": "Za početnih 100, povećanje daje 120, a smanjenje od 20% od 120 daje 96."
+  "explanation": "Za početnih 100, povećanje daje 120, a smanjenje od 20 % od 120 daje 96."
  },
  {
   "category": "znanost",
