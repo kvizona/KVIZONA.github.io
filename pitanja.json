@@ -199,17 +199,6 @@
   "category": "umjetnost"
  },
  {
-  "category": "umjetnost",
-  "type": "upis",
-  "question": "Koji je talijanski umjetnik oslikao strop Sikstinske kapele?",
-  "answers": [
-   "Michelangelo",
-   "Michelangelo Buonarroti",
-   "Mikelanđelo"
-  ],
-  "explanation": "Radio je od 1508. do 1512."
- },
- {
   "category": "sport",
   "type": "upis",
   "question": "Koja je država osvojila najviše svjetskih prvenstava u nogometu?",
@@ -1316,17 +1305,6 @@
   "explanation": "Drava se nedaleko od Osijeka ulijeva u Dunav."
  },
  {
-  "question": "Tko je naslikao „Zvjezdanu noć”?",
-  "answers": [
-   "Vincent van Gogh",
-   "Gogh",
-   "van Gogh"
-  ],
-  "explanation": "Naslikao ju je 1889. u Saint-Rémyju.",
-  "type": "upis",
-  "category": "umjetnost"
- },
- {
   "question": "Tko je autor skulpture „Mislilac”?",
   "answers": [
    "Auguste Rodin",
@@ -1505,17 +1483,6 @@
    "Lav Nikolajevič Tolstoj"
   ],
   "explanation": "Roman je objavljivan od 1865. do 1869."
- },
- {
-  "category": "umjetnost",
-  "type": "upis",
-  "question": "Tko je naslikao „Posljednju večeru”?",
-  "answers": [
-   "Leonardo da Vinci",
-   "da Vinci",
-   "Leonardo"
-  ],
-  "explanation": "Freska se nalazi u Milanu."
  },
  {
   "category": "umjetnost",
@@ -4920,28 +4887,6 @@
  },
  {
   "category": "umjetnost",
-  "question": "Tko je naslikao „Poljubac” sa zlatnim listićima?",
-  "answers": [
-   "Gustav Klimt",
-   "Egon Schiele",
-   "Alfons Mucha"
-  ],
-  "correct": 0,
-  "explanation": "Slika se čuva u Beču."
- },
- {
-  "category": "umjetnost",
-  "question": "Tko je naslikao seriju slika „Lopoči”?",
-  "answers": [
-   "Claude Monet",
-   "Édouard Manet",
-   "Pierre-Auguste Renoir"
-  ],
-  "correct": 0,
-  "explanation": "Slikao je lopoče u svom vrtu u Givernyju."
- },
- {
-  "category": "umjetnost",
   "question": "Tko je naslikao „Američku gotiku”?",
   "answers": [
    "Grant Wood",
@@ -5118,18 +5063,6 @@
  },
  {
   "category": "umjetnost",
-  "question": "Ovaj je slikar za života prodao vrlo malo slika, a danas su njegovi Suncokreti među najskupljim slikama na svijetu. Tko je to?",
-  "answers": [
-   "Vincent van Gogh",
-   "Paul Gauguin",
-   "Paul Cézanne"
-  ],
-  "correct": 0,
-  "explanation": "Naslikao je nekoliko verzija Suncokreta.",
-  "label": "📜 Pitanje s pričom"
- },
- {
-  "category": "umjetnost",
   "question": "Ovaj je skladatelj s pet godina počeo skladati, a do smrti s 35 godina napisao je više od 600 djela. Tko je to?",
   "answers": [
    "W. A. Mozart",
@@ -5138,30 +5071,6 @@
   ],
   "correct": 0,
   "explanation": "Umro je 1791. u Beču.",
-  "label": "📜 Pitanje s pričom"
- },
- {
-  "category": "umjetnost",
-  "question": "Kip Davida, visok više od pet metara, isklesan je iz bloka mramora koji su drugi kipari godinama izbjegavali. Tko ga je isklesao?",
-  "answers": [
-   "Michelangelo",
-   "Donatello",
-   "Bernini"
-  ],
-  "correct": 0,
-  "explanation": "Kip je dovršen 1504. i nalazi se u Firenci.",
-  "label": "📜 Pitanje s pričom"
- },
- {
-  "category": "umjetnost",
-  "question": "Ova je slika 1911. ukradena iz Louvrea i vraćena tek nakon dvije godine, a tek tada je postala svjetski slavna. Koja je to slika?",
-  "answers": [
-   "Mona Lisa",
-   "Guernica",
-   "Krik"
-  ],
-  "correct": 0,
-  "explanation": "Ukrao ju je talijanski radnik Vincenzo Peruggia.",
   "label": "📜 Pitanje s pričom"
  },
  {
@@ -5335,8 +5244,8 @@
  {
   "category": "umjetnost",
   "type": "istina",
-  "question": "Gundulićev „Osman” ostao je nedovršen.",
   "correct": true,
+  "question": "Ep „Osman” ostao je nedovršen.",
   "explanation": "Točno. Nedostaju 14. i 15. pjevanje."
  },
  {
@@ -34385,15 +34294,15 @@
  },
  {
   "category": "umjetnost",
-  "question": "U kojem je muzeju „Djevojka s bisernom naušnicom”?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Mauritshuisu u Haagu",
    "Rijksmuseumu",
    "Uffizijima"
   ],
   "correct": 0,
-  "explanation": "Naslikao ju je Johannes Vermeer.",
-  "label": "🧠 Teže pitanje"
+  "question": "U kojem je muzeju „Djevojka s bisernom naušnicom”?",
+  "explanation": "Slika je nastala oko 1665. u Delftu."
  },
  {
   "category": "umjetnost",
@@ -34646,18 +34555,6 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "umjetnost",
-  "question": "Koji je hrvatski slikar naslikao zastor „Hrvatski narodni preporod” u zagrebačkom HNK?",
-  "answers": [
-   "Vlaho Bukovac",
-   "Celestin Medović",
-   "Oton Iveković"
-  ],
-  "correct": 0,
-  "explanation": "Zastor je nastao 1895.",
-  "label": "🧠 Teže pitanje"
- },
- {
   "question": "Tko je naslikao „Atensku školu” u Vatikanu?",
   "answers": [
    "Rafael",
@@ -34671,15 +34568,15 @@
  },
  {
   "category": "umjetnost",
-  "question": "Kako se zove Caravaggiova tehnika oštrog kontrasta svjetla i tame?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Tenebrizam",
    "Sfumato",
    "Impasto"
   ],
   "correct": 0,
-  "explanation": "Sfumato je Leonardova tehnika mekih prijelaza.",
-  "label": "🧠 Teže pitanje"
+  "question": "Kako se zove Caravaggiova tehnika oštrog kontrasta svjetla i tame?",
+  "explanation": "Caravaggio je likove izvlačio iz gotovo crne pozadine snažnim snopom svjetla."
  },
  {
   "category": "umjetnost",
@@ -34816,17 +34713,6 @@
  {
   "category": "umjetnost",
   "type": "upis",
-  "question": "Koji je španjolski umjetnik naslikao „Guernicu”?",
-  "answers": [
-   "Picasso",
-   "Pablo Picasso"
-  ],
-  "explanation": "Slika prikazuje bombardiranje baskijskog grada 1937.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "umjetnost",
-  "type": "upis",
   "question": "Koji je arhitekt projektirao Sagradu Famíliju?",
   "answers": [
    "Gaudí",
@@ -34857,19 +34743,19 @@
  {
   "category": "umjetnost",
   "type": "tragovi",
-  "question": "Tko sam ja?",
   "clues": [
    "Rođen sam u Málagi.",
    "Imao sam plavo i ružičasto razdoblje.",
    "Naslikao sam Gospođice iz Avignona.",
-   "S Braqueom sam utemeljio kubizam.",
+   "Jedan sam od utemeljitelja kubizma.",
    "Naslikao sam Guernicu."
   ],
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Picasso",
    "Pablo Picasso"
   ],
-  "label": "🧠 Teže pitanje",
+  "question": "Tko sam ja?",
   "explanation": "Naslikao je i „Guernicu” (1937.)."
  },
  {
@@ -43549,13 +43435,13 @@
  },
  {
   "category": "umjetnost",
-  "type": "procjena",
-  "question": "Koliko je visok Michelangelov David, bez postolja?",
-  "min": 2,
   "max": 10,
-  "answer": 5.17,
-  "unit": "m",
+  "min": 2,
   "step": 0.01,
+  "type": "procjena",
+  "unit": "m",
+  "answer": 5.17,
+  "question": "Koliko je visok mramorni David iz 1504. u Firenci, bez postolja?",
   "explanation": "Visok je 5,17 m."
  },
  {
@@ -62565,7 +62451,7 @@
  {
   "category": "umjetnost",
   "type": "uljez",
-  "question": "Koje djelo nije Michelangelovo?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "David",
    "Mojsije",
@@ -62573,8 +62459,8 @@
    "Mislilac"
   ],
   "correct": 3,
-  "explanation": "Mislilac je Rodinovo djelo.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koje djelo nije Michelangelovo?",
+  "explanation": "Mislilac je nastao krajem 19. stoljeća, više od tri stoljeća nakon Michelangelove smrti."
  },
  {
   "category": "umjetnost",
@@ -81822,12 +81708,12 @@
  {
   "category": "umjetnost",
   "type": "upis",
-  "question": "Koji je francuski impresionist slikao lopoče u svom vrtu u Givernyju?",
   "answers": [
    "Monet",
    "Claude Monet"
   ],
-  "explanation": "Po njegovoj slici „Impresija, izlazak sunca” nazvan je cijeli impresionizam."
+  "question": "Koji je francuski impresionist slikao lopoče u svom vrtu u Givernyju?",
+  "explanation": "Njegova kuća i vrt u Givernyju danas su muzej."
  },
  {
   "category": "umjetnost",
@@ -81837,16 +81723,6 @@
    "kubizam"
   ],
   "explanation": "Kubizam je nastao u Parizu oko 1907."
- },
- {
-  "category": "umjetnost",
-  "type": "upis",
-  "question": "Koji je francuski kipar napravio „Mislioca”?",
-  "answers": [
-   "Rodin",
-   "Auguste Rodin"
-  ],
-  "explanation": "Kip je izvorno zamišljen kao Dante na vrhu „Vrata pakla”."
  },
  {
   "category": "umjetnost",
@@ -103249,7 +103125,7 @@
   ],
   "correct": 0,
   "question": "Kako se zove stilsko sredstvo kad se kaže suprotno od onoga što se misli?",
-  "explanation": "Ironija često nastaje kada se izrečeno razlikuje od onoga što kontekst sugerira."
+  "explanation": "Primjer: „Baš lijepo vrijeme!”, rečeno usred pljuska."
  },
  {
   "category": "povezano",
@@ -103273,7 +103149,7 @@
   ],
   "correct": 0,
   "question": "Kako se zove istodobno vođenje više samostalnih melodija?",
-  "explanation": "Glazbene linije zvuče zajedno, ali svaka zadržava vlastiti melodijski identitet."
+  "explanation": "Majstor kontrapunkta bio je Johann Sebastian Bach, osobito u fugama."
  },
  {
   "category": "povezano",
@@ -103321,7 +103197,7 @@
   ],
   "correct": 0,
   "question": "Kako se zove napet, nesuzvučan spoj tonova u glazbi?",
-  "explanation": "Harmonijska napetost oblikuje očekivanje, smjer i emocionalni učinak skladbe."
+  "explanation": "Disonanca stvara napetost koju uho želi razriješiti u suzvučje, konsonancu."
  },
  {
   "category": "povezano",
@@ -103345,7 +103221,7 @@
   ],
   "correct": 0,
   "question": "Koji je slikar naslikao neke od prvih apstraktnih slika?",
-  "explanation": "Vizualni odnosi mogu izazvati doživljaj ili ideju bez doslovnog prikaza stvarnosti."
+  "explanation": "Kandinski je oko 1910. počeo slikati slike koje ne prikazuju ništa iz stvarnosti, nego samo boje i oblike."
  },
  {
   "category": "povezano",
@@ -103393,7 +103269,7 @@
   ],
   "correct": 0,
   "question": "Kako se zove prazan prostor oko glavnog motiva na slici?",
-  "explanation": "Odsutnost elemenata može stvoriti ravnotežu i jasniju vizualnu hijerarhiju."
+  "explanation": "Poznat je primjer Rubinove vaze, u kojoj se u praznom prostoru oko vaze vide dva lica."
  },
  {
   "category": "umjetnost",
@@ -103429,7 +103305,7 @@
   ],
   "correct": 0,
   "question": "Kako se zove spajanje snimljenih kadrova u film?",
-  "explanation": "Spajanje kadrova može stvoriti uzročne veze ili emocionalne učinke koje pojedinačni kadar nema."
+  "explanation": "Redoslijedom i trajanjem kadrova montaža određuje ritam filma, pa ista snimka može djelovati napeto ili smiješno."
  },
  {
   "category": "umjetnost",
@@ -103441,7 +103317,7 @@
   ],
   "correct": 0,
   "question": "Kako je Aristotel nazvao pročišćenje koje gledatelj doživi uz tragediju?",
-  "explanation": "Aristotelovo tumačenje tragedije povezuje strah i sažaljenje s emocionalnim učinkom na gledatelja."
+  "explanation": "Gledajući tuđu nesreću na pozornici, gledatelj proživi strah i sažaljenje i oslobodi ih se."
  },
  {
   "category": "umjetnost",
