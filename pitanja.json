@@ -54,17 +54,6 @@
   "explanation": "Povelja UN-a stupila je na snagu 1945."
  },
  {
-  "category": "povijest",
-  "question": "Čija je grobnica otkrivena 1922. u Dolini kraljeva?",
-  "answers": [
-   "Ramzesa II.",
-   "Keopsa",
-   "Tutankamona"
-  ],
-  "correct": 2,
-  "explanation": "Otkrio ju je Howard Carter."
- },
- {
   "question": "Tko je autor djela „Vladar”?",
   "answers": [
    "Niccolò Machiavelli",
@@ -76,13 +65,13 @@
  },
  {
   "category": "povijest",
-  "question": "Što je bio Marshallov plan?",
   "answers": [
-   "Vojni savez",
-   "Američka gospodarska pomoć europskim državama",
-   "Sovjetski plan industrijalizacije"
+   "Vojni savez zapadnih država",
+   "Američka gospodarska pomoć Europi",
+   "Sovjetski plan obnove istočne Europe"
   ],
   "correct": 1,
+  "question": "Što je bio Marshallov plan?",
   "explanation": "Pomoć je išla za obnovu Europe nakon Drugog svjetskog rata."
  },
  {
@@ -3495,15 +3484,15 @@
  {
   "category": "povijest",
   "type": "uljez",
-  "question": "Koji izum nije iz 19. stoljeća?",
   "answers": [
    "Telefon",
    "Žarulja",
    "Fonograf",
-   "Tiskarski stroj s pomičnim slovima"
+   "Teleskop"
   ],
   "correct": 3,
-  "explanation": "Gutenbergov stroj potječe iz 15. stoljeća."
+  "question": "Koji izum nije iz 19. stoljeća?",
+  "explanation": "Teleskop je izumljen početkom 17. stoljeća."
  },
  {
   "category": "povijest",
@@ -33608,19 +33597,6 @@
   "correct": 0,
   "explanation": "Ustanak je trajao od 73. do 71. pr. Kr.",
   "label": "🧠 Teže pitanje"
- },
- {
-  "question": "Tko je pobijedio u bitci kod Akcija 31. pr. Kr.?",
-  "answers": [
-   "Oktavijan",
-   "August",
-   "Oktavijan August",
-   "Gaj Oktavijan"
-  ],
-  "explanation": "Oktavijan je postao prvi rimski car, August.",
-  "type": "upis",
-  "label": "🧠 Teže pitanje",
-  "category": "povijest"
  },
  {
   "category": "povijest",
@@ -84596,14 +84572,14 @@
  {
   "category": "povijest",
   "type": "upis",
-  "question": "Iako je po struci bio liječnik, ovaj je revolucionar postao ključna figura u rušenju dinastije Qing 1911. Kao „oca domovine” štuju ga i u NR Kini i na Tajvanu, a bio je prvi privremeni predsjednik Republike Kine. Kako se zove?",
   "answers": [
    "Sun Jat-sen",
    "Sun Yat-sen",
    "Sun Yatsen",
    "Sun Zhongshan"
   ],
-  "explanation": "Umro je 1925., a u Tajvanu i Kini slavi se kao otac moderne Kine."
+  "question": "Iako je po struci bio liječnik, ovaj je revolucionar postao ključna figura u rušenju dinastije Qing 1911. Kao „oca domovine” štuju ga i u NR Kini i na Tajvanu, a bio je prvi privremeni predsjednik Republike Kine. Kako se zove?",
+  "explanation": "Umro je 1925., a na Tajvanu i u Kini slavi se kao otac moderne Kine."
  },
  {
   "category": "povijest",
@@ -91806,15 +91782,15 @@
  },
  {
   "category": "povijest",
-  "question": "Kako se zove mađarski grad koji se na hrvatskom tradicionalno naziva Stolni Biograd?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Székesfehérvár",
    "Esztergom",
    "Pečuh"
   ],
   "correct": 0,
-  "explanation": "U Stolnom Biogradu stoljećima su krunjeni i pokapani ugarsko-hrvatski kraljevi. Ime znači „bijeli grad sa (kraljevskim) stolcem”.",
-  "label": "🧠 Teže pitanje"
+  "question": "Kako se zove mađarski grad koji se na hrvatskom tradicionalno naziva Stolni Biograd?",
+  "explanation": "U Stolnom Biogradu stoljećima su krunjeni i pokapani ugarsko-hrvatski kraljevi. Ime znači „bijeli grad s kraljevskim stolcem”."
  },
  {
   "category": "povijest",
@@ -91852,15 +91828,15 @@
  },
  {
   "category": "povijest",
-  "question": "Gdje je 11. studenoga 1918. potpisano primirje kojim je završio Prvi svjetski rat?",
+  "label": "🧠 Teže pitanje",
   "answers": [
-   "u željezničkom vagonu u šumi kod Compiègnea",
-   "u dvorcu Versaillesu",
-   "u Beču"
+   "u vagonu kod Compiègnea",
+   "u Dvorani zrcala u Versaillesu",
+   "u palači Schönbrunn u Beču"
   ],
   "correct": 0,
-  "explanation": "Primirje je potpisano u vagonu maršala Focha. Hitler je 1940. Francusku natjerao da kapitulira u istom vagonu, na istom mjestu.",
-  "label": "🧠 Teže pitanje"
+  "question": "Gdje je 11. studenoga 1918. potpisano primirje kojim je završio Prvi svjetski rat?",
+  "explanation": "Primirje je potpisano u vagonu maršala Focha. Hitler je 1940. Francusku natjerao da kapitulira u istom vagonu, na istom mjestu."
  },
  {
   "category": "povijest",
@@ -101480,7 +101456,7 @@
   ],
   "correct": 0,
   "question": "Za što su najčešće služili najstariji zapisi u Mezopotamiji?",
-  "explanation": "Rani zapisi često su služili administraciji hramova, skladišta i razmjene dobara."
+  "explanation": "Sumerski pisari bilježili su na glinenim pločicama žito, stoku i poreze."
  },
  {
   "category": "povijest",
@@ -101492,19 +101468,7 @@
   ],
   "correct": 0,
   "question": "Što se dogodilo s knjigama nakon izuma tiskarskog stroja?",
-  "explanation": "Tisak je smanjio trošak kopiranja i ubrzao cirkulaciju ideja i znanja."
- },
- {
-  "category": "povijest",
-  "label": "🧠 Teže pitanje",
-  "answers": [
-   "padom Carigrada",
-   "padom Rima",
-   "bitkom kod Lepanta"
-  ],
-  "correct": 0,
-  "question": "Kojim je događajem 1453. završilo Bizantsko Carstvo?",
-  "explanation": "Osmansko osvajanje utjecalo je na regionalnu trgovinu, diplomaciju i migracije učenjaka."
+  "explanation": "Knjige se više nisu mjesecima prepisivale rukom, nego su se tiskale u stotinama primjeraka."
  },
  {
   "category": "povijest",
@@ -101516,19 +101480,7 @@
   ],
   "correct": 0,
   "question": "Koje je gorivo pokretalo industrijsku revoluciju u Britaniji?",
-  "explanation": "Ugljen je osiguravao energiju za strojeve, promet i industrijsku proizvodnju."
- },
- {
-  "category": "povijest",
-  "label": "🧠 Teže pitanje",
-  "answers": [
-   "vlast engleskog kralja",
-   "moć Crkve",
-   "trgovinu s Francuskom"
-  ],
-  "correct": 0,
-  "question": "Što je ograničila Magna Carta iz 1215.?",
-  "explanation": "Dokument je postavio načelo da ni vladar nije iznad zakona, iako se prava tada nisu odnosila na sve."
+  "explanation": "Ugljen je pokretao parne strojeve u tvornicama, rudnicima i na željeznici."
  },
  {
   "category": "povijest",
@@ -101564,7 +101516,7 @@
   ],
   "correct": 0,
   "question": "Na čemu se temeljilo bogatstvo srednjovjekovne Venecije?",
-  "explanation": "Lagunski položaj i trgovačke veze poduprli su pomorsku moć grada."
+  "explanation": "Venecija je posredovala u trgovini začinima, svilom i solju između Europe i Istoka."
  },
  {
   "category": "povijest",
@@ -101576,7 +101528,7 @@
   ],
   "correct": 0,
   "question": "Čemu su ponajprije služile rimske ceste?",
-  "explanation": "Prometna mreža povezivala je udaljene provincije s administrativnim središtima."
+  "explanation": "Ravne, popločane ceste omogućavale su legijama da brzo stignu do granica Carstva."
  },
  {
   "category": "povijest",
@@ -101612,7 +101564,7 @@
   ],
   "correct": 0,
   "question": "U kojem je gradu bila najpoznatija knjižnica antičkog svijeta?",
-  "explanation": "Povezivala je tekstove, učenjake i istraživanje u helenističkom kulturnom središtu."
+  "explanation": "Osnovana je u 3. st. pr. Kr., a prema predaji imala je stotine tisuća svitaka."
  },
  {
   "category": "povijest",
@@ -101624,7 +101576,7 @@
   ],
   "correct": 0,
   "question": "Što je bila Hansa?",
-  "explanation": "Mreža trgovačkih gradova koordinirala je privilegije, sigurnost i gospodarske interese."
+  "explanation": "Hansa je okupljala sjevernonjemačke i baltičke trgovačke gradove poput Lübecka i Hamburga."
  },
  {
   "category": "povijest",
@@ -101636,7 +101588,7 @@
   ],
   "correct": 0,
   "question": "Koje je načelo širila Francuska revolucija?",
-  "explanation": "Revolucionarne ideje i ratovi utjecali su na političke sustave diljem Europe."
+  "explanation": "Deklaracija o pravima čovjeka i građanina iz 1789. kaže da se ljudi rađaju slobodni i jednaki u pravima."
  },
  {
   "category": "povijest",
@@ -101660,7 +101612,7 @@
   ],
   "correct": 0,
   "question": "Što je u antičkoj Grčkoj bio polis?",
-  "explanation": "Geografija je otežavala političko ujedinjenje i poticala razvoj samostalnih gradskih zajednica."
+  "explanation": "Polis je bio samostalan grad s okolicom, poput Atene ili Sparte. Planine su odvajale grčke gradove, pa se Grčka nije ujedinila."
  },
  {
   "category": "povijest",
@@ -101672,7 +101624,7 @@
   ],
   "correct": 0,
   "question": "Čime su se Feničani ponajviše bavili?",
-  "explanation": "Feničanski gradovi razvili su mrežu pomorskih veza i razmjene dobara."
+  "explanation": "Feničani su osnovali trgovačke kolonije po cijelom Sredozemlju, među njima i Kartagu."
  },
  {
   "category": "povijest",
@@ -101708,7 +101660,7 @@
   ],
   "correct": 0,
   "question": "Što je u neolitiku omogućilo nastanak stalnih naselja?",
-  "explanation": "Višak hrane mogao je uzdržavati obrtnike, trgovce i upravne strukture."
+  "explanation": "Uzgoj žitarica i stoke vezao je ljude uz zemlju, pa više nisu morali seliti za hranom."
  },
  {
   "category": "povijest",
@@ -101720,7 +101672,7 @@
   ],
   "correct": 0,
   "question": "Koja je zemlja prva uvela papirnati novac?",
-  "explanation": "Papirnate potvrde i novac smanjili su logistički teret razmjene."
+  "explanation": "Kina je papirnati novac uvela u 11. stoljeću, za dinastije Song."
  },
  {
   "category": "povijest",
@@ -101768,7 +101720,7 @@
   ],
   "correct": 0,
   "question": "Koja je područja povezivao Put svile?",
-  "explanation": "Trgovačke mreže povezivale su društva i omogućavale kulturnu razmjenu."
+  "explanation": "Iz Kine su se prema zapadu prenosili svila, papir i začini, a prema istoku staklo, vuna i srebro."
  },
  {
   "category": "povijest",
@@ -101780,7 +101732,7 @@
   ],
   "correct": 0,
   "question": "Kako se zove samostanska prostorija u kojoj su redovnici prepisivali knjige?",
-  "explanation": "Samostanski skriptoriji održavali su kontinuitet dijela antičke i srednjovjekovne pismenosti."
+  "explanation": "Prije tiska knjige su se umnožavale prepisivanjem, najčešće u samostanima. Refektorij je blagovaonica."
  },
  {
   "category": "povijest",
@@ -101804,7 +101756,7 @@
   ],
   "correct": 0,
   "question": "Koga su Grci porazili u pomorskoj bitki kod Salamine 480. pr. Kr.?",
-  "explanation": "Teren je umanjio prednost velikog broja brodova."
+  "explanation": "U uskom tjesnacu brojnija perzijska flota nije mogla iskoristiti svoju prednost."
  },
  {
   "category": "povijest",
