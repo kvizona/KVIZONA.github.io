@@ -33,8 +33,8 @@ function blOpen(){
 function blStart(){
   const pool = shuffle(blPool());
   if(!pool.length) return;
-  bl = {list: pool, i: 0, ok: 0, bad: 0, end: Date.now() + BL_TIME * 1000, busy: false};
-  $("blIntro").classList.add("hidden"); $("blEnd").classList.add("hidden"); $("blGame").classList.remove("hidden");
+  bl = {list: pool, i: 0, ok: 0, bad: 0, log: [], end: Date.now() + BL_TIME * 1000, busy: false};
+  $("blIntro").classList.add("hidden"); $("blEnd").classList.add("hidden"); $("blGame").classList.remove("hidden"); $("blRevBox").classList.add("hidden");
   $("blShareMsg").classList.add("hidden");
   blDraw();
   clearInterval(bl.timer);
@@ -57,6 +57,8 @@ function blAnswer(v){
   if(!bl || bl.busy || $("blGame").classList.contains("hidden")) return;
   const q = bl.list[bl.i], ok = q.correct === v, card = $("blitz");
   if(ok) bl.ok++; else bl.bad++;
+  bl.log.push({q, v, ok});                                   // za pregled odgovora na kraju
+  if(G.review) G.review(q, ok);                              // pogrešne tvrdnje idu u „Ponovi i zapamti”
   card.classList.remove("flash-ok", "flash-bad"); void card.offsetWidth; card.classList.add(ok ? "flash-ok" : "flash-bad");
   bl.i++; blDraw();
 }
@@ -69,7 +71,26 @@ function blFinish(){
   $("blMsg").textContent = (n > best && best ? "🎉 Novi rekord! " : "") + "Netočnih: " + bl.bad + "." + (n <= best ? " Rekord: " + best + "." : "");
   bl.share = "Kvizona ⚡ Brzalica\n" + n + " točnih u 60 sekundi" + (bl.bad ? " (" + bl.bad + " netočnih)" : "") + "\nMožeš li bolje? " + SITE;
   bl.done = true;
+  blReview();
 }
+// Pregled odgovora: sve odgovorene tvrdnje redom, s točnim odgovorom i objašnjenjem; kod netočnih i igračev odgovor.
+const tf = b => b ? "Točno" : "Netočno";
+function blReview(){
+  const list = $("blRev"); list.replaceChildren();
+  bl.log.forEach(({q, v, ok}) => {
+    const li = el("li", ok ? "ok" : "bad");
+    const bi = el("span", "bi", ok ? "✅" : "❌"); bi.setAttribute("role", "img"); bi.setAttribute("aria-label", ok ? "Točno odgovoreno" : "Netočno odgovoreno");
+    li.append(bi);
+    const tx = el("div", "bx");
+    tx.append(el("p", "bt", q.question));
+    tx.append(el("p", "ba", "Točan odgovor: " + tf(q.correct) + (ok ? "" : " · Tvoj odgovor: " + tf(v))));
+    if(q.explanation) tx.append(el("small", null, q.explanation));
+    li.append(tx); list.append(li);
+  });
+  $("blOnlyBad").checked = false; list.classList.remove("onlybad");
+  $("blRevBox").classList.toggle("hidden", !bl.log.length);
+}
+$("blOnlyBad").addEventListener("change", e => $("blRev").classList.toggle("onlybad", e.target.checked));
 $("blitzBtn").addEventListener("click", blOpen);
 $("blStart").addEventListener("click", blStart);
 $("blAgain").addEventListener("click", blStart);

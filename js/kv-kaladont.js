@@ -109,7 +109,7 @@ function answer(txt, why){
   const j = cur(), q = K.chain[j];
   if(txt !== null && !txt.trim()) return;
   K.open = false; stop();
-  const ok = txt !== null && window.KV.matches(txt, q.answers);
+  const ok = txt !== null && window.KV.matches(txt, q.answers, q.category);
   K.res[j] = ok; if(ok){ K.ok++; K.score += 10; }
   $("klIn").disabled = true;
   ["klOk", "klSkip", "klLater"].forEach(id => $(id).classList.add("hidden"));

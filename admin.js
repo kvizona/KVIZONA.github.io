@@ -63,7 +63,7 @@ $("logout").addEventListener("click", () => logout());
 // ---------- kartice ----------
 function tab(name){
   [...$("tabs").children].forEach(b => b.classList.toggle("on", b.dataset.t === name));
-  ["prijave","pitanja","novo","uvoz","sumnjivo","greske","sigurnost"].forEach(t => $("t-" + t).classList.toggle("hidden", t !== name));
+  ["prijave","pitanja","novo","uvoz","sumnjivo","greske","sigurnost","skoro"].forEach(t => $("t-" + t).classList.toggle("hidden", t !== name));
   window.scrollTo(0, 0);
 }
 $("tabs").addEventListener("click", e => {
@@ -74,6 +74,7 @@ $("tabs").addEventListener("click", e => {
   if(b.dataset.t === "greske") loadErrors();
   if(b.dataset.t === "sumnjivo") loadSus();
   if(b.dataset.t === "sigurnost") loadSec();
+  if(b.dataset.t === "skoro") loadNear();
 });
 
 // ---------- sigurnosna kopija svih pitanja (preuzimanje JSON datoteke) ----------
@@ -130,6 +131,24 @@ async function loadSec(){
       list.append(it);
     });
   }catch(ex){ if(quiet(ex)) $("secInfo").textContent = "Zapisi se ne mogu učitati: " + ex.message + " (je li pokrenut SQL 48?)"; }
+}
+
+// ---------- upisi „skoro točno” (SQL 65) ----------
+async function loadNear(){
+  const list = $("nearList"); list.replaceChildren(); $("nearInfo").textContent = "Učitavam…";
+  try{
+    const rows = await api("/rest/v1/near_misses?select=*&order=at.desc&limit=300");
+    $("nearInfo").textContent = rows.length ? "Zadnjih " + rows.length + " zapisa (najviše 300)." : "Nema zapisa. 👍";
+    rows.forEach(r => {
+      const it = el("div", "item");
+      it.append(el("small", null, new Date(r.at).toLocaleString("hr-HR") + (r.category ? " · " + catName(r.category) : "")));
+      it.append(el("p", "qtitle", r.question || "?"));
+      it.append(el("p", "rvsmall", "Upis: „" + r.upis + "” · Točno: „" + (r.answer || "?") + "”"));
+      const row = el("div", "row mt10"), del = el("button", "danger", "Obriši"); del.type = "button";
+      del.addEventListener("click", async () => { try{ await api("/rest/v1/near_misses?id=eq." + r.id, {method: "DELETE", headers: {Prefer: "return=minimal"}}); loadNear(); }catch(ex){ quiet(ex); } });
+      row.append(del); it.append(row); list.append(it);
+    });
+  }catch(ex){ if(quiet(ex)) $("nearInfo").textContent = "Zapisi se ne mogu učitati: " + ex.message + " (je li pokrenut SQL 65?)"; }
 }
 
 // ---------- greške u aplikaciji (vlastita dojava grešaka) ----------

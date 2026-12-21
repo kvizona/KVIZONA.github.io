@@ -357,6 +357,18 @@ main{position:relative;z-index:2}
 .mode b{display:block;font-size:1.02rem;color:var(--navyt)}
 .mode span{display:block;font-size:.82rem;color:var(--muted);margin-top:3px}
 .blq{min-height:5.5em;display:flex;align-items:center}
+.blrevbox{margin-top:16px;text-align:left}
+.blrevh{margin:0 0 8px;font-size:1rem}
+.blrev{list-style:none;margin:0;padding:0;max-height:45vh;overflow-y:auto;border-top:1px solid var(--line)}
+.blrev li{display:flex;gap:8px;align-items:flex-start;padding:8px 4px;border-bottom:1px solid var(--line)}
+.blrev .bi{flex:none;color:var(--ok)}
+.blrev li.bad .bi{color:var(--bad)}
+.blrev .bx{min-width:0}
+.blrev .bt{margin:0;font-weight:600;font-size:.92rem}
+.blrev .ba{margin:2px 0 0;font-size:.85rem}
+.blrev small{display:block;margin-top:2px;color:var(--muted);font-size:.82rem}
+.blrev li.bad .ba{color:var(--text)}
+.blrev.onlybad li.ok{display:none}
 .flash-ok{animation:fok .35s}
 .flash-bad{animation:fbad .35s}
 @keyframes fok{0%{background:color-mix(in srgb,var(--ok) 35%,var(--card))}100%{background:var(--card)}}

@@ -316,6 +316,49 @@ def test_brzalica(page):
     assert page.inner_text("#blScore").strip()
 
 
+def test_brzalica_pregled_odgovora(page):
+    page.click("#blitzBtn")
+    page.click("#blStart")
+    for i in range(7):
+        page.click("#blT" if i % 2 else "#blF")
+        page.wait_for_timeout(120)
+    ok, bad = [int(x) for x in __import__("re").findall(r"\d+", page.inner_text("#blScore"))]
+    assert ok + bad == 7
+    page.evaluate("() => { const n = Date.now; Date.now = () => n() + 61000; }")   # vrijeme istječe
+    page.wait_for_selector("#blEnd:not(.hidden)", timeout=3000)
+    assert page.is_visible("#blRevBox") and page.is_visible("#blShare") and page.is_visible("#blAgain")
+    items = page.locator("#blRev li")
+    assert items.count() == 7
+    assert page.locator("#blRev li.ok").count() == ok and page.locator("#blRev li.bad").count() == bad
+    for k in range(7):
+        li = items.nth(k)
+        good = "ok" in li.get_attribute("class")
+        assert li.locator(".bi .ic-checkc" if good else ".bi .ic-x").count() == 1   # ✅ / ❌ (aplikacija emoji crta kao ikone)
+        assert li.locator(".bi").get_attribute("aria-label") == ("Točno odgovoreno" if good else "Netočno odgovoreno")
+        assert ("Tvoj odgovor:" in li.inner_text()) != good
+        # odgovori su bili redom Netočno, Točno, Netočno…: kod netočnih se vidi igračev odgovor
+        if not good:
+            assert ("Tvoj odgovor: " + ("Točno" if k % 2 else "Netočno")) in li.inner_text()
+    # gumbi ostaju iznad popisa, a popis se lista unutar ekrana
+    assert page.evaluate("() => document.getElementById('blAgain').getBoundingClientRect().bottom <= document.getElementById('blRev').getBoundingClientRect().top")
+    assert page.evaluate("() => getComputedStyle(document.getElementById('blRev')).overflowY") == "auto"
+    page.check("#blOnlyBad")
+    assert sum(items.nth(k).is_visible() for k in range(7)) == bad
+    page.uncheck("#blOnlyBad")
+    assert sum(items.nth(k).is_visible() for k in range(7)) == 7
+    # pogrešne tvrdnje su u „Ponovi i zapamti”
+    assert page.evaluate("() => Object.keys(JSON.parse(localStorage.getItem('kvizona_review') || '{}')).length") >= (1 if bad else 0)
+
+
+def test_upis_blazi_i_engleski(page):
+    r = page.evaluate("""() => [KV.matches('jelacica', ['Trg bana Jelačića'], 'povijest'),
+                                KV.matches('koreja', ['Južna Koreja'], 'geografija'),
+                                KV.matches('zeusa', ['Zeus'], 'mitologija'),
+                                KV.matches('dogs', ['dog'], 'zivotinje'),
+                                KV.matches('dogs', ['dog'], 'engleski')]""")
+    assert r == [True, False, True, True, False]   # engleski ostaje na staroj, strožoj provjeri
+
+
 def test_karta(page):
     page.click("#kartePick"); page.click("#kartaBtn")
     page.wait_for_selector("#kMenu button", timeout=10000)

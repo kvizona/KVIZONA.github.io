@@ -36,6 +36,7 @@
       <button type="button" data-t="sumnjivo">🕵️ Sumnjivo</button>
       <button type="button" data-t="greske">🐞 Greške <span id="errCount"></span></button>
       <button type="button" data-t="sigurnost">🛡️ Sigurnost</button>
+      <button type="button" data-t="skoro">🎯 Skoro točno</button>
     </div>
 
     <div id="t-prijave">
@@ -61,6 +62,12 @@
       <p class="sub" id="secInfo"></p>
       <div id="secSum"></div>
       <div id="secList"></div>
+    </div>
+
+    <div id="t-skoro" class="hidden">
+      <p class="sub">Upisi kojima je falila jedna greška do priznavanja. Ako se vidi da je igrač znao odgovor, dodaj taj oblik u prihvaćene odgovore pitanja. Isti upis za isto pitanje bilježi se jednom, a zapisi stariji od 60 dana brišu se sami.</p>
+      <p class="sub" id="nearInfo"></p>
+      <div id="nearList"></div>
     </div>
 
     <div id="t-pitanja" class="hidden">

@@ -666,7 +666,7 @@ function renderAsoc(cur, box){
     col.append(asocForm(LET[ci] + " = ?", "Rješenje stupca " + LET[ci], v => {
       if(SRV){ srvAct(cur, {k:"col", c:ci, v}).then(r => { if(!r || locked) return; if(r.final){ srvApply(cur, r); srvReveal(cur); return finish("Vrijeme je isteklo. ", cur); }
         if(r.ok){ cur.cols[ci] = r.col; solveCol(cur, ci); } else { const i = col.querySelector("input"); if(i){ i.classList.remove("shake"); void i.offsetWidth; i.classList.add("shake"); i.value = ""; } } }); return true; }
-      if(!matches(v, c.answers)) return false; solveCol(cur, ci); return true; }));
+      if(!matches(v, c.answers, cur.cat)) return false; solveCol(cur, ci); return true; }));
     grid.append(col);
   });
   box.append(grid);
@@ -680,7 +680,7 @@ function renderAsoc(cur, box){
       });
       return true;
     }
-    if(matches(v, cur.accept)){ const pts = asocPts(cur); revealAsoc(cur); settle(cur, true, pts, v, "Točno! +" + pts + " bodova. "); return true; }
+    if(matches(v, cur.accept, cur.cat)){ const pts = asocPts(cur); revealAsoc(cur); settle(cur, true, pts, v, "Točno! +" + pts + " bodova. "); return true; }
     cur.miss++; drawAsocPts(cur); return false;
   }));
   const p = el("p", "hint"); p.id = "asocPts"; fin.append(p);
@@ -869,11 +869,24 @@ function drawReport(cur){
     box.append(el("p","hint","Što nije u redu s ovim pitanjem?"), row, txt, send, msg);
   });
 }
+// Netočan upis kojem fali jedna greška do priznavanja: šalje se serveru (SQL 65), koji ga još jednom provjeri i zabilježi
+// u near_misses (prikaz u adminu). Šalje se samo tekst pitanja i upis, bez ikakvih podataka o igraču.
+const TEXT_TYPES = new Set(["upis","veza","tragovi"]);
+let nearSent = 0;
+function logNearMiss(question, upis){
+  if(!REMOTE || nearSent >= 20) return; nearSent++;
+  try{
+    fetch(API + "/rest/v1/rpc/near_miss_log", {method: "POST", keepalive: true, referrerPolicy: "no-referrer",
+      headers: {apikey: CFG.anonKey, Authorization: "Bearer " + CFG.anonKey, "Content-Type": "application/json"},
+      body: JSON.stringify({q: String(question).slice(0, 500), v: String(upis).slice(0, 80)})}).catch(() => {});
+  }catch{}
+}
 function finish(note, cur){
   drawReport(cur); $("jokers").classList.add("hidden");
   $("score").textContent = "Bodovi: " + score;
   const res = cur.res || {ok:false, pts:0};
   trackReview(cur, res.ok);
+  if(!res.ok && !isEvent && TEXT_TYPES.has(cur.type) && res.your && res.your !== "—" && window.KV.nearMiss(res.your, cur.accept || [], cur.cat)) logNearMiss(cur.q, res.your);
   let v = note.trim();
   if(!v) v = res.ok ? "Točno!" : "Netočno.";
   if(res.ok && res.pts && !/\+\d/.test(v)) v += " +" + res.pts + " bodova.";
@@ -957,7 +970,7 @@ async function srvTyped(cur, value){
 function typed(value){
   const cur = run[idx], inp = $("upisInput");
   if(SRV) return srvTyped(cur, value);
-  const ok = matches(value, cur.accept);
+  const ok = matches(value, cur.accept, cur.cat);
   if(cur.type==="tragovi" && !ok && cur.shown<cur.clues.length){
     inp.classList.remove("shake"); void inp.offsetWidth; inp.classList.add("shake");
     inp.value = ""; revealClue(cur); return;     // netočno: otkrij sljedeći trag i pokušaj ponovno
@@ -1428,6 +1441,6 @@ function tourBadge(kind){
   if(kind === "played") s.tour = (s.tour || 0) + 1; else if(kind === "podium") s.podium = true;
   evalBadges(s); store(STATS_KEY, s); drawBadgeBtn();
 }
-window.KvizonaGames = {pool: () => POOL, sets: [CATS, FAN, THEME, LOCAL], show, today, share, el, store, tourBadge, dailyDone, localDaily: startDaily, playServer, rpcA};
+window.KvizonaGames = {review: (q, ok) => trackReview({src: q}, ok), pool: () => POOL, sets: [CATS, FAN, THEME, LOCAL], show, today, share, el, store, tourBadge, dailyDone, localDaily: startDaily, playServer, rpcA};
 load();
 })();

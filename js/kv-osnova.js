@@ -103,19 +103,88 @@ function tolOk(input, a){
   const c = Number(t[1]), p = t[2] ? Number(t[2]) : 2;
   return Math.abs(Number(m[0]) - c) <= Math.abs(c) * p / 100 + 1e-9;
 }
-function matches(input, accepted){
+// ---------- Blaža provjera upisa (isto kao sq_match_osnova u SQL-u 65) ----------
+// Cilj: priznati odgovor kad se vidi da je igrač znao. Brojevi ostaju točni, kategorija engleski ostaje na staroj provjeri.
+// Opće riječi koje se smiju izostaviti bilo gdje u odgovoru (nakon norm: sv → sveti, dr → doktor).
+const OPT_PHRASES = /\b(nacionalni park|nacionalnog parka|nacionalnom parku|park prirode|parka prirode|parku prirode|np)\b/g;
+const OPT_WORDS = new Set(("trg trga trgu ulica ulice ulici ulicu otok otoka otoku rijeka rijeke rijeci rijeku planina planine planini planinu " +
+  "jezero jezera jezeru kanal kanala kanalu rt rta rtu zaljev zaljeva zaljevu more mora moru grad grada gradu " +
+  "sveti sveta sveto svete svetog svetoga svetom svetu svetih crkva crkve crkvi crkvu katedrala katedrale katedrali katedralu " +
+  "tvrdava tvrdave tvrdavi tvrdavu kralj kralja kralju car cara caru ban bana banu knez kneza knezu sir doktor").split(" "));
+// Razlikovne riječi: bez njih odgovor nije isti (Južna Koreja ≠ Koreja).
+const KEY_WORD = /^(sjevern|juzn|istocn|zapadn|gornj|donj|mal|velik|nov|star|prv|drug|trec|cetvrt|pet|sest|sedm|osm|devet|deset)(i|a|o|e|og|oga|om|omu|oj|u|ih|im|ima)?$/;
+const ROMAN = /^m{0,3}(cm|cd|d?c{0,3})(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$/;
+const isKey = (w, last) => KEY_WORD.test(w) || /\d/.test(w) || (ROMAN.test(w) && (w.length >= 2 || (w === "i" && last)));
+// Dopušteni tipfeleri po duljini riječi: 1–3 slova točno, 4–5 slova jedna greška, 6+ slova dvije.
+const tolLen = n => n <= 3 ? 0 : n <= 5 ? 1 : 2;
+// Udaljenost (zamjena, višak, manjak, dva zamijenjena susjedna slova); iznad granice vraća granica + 1.
+function lev(a, b, cap){
+  if(Math.abs(a.length - b.length) > cap) return cap + 1;
+  const d = Array.from({length:a.length+1},(_,i)=>Array.from({length:b.length+1},(_,j)=>i?(j?0:i):j));
+  for(let i=1;i<=a.length;i++) for(let j=1;j<=b.length;j++){
+    d[i][j] = Math.min(d[i-1][j]+1, d[i][j-1]+1, d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
+    if(i>1 && j>1 && a[i-1]===b[j-2] && a[i-2]===b[j-1]) d[i][j] = Math.min(d[i][j], d[i-2][j-2]+1);
+  }
+  return Math.min(d[a.length][b.length], cap + 1);
+}
+// Padeži: riječi se smiju razlikovati u zadnja 1–2 slova (Jelačić/Jelačića, Zeus/Zeusa, Pelješac/Pelješca).
+function stemEq(a, b){
+  if(a === b) return true;
+  let p = 0; while(p < a.length && p < b.length && a[p] === b[p]) p++;
+  const ta = a.length - p, tb = b.length - p;
+  if(ta > 2 || tb > 2) return false;
+  return ta === 0 || tb === 0 ? p >= 3 : p >= 5;
+}
+function wordEq(x, y, extra){
+  if(stemEq(x, y)) return true;
+  if(/\d/.test(x) || /\d/.test(y)) return false;
+  const t = tolLen(y.length) + extra;
+  return t > 0 && lev(x, y, t) <= t;
+}
+function words(s){
+  const all = s.replace(OPT_PHRASES, " ").split(" ").filter(Boolean);
+  const w = all.filter(x => !OPT_WORDS.has(x));
+  return w.length ? w : s.split(" ").filter(Boolean);
+}
+// Jedan prihvaćeni odgovor (bez brojeva). extra = 1: provjera „fali jedna greška” za near_misses.
+function soft(input, raw, extra){
+  const x = norm(input), y = norm(raw);
+  if(!x || !y) return false;
+  if(x === y) return !extra;
+  if(x.replace(/ /g, "").length < 3) return false;              // upis kraći od 3 slova priznaje se samo kad je potpuno isti
+  if(x.replace(/ /g, "") === y.replace(/ /g, "")) return !extra; // razmaci ne smetaju
+  const X = words(x), Y = words(y), used = new Array(Y.length).fill(false);
+  for(const w of X){
+    let k = -1;
+    for(let j = 0; j < Y.length; j++) if(!used[j] && wordEq(w, Y[j], extra)){ k = j; break; }
+    if(k < 0) return false;                                       // riječ koje nema u odgovoru
+    used[k] = true;
+  }
+  if(!used[Y.length - 1]) return false;                           // glavna (zadnja) riječ mora biti upisana
+  return Y.every((w, j) => used[j] || !isKey(w, j === Y.length - 1));
+}
+// Stara provjera (kategorija engleski): cijeli tekst, jedna tipfelerica, dvije za 10+ slova.
+function hard(input, raw){
+  const x = norm(input), y = norm(raw); if(x === y) return true;
+  if(y.length < 5 || /^\d+$/.test(y)) return false;
+  return dist(x, y) <= (y.length >= 10 ? 2 : 1);
+}
+function matches(input, accepted, cat){
   const x = norm(input); if(!x) return false;
   return accepted.some(a => {
     const t = tolOk(input, a); if(t !== null) return t;
     if(/\d/.test(a)) return normMath(input) === normMath(a);   // broj u odgovoru: točno podudaranje
-    const y = norm(a); if(x===y) return true;
-    if(y.length<5 || /^\d+$/.test(y)) return false;
-    return dist(x,y) <= (y.length>=10 ? 2 : 1);   // duži odgovor: dopuštena dva tipfelera
+    return cat === "engleski" ? hard(input, a) : soft(input, a, 0);
   });
+}
+// Netočan upis kojem fali jedna greška do priznavanja (bilježi se u near_misses).
+function nearMiss(input, accepted, cat){
+  if(cat === "engleski" || !norm(input) || matches(input, accepted, cat)) return false;
+  return accepted.some(a => !TOL.test(a) && !/\d/.test(a) && soft(input, a, 1));
 }
 
 function el(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text!=null) e.textContent = text; return e; }
 // hrvatski oblik uz broj: 1 partiju, 2 partije, 5 partija (11–14 uvijek treći oblik)
 const hrN = (n, one, few, many) => { const t = n % 100, u = n % 10; return t >= 11 && t <= 14 ? many : u === 1 ? one : u >= 2 && u <= 4 ? few : many; };
-window.KV = Object.assign(window.KV || {}, {shuffle, spojiOrder, seeded, ymd, today, yesterday, pretty, store, isStr, strs, valid, validFlag, norm, normMath, dist, matches, el, hrN});
+window.KV = Object.assign(window.KV || {}, {shuffle, spojiOrder, seeded, ymd, today, yesterday, pretty, store, isStr, strs, valid, validFlag, norm, normMath, dist, matches, nearMiss, el, hrN});
 })();

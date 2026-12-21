@@ -1,0 +1,55 @@
+{
+ "opis": "Primjeri za blažu provjeru upisa. Iste primjere provjeravaju aplikacija (node tests/provjera-upisa.js) i server (tests/test_server.py), pa se ponašanje mora slagati. [upis, prihvaćeni odgovori, kategorija, očekivano]",
+ "prolazi": [
+  ["bana jelacica", ["Trg bana Jelačića"], null],
+  ["jelacica", ["Trg bana Jelačića"], null],
+  ["Trg bana Jelačića", ["Trg bana Jelačića"], null],
+  ["jure", ["Sveti Jure"], null],
+  ["sv. jure", ["Sveti Jure"], null],
+  ["tesla", ["Nikola Tesla"], null],
+  ["nikola tesla", ["Nikola Tesla"], null],
+  ["zeusa", ["Zeus"], null],
+  ["pelješca", ["Pelješac"], null],
+  ["Zagerb", ["Zagreb"], null],
+  ["Lizabon", ["Lisabon"], null],
+  ["hrvatsko ugraska nagodba", ["Hrvatsko-ugarska nagodba"], null],
+  ["plitvicka", ["Nacionalni park Plitvička jezera"], null],
+  ["Hg", ["Hg"], null],
+  ["NP", ["NP"], null],
+  ["Južna Koreja", ["Južna Koreja"], null],
+  ["juzna koreja", ["Južna Koreja"], null],
+  ["Jelacicc", ["Trg bana Jelačića"], null],
+  ["1914", ["1914."], null],
+  ["-8", ["−8"], null],
+  ["2,5", ["~2.49"], null]
+ ],
+ "pada": [
+  ["koreja", ["Južna Koreja"], null],
+  ["1990", ["1991."], null],
+  ["ri", ["Rio de Janeiro"], null],
+  ["amerika", ["Sjeverna Amerika"], null],
+  ["Rim", ["Pariz"], null],
+  ["kas", ["Kos"], null],
+  ["trg", ["Trg bana Jelačića"], null],
+  ["bana", ["Trg bana Jelačića"], null],
+  ["losinj", ["Mali Lošinj"], null],
+  ["petar", ["Petar II. Petrović Njegoš"], null],
+  ["Marta", ["Marko"], null],
+  ["tesla edison", ["Nikola Tesla"], null],
+  ["kow", ["cow"], "engleski"],
+  ["dot", ["dog"], "engleski"],
+  ["8", ["−8"], null]
+ ],
+ "skoro": [
+  ["Zgrbbb", ["Zagreb"], null],
+  ["Jelocoxa", ["Trg bana Jelačića"], null],
+  ["Kis", ["Kos"], null]
+ ],
+ "nije_skoro": [
+  ["koreja", ["Južna Koreja"], null],
+  ["1990", ["1991."], null],
+  ["zagreb", ["Zagreb"], null],
+  ["Pariz", ["Rim"], null],
+  ["kow", ["cow"], "engleski"]
+ ]
+}

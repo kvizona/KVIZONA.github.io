@@ -225,7 +225,47 @@ def test_tipfeleri():
     m = lambda a, b: su(f"select public.sq_match($k${a}$k$, $k${json.dumps(b)}$k$::jsonb)") == "t"
     assert m("Zagerb", ["Zagreb"]) and m("Lizabon", ["Lisabon"])
     assert m("hrvatsko ugraska nagodba", ["Hrvatsko-ugarska nagodba"])
-    assert not m("Zgrb", ["Zagreb"]) and not m("1990", ["1991"]) and not m("Pariz", ["Rim"])
+    assert not m("Zgr", ["Zagreb"]) and not m("1990", ["1991"]) and not m("Pariz", ["Rim"])
+
+
+def test_blazi_upis_isto_kao_aplikacija():
+    # isti primjeri kao node tests/provjera-upisa.js (js/kv-osnova.js): server i aplikacija moraju odlučiti isto
+    P = json.loads((ROOT / "tests" / "upis-primjeri.json").read_text(encoding="utf-8"))
+    def m(fn, v, acc, cat):
+        c = "null" if cat is None else f"'{cat}'"
+        return su(f"select public.{fn}({c}, $k${v}$k$, $k${json.dumps(acc, ensure_ascii=False)}$k$::jsonb)") == "t"
+    for v, acc, cat in P["prolazi"]:
+        assert m("sq_match_k", v, acc, cat), (v, acc, cat)
+    for v, acc, cat in P["pada"]:
+        assert not m("sq_match_k", v, acc, cat), (v, acc, cat)
+    for v, acc, cat in P["skoro"]:
+        assert m("sq_near", v, acc, cat), (v, acc, cat)
+    for v, acc, cat in P["nije_skoro"]:
+        assert not m("sq_near", v, acc, cat), (v, acc, cat)
+    # zaštićena igra koristi provjeru s kategorijom pitanja
+    assert "sq_match_k(d->>'_c'," in su("select pg_get_functiondef('public.sq_act(uuid, jsonb)'::regprocedure)")
+
+
+def test_near_misses():
+    su("delete from public.near_misses")
+    q = su("select data->>'question' from public.questions where data->>'type' = 'upis' and category <> 'engleski' "
+           "and data->>'answers' !~ '[0-9]' and length(data->'answers'->>0) between 6 and 12 and data->>'answers' !~ ' ' "
+           "and (select count(*) from public.questions q2 where q2.data->>'question' = questions.data->>'question') = 1 limit 1")
+    ans = su(f"select data->'answers'->>0 from public.questions where data->>'question' = $k${q}$k$")
+    skoro = ans[:-3] + "qqq"                          # tri greške: odbijeno, ali fali samo jedna do priznavanja
+    assert anon(f"select public.near_miss_log($k${q}$k$, $k${skoro}$k$)") == ""
+    assert anon(f"select public.near_miss_log($k${q}$k$, $k${skoro}$k$)") == ""      # isti upis samo jednom
+    assert anon(f"select public.near_miss_log($k${q}$k$, $k${ans}$k$)") == ""        # točan odgovor se ne bilježi
+    assert anon(f"select public.near_miss_log($k${q}$k$, 'potpuno krivo nesto')") == ""
+    assert su("select count(*) from public.near_misses") == "1"
+    assert su("select upis from public.near_misses") == skoro
+    # tablicu čita i briše samo admin
+    assert "ERR" in anon("select count(*) from public.near_misses")
+    assert user("select count(*) from public.near_misses") == "0"
+    assert user("select count(*) from public.near_misses", uid=ADMIN) == "1"
+    su("insert into public.near_misses (at, upis) values (now() - interval '61 days', 'staro')")
+    anon(f"select public.near_miss_log($k${q}$k$, 'jos nesto krivo')")
+    assert su("select count(*) from public.near_misses where upis = 'staro'") == "0"
 
 
 def test_brojevi_tocno():
