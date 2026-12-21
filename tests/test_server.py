@@ -32,6 +32,27 @@ def psql_file(path, db=DB):
     assert r.returncode == 0, f"{path}: {r.stderr}"
 
 
+def navodnici(t):
+    # Kao SQL 67: zatvarajući “ iza otvarajućeg „ postaje ” (po retku).
+    out = []
+    for red in t.split("\n"):
+        o, otv = [], False
+        for c in red:
+            if c == "„": otv = True
+            elif c == "”": otv = False
+            elif c == "“" and otv: c, otv = "”", False
+            o.append(c)
+        out.append("".join(o))
+    return "\n".join(out)
+
+
+def stari_sql(ime, tmp_path):
+    # Stara skripta s ujednačenim navodnicima, jer je pitanja.json već u stanju nakon SQL-a 67.
+    f = tmp_path / ime
+    f.write_text(navodnici((ROOT / "sql" / ime).read_text(encoding="utf-8")), encoding="utf-8")
+    return f
+
+
 def anon(sql):
     return psql(sql, role="anon")
 
@@ -459,16 +480,17 @@ def test_ovlasti_igraca():
     assert su("select count(*) from public.security_events where kind = 'tudi_izvjestaj'") == "1"
 
 
-def test_sql54_predmet_i_tezina_skole():
+def test_sql54_predmet_i_tezina_skole(tmp_path):
     # SQL 54 dodaje subj i tez školskim pitanjima; pokretanje dvaput ne mijenja ništa više.
     # Pitanja dodana ili ispravljena poslije SQL-a 54 on ne dira, pa se na kraju vraća spremljeno stanje.
     skola = "('s12','s34','s56','s78','ss12','ss34')"
+    sql54 = stari_sql("54-skola-predmet-tezina.sql", tmp_path)
     su("drop table if exists public.t54; create table public.t54 as select id, data from public.questions where category in " + skola)
     su(f"update public.questions set data = data - 'subj' - 'tez' where category in {skola}")
     assert su(f"select count(*) from public.questions where category in {skola} and data ? 'tez'") == "0"
-    psql_file(ROOT / "sql" / "54-skola-predmet-tezina.sql")
+    psql_file(sql54)
     prije = su(f"select max(updated_at) from public.questions where category in {skola}")
-    psql_file(ROOT / "sql" / "54-skola-predmet-tezina.sql")
+    psql_file(sql54)
     assert su(f"select max(updated_at) from public.questions where category in {skola}") == prije
     vraceno = int(su(f"select count(*) from public.questions where category in {skola} and data ? 'tez'"))
     assert vraceno >= 870, vraceno                       # 903 pitanja iz SQL-a 54, osim kasnije ispravljenih, premještenih (SQL 56) i obrisanih
@@ -476,20 +498,22 @@ def test_sql54_predmet_i_tezina_skole():
     su("update public.questions q set data = t.data from public.t54 t where q.id = t.id; drop table public.t54;")
 
 
-def test_sql56_premjestanje_skolskih_pitanja():
+def test_sql56_premjestanje_skolskih_pitanja(tmp_path):
     # SQL 56 briše 5 školskih pitanja i premješta 18 (u zabavne kategorije ili drugi razred).
     # Baza iz pitanja.json već je u stanju nakon SQL-a 56: vrati se staro stanje, pokrene SQL 56 dvaput i usporedi.
-    sql = (ROOT / "sql" / "56-skola-premjestanje.sql").read_text(encoding="utf-8")
+    sql56 = stari_sql("56-skola-premjestanje.sql", tmp_path)
+    sql = sql56.read_text(encoding="utf-8")
     dele = sql.split("delete from public.questions q")[1].split(") as v(c, d)")[0].split("(values")[1]
     mv = sql.split("update public.questions q")[1].split(") as v(c, d, nc, nd)")[0].split("(values")[1]
     su("drop table if exists public.t56; create table public.t56 as select category, data from public.questions")
     su(f"update public.questions q set category = v.c, data = v.d from (values {mv}) as v(c, d, nc, nd) where q.category = v.nc and q.data = v.nd")
     su(f"insert into public.questions (category, data) select c, d from (values {dele}) as v(c, d)")
     assert su("select count(*) from public.questions") == str(int(su("select count(*) from public.t56")) + 5)
-    psql_file(ROOT / "sql" / "56-skola-premjestanje.sql")
-    psql_file(ROOT / "sql" / "56-skola-premjestanje.sql")
-    r = subprocess.run(["psql", "-d", DB, "-tAq", "-f", str(ROOT / "sql" / "56-skola-premjestanje.sql")], capture_output=True, text=True)
-    assert r.stdout.strip().splitlines()[-1] == "18|0|0", r.stdout
+    psql_file(sql56)
+    psql_file(sql56)
+    r = subprocess.run(["psql", "-d", DB, "-tAq", "-f", str(sql56)], capture_output=True, text=True)
+    # 17, ne 18: premješteno pitanje o gitari (glazba) SQL 67 je obrisao kao duplikat.
+    assert r.stdout.strip().splitlines()[-1] == "17|0|0", r.stdout
     razlika = ("select count(*) from ((select category, data from public.questions except all select category, data from public.t56)"
                " union all (select category, data from public.t56 except all select category, data from public.questions)) x")
     assert su(razlika) == "0"
