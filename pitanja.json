@@ -86,17 +86,6 @@
   "explanation": "Bajkal je dubok oko 1640 m."
  },
  {
-  "category": "geografija",
-  "type": "upis",
-  "question": "Koji tjesnac dijeli Europu od Afrike?",
-  "answers": [
-   "Gibraltarski tjesnac",
-   "Gibraltarski",
-   "Gibraltar"
-  ],
-  "explanation": "Na najužem dijelu širok je oko 14 km."
- },
- {
   "question": "Koji je glavni grad Kazahstana?",
   "answers": [
    "Astana"
@@ -1308,17 +1297,6 @@
    "Bern"
   ],
   "explanation": "Najveći švicarski grad je Zürich."
- },
- {
-  "category": "geografija",
-  "type": "upis",
-  "question": "Koji kanal spaja Sredozemno i Crveno more?",
-  "answers": [
-   "Sueski kanal",
-   "Suez",
-   "Sueski"
-  ],
-  "explanation": "Otvoren je 1869."
  },
  {
   "category": "geografija",
@@ -4036,13 +4014,13 @@
  },
  {
   "category": "geografija",
-  "question": "Na granici kojih država su Niagarini slapovi?",
   "answers": [
    "SAD-a i Kanade",
    "SAD-a i Meksika",
    "Kanade i Grenlanda"
   ],
   "correct": 0,
+  "question": "Na granici kojih su država Niagarini slapovi?",
   "explanation": "Sastoje se od tri slapa."
  },
  {
@@ -4058,13 +4036,13 @@
  },
  {
   "category": "geografija",
-  "question": "Koje jezero se smatra najvišim plovnim jezerom na svijetu?",
   "answers": [
    "Titicaca",
    "Viktorijino",
    "Tahoe"
   ],
   "correct": 0,
+  "question": "Koje se jezero smatra najvišim plovnim jezerom na svijetu?",
   "explanation": "Leži na oko 3800 m, između Perua i Bolivije."
  },
  {
@@ -4437,13 +4415,6 @@
   "question": "Venecija je izgrađena na drvenim stupovima zabijenima u dno lagune.",
   "correct": true,
   "explanation": "Točno. Drvo pod vodom bez kisika ne trune."
- },
- {
-  "category": "geografija",
-  "type": "istina",
-  "question": "Grenland je veći od Afrike.",
-  "correct": false,
-  "explanation": "Netočno. Afrika je oko 14 puta veća; karte zbog projekcije varaju."
  },
  {
   "category": "geografija",
@@ -34177,15 +34148,15 @@
  },
  {
   "category": "geografija",
-  "question": "Kako se zove najdublje mjesto u Marijanskoj brazdi?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Challenger Deep",
    "Mariana Point",
    "Kermadec"
   ],
   "correct": 0,
-  "explanation": "Dubina je oko 10.900 metara.",
-  "label": "🧠 Teže pitanje"
+  "question": "Kako se zove najdublja točka svjetskih oceana, duboka oko 10 900 m?",
+  "explanation": "Dubina je oko 10.900 metara."
  },
  {
   "category": "geografija",
@@ -81828,12 +81799,12 @@
  {
   "category": "geografija",
   "type": "upis",
-  "question": "Koji je najveći hrvatski otok?",
   "answers": [
    "Krk",
    "Cres"
   ],
-  "explanation": "Krk i Cres gotovo su jednako veliki. Prema novijim mjerenjima Krk je neznatno veći."
+  "question": "Koji je najveći hrvatski otok?",
+  "explanation": "Krk i Cres gotovo su jednako veliki, oko 406 km², pa se priznaju oba odgovora."
  },
  {
   "category": "geografija",
@@ -101816,7 +101787,7 @@
   ],
   "correct": 0,
   "question": "Kako se zove ušće rijeke koje se grana u više rukavaca?",
-  "explanation": "Smanjenje brzine toka omogućuje taloženje materijala koji se grana u rukavce."
+  "explanation": "Pri ušću rijeka uspori i taloži nanos, koji je razdvaja u više rukavaca, kao kod Nila ili Neretve."
  },
  {
   "category": "geografija",
@@ -101960,7 +101931,7 @@
   ],
   "correct": 0,
   "question": "Zašto je delta Nila bila tako važna za stari Egipat?",
-  "explanation": "Rijeka je nanosila sediment koji je podupirao poljoprivredu u sušnom okolišu."
+  "explanation": "Nil je svake godine plavio obale i ostavljao plodni mulj, a sve oko njega bila je pustinja."
  },
  {
   "category": "geografija",
@@ -102044,7 +102015,7 @@
   ],
   "correct": 0,
   "question": "Kako se zove vijugavi zavoj rijeke u nizini?",
-  "explanation": "Brzina toka razlikuje se preko zavoja, pa se korito postupno pomiče."
+  "explanation": "Na vanjskoj strani zavoja rijeka brže teče i podgriza obalu, a na unutarnjoj taloži, pa se zavoji s vremenom sve više izvijaju."
  },
  {
   "category": "geografija",
@@ -102080,7 +102051,7 @@
   ],
   "correct": 0,
   "question": "Kako nastaje les?",
-  "explanation": "Les je pretežno prašinasti sediment koji može razviti vrlo plodna tla."
+  "explanation": "Les je sitna prašina koju vjetar nanosi u debele slojeve. Na njemu su vrlo plodna tla, kao u istočnoj Slavoniji."
  },
  {
   "category": "znanost",
