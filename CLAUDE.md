@@ -33,9 +33,34 @@ Glavna rekapitulacija: https://claude.ai/artifact/AcHwzxMuPmtcc9fkWcJN98
 - SQL u sql/NN-opis.sql, smije se pokrenuti više puta: insert … where not exists
   (category + question + coalesce(answers, pairs, items)); na kraju upit koji pokazuje rezultat.
 - Škola (s12, s34, s56, s78, ss12, ss34): obavezni subj i tez 1–3. Osnovna škola: raz "4"–"8".
+- Navodnici u svim tekstovima: „…” (otvara „ U+201E, zatvara ” U+201D), nikad „…“ ni "…".
+  Iznimka: engleske rečenice u Osnovnoj školi s oblikom “…” ostaju kakve jesu.
+
+## Ispravci postojećih pitanja
+- Anton šalje JSON popis: {"id", "akcija": "obrisi"} ili {"id", "akcija": "izmijeni", "data": {…}}.
+  "data" je cijeli novi sadržaj pitanja (zamjenjuje stari), bez polja category.
+1. Preko konektora (samo čitanje) provjeri da svi id-jevi postoje i nisu navedeni dvaput; prebroji pitanja.
+   Ako neki id nedostaje, stani i javi Antonu.
+2. Uskladi pitanja.json. Ondje nema id-jeva: pitanje se nalazi po starom sadržaju iz baze (category + data).
+   Broj poslije = broj prije − obrisana, jednako u bazi i u pitanja.json.
+3. Jedna skripta sql/NN-opis.sql (uzor: sql/72-ispravci-umjetnost.sql): broj prije, zaštita koja prekida ako
+   nema svih pitanja za izmjenu, brisanje, izmjena, na kraju upit prije | poslije | izmijenjenih | obrisanih_ostalo
+   s očekivanim brojevima u komentaru.
+4. Svi testovi, nova verzija u sw.js, dalje kao u Isporuci.
+
+## Provjera upisa (blaža, SQL 65–66)
+- Isto pravilo na dva mjesta: js/kv-osnova.js (matches, nearMiss) i server (sq_match_k, sq_near). Mijenjaju se
+  zajedno, a primjeri u tests/upis-primjeri.json moraju proći na oba.
+- Tipfeleri po duljini riječi: 1–3 slova točno, 4–5 jedna greška, 6+ dvije. Upis kraći od 3 slova mora biti potpuno isti.
+- Padežni nastavci priznaju se kod riječi od 5+ slova. Opće riječi (trg, otok, sveti, kralj…) smiju se izostaviti.
+- Dovoljna je glavna (zadnja) riječ ili prezime, ali razlikovne riječi (Južna, Gornji, Mali, Novi, II.…) su obavezne.
+- Drugi poznati pojam iz baze ne priznaje se (Austrija ≠ Australija); popis je u tablici known_answers i sam se osvježava.
+- Brojevi i godine moraju biti točni; "~2.49" dopušta ±2 %, "~2.49±5%" zadani postotak.
+- Kategorija engleski ostaje na staroj, strožoj provjeri.
+- near_misses: netočni upisi kojima fali jedna greška do priznavanja; vidi ih samo admin, brišu se nakon 60 dana.
 
 ## Testovi
-- `node tests/provjera-pitanja.js` i `node tests/provjera-veceri.js` (brzo).
+- `node tests/provjera-pitanja.js`, `node tests/provjera-veceri.js` i `node tests/provjera-upisa.js` (brzo).
 - Server (Postgres): `pg_ctlcluster 16 main start`; po potrebi `createuser -s root` kao postgres;
   `KV_PG=1 PGDATABASE=postgres python -m pytest tests/test_server.py -q`.
 - Preglednik (Playwright), lokalno s ugrađenim Chromiumom:
