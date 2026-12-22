@@ -30766,17 +30766,17 @@
   "explanation": "Glavni grad: Kišinjev."
  },
  {
-  "category": "zastave",
-  "type": "zastava",
-  "question": "Čija je ovo zastava?",
   "img": "mc",
+  "type": "zastava",
   "answers": [
    "Monako",
-   "Indonezija",
+   "Austrija",
    "Poljska"
   ],
   "correct": 0,
-  "explanation": "Glavni grad: Monako."
+  "question": "Čija je ovo zastava?",
+  "explanation": "Glavni grad: Monako.",
+  "category": "zastave"
  },
  {
   "category": "zastave",
@@ -31157,17 +31157,17 @@
   "explanation": "Glavni grad: New Delhi."
  },
  {
-  "category": "zastave",
-  "type": "zastava",
-  "question": "Čija je ovo zastava?",
   "img": "id",
+  "type": "zastava",
   "answers": [
    "Indonezija",
    "Poljska",
-   "Monako"
+   "Singapur"
   ],
   "correct": 0,
-  "explanation": "Glavni grad: Jakarta."
+  "question": "Čija je ovo zastava?",
+  "explanation": "Glavni grad: Jakarta.",
+  "category": "zastave"
  },
  {
   "category": "zastave",
@@ -31852,18 +31852,18 @@
   "explanation": "Glavni grad: Kairo."
  },
  {
-  "category": "zastave",
-  "type": "zastava",
-  "question": "Čija je ovo zastava?",
   "img": "gq",
+  "type": "zastava",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Ekvatorska Gvineja",
    "Zelenortska Republika",
    "Južni Sudan"
   ],
   "correct": 0,
-  "explanation": "Glavni grad: Malabo.",
-  "label": "🧠 Teže pitanje"
+  "question": "Čija je ovo zastava?",
+  "explanation": "Glavni grad: Ciudad de la Paz (do 2026. Malabo).",
+  "category": "zastave"
  },
  {
   "category": "zastave",
@@ -39737,9 +39737,6 @@
   "explanation": "Etiopija, espresso, kofein i Brazil vode do rješenja: kava."
  },
  {
-  "category": "zastave",
-  "type": "asocijacija",
-  "question": "Riješi asocijaciju",
   "cols": [
    {
     "clues": [
@@ -39769,7 +39766,7 @@
      "planina",
      "vulkan",
      "sveti vrh",
-     "film"
+     "Honshu"
     ],
     "answers": [
      "Fuji",
@@ -39789,10 +39786,13 @@
     ]
    }
   ],
+  "type": "asocijacija",
   "answers": [
    "Japan"
   ],
-  "explanation": "Samuraj, sushi, Fuji i crveni krug vode do rješenja: Japan."
+  "question": "Riješi asocijaciju",
+  "explanation": "Samuraj, sushi, Fuji i crveni krug vode do rješenja: Japan.",
+  "category": "zastave"
  },
  {
   "category": "zastave",
@@ -102432,7 +102432,6 @@
   "explanation": "Kada emisija postane skuplja, poduzeća imaju poticaj ulagati u čišće procese."
  },
  {
-  "category": "povezano",
   "label": "🧠 Teže pitanje",
   "answers": [
    "Sokrat",
@@ -102441,7 +102440,8 @@
   ],
   "correct": 0,
   "question": "Koji je filozof istinu tražio postavljajući pitanja sugovornicima na atenskom trgu?",
-  "explanation": "Sustavno propitivanje definicija i razloga pomaže precizirati što sugovornik zapravo tvrdi."
+  "explanation": "Takav se način razgovora i danas zove sokratovska metoda.",
+  "category": "povezano"
  },
  {
   "category": "povezano",
@@ -102468,7 +102468,6 @@
   "explanation": "Kontrolne skupine pomažu razlikovati učinak terapije od učinka očekivanja i drugih čimbenika."
  },
  {
-  "category": "povezano",
   "label": "🧠 Teže pitanje",
   "answers": [
    "utilitarizam",
@@ -102477,7 +102476,8 @@
   ],
   "correct": 0,
   "question": "Koji pravac u etici prosuđuje postupke prema njihovim posljedicama?",
-  "explanation": "Prvi naglašava ukupnu dobrobit, a drugi moralna pravila ili obveze."
+  "explanation": "Utilitarizam gleda ukupnu dobrobit, a deontologija moralna pravila i dužnosti.",
+  "category": "povezano"
  },
  {
   "category": "umjetnost",
@@ -102612,7 +102612,6 @@
   "explanation": "Dramatični ili nedavni događaji mogu djelovati češće nego što stvarno jesu."
  },
  {
-  "category": "povezano",
   "label": "🧠 Teže pitanje",
   "answers": [
    "Karl Popper",
@@ -102621,7 +102620,8 @@
   ],
   "correct": 0,
   "question": "Koji je filozof formulirao paradoks tolerancije?",
-  "explanation": "Rasprava se odnosi na granice toleriranja postupaka koji ugrožavaju slobodu drugih."
+  "explanation": "Popper je upozorio da društvo koje tolerira sve, pa i netolerantne, na kraju može izgubiti toleranciju.",
+  "category": "povezano"
  },
  {
   "category": "povezano",
@@ -102792,7 +102792,6 @@
   "explanation": "Asfalt smanjuje infiltraciju, pa veći volumen vode brzo stiže u odvodnju i vodotoke."
  },
  {
-  "category": "povezano",
   "label": "🧠 Teže pitanje",
   "answers": [
    "trofička kaskada",
@@ -102801,7 +102800,8 @@
   ],
   "correct": 0,
   "question": "Kako se zove lanac posljedica kad nestanak grabežljivaca promijeni i brojnost biljaka ili algi?",
-  "explanation": "Promjena predatora može povećati broj biljojeda ili promijeniti njihovo ponašanje, što posredno mijenja alge; smjer ovisi o strukturi mreže."
+  "explanation": "Primjer: kad nestane morskih vidri, ježinci se namnože i popasu podmorske šume algi.",
+  "category": "povezano"
  },
  {
   "category": "povezano",
@@ -102852,7 +102852,6 @@
   "explanation": "Jezične promjene i posuđenice mogu se usporediti s arheološkim i genetskim nalazima."
  },
  {
-  "category": "povezano",
   "label": "🧠 Teže pitanje",
   "answers": [
    "ljudi ga izdišu",
@@ -102861,7 +102860,8 @@
   ],
   "correct": 0,
   "question": "Zašto u zatvorenoj učionici punoj ljudi raste razina CO₂?",
-  "explanation": "Metabolizam oksidira hranjive tvari, a ugljikov dioksid se izlučuje iz krvi u plućima."
+  "explanation": "U izdahnutom zraku ima oko 4 % CO₂, stotinjak puta više nego u svježem zraku.",
+  "category": "povezano"
  },
  {
   "category": "povezano",
@@ -102900,7 +102900,6 @@
   "explanation": "Različita poroznost, toplinsko širenje ili kemijska reaktivnost mogu uzrokovati oštećenja."
  },
  {
-  "category": "povezano",
   "label": "🧠 Teže pitanje",
   "answers": [
    "mijenja kemiju i život tla",
@@ -102909,7 +102908,8 @@
   ],
   "correct": 0,
   "question": "Kako invazivna biljka može naštetiti domaćim biljkama i ispod zemlje?",
-  "explanation": "Sastav biljnog otpada i korijenski izlučevine mogu promijeniti mikroorganizme i kemijska svojstva tla."
+  "explanation": "Otpalo lišće i izlučevine korijena mijenjaju mikroorganizme i kemijska svojstva tla.",
+  "category": "povezano"
  },
  {
   "category": "povezano",
@@ -102936,7 +102936,6 @@
   "explanation": "Suša, temperatura i duljina vegetacijske sezone ostavljaju trag u godišnjem prirastu."
  },
  {
-  "category": "povezano",
   "label": "🧠 Teže pitanje",
   "answers": [
    "incidencija",
@@ -102945,7 +102944,8 @@
   ],
   "correct": 0,
   "question": "Kako se zove broj novih slučajeva bolesti u nekom razdoblju?",
-  "explanation": "Prva opisuje brzinu pojavljivanja bolesti, a druga njezinu ukupnu učestalost."
+  "explanation": "Incidencija broji nove slučajeve, a prevalencija sve koji u tom trenutku postoje.",
+  "category": "povezano"
  },
  {
   "category": "povezano",
@@ -102960,16 +102960,16 @@
   "explanation": "Uklanjanje zavoja i promjena korita mijenjaju brzinu, sedimentni režim i stabilnost obala."
  },
  {
-  "category": "povezano",
   "label": "🧠 Teže pitanje",
   "answers": [
-   "žumanjak",
-   "ocat",
-   "sol"
+   "lecitin",
+   "kazein",
+   "gluten"
   ],
   "correct": 0,
-  "question": "Koji sastojak u majonezi povezuje ulje i vodu?",
-  "explanation": "Lecitin iz žumanjka djeluje kao emulgator i smanjuje razdvajanje faza."
+  "question": "Koja tvar iz žumanjka u majonezi povezuje ulje i vodu?",
+  "explanation": "Lecitin je emulgator: sprječava da se ulje i voda razdvoje.",
+  "category": "povezano"
  },
  {
   "category": "povezano",
@@ -103157,7 +103157,6 @@
   "explanation": "Hladan i težak zrak zadržava se u dolini ispod toplijeg sloja, pa se ondje skuplja magla, a vrhovi su iznad nje na suncu."
  },
  {
-  "category": "povezano",
   "label": "🧠 Teže pitanje",
   "answers": [
    "udvostruči se",
@@ -103166,31 +103165,32 @@
   ],
   "correct": 0,
   "question": "Što se dogodi s frekvencijom tona kad ga podignemo za jednu oktavu?",
-  "explanation": "Glazba i fizika: ton a¹ ima 440 Hz, a a² oktavu više 880 Hz. Zato dva tona u razmaku oktave zvuče kao ista nota."
+  "explanation": "Zato dva tona u razmaku oktave zvuče kao ista nota.",
+  "category": "povezano"
  },
  {
-  "category": "povezano",
   "label": "🧠 Teže pitanje",
   "answers": [
-   "ultramarin od lapis lazulija",
+   "ultramarin",
    "indigo",
    "kobaltno plavo"
   ],
   "correct": 0,
   "question": "Koji je plavi pigment u srednjem vijeku bio skuplji od zlata?",
-  "explanation": "Ultramarin se dobivao mljevenjem poludragog kamena lapis lazulija iz Afganistana, pa su ga slikari čuvali za ogrtač Bogorodice. Kobaltno plavo izumljeno je tek 1802."
+  "explanation": "Ultramarin se dobivao mljevenjem poludragog kamena lapis lazulija iz Afganistana, pa su ga slikari čuvali za ogrtač Bogorodice. Kobaltno plavo izumljeno je tek 1802.",
+  "category": "povezano"
  },
  {
-  "category": "povezano",
   "label": "🧠 Teže pitanje",
   "answers": [
-   "Fibonaccijev",
+   "Fibonaccijev niz",
    "niz prostih brojeva",
    "niz kvadrata"
   ],
   "correct": 0,
   "question": "Koji se niz brojeva krije u rasporedu sjemenki u cvjetu suncokreta?",
-  "explanation": "Broj spirala sjemenki obično je uzastopan Fibonaccijev broj, npr. 34 i 55. Takav raspored omogućuje najgušće pakiranje sjemenki."
+  "explanation": "Broj spirala sjemenki obično je uzastopan Fibonaccijev broj, npr. 34 i 55. Takav raspored omogućuje najgušće pakiranje sjemenki.",
+  "category": "povezano"
  },
  {
   "category": "povezano",
@@ -103217,19 +103217,18 @@
   "explanation": "Enzimi u jabuci uz kisik iz zraka stvaraju smeđe tvari. Limunov sok usporava tu reakciju."
  },
  {
-  "category": "povezano",
   "label": "🧠 Teže pitanje",
   "answers": [
-   "Sirijusa",
-   "Polarnice",
-   "Vege"
+   "Sirijus",
+   "Polarnica",
+   "Vega"
   ],
   "correct": 0,
-  "question": "Pojava koje su zvijezde starim Egipćanima najavljivala poplavu Nila?",
-  "explanation": "Prvi jutarnji izlazak Sirijusa nakon razdoblja nevidljivosti padao je oko početka poplave, pa su Egipćani po njemu određivali i početak godine."
+  "question": "Koja je zvijezda svojim izlaskom starim Egipćanima najavljivala poplavu Nila?",
+  "explanation": "Prvi jutarnji izlazak Sirijusa nakon razdoblja nevidljivosti padao je oko početka poplave, pa su Egipćani po njemu određivali i početak godine.",
+  "category": "povezano"
  },
  {
-  "category": "povezano",
   "label": "🧠 Teže pitanje",
   "answers": [
    "čičak-traka",
@@ -103237,8 +103236,9 @@
    "ljepljiva traka"
   ],
   "correct": 0,
-  "question": "Koji je izum nastao oponašanjem plodova čička?",
-  "explanation": "Švicarski inženjer George de Mestral 1941. pod mikroskopom je vidio sitne kukice na čičku zapetom za psa i po njima smislio čičak-traku."
+  "question": "Koji je izum nastao promatranjem kukica na biljci koja se zapetljala u pseću dlaku?",
+  "explanation": "Švicarski inženjer George de Mestral 1941. pod mikroskopom je vidio sitne kukice na čičku zapetom za psa i po njima smislio čičak-traku.",
+  "category": "povezano"
  },
  {
   "category": "povezano",
@@ -106815,52 +106815,52 @@
   "explanation": "Cesta je završavala u Bizantu, poslije Carigradu (do njega je produžena nakon prve gradnje). Solun je bio usputna postaja."
  },
  {
-  "category": "povezano",
-  "label": "🧠 Teže pitanje",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": true,
   "question": "Imena nota do, re, mi potječu od slogova srednjovjekovne latinske himne.",
-  "correct": true,
-  "explanation": "Guido iz Arezza u 11. stoljeću uzeo je početne slogove stihova himne Ut queant laxis; ut je poslije zamijenjen s do."
+  "explanation": "Točno. Guido iz Arezza u 11. stoljeću uzeo je početne slogove stihova himne Ut queant laxis; ut je poslije zamijenjen s do.",
+  "category": "povezano"
  },
  {
-  "category": "povezano",
-  "label": "🧠 Teže pitanje",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": true,
   "question": "Kilogram je do 2019. bio određen stvarnim metalnim valjkom koji se čuva kraj Pariza.",
-  "correct": true,
-  "explanation": "Od 2019. kilogram je određen Planckovom konstantom."
+  "explanation": "Točno. Od 2019. kilogram je određen Planckovom konstantom.",
+  "category": "povezano"
  },
  {
-  "category": "povezano",
-  "label": "🧠 Teže pitanje",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": true,
   "question": "Mjesec se svake godine udaljava od Zemlje za nekoliko centimetara.",
-  "correct": true,
-  "explanation": "Oko 3,8 cm godišnje, što su izmjerili laserom koji se odbija od zrcala koja su ostavili astronauti."
+  "explanation": "Točno. Oko 3,8 cm godišnje, što su izmjerili laserom koji se odbija od zrcala koja su ostavili astronauti.",
+  "category": "povezano"
  },
  {
-  "category": "povezano",
-  "label": "🧠 Teže pitanje",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": true,
   "question": "Engleski naziv za subotu, Saturday, nazvan je po Saturnu.",
-  "correct": true,
-  "explanation": "Rimljani su dane posvećivali nebeskim tijelima; Sunday je dan Sunca, a Monday dan Mjeseca."
+  "explanation": "Točno. Rimljani su dane posvećivali nebeskim tijelima; Sunday je dan Sunca, a Monday dan Mjeseca.",
+  "category": "povezano"
  },
  {
-  "category": "povezano",
-  "label": "🧠 Teže pitanje",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": true,
   "question": "Riječ alkohol dolazi iz arapskog i izvorno je označavala fini prah za šminkanje očiju.",
-  "correct": true,
-  "explanation": "Al-kuḥl je bio prah antimona. Alkemičari su riječ prenijeli na pročišćenu bit tvari."
+  "explanation": "Točno. Al-kuḥl je bio prah antimona. Alkemičari su riječ prenijeli na pročišćenu bit tvari.",
+  "category": "povezano"
  },
  {
-  "category": "povezano",
-  "label": "🧠 Teže pitanje",
   "type": "istina",
-  "question": "Električna jegulja biološki je jegulja.",
+  "label": "🧠 Teže pitanje",
   "correct": false,
-  "explanation": "Srodnija je somovima i šaranima nego pravim jeguljama."
+  "question": "Električna jegulja biološki je jegulja.",
+  "explanation": "Netočno. Srodnija je somovima i šaranima nego pravim jeguljama.",
+  "category": "povezano"
  },
  {
   "category": "povezano",
@@ -107034,17 +107034,15 @@
   "explanation": "Mooreov zakon kaže da se broj tranzistora na čipu udvostručuje otprilike svake dvije godine."
  },
  {
-  "category": "povezano",
-  "label": "🧠 Teže pitanje",
   "type": "spoji",
-  "question": "Spoji riječ i mjesto po kojem je nazvana.",
+  "label": "🧠 Teže pitanje",
   "pairs": [
    [
     "magnet",
     "Magnezija"
    ],
    [
-    "traperice",
+    "jeans",
     "Genova"
    ],
    [
@@ -107056,13 +107054,13 @@
     "Joachimsthal"
    ]
   ],
-  "explanation": "Dolar dolazi od tolira, srebrnjaka iz češkog Joachimsthala; jeans od francuskog naziva za Genovu."
+  "question": "Spoji riječ i mjesto po kojem je nazvana.",
+  "explanation": "Dolar dolazi od tolira, srebrnjaka iz češkog Joachimsthala; jeans od francuskog naziva za Genovu.",
+  "category": "povezano"
  },
  {
-  "category": "povezano",
-  "label": "🧠 Teže pitanje",
   "type": "uljez",
-  "question": "Koji kemijski element nije nazvan po planetu?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "uran",
    "neptunij",
@@ -107070,7 +107068,9 @@
    "titan"
   ],
   "correct": 3,
-  "explanation": "Titan je nazvan po Titanima iz grčke mitologije."
+  "question": "Koji kemijski element nije nazvan po planetu ili patuljastom planetu?",
+  "explanation": "Titan je nazvan po Titanima iz grčke mitologije.",
+  "category": "povezano"
  },
  {
   "category": "povezano",
