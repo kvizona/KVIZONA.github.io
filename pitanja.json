@@ -15892,25 +15892,14 @@
   "explanation": "Snimalo se u podrumima Dioklecijanove palače."
  },
  {
-  "question": "Tko je režirao trilogiju „Gospodar prstenova”?",
+  "type": "upis",
   "answers": [
    "Peter Jackson",
    "Jackson"
   ],
-  "explanation": "Snimana je na Novom Zelandu.",
-  "type": "upis",
+  "question": "Tko je režirao trilogiju „Gospodar prstenova”?",
+  "explanation": "Za „Povratak kralja” dobio je Oscara za režiju.",
   "category": "film"
- },
- {
-  "category": "film",
-  "question": "Kako se zove dječak koji ne želi odrasti i živi u Nigdjezemskoj?",
-  "answers": [
-   "Petar Pan",
-   "Pinokio",
-   "Mowgli"
-  ],
-  "correct": 0,
-  "explanation": "Prijateljica mu je vila Zvončica."
  },
  {
   "question": "Kako se zove kultna serija o dječjoj družini iz Zagreba, snimljena prema knjigama Hrvoja Hitreca?",
@@ -15943,15 +15932,15 @@
   "category": "film"
  },
  {
-  "category": "film",
-  "question": "Kako se zove filmski festival koji se održava u pulskoj Areni?",
   "answers": [
    "Pulski filmski festival",
    "Motovun Film Festival",
    "Zagreb Film Festival"
   ],
   "correct": 0,
-  "explanation": "Održava se od 1954."
+  "question": "Koji je filmski festival najstariji u Hrvatskoj?",
+  "explanation": "Održava se od 1954. u rimskom amfiteatru.",
+  "category": "film"
  },
  {
   "category": "film",
@@ -15987,17 +15976,6 @@
   "explanation": "Glumio je dr. Luku Kovača."
  },
  {
-  "category": "film",
-  "question": "Kako se zove crtani film o lavu Simbi?",
-  "answers": [
-   "Kralj lavova",
-   "Madagaskar",
-   "Knjiga o džungli"
-  ],
-  "correct": 0,
-  "explanation": "Izašao je 1994."
- },
- {
   "question": "Kako se zove indijska filmska industrija iz Mumbaija?",
   "answers": [
    "Bollywood",
@@ -16019,15 +15997,15 @@
   "explanation": "Osnovana je 1997."
  },
  {
-  "category": "film",
-  "question": "Koji je film iz 1939. o djevojčici Dorothy?",
   "answers": [
    "Čarobnjak iz Oza",
    "Alisa u zemlji čudesa",
    "Mary Poppins"
   ],
   "correct": 0,
-  "explanation": "Pjesmu „Over the Rainbow” pjeva Judy Garland."
+  "question": "U kojem filmu Judy Garland pjeva „Over the Rainbow”?",
+  "explanation": "Glumila je djevojčicu Dorothy.",
+  "category": "film"
  },
  {
   "category": "film",
@@ -16083,14 +16061,14 @@
   "explanation": "Natpis HOLLYWOOD postavljen je 1923."
  },
  {
-  "category": "film",
   "type": "upis",
-  "question": "Kako se zove Elsina sestra iz crtanog filma „Snježno kraljevstvo”?",
   "answers": [
    "Anna",
    "Ana"
   ],
-  "explanation": "Film je izašao 2013."
+  "question": "Kako se u „Snježnom kraljevstvu” zove mlađa sestra kraljice sa snježnim moćima?",
+  "explanation": "Film je izašao 2013.",
+  "category": "film"
  },
  {
   "category": "film",
@@ -16147,30 +16125,17 @@
   "explanation": "Zlatna lopta je nogometna nagrada."
  },
  {
-  "category": "film",
   "type": "uljez",
-  "question": "Koja serija nije hrvatska?",
-  "answers": [
-   "Smogovci",
-   "Naše malo misto",
-   "Bitange i princeze",
-   "Prijatelji"
-  ],
-  "correct": 3,
-  "explanation": "Prijatelji su američka serija."
- },
- {
-  "category": "film",
-  "type": "uljez",
-  "question": "Tko nije glumio Jamesa Bonda?",
   "answers": [
    "Sean Connery",
    "Roger Moore",
    "Daniel Craig",
-   "Tom Cruise"
+   "Henry Cavill"
   ],
   "correct": 3,
-  "explanation": "Tom Cruise je glumio u „Nemogućoj misiji”."
+  "question": "Tko nije glumio Jamesa Bonda?",
+  "explanation": "Cavill je bio na audiciji za „Casino Royale”, ali ulogu je dobio Daniel Craig.",
+  "category": "film"
  },
  {
   "category": "film",
@@ -16227,11 +16192,9 @@
   "explanation": "Lik je stvorio pisac Ian Fleming."
  },
  {
-  "category": "film",
   "type": "tragovi",
-  "question": "Što sam ja?",
   "clues": [
-   "Nalazim se u Los Angelesu.",
+   "Nekad sam bio samostalan gradić.",
    "Na brdu imam veliki natpis.",
    "Imam Stazu slavnih sa zvijezdama.",
    "Ovdje su najveći filmski studiji."
@@ -16240,7 +16203,9 @@
    "Hollywood",
    "Holivud"
   ],
-  "explanation": "Na Stazi slavnih ima više od 2700 zvijezda."
+  "question": "Što sam ja?",
+  "explanation": "Na Stazi slavnih ima više od 2700 zvijezda.",
+  "category": "film"
  },
  {
   "category": "film",
@@ -16275,16 +16240,6 @@
    "Disney"
   ],
   "explanation": "Osvojio je rekordna 22 Oscara."
- },
- {
-  "category": "glazba",
-  "type": "upis",
-  "question": "Koliko različitih tonova ima ljestvica do-re-mi-fa-sol-la-si?",
-  "answers": [
-   "7",
-   "sedam"
-  ],
-  "explanation": "Do, re, mi, fa, sol, la, si."
  },
  {
   "category": "glazba",
@@ -16331,26 +16286,26 @@
   "explanation": "To je bio početak njihove svjetske slave."
  },
  {
-  "category": "glazba",
-  "question": "Koji je zadarski sastav 1989. pobijedio na Euroviziji pjesmom „Rock Me”?",
   "answers": [
    "Riva",
    "Novi fosili",
    "Prljavo kazalište"
   ],
   "correct": 0,
-  "explanation": "Pobijedili su u Lausanni."
+  "question": "Koji je zadarski sastav pobijedio na Euroviziji pjesmom „Rock Me”?",
+  "explanation": "Pobijedili su u Lausanni.",
+  "category": "glazba"
  },
  {
-  "category": "glazba",
-  "question": "Kako se zvao projekt hrvatskih glazbenika koji je 1991. izveo „Moju domovinu”?",
   "answers": [
-   "Hrvatski band aid",
+   "Hrvatski Band Aid",
    "Parni valjak",
    "Novi fosili"
   ],
   "correct": 0,
-  "explanation": "Snimljena je 1991., u vrijeme Domovinskog rata."
+  "question": "Kako se zvao projekt hrvatskih glazbenika koji je 1991. izveo „Moju domovinu”?",
+  "explanation": "Snimljena je 1991., u vrijeme Domovinskog rata.",
+  "category": "glazba"
  },
  {
   "category": "glazba",
@@ -16364,15 +16319,15 @@
   "explanation": "Pjesmu je napisao gitarist Jasenko Houra, a pjeva Mladen Bodalec."
  },
  {
-  "category": "glazba",
-  "question": "Kako se zove festival zabavne glazbe koji se tradicionalno održava u Splitu?",
   "answers": [
    "Splitski festival",
    "Dora",
    "Zagrebfest"
   ],
   "correct": 0,
-  "explanation": "Održava se od 1960."
+  "question": "Koji se hrvatski festival zabavne glazbe održava od 1960., ljeti uz more?",
+  "explanation": "Na njemu je nastupala većina poznatih dalmatinskih pjevača.",
+  "category": "glazba"
  },
  {
   "question": "Tko je skladao „Mjesečevu sonatu”?",
@@ -16452,15 +16407,15 @@
   "explanation": "Najpoznatiji su predstavnici K-popa."
  },
  {
-  "category": "glazba",
-  "question": "Kako se zove svjetski poznati dvojac hrvatskih violončelista?",
   "answers": [
    "2Cellos",
    "The Piano Guys",
    "Apocalyptica"
   ],
   "correct": 0,
-  "explanation": "Čine ga Luka Šulić i Stjepan Hauser."
+  "question": "Kako se zvao svjetski poznati dvojac hrvatskih violončelista?",
+  "explanation": "Činili su ga Luka Šulić i Stjepan Hauser.",
+  "category": "glazba"
  },
  {
   "category": "glazba",
@@ -16527,16 +16482,6 @@
  {
   "category": "glazba",
   "type": "upis",
-  "question": "Kako se zove natjecanje za pjesmu Europe?",
-  "answers": [
-   "Eurovizija",
-   "Eurosong"
-  ],
-  "explanation": "Održava se od 1956."
- },
- {
-  "category": "glazba",
-  "type": "upis",
   "question": "Kako se zove tempo koji znači „brzo”?",
   "answers": [
    "allegro"
@@ -16556,15 +16501,6 @@
  {
   "category": "glazba",
   "type": "upis",
-  "question": "Kako se zove skupina pjevača koji pjevaju zajedno?",
-  "answers": [
-   "zbor"
-  ],
-  "explanation": "Zborom ravna zborovođa."
- },
- {
-  "category": "glazba",
-  "type": "upis",
   "question": "Kako se zove limeni puhački instrument s pomičnom cijevi?",
   "answers": [
    "trombon",
@@ -16573,11 +16509,11 @@
   "explanation": "Ton se mijenja pomicanjem cijevi."
  },
  {
-  "category": "glazba",
   "type": "istina",
-  "question": "Klavir je žičano glazbalo na kojem batići udaraju u žice.",
   "correct": true,
-  "explanation": "Točno."
+  "question": "Klavir je žičano glazbalo na kojem batići udaraju u žice.",
+  "explanation": "Točno. Batići su obloženi filcem.",
+  "category": "glazba"
  },
  {
   "category": "glazba",
@@ -16585,13 +16521,6 @@
   "question": "Elvis Presley rođen je u Mississippiju.",
   "correct": true,
   "explanation": "Točno. Rođen je u Tupelu."
- },
- {
-  "category": "glazba",
-  "type": "istina",
-  "question": "Tamburica je tradicijsko glazbalo Slavonije.",
-  "correct": true,
-  "explanation": "Točno. Tamburaški sastavi popularni su u cijeloj Hrvatskoj."
  },
  {
   "category": "glazba",
@@ -16735,12 +16664,11 @@
   "explanation": "Najpoznatije violine izradio je Stradivari."
  },
  {
-  "category": "glazba",
   "type": "tragovi",
   "clues": [
    "Počeo sam pjevati kao dijete, s braćom u obiteljskoj grupi.",
    "Proslavio sam plesni pokret „moonwalk”.",
-   "Moj je album „Thriller” najprodavaniji svih vremena.",
+   "Pjevao sam „Billie Jean” i „Beat It”.",
    "Zovu me Kraljem popa."
   ],
   "answers": [
@@ -16749,7 +16677,8 @@
    "Majkl Džekson"
   ],
   "question": "Tko sam ja?",
-  "explanation": "Thriller je izašao 1982."
+  "explanation": "Umro je 2009.",
+  "category": "glazba"
  },
  {
   "category": "mitologija",
@@ -16773,14 +16702,14 @@
   "explanation": "Apolon joj je brat blizanac."
  },
  {
-  "category": "mitologija",
   "type": "upis",
-  "question": "Koji je atenski junak ubio Minotaura?",
   "answers": [
    "Tezej",
    "Theseus"
   ],
-  "explanation": "Iz labirinta je izašao pomoću Arijadnina klupka."
+  "question": "Koji je atenski junak ubio čudovište u kretskom labirintu?",
+  "explanation": "Bio je sin atenskog kralja Egeja.",
+  "category": "mitologija"
  },
  {
   "question": "Tko je oteo Helenu i time izazvao Trojanski rat?",
@@ -16792,14 +16721,14 @@
   "category": "mitologija"
  },
  {
-  "category": "mitologija",
   "type": "upis",
-  "question": "Kako se zove vrhovni bog nordijske mitologije?",
   "answers": [
    "Odin",
    "Wotan"
   ],
-  "explanation": "Za mudrost je žrtvovao jedno oko."
+  "question": "Kako se zove vrhovni bog nordijske mitologije?",
+  "explanation": "Prate ga dva gavrana, Hugin i Munin.",
+  "category": "mitologija"
  },
  {
   "question": "Tko je vrhovni bog slavenske mitologije, gromovnik?",
@@ -16811,12 +16740,12 @@
   "category": "mitologija"
  },
  {
-  "question": "Kako se zove slavenski bog podzemlja i stoke, Perunov suparnik?",
+  "type": "upis",
   "answers": [
    "Veles"
   ],
+  "question": "Kako se zove slavenski bog podzemlja i stoke, suparnik gromovnika?",
   "explanation": "Često se prikazivao kao zmija ili zmaj.",
-  "type": "upis",
   "category": "mitologija"
  },
  {
@@ -16829,12 +16758,12 @@
   "category": "mitologija"
  },
  {
-  "question": "Kako se zove div iz „Priča iz davnine” koji broji kamenje u zidinama grada Laguma?",
+  "type": "upis",
   "answers": [
    "Regoč"
   ],
+  "question": "Kako se zove div iz „Priča iz davnine” koji broji kamenje u zidinama Legen-grada?",
   "explanation": "Pomaže mu vila Kosjenka.",
-  "type": "upis",
   "category": "mitologija"
  },
  {
@@ -16858,14 +16787,14 @@
   "category": "mitologija"
  },
  {
-  "category": "mitologija",
   "type": "upis",
-  "question": "Tko je napisao „Alisu u Zemlji čudesa”?",
   "answers": [
    "Lewis Carroll",
    "Carroll"
   ],
-  "explanation": "Knjiga je objavljena 1865."
+  "question": "Tko je napisao „Alisu u zemlji čudesa”?",
+  "explanation": "Knjiga je objavljena 1865.",
+  "category": "mitologija"
  },
  {
   "question": "Tko je napisao „Pinokija”?",
@@ -16932,15 +16861,15 @@
   "explanation": "Edmond Dantès bježi iz zatvora na otoku."
  },
  {
-  "category": "mitologija",
-  "question": "Kako se zove sumerski ep, jedno od najstarijih književnih djela?",
   "answers": [
    "Ep o Gilgamešu",
    "Mahabharata",
    "Beowulf"
   ],
   "correct": 0,
-  "explanation": "Nastao je prije više od 4000 godina."
+  "question": "Kako se zove mezopotamski ep, jedno od najstarijih književnih djela?",
+  "explanation": "Nastao je prije više od 4000 godina.",
+  "category": "mitologija"
  },
  {
   "category": "mitologija",
@@ -17049,39 +16978,6 @@
   "question": "Hans Christian Andersen bio je Danac.",
   "correct": true,
   "explanation": "Točno. Rođen je u Odenseu."
- },
- {
-  "category": "mitologija",
-  "type": "istina",
-  "question": "Kentaur je pola čovjek, a pola konj.",
-  "correct": true,
-  "explanation": "Točno."
- },
- {
-  "category": "mitologija",
-  "type": "uljez",
-  "question": "Tko nije grčki bog?",
-  "answers": [
-   "Zeus",
-   "Hera",
-   "Posejdon",
-   "Perun"
-  ],
-  "correct": 3,
-  "explanation": "Perun je slavenski bog."
- },
- {
-  "category": "mitologija",
-  "type": "uljez",
-  "question": "Tko nije junak grčkih mitova?",
-  "answers": [
-   "Ahil",
-   "Odisej",
-   "Tezej",
-   "Thor"
-  ],
-  "correct": 3,
-  "explanation": "Thor je nordijski bog."
  },
  {
   "category": "mitologija",
@@ -17196,17 +17092,6 @@
  },
  {
   "category": "hrana",
-  "question": "Iz koje zemlje potječe sushi?",
-  "answers": [
-   "Japana",
-   "Kine",
-   "Tajlanda"
-  ],
-  "correct": 0,
-  "explanation": "Osnova mu je riža s octom."
- },
- {
-  "category": "hrana",
   "question": "Od čega se pravi guacamole?",
   "answers": [
    "Od avokada",
@@ -17238,26 +17123,15 @@
   "explanation": "Proizvodi oko trećine svjetske kave."
  },
  {
-  "category": "hrana",
-  "question": "Koja od ovih voćaka ima najviše vitamina C?",
   "answers": [
    "Kivi",
    "Banana",
    "Jabuka"
   ],
   "correct": 0,
-  "explanation": "Jedan kivi pokriva veći dio dnevnih potreba za vitaminom C."
- },
- {
-  "category": "hrana",
-  "question": "Iz kojeg su hrvatskog kraja štrukli?",
-  "answers": [
-   "Iz Hrvatskog zagorja",
-   "Iz Dalmacije",
-   "Iz Istre"
-  ],
-  "correct": 0,
-  "explanation": "Zagorski štrukli zaštićeni su na razini EU."
+  "question": "Koje od ovog voća ima najviše vitamina C?",
+  "explanation": "Jedan kivi pokriva veći dio dnevnih potreba za vitaminom C.",
+  "category": "hrana"
  },
  {
   "question": "Kako se zove istarska tjestenina koja se često poslužuje s tartufima?",
@@ -17269,15 +17143,15 @@
   "category": "hrana"
  },
  {
-  "category": "hrana",
-  "question": "Što je čobanac?",
   "answers": [
-   "Slavonsko gulaš-jelo od više vrsta mesa",
+   "Slavonski gulaš od više vrsta mesa",
    "Dalmatinski kolač",
    "Zagorska juha od graha"
   ],
   "correct": 0,
-  "explanation": "Ime je dobio po čobanima."
+  "question": "Što je čobanac?",
+  "explanation": "Ime je dobio po čobanima.",
+  "category": "hrana"
  },
  {
   "category": "hrana",
@@ -17313,13 +17187,13 @@
   "explanation": "Kurkuma je korijen srodan đumbiru."
  },
  {
-  "category": "hrana",
   "type": "upis",
-  "question": "Kako se zove najskuplji začin na svijetu, koji se dobiva od tučka cvijeta?",
   "answers": [
    "šafran"
   ],
-  "explanation": "Dobiva se od tučka cvijeta šafrana."
+  "question": "Kako se zove najskuplji začin na svijetu, koji se dobiva od tučka cvijeta?",
+  "explanation": "Za jedan kilogram začina treba više od 100 000 cvjetova.",
+  "category": "hrana"
  },
  {
   "category": "hrana",
@@ -17344,15 +17218,15 @@
   "explanation": "Blago je gazirana i kiselkasta."
  },
  {
-  "category": "hrana",
-  "question": "Koji su sastojci glavni izvor energije u tjestenini?",
   "answers": [
    "Ugljikohidrati",
    "Masti",
    "Vitamini"
   ],
   "correct": 0,
-  "explanation": "Tjestenina se pravi od pšeničnog brašna."
+  "question": "Koje su hranjive tvari glavni izvor energije u tjestenini?",
+  "explanation": "Tjestenina se pravi od pšeničnog brašna.",
+  "category": "hrana"
  },
  {
   "category": "hrana",
@@ -17481,45 +17355,6 @@
   "question": "Avokado je voće.",
   "correct": true,
   "explanation": "Točno. Botanički je bobica s jednom sjemenkom."
- },
- {
-  "category": "hrana",
-  "type": "uljez",
-  "question": "Koje jelo nije talijansko?",
-  "answers": [
-   "Pizza",
-   "Lazanje",
-   "Rižoto",
-   "Sushi"
-  ],
-  "correct": 3,
-  "explanation": "Sushi je japansko jelo."
- },
- {
-  "category": "hrana",
-  "type": "uljez",
-  "question": "Što nije mliječni proizvod?",
-  "answers": [
-   "Sir",
-   "Jogurt",
-   "Maslac",
-   "Jaje"
-  ],
-  "correct": 3,
-  "explanation": "Jaje daje kokoš."
- },
- {
-  "category": "hrana",
-  "type": "uljez",
-  "question": "Koje jelo nije hrvatsko?",
-  "answers": [
-   "Štrukli",
-   "Fritule",
-   "Soparnik",
-   "Paella"
-  ],
-  "correct": 3,
-  "explanation": "Paella je španjolsko jelo."
  },
  {
   "category": "hrana",
@@ -35864,16 +35699,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "film",
-  "question": "Koji je film dobio Oscara za najbolji film na prvoj dodjeli 1929.?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Krila",
    "Metropolis",
    "Pjevač jazza"
   ],
   "correct": 0,
+  "question": "Koji je film dobio Oscara za najbolji film na prvoj dodjeli te nagrade?",
   "explanation": "Krila su nijemi film o pilotima u Prvom svjetskom ratu.",
-  "label": "🧠 Teže pitanje"
+  "category": "film"
  },
  {
   "category": "film",
@@ -35935,16 +35770,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "film",
-  "question": "Koji je film smatran prvim ljetnim blockbusterom (1975.)?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Ralje",
    "Ratovi zvijezda",
    "Jurski park"
   ],
   "correct": 0,
+  "question": "Koji se film iz 1975. smatra prvim ljetnim blockbusterom?",
   "explanation": "Režirao ga je Steven Spielberg.",
-  "label": "🧠 Teže pitanje"
+  "category": "film"
  },
  {
   "category": "film",
@@ -35971,16 +35806,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "film",
-  "question": "U kojoj se poznatoj sceni filma „Slatki život” Anita Ekberg kupa?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "U Fontani di Trevi",
    "U Tiberu",
    "Na Lidu"
   ],
   "correct": 0,
+  "question": "Gdje se u poznatoj sceni filma „Slatki život” kupa Anita Ekberg?",
   "explanation": "Film je režirao Federico Fellini.",
-  "label": "🧠 Teže pitanje"
+  "category": "film"
  },
  {
   "question": "Tko je režirao „Sedam samuraja”?",
@@ -36124,16 +35959,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "film",
-  "question": "Koja je nagrada glavna nagrada Venecijanskog filmskog festivala?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Zlatni lav",
    "Zlatni medvjed",
    "Zlatna palma"
   ],
   "correct": 0,
-  "explanation": "Zlatni medvjed dodjeljuje se u Berlinu, a Zlatna palma u Cannesu.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koja je nagrada glavna nagrada Venecijanskog filmskog festivala?",
+  "explanation": "Venecijanski festival najstariji je filmski festival na svijetu.",
+  "category": "film"
  },
  {
   "question": "U kojem gradu živi obitelj Simpson?",
@@ -36147,16 +35982,16 @@
   "category": "film"
  },
  {
-  "category": "film",
-  "question": "Gdje je Walter White iz „Breaking Bada” radio kao profesor kemije?",
+  "label": "🧠 Teže pitanje",
   "answers": [
-   "Srednjoj školi u Albuquerqueu",
-   "Sveučilištu u Phoenixu",
-   "Fakultetu u El Pasu"
+   "U srednjoj školi u Albuquerqueu",
+   "Na sveučilištu u Phoenixu",
+   "Na fakultetu u El Pasu"
   ],
   "correct": 0,
+  "question": "Gdje je Walter White iz „Breaking Bada” radio kao profesor kemije?",
   "explanation": "Serija se odvija u Novom Meksiku.",
-  "label": "🧠 Teže pitanje"
+  "category": "film"
  },
  {
   "category": "film",
@@ -36238,16 +36073,16 @@
   "explanation": "Monk's je iz Seinfelda, a MacLaren's iz Kako sam upoznao vašu majku."
  },
  {
-  "category": "film",
-  "question": "Koja je serija Netflixa postala najgledanija u povijesti platforme 2021.?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Igra lignje",
    "Stranger Things",
    "Wednesday"
   ],
   "correct": 0,
+  "question": "Koja je serija 2021. postala najgledanija u povijesti Netflixa?",
   "explanation": "Serija je južnokorejska.",
-  "label": "🧠 Teže pitanje"
+  "category": "film"
  },
  {
   "category": "film",
@@ -36272,40 +36107,40 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "film",
-  "question": "Koja je glumica osvojila Oscara kao prva crnkinja, za „Zameo ih vjetar”?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Hattie McDaniel",
    "Halle Berry",
    "Whoopi Goldberg"
   ],
   "correct": 0,
+  "question": "Koja je glumica za ulogu u filmu „Zameo ih vjetar” kao prva Afroamerikanka osvojila Oscara?",
   "explanation": "Nagradu za sporednu ulogu dobila je 1940.",
-  "label": "🧠 Teže pitanje"
+  "category": "film"
  },
  {
-  "category": "film",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": true,
   "question": "Alfred Hitchcock nikad nije osvojio natjecateljskog Oscara za režiju.",
-  "correct": true,
-  "explanation": "Dobio je samo počasnu nagradu Irving Thalberg 1968.",
-  "label": "🧠 Teže pitanje"
+  "explanation": "Točno. Dobio je samo počasnu nagradu Irving Thalberg 1968.",
+  "category": "film"
  },
  {
-  "category": "film",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": true,
   "question": "„Simpsoni” su najdugovječnija američka animirana serija.",
-  "correct": true,
-  "explanation": "Prikazuju se od 1989.",
-  "label": "🧠 Teže pitanje"
+  "explanation": "Točno. Prikazuju se od 1989.",
+  "category": "film"
  },
  {
-  "category": "film",
   "type": "istina",
-  "question": "Film „Casablanca” sniman je u Maroku.",
+  "label": "🧠 Teže pitanje",
   "correct": false,
-  "explanation": "Sniman je u studiju u Hollywoodu.",
-  "label": "🧠 Teže pitanje"
+  "question": "Film „Casablanca” sniman je u Maroku.",
+  "explanation": "Netočno. Sniman je u studiju u Hollywoodu.",
+  "category": "film"
  },
  {
   "category": "film",
@@ -36423,16 +36258,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "glazba",
-  "question": "Kako su zvali Antonija Vivaldija, jer je bio svećenik riđe kose?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Crveni svećenik",
    "Zlatni svećenik",
    "Venecijanski orao"
   ],
   "correct": 0,
-  "explanation": "Vivaldi je skladao Četiri godišnja doba.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koji je nadimak imao skladatelj Antonio Vivaldi?",
+  "explanation": "Bio je zaređen, a kosa mu je bila riđa.",
+  "category": "glazba"
  },
  {
   "category": "glazba",
@@ -36459,16 +36294,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "glazba",
-  "question": "Koja je Puccinijeva opera ostala nedovršena?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Turandot",
    "Tosca",
    "Madama Butterfly"
   ],
   "correct": 0,
-  "explanation": "Najpoznatija arija iz nje je „Nessun dorma”.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koja je Puccinijeva opera ostala nedovršena?",
+  "explanation": "Operu je dovršio Franco Alfano.",
+  "category": "glazba"
  },
  {
   "category": "glazba",
@@ -36530,16 +36365,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "glazba",
-  "question": "Na kojem je otoku rođen Freddie Mercury?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Zanzibaru",
    "Madagaskaru",
    "Mauricijusu"
   ],
   "correct": 0,
-  "explanation": "Rođen je 1946. kao Farrokh Bulsara.",
-  "label": "🧠 Teže pitanje"
+  "question": "Na kojem je otoku rođen Freddie Mercury?",
+  "explanation": "Rođen je 1946., a kao mladić se s obitelji preselio u Englesku.",
+  "category": "glazba"
  },
  {
   "category": "glazba",
@@ -36576,16 +36411,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "glazba",
-  "question": "Iz kojih je gradova potekao grunge sastav Nirvana?",
+  "label": "🧠 Teže pitanje",
   "answers": [
-   "Aberdeena i Seattlea",
-   "Los Angelesa",
-   "Chicaga"
+   "Washingtona",
+   "Kalifornije",
+   "New Yorka"
   ],
   "correct": 0,
-  "explanation": "Album Nevermind izašao je 1991.",
-  "label": "🧠 Teže pitanje"
+  "question": "Iz koje je američke savezne države potekao grunge sastav Nirvana?",
+  "explanation": "Osnovan je u Aberdeenu, nedaleko od Seattlea.",
+  "category": "glazba"
  },
  {
   "question": "Koje je godine Bob Dylan dobio Nobelovu nagradu za književnost?",
@@ -36729,16 +36564,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "glazba",
-  "question": "Koji je skladatelj napisao „Novi svijet”, Simfoniju br. 9?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Antonín Dvořák",
    "Bedřich Smetana",
    "Gustav Mahler"
   ],
   "correct": 0,
+  "question": "Koji je skladatelj napisao simfoniju „Iz novog svijeta”?",
   "explanation": "Simfoniju je napisao u Americi 1893.",
-  "label": "🧠 Teže pitanje"
+  "category": "glazba"
  },
  {
   "category": "glazba",
@@ -36753,20 +36588,20 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "glazba",
   "type": "istina",
-  "question": "Beethoven je skladao i nakon što je potpuno izgubio sluh.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Deveta simfonija nastala je kad je već bio gluh.",
-  "label": "🧠 Teže pitanje"
+  "question": "Beethoven je skladao i nakon što je potpuno izgubio sluh.",
+  "explanation": "Točno. Deveta simfonija nastala je kad je već bio gluh.",
+  "category": "glazba"
  },
  {
-  "category": "glazba",
   "type": "istina",
-  "question": "Mozart je umro u Salzburgu.",
+  "label": "🧠 Teže pitanje",
   "correct": false,
-  "explanation": "Umro je u Beču 1791.",
-  "label": "🧠 Teže pitanje"
+  "question": "Mozart je umro u Salzburgu.",
+  "explanation": "Netočno. Umro je u Beču 1791.",
+  "category": "glazba"
  },
  {
   "category": "glazba",
@@ -36873,28 +36708,28 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "mitologija",
-  "question": "Koja je božica bacila zlatnu jabuku „najljepšoj”?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Erida",
    "Atena",
    "Hera"
   ],
   "correct": 0,
-  "explanation": "Paris je jabuku dao Afroditi, što je dovelo do Trojanskog rata.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koja je božica bacila zlatnu jabuku „najljepšoj”?",
+  "explanation": "Oko jabuke su se posvađale tri božice, a svađa je dovela do Trojanskog rata.",
+  "category": "mitologija"
  },
  {
-  "category": "mitologija",
-  "question": "Kako se zvao Odisejev vjerni pas koji ga je prepoznao nakon 20 godina?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Arg",
    "Kerber",
    "Lelap"
   ],
   "correct": 0,
-  "explanation": "Kerber je troglavi pas koji čuva podzemlje.",
-  "label": "🧠 Teže pitanje"
+  "question": "Kako se zvao Odisejev vjerni pas koji ga je prepoznao nakon 20 godina?",
+  "explanation": "Prepoznao je gospodara, mahnuo repom i uginuo.",
+  "category": "mitologija"
  },
  {
   "category": "mitologija",
@@ -36921,28 +36756,28 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "mitologija",
-  "question": "Kako se zove stablo svijeta u nordijskoj mitologiji?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Yggdrasil",
    "Asgard",
    "Bifröst"
   ],
   "correct": 0,
-  "explanation": "Bifröst je dugin most prema Asgardu.",
-  "label": "🧠 Teže pitanje"
+  "question": "Kako se zove stablo svijeta u nordijskoj mitologiji?",
+  "explanation": "Golemi jasen povezuje devet svjetova.",
+  "category": "mitologija"
  },
  {
-  "category": "mitologija",
-  "question": "Koliko nogu ima Odinov konj Sleipnir?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "8",
    "6",
    "4"
   ],
   "correct": 0,
-  "explanation": "Sleipnir je Lokijevo potomstvo.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koliko nogu ima Odinov konj Sleipnir?",
+  "explanation": "Prema mitu ga je okotio Loki, pretvoren u kobilu.",
+  "category": "mitologija"
  },
  {
   "category": "mitologija",
@@ -36957,16 +36792,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "mitologija",
-  "question": "Koja je slavenska božica povezana s tkanjem i plodnošću?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Mokoš",
    "Lada",
    "Morana"
   ],
   "correct": 0,
-  "explanation": "Morana je božica zime i smrti.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koja je slavenska božica povezana s tkanjem i plodnošću?",
+  "explanation": "Bila je jedina božica među kipovima koje je u Kijevu podigao knez Vladimir.",
+  "category": "mitologija"
  },
  {
   "category": "mitologija",
@@ -37156,16 +36991,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "mitologija",
-  "question": "Tko je dobio prvu Nobelovu nagradu za književnost 1901.?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Sully Prudhomme",
    "Lav Tolstoj",
    "Henrik Ibsen"
   ],
   "correct": 0,
-  "explanation": "Tolstoj nikad nije dobio Nobelovu nagradu.",
-  "label": "🧠 Teže pitanje"
+  "question": "Tko je dobio prvu Nobelovu nagradu za književnost 1901.?",
+  "explanation": "Bio je francuski pjesnik.",
+  "category": "mitologija"
  },
  {
   "category": "mitologija",
@@ -37192,16 +37027,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "mitologija",
-  "question": "Kako se zvao autor „Alise u zemlji čudesa” pravim imenom?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Charles Lutwidge Dodgson",
    "Charles Dickens",
    "Edward Lear"
   ],
   "correct": 0,
-  "explanation": "Lewis Carroll bio je pseudonim.",
-  "label": "🧠 Teže pitanje"
+  "question": "Kako se zvao autor „Alise u zemlji čudesa” pravim imenom?",
+  "explanation": "Predavao je matematiku na Oxfordu.",
+  "category": "mitologija"
  },
  {
   "category": "mitologija",
@@ -37228,16 +37063,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "mitologija",
-  "question": "Koja božica izlazi iz morske pjene na Cipru?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Afrodita",
    "Atena",
    "Artemida"
   ],
   "correct": 0,
-  "explanation": "Rimljani su je zvali Venera.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koja božica izlazi iz morske pjene na Cipru?",
+  "explanation": "Po njoj su nazvani afrodizijaci.",
+  "category": "mitologija"
  },
  {
   "question": "Tko je Hermesov rimski ekvivalent?",
@@ -37274,20 +37109,20 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "mitologija",
   "type": "istina",
-  "question": "Medeja je pomogla Jasonu osvojiti zlatno runo.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Bila je čarobnica i kći kolhidskog kralja.",
-  "label": "🧠 Teže pitanje"
+  "question": "Medeja je pomogla Jasonu osvojiti zlatno runo.",
+  "explanation": "Točno. Bila je čarobnica i kći kolhidskog kralja.",
+  "category": "mitologija"
  },
  {
-  "category": "mitologija",
   "type": "istina",
-  "question": "Tolstoj je dobio Nobelovu nagradu za književnost.",
+  "label": "🧠 Teže pitanje",
   "correct": false,
-  "explanation": "Bio je nominiran nekoliko puta, ali nagradu nikad nije dobio.",
-  "label": "🧠 Teže pitanje"
+  "question": "Tolstoj je dobio Nobelovu nagradu za književnost.",
+  "explanation": "Netočno. Bio je nominiran nekoliko puta, ali nagradu nikad nije dobio.",
+  "category": "mitologija"
  },
  {
   "category": "mitologija",
@@ -37394,9 +37229,8 @@
   "explanation": "Thot je bog mudrosti i pisma."
  },
  {
-  "category": "mitologija",
   "type": "uljez",
-  "question": "Tko ne pripada nordijskoj mitologiji?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Odin",
    "Loki",
@@ -37404,8 +37238,9 @@
    "Perun"
   ],
   "correct": 3,
-  "explanation": "Perun je slavenski bog groma.",
-  "label": "🧠 Teže pitanje"
+  "question": "Tko ne pripada nordijskoj mitologiji?",
+  "explanation": "Perun je slavenski bog.",
+  "category": "mitologija"
  },
  {
   "category": "hrana",
@@ -37573,16 +37408,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "hrana",
-  "question": "Koji je zagrebački kolačić s paprom i medom?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "paprenjak",
    "licitar",
    "kremšnita"
   ],
   "correct": 0,
-  "explanation": "Paprenjak se spominje i u Šenoinim djelima.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koji zagrebački kolačić spominje August Šenoa u „Zlatarovu zlatu”?",
+  "explanation": "U tijesto uz med i orahe ide i papar.",
+  "category": "hrana"
  },
  {
   "category": "hrana",
@@ -37679,25 +37514,25 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "hrana",
-  "question": "Iz koje je zemlje musaka?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Grčke",
-   "Turske",
+   "Španjolske",
    "Italije"
   ],
   "correct": 0,
+  "question": "Iz koje je zemlje musaka s patlidžanima i bešamelom?",
   "explanation": "Musaka se priprema s patlidžanima i mljevenim mesom.",
-  "label": "🧠 Teže pitanje"
+  "category": "hrana"
  },
  {
-  "question": "Kako se zove japanski zeleni začin uz sushi?",
+  "type": "upis",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "wasabi"
   ],
-  "explanation": "Nori su listovi alge za omatanje sushija.",
-  "type": "upis",
-  "label": "🧠 Teže pitanje",
+  "question": "Kako se zove japanski zeleni začin uz sushi?",
+  "explanation": "Pravi wasabi dobiva se ribanjem svježe stabljike biljke.",
   "category": "hrana"
  },
  {
@@ -37792,18 +37627,6 @@
  },
  {
   "category": "hrana",
-  "question": "Koji je sir glavni sastojak pravih zagorskih štrukli?",
-  "answers": [
-   "svježi kravlji sir",
-   "feta",
-   "gorgonzola"
-  ],
-  "correct": 0,
-  "explanation": "Štrukli se kuhaju ili zapeku s vrhnjem.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "hrana",
   "question": "Koja je zemlja najveći proizvođač maslinovog ulja?",
   "answers": [
    "Španjolska",
@@ -37815,30 +37638,33 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "question": "Kako se zove ostatak koji nastaje pri prešanju grožđa, a od kojeg se peče rakija komovica?",
-  "answers": [
-   "kom"
-  ],
-  "explanation": "Mošt je tek iscijeđeni grožđani sok.",
   "type": "upis",
   "label": "🧠 Teže pitanje",
+  "answers": [
+   "kom",
+   "komina",
+   "drop",
+   "trop"
+  ],
+  "question": "Kako se zove ostatak grožđa nakon prešanja, od kojeg se peče rakija?",
+  "explanation": "Od njega se peče komovica.",
   "category": "hrana"
  },
  {
-  "category": "hrana",
   "type": "istina",
-  "question": "Banana je botanički gledano bobica.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Jagoda, s druge strane, botanički nije bobica.",
-  "label": "🧠 Teže pitanje"
+  "question": "Banana je botanički gledano bobica.",
+  "explanation": "Točno. Jagoda, s druge strane, botanički nije bobica.",
+  "category": "hrana"
  },
  {
-  "category": "hrana",
   "type": "istina",
-  "question": "Kroasan potječe iz Francuske.",
+  "label": "🧠 Teže pitanje",
   "correct": false,
-  "explanation": "Potječe od bečkog kipferla, a u Francusku je stigao u 19. stoljeću.",
-  "label": "🧠 Teže pitanje"
+  "question": "Kroasan potječe iz Francuske.",
+  "explanation": "Netočno. Potječe od bečkog kipferla, a u Francusku je stigao u 19. stoljeću.",
+  "category": "hrana"
  },
  {
   "category": "hrana",
@@ -37849,28 +37675,6 @@
    "pesto alla genovese"
   ],
   "explanation": "Tradicionalno se tuče u mužaru.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "hrana",
-  "question": "Iz koje francuske regije dolazi jedini pjenušac koji se smije zvati šampanjac?",
-  "answers": [
-   "Champagne",
-   "Burgundija",
-   "Bordeaux"
-  ],
-  "correct": 0,
-  "explanation": "Naziv je zaštićen oznakom izvornosti.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "hrana",
-  "type": "upis",
-  "question": "Koji je otok poznat po siru koji zrije uz miris bure i soli?",
-  "answers": [
-   "Pag"
-  ],
-  "explanation": "Paški sir radi se od ovčjeg mlijeka.",
   "label": "🧠 Teže pitanje"
  },
  {
@@ -37903,31 +37707,6 @@
   ],
   "label": "🧠 Teže pitanje",
   "explanation": "Zrna kave se beru, prže da razviju aromu, melju, a zatim se od njih kuha kava."
- },
- {
-  "category": "hrana",
-  "type": "spoji",
-  "question": "Spoji jelo i zemlju podrijetla.",
-  "pairs": [
-   [
-    "paella",
-    "Španjolska"
-   ],
-   [
-    "pho",
-    "Vijetnam"
-   ],
-   [
-    "kimchi",
-    "Koreja"
-   ],
-   [
-    "musaka",
-    "Grčka"
-   ]
-  ],
-  "label": "🧠 Teže pitanje",
-  "explanation": "Paella je španjolsko jelo od riže, pho vijetnamska juha, kimchi korejsko fermentirano povrće, a musaka grčko jelo s patlidžanom."
  },
  {
   "category": "hrana",
@@ -39729,15 +39508,12 @@
   "explanation": "Lula, Watson, Baker Street i Moriarty vode do rješenja: Sherlock Holmes."
  },
  {
-  "category": "mitologija",
-  "type": "asocijacija",
-  "question": "Riješi asocijaciju",
   "cols": [
    {
     "clues": [
      "Nizozemska",
      "mlin",
-     "vjetar",
+     "divovi",
      "krila"
     ],
     "answers": [
@@ -39780,12 +39556,15 @@
     ]
    }
   ],
+  "type": "asocijacija",
   "answers": [
    "Don Quijote",
    "Don Kihot",
    "Don Quixote"
   ],
-  "explanation": "Vjetrenjače, Sancho Panza, Cervantes i La Mancha vode do rješenja: Don Quijote."
+  "question": "Riješi asocijaciju",
+  "explanation": "Vjetrenjače, Sancho Panza, Cervantes i La Mancha vode do rješenja: Don Quijote.",
+  "category": "mitologija"
  },
  {
   "category": "hrana",
@@ -43741,19 +43520,19 @@
   "explanation": "Održana je 16. svibnja 1929."
  },
  {
-  "category": "film",
   "type": "vise",
-  "question": "Koji je film zaradio više: Avatar (2009.) ili Titanic (1997.)?",
+  "vals": [
+   "oko 2,9 milijardi $",
+   "oko 2,3 milijarde $"
+  ],
   "answers": [
    "Avatar",
    "Titanic"
   ],
   "correct": 0,
-  "vals": [
-   "oko 2,9 milijardi $",
-   "oko 2,2 milijarde $"
-  ],
-  "explanation": "Avatar je najuspješniji film svih vremena s oko 2,9 milijardi dolara. Titanic je zaradio oko 2,2 milijarde."
+  "question": "Koji je film zaradio više: Avatar (2009.) ili Titanic (1997.)?",
+  "explanation": "Avatar je najuspješniji film svih vremena s oko 2,9 milijardi dolara. Titanic je zaradio oko 2,3 milijarde.",
+  "category": "film"
  },
  {
   "category": "film",
@@ -43842,15 +43621,15 @@
   "explanation": "Deveta završava Odom radosti."
  },
  {
-  "category": "glazba",
-  "type": "procjena",
-  "question": "Koje je godine Riva pobijedila na Euroviziji?",
-  "min": 1970,
   "max": 2010,
-  "answer": 1989,
-  "unit": "",
+  "min": 1970,
   "step": 1,
-  "explanation": "Pobijedila je pjesmom „Rock Me” u Lausanni."
+  "type": "procjena",
+  "unit": "",
+  "answer": 1989,
+  "question": "Koje je godine Jugoslavija pobijedila na Euroviziji?",
+  "explanation": "Iduća je Eurovizija zato održana u Zagrebu.",
+  "category": "glazba"
  },
  {
   "category": "glazba",
@@ -44020,21 +43799,6 @@
   "type": "veza",
   "question": "Što povezuje ove tri riječi?",
   "clues": [
-   "Regoč",
-   "Stribor",
-   "Potjeh"
-  ],
-  "answers": [
-   "Priče iz davnine",
-   "Ivana Brlić-Mažuranić"
-  ],
-  "explanation": "Likovi iz Priča iz davnine."
- },
- {
-  "category": "mitologija",
-  "type": "veza",
-  "question": "Što povezuje ove tri riječi?",
-  "clues": [
    "Odin",
    "Thor",
    "Loki"
@@ -44050,17 +43814,6 @@
  {
   "category": "hrana",
   "type": "procjena",
-  "question": "Na kojoj temperaturi ključa voda na razini mora?",
-  "min": 50,
-  "max": 150,
-  "answer": 100,
-  "unit": "°C",
-  "step": 1,
-  "explanation": "Na planini ključa na nižoj temperaturi."
- },
- {
-  "category": "hrana",
-  "type": "procjena",
   "question": "Koliko je otprilike kalorija u jednoj velikoj banani?",
   "min": 20,
   "max": 300,
@@ -44070,30 +43823,19 @@
   "explanation": "Srednja banana ima oko 105 do 120 kcal."
  },
  {
-  "category": "hrana",
-  "type": "procjena",
-  "question": "Koliko je jaja u kutiji „tuceta”?",
-  "min": 6,
-  "max": 20,
-  "answer": 12,
-  "unit": "",
-  "step": 1,
-  "explanation": "Tucet je dvanaest komada."
- },
- {
-  "category": "hrana",
   "type": "vise",
-  "question": "Što je ljuće: jalapeño ili habanero?",
+  "vals": [
+   "do oko 8000 SHU",
+   "do oko 350.000 SHU"
+  ],
   "answers": [
    "jalapeño",
    "habanero"
   ],
   "correct": 1,
-  "vals": [
-   "do oko 8000 SHU",
-   "do oko 350.000 SHU"
-  ],
-  "explanation": "Ljutina se mjeri u Scovilleovim jedinicama (SHU). Habanero je i do 40 puta ljući od jalapeña."
+  "question": "Što je ljuće: jalapeño ili habanero?",
+  "explanation": "Habanero je i do 40 puta ljući od jalapeña.",
+  "category": "hrana"
  },
  {
   "category": "hrana",
@@ -63308,20 +63050,20 @@
   "explanation": "Isijavanje se zbiva u izoliranom hotelu Overlook. Film je snimio Stanley Kubrick prema romanu Stephena Kinga."
  },
  {
-  "category": "film",
   "type": "istina",
-  "question": "Trilogija „Gospodar prstenova” snimljena je na Novom Zelandu.",
-  "correct": true,
   "label": "🧠 Teže pitanje",
-  "explanation": "Točno. Peter Jackson snimio je cijelu trilogiju na Novom Zelandu, koji je postao „Međuzemlje”."
+  "correct": true,
+  "question": "Trilogija „Gospodar prstenova” snimljena je na Novom Zelandu.",
+  "explanation": "Točno. Selo hobita ondje je i danas turistička atrakcija.",
+  "category": "film"
  },
  {
-  "category": "film",
   "type": "istina",
-  "question": "Sean Connery, prvi filmski James Bond, bio je Škot.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Rođen je u Edinburghu.",
-  "label": "🧠 Teže pitanje"
+  "question": "Sean Connery, prvi filmski James Bond, bio je Škot.",
+  "explanation": "Točno. Rođen je u Edinburghu.",
+  "category": "film"
  },
  {
   "category": "film",
@@ -63430,16 +63172,16 @@
   "explanation": "Violinski ključ zove se i G-ključ jer označava ton g1 na drugoj crti crtovlja."
  },
  {
-  "category": "glazba",
-  "question": "Koji je najveći i najdublji limeni puhački instrument u orkestru?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Tuba",
    "Trombon",
    "Rog"
   ],
   "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Tuba je najveći i najdublji limeni puhački instrument u orkestru."
+  "question": "Koji je najveći i najdublji limeni puhački instrument u orkestru?",
+  "explanation": "Izumljena je 1835. u Berlinu.",
+  "category": "glazba"
  },
  {
   "category": "glazba",
@@ -63475,20 +63217,20 @@
   "explanation": "U fugi glasovi jedan za drugim ulaze s istom temom. Bachovo „Umijeće fuge” vrhunac je tog oblika."
  },
  {
-  "category": "glazba",
   "type": "istina",
-  "question": "Freddie Mercury rođen je kao Farrokh Bulsara.",
-  "correct": true,
   "label": "🧠 Teže pitanje",
-  "explanation": "Točno. Freddie Mercury rođen je 1946. na Zanzibaru kao Farrokh Bulsara."
+  "correct": true,
+  "question": "Freddie Mercury rođen je kao Farrokh Bulsara.",
+  "explanation": "Točno. Prezime Mercury uzeo je početkom 1970-ih.",
+  "category": "glazba"
  },
  {
-  "category": "glazba",
   "type": "istina",
-  "question": "Ludwig van Beethoven bio je Mozartov učenik.",
+  "label": "🧠 Teže pitanje",
   "correct": false,
-  "explanation": "Učio je kod Haydna; s Mozartom se možda tek kratko susreo.",
-  "label": "🧠 Teže pitanje"
+  "question": "Ludwig van Beethoven bio je Mozartov učenik.",
+  "explanation": "Netočno. Učio je kod Haydna; s Mozartom se možda tek kratko susreo.",
+  "category": "glazba"
  },
  {
   "category": "glazba",
@@ -63647,40 +63389,39 @@
   "explanation": "Väinämöinen je stari mudrac i pjevač."
  },
  {
-  "category": "mitologija",
   "type": "upis",
-  "question": "Kako se zove kći kralja Minosa koja je Tezeju dala klupko konca?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Arijadna",
    "Ariadna",
    "Ariadne"
   ],
-  "label": "🧠 Teže pitanje",
-  "explanation": "Tezej je uz pomoć konca izašao iz labirinta."
+  "question": "Kako se zove kći kralja Minosa koja je junaku dala klupko konca za izlazak iz labirinta?",
+  "explanation": "Junak ju je poslije ostavio na otoku Naksu.",
+  "category": "mitologija"
  },
  {
-  "category": "mitologija",
   "type": "upis",
-  "question": "Koji je junak odrubio glavu Meduzi?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Perzej",
    "Perseus"
   ],
-  "label": "🧠 Teže pitanje",
-  "explanation": "Iz Meduzine krvi rodio se krilati konj Pegaz."
+  "question": "Koji je junak odrubio glavu Meduzi?",
+  "explanation": "Gledao ju je samo kao odraz u štitu.",
+  "category": "mitologija"
  },
  {
-  "category": "mitologija",
   "type": "istina",
-  "question": "Ikar je pao u more jer mu se vosak na krilima otopio od Sunca.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Otac Dedal upozorio ga je da ne leti previsoko.",
-  "label": "🧠 Teže pitanje"
+  "question": "Ikar je pao u more jer mu se vosak na krilima otopio od Sunca.",
+  "explanation": "Točno. Otac ga je upozorio da ne leti previsoko.",
+  "category": "mitologija"
  },
  {
-  "category": "mitologija",
   "type": "uljez",
-  "question": "Koja nije bila jedna od devet Muza?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Kaliopa",
    "Klio",
@@ -63688,8 +63429,9 @@
    "Pandora"
   ],
   "correct": 3,
-  "explanation": "Pandora je prva žena iz mita o Pandorinoj kutiji.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koja nije bila jedna od devet Muza?",
+  "explanation": "Pandora je prema mitu bila prva žena.",
+  "category": "mitologija"
  },
  {
   "category": "hrana",
@@ -63845,12 +63587,12 @@
   "explanation": "Točno. Narančaste mrkve uzgojili su nizozemski uzgajivači u 17. stoljeću."
  },
  {
-  "category": "hrana",
   "type": "istina",
-  "question": "Krumpir je u Europu stigao iz Južne Amerike.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Donijeli su ga Španjolci u 16. stoljeću.",
-  "label": "🧠 Teže pitanje"
+  "question": "Krumpir je u Europu stigao iz Južne Amerike.",
+  "explanation": "Točno. Donijeli su ga Španjolci u 16. stoljeću.",
+  "category": "hrana"
  },
  {
   "category": "hrana",
@@ -81882,15 +81624,6 @@
  {
   "category": "film",
   "type": "upis",
-  "question": "Koji je film o potonuću broda osvojio 11 Oscara 1998.?",
-  "answers": [
-   "Titanic"
-  ],
-  "explanation": "Film je režirao James Cameron, a glavne uloge igraju Leonardo DiCaprio i Kate Winslet."
- },
- {
-  "category": "film",
-  "type": "upis",
   "question": "Kako se zove ravnatelj Hogwartsa u filmovima o Harryju Potteru?",
   "answers": [
    "Dumbledore",
@@ -81907,15 +81640,6 @@
    "Depp"
   ],
   "explanation": "Prvi film serijala „Pirati s Kariba” snimljen je 2003."
- },
- {
-  "category": "film",
-  "type": "upis",
-  "question": "Kako se zove crtani film Zagrebačke škole crtanog filma koji je osvojio Oscara?",
-  "answers": [
-   "Surogat"
-  ],
-  "explanation": "Režirao ga je Dušan Vukotić."
  },
  {
   "category": "film",
@@ -81949,14 +81673,14 @@
   "explanation": "Kad je počeo snimati prvi film, imao je 11 godina."
  },
  {
-  "category": "film",
   "type": "upis",
-  "question": "Koji glumac igra Forresta Gumpa?",
   "answers": [
    "Tom Hanks",
    "Hanks"
   ],
-  "explanation": "Za tu je ulogu 1995. dobio drugi Oscar zaredom."
+  "question": "Koji glumac igra Forresta Gumpa?",
+  "explanation": "Za tu je ulogu 1995. dobio drugog Oscara zaredom.",
+  "category": "film"
  },
  {
   "category": "film",
@@ -82001,29 +81725,6 @@
  {
   "category": "film",
   "type": "upis",
-  "question": "U kojem se gradu dodjeljuje filmska nagrada Zlatni lav?",
-  "answers": [
-   "Venecija",
-   "Venezia",
-   "Venice"
-  ],
-  "explanation": "Venecijanski festival najstariji je na svijetu."
- },
- {
-  "category": "film",
-  "type": "upis",
-  "question": "Kako se zove žuta animirana obitelj iz Springfielda?",
-  "answers": [
-   "Simpsoni",
-   "Simpsonovi",
-   "The Simpsons",
-   "Simpson"
-  ],
-  "explanation": "Serija se prikazuje od 1989. i najdugovječnija je američka animirana serija."
- },
- {
-  "category": "film",
-  "type": "upis",
   "question": "Kako se zove crtani mornar koji jede špinat?",
   "answers": [
    "Popaj",
@@ -82041,15 +81742,6 @@
   "explanation": "Lik je nastao u knjigama P. L. Travers."
  },
  {
-  "category": "film",
-  "type": "upis",
-  "question": "Kako se zove najpoznatija filmska nagrada američke Akademije?",
-  "answers": [
-   "Oscar"
-  ],
-  "explanation": "Kipić se službeno zove Nagrada Akademije za zasluge."
- },
- {
   "category": "glazba",
   "type": "upis",
   "question": "Koliko crta ima notno crtovlje?",
@@ -82058,26 +81750,6 @@
    "pet"
   ],
   "explanation": "Note se pišu na crte i u razmake između njih."
- },
- {
-  "category": "glazba",
-  "type": "upis",
-  "question": "Koji je austrijski skladatelj napisao operu „Čarobna frula”?",
-  "answers": [
-   "Mozart",
-   "Wolfgang Amadeus Mozart"
-  ],
-  "explanation": "Mozart je operu napisao 1791., iste godine kad je umro."
- },
- {
-  "category": "glazba",
-  "type": "upis",
-  "question": "Koliko žica ima klasična gitara?",
-  "answers": [
-   "6",
-   "šest"
-  ],
-  "explanation": "Bas-gitara obično ima četiri žice."
  },
  {
   "category": "glazba",
@@ -82112,25 +81784,6 @@
  {
   "category": "glazba",
   "type": "upis",
-  "question": "Koji je hrvatski skladatelj napisao operu „Nikola Šubić Zrinjski”?",
-  "answers": [
-   "Ivan Zajc",
-   "Zajc"
-  ],
-  "explanation": "Najpoznatija arija iz opere je „U boj, u boj”."
- },
- {
-  "category": "glazba",
-  "type": "upis",
-  "question": "Kako se zove glazbenik koji svira bubnjeve?",
-  "answers": [
-   "bubnjar"
-  ],
-  "explanation": "Bubnjar je uz basista temelj ritam-sekcije."
- },
- {
-  "category": "glazba",
-  "type": "upis",
   "question": "Kako se drugim imenom zove klavir?",
   "answers": [
    "glasovir"
@@ -82149,13 +81802,13 @@
   "explanation": "„Hrvatsku rapsodiju” skladao je Tonči Huljić."
  },
  {
-  "category": "glazba",
   "type": "upis",
-  "question": "Koji je britanski pjevač i pijanist napisao „Your Song”?",
   "answers": [
    "Elton John"
   ],
-  "explanation": "Pravo mu je ime Reginald Dwight."
+  "question": "Koji je britanski pjevač i pijanist proslavio pjesmu „Your Song”?",
+  "explanation": "Pravo mu je ime Reginald Dwight.",
+  "category": "glazba"
  },
  {
   "category": "glazba",
@@ -82214,14 +81867,14 @@
   "explanation": "Po njemu je nazvan i planet."
  },
  {
-  "category": "mitologija",
   "type": "upis",
-  "question": "Kako se zove rimska božica ljubavi?",
   "answers": [
    "Venera",
    "Venus"
   ],
-  "explanation": "Grci su je zvali Afrodita."
+  "question": "Kako se zove rimska božica ljubavi?",
+  "explanation": "Po njoj je nazvan i planet.",
+  "category": "mitologija"
  },
  {
   "category": "mitologija",
@@ -82244,14 +81897,14 @@
   "explanation": "Najpoznatiji kentaur je mudri Hiron, učitelj junaka."
  },
  {
-  "category": "mitologija",
   "type": "upis",
-  "question": "Kako se zove čudovište s glavom bika zatvoreno u labirint na Kreti?",
   "answers": [
    "Minotaur",
    "Minotaurus"
   ],
-  "explanation": "Labirint je za kralja Minosa sagradio Dedal."
+  "question": "Kako se zove čudovište s glavom bika zatvoreno u labirint na Kreti?",
+  "explanation": "Bio je sin kraljice Pasifaje i bika.",
+  "category": "mitologija"
  },
  {
   "category": "mitologija",
@@ -82306,15 +81959,15 @@
   "explanation": "Lik je stvorio škotski pisac J. M. Barrie."
  },
  {
-  "category": "mitologija",
   "type": "upis",
-  "question": "Koji je danski pisac napisao bajku „Ružno pače”?",
   "answers": [
    "Hans Christian Andersen",
    "Andersen",
    "H. C. Andersen"
   ],
-  "explanation": "Andersen je napisao i „Malu sirenu” i „Snježnu kraljicu”."
+  "question": "Koji je danski pisac napisao bajku „Ružno pače”?",
+  "explanation": "Napisao je više od 150 bajki.",
+  "category": "mitologija"
  },
  {
   "category": "mitologija",
@@ -82339,16 +81992,6 @@
  {
   "category": "mitologija",
   "type": "upis",
-  "question": "Tko je napisao „Gospodara prstenova”?",
-  "answers": [
-   "Tolkien",
-   "J. R. R. Tolkien"
-  ],
-  "explanation": "Tolkien je bio profesor anglosaksonskog jezika na Oxfordu."
- },
- {
-  "category": "mitologija",
-  "type": "upis",
   "question": "Kako se zove posuda iz koje su u svijet izašla sva zla?",
   "answers": [
    "Pandorina kutija",
@@ -82356,16 +81999,6 @@
    "Pandorina"
   ],
   "explanation": "Na dnu posude ostala je samo nada."
- },
- {
-  "category": "hrana",
-  "type": "upis",
-  "question": "Iz koje države potječe pizza?",
-  "answers": [
-   "Italija",
-   "Italije"
-  ],
-  "explanation": "Najpoznatija je napuljska."
  },
  {
   "category": "hrana",
@@ -82420,16 +82053,6 @@
  {
   "category": "hrana",
   "type": "upis",
-  "question": "Kako se zove slavonska kobasica od svinjetine i ljute crvene paprike?",
-  "answers": [
-   "kulen",
-   "kulin"
-  ],
-  "explanation": "Baranjski i slavonski kulen zaštićeni su proizvodi."
- },
- {
-  "category": "hrana",
-  "type": "upis",
   "question": "Koja tjestenina nosi ime po talijanskoj riječi za uzicu?",
   "answers": [
    "špageti",
@@ -82439,14 +82062,14 @@
   "explanation": "Spago na talijanskom znači uzica."
  },
  {
-  "category": "hrana",
   "type": "upis",
-  "question": "Kako se zove francusko pecivo od lisnatog tijesta u obliku polumjeseca?",
   "answers": [
    "kroasan",
    "croissant"
   ],
-  "explanation": "Smatra se da je kroasan nastao po uzoru na bečko pecivo kipfel."
+  "question": "Kako se zove francusko pecivo od lisnatog tijesta u obliku polumjeseca?",
+  "explanation": "Tijesto se više puta preklapa s maslacem, pa pecivo ima mnogo tankih slojeva.",
+  "category": "hrana"
  },
  {
   "category": "hrana",
@@ -91431,17 +91054,14 @@
   "type": "upis"
  },
  {
-  "category": "hrana",
   "type": "upis",
   "answers": [
-   "Ana Pavlova",
-   "Ani Pavlovoj",
-   "balerina Ana Pavlova",
-   "po balerini",
-   "balerini"
+   "Pavlova",
+   "torta Pavlova"
   ],
-  "question": "Po kome je dobila ime torta Pavlova?",
-  "explanation": "Torta od pečenog bjelanjka, šlaga i voća nastala je u čast balerine nakon njezinih turneja 1920-ih, a i danas se Australija i Novi Zeland spore tko ju je izmislio."
+  "question": "Koja torta od pečenih bjelanjaka, šlaga i voća nosi ime po ruskoj balerini?",
+  "explanation": "Nazvana je po Ani Pavlovoj, a Australija i Novi Zeland i danas se spore tko ju je izmislio.",
+  "category": "hrana"
  },
  {
   "category": "hrana",
