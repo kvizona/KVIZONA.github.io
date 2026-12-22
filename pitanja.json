@@ -230,17 +230,6 @@
   "explanation": "Trofej je za NHL ligu."
  },
  {
-  "category": "sport",
-  "question": "Koja je reprezentacija osvojila najviše naslova svjetskog prvaka u nogometu?",
-  "answers": [
-   "Brazil",
-   "Njemačka",
-   "Italija"
-  ],
-  "correct": 0,
-  "explanation": "Brazil ima pet naslova."
- },
- {
   "question": "Tko je bio najbolji strijelac Svjetskog prvenstva 1998.?",
   "answers": [
    "Davor Šuker",
@@ -283,15 +272,15 @@
   "category": "sport"
  },
  {
-  "category": "sport",
-  "question": "Koji je grad domaćin Ljetnih olimpijskih igara 2024.?",
   "answers": [
    "Los Angeles",
    "Tokio",
    "Pariz"
   ],
   "correct": 2,
-  "explanation": "Pariz je igre ugostio i 1900. i 1924."
+  "question": "Koji je grad bio domaćin Ljetnih olimpijskih igara 2024.?",
+  "explanation": "Pariz je igre ugostio i 1900. i 1924.",
+  "category": "sport"
  },
  {
   "category": "znanost",
@@ -368,16 +357,6 @@
    "Ružička"
   ],
   "explanation": "Nobelovu nagradu za kemiju 1975. dobio je i Vladimir Prelog."
- },
- {
-  "question": "Tko je autor prvog hrvatskog umjetničkog epa „Judita”?",
-  "answers": [
-   "Marko Marulić",
-   "Marulić"
-  ],
-  "explanation": "Judita je tiskana 1521.",
-  "type": "upis",
-  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -1527,15 +1506,15 @@
   "explanation": "Argentina je u finalu pobijedila Francusku nakon jedanaesteraca."
  },
  {
-  "category": "sport",
-  "question": "Koje je mjesto Hrvatska osvojila na Svjetskom prvenstvu 2022.?",
   "answers": [
    "Drugo",
    "Treće",
    "Četvrto"
   ],
   "correct": 1,
-  "explanation": "U utakmici za treće mjesto pobijedila je Maroko."
+  "question": "Koje je mjesto Hrvatska osvojila na Svjetskom prvenstvu u nogometu 2022.?",
+  "explanation": "U utakmici za treće mjesto pobijedila je Maroko.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -1547,17 +1526,6 @@
   ],
   "correct": 1,
   "explanation": "Igra se na tri dobivena seta."
- },
- {
-  "category": "sport",
-  "question": "U kojem sportu postoji „zakucavanje” (slam dunk)?",
-  "answers": [
-   "Košarka",
-   "Odbojka",
-   "Rukomet"
-  ],
-  "correct": 0,
-  "explanation": "Igrač zabija loptu odozgo u koš."
  },
  {
   "category": "sport",
@@ -5637,15 +5605,15 @@
   "explanation": "U NBA ligi utakmica traje 48 minuta."
  },
  {
-  "category": "sport",
-  "question": "Koliko igrača jedne momčadi igra odbojku na terenu?",
   "answers": [
    "6",
    "5",
    "7"
   ],
   "correct": 0,
-  "explanation": "Igrači se nakon osvojenog servisa rotiraju."
+  "question": "Koliko igrača jedne odbojkaške momčadi igra na terenu?",
+  "explanation": "Kad momčad osvoji pravo na servis, igrači se pomiču za jedno mjesto.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -5659,37 +5627,26 @@
   "explanation": "Bile su to treće zimske igre u Italiji."
  },
  {
-  "category": "sport",
-  "question": "Koliko prstenova ima olimpijska zastava?",
-  "answers": [
-   "5",
-   "4",
-   "6"
-  ],
-  "correct": 0,
-  "explanation": "Predstavljaju pet naseljenih kontinenata."
- },
- {
-  "category": "sport",
-  "question": "Na kojoj se podlozi igra US Open?",
   "answers": [
    "Tvrdoj podlozi",
    "Zemlji",
    "Travi"
   ],
   "correct": 0,
-  "explanation": "Igra se u New Yorku."
+  "question": "Na kojoj se podlozi igra teniski US Open?",
+  "explanation": "Igra se u New Yorku.",
+  "category": "sport"
  },
  {
-  "category": "sport",
-  "question": "Koji tenisač ima najviše Grand Slam naslova u muškoj konkurenciji?",
   "answers": [
    "Novak Đoković",
    "Rafael Nadal",
    "Roger Federer"
   ],
   "correct": 0,
-  "explanation": "Nadal ima 22, a Federer 20 naslova."
+  "question": "Koji tenisač ima najviše Grand Slam naslova u muškoj konkurenciji?",
+  "explanation": "Svoj 24. naslov osvojio je na US Openu 2023.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -5735,15 +5692,15 @@
   "explanation": "Za Hrvatsku su zabili Perišić i Mandžukić."
  },
  {
-  "category": "sport",
-  "question": "Koji je hrvatski vratar 2018. obranio tri jedanaesterca protiv Danske?",
   "answers": [
    "Danijel Subašić",
    "Dominik Livaković",
    "Stipe Pletikosa"
   ],
   "correct": 0,
-  "explanation": "Izjednačio je svjetski rekord u raspucavanju."
+  "question": "Koji je hrvatski vratar na Svjetskom prvenstvu u nogometu 2018. obranio tri jedanaesterca protiv Danske?",
+  "explanation": "Izjednačio je svjetski rekord u raspucavanju.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -5791,17 +5748,6 @@
  },
  {
   "category": "sport",
-  "question": "Koliko je visoko obruč koša u košarci?",
-  "answers": [
-   "3,05 m",
-   "2,90 m",
-   "3,20 m"
-  ],
-  "correct": 0,
-  "explanation": "To je točno 10 stopa."
- },
- {
-  "category": "sport",
   "question": "U kojem se sportu koriste izrazi „strike” i „home run”?",
   "answers": [
    "Bejzbolu",
@@ -5834,15 +5780,15 @@
   "explanation": "Imala je tada 21 godinu."
  },
  {
-  "category": "sport",
-  "question": "Kojim se sportom bave braća Martin i Valent Sinković?",
   "answers": [
    "Veslanjem",
    "Kajakom",
    "Jedrenjem"
   ],
   "correct": 0,
-  "explanation": "Olimpijski su pobjednici u dvojcu na pariće."
+  "question": "Kojim se sportom bave braća Martin i Valent Sinković?",
+  "explanation": "Olimpijsko zlato osvojili su 2016., 2021. i 2024.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -5878,15 +5824,15 @@
   "explanation": "Pobijedio je u disciplini trap."
  },
  {
-  "category": "sport",
-  "question": "Koji je hrvatski skijaš brat Janice Kostelić?",
   "answers": [
    "Ivica Kostelić",
    "Natko Zrnčić-Dim",
    "Filip Zubčić"
   ],
   "correct": 0,
-  "explanation": "Osvojio je četiri olimpijska srebra."
+  "question": "Koji je hrvatski skijaš osvojio četiri olimpijska srebra?",
+  "explanation": "Osvojio ih je 2006., 2010. (dva) i 2014.",
+  "category": "sport"
  },
  {
   "question": "Koje je godine hrvatska vaterpolska reprezentacija osvojila olimpijsko zlato?",
@@ -5932,17 +5878,6 @@
  },
  {
   "category": "sport",
-  "question": "Koliko je dug maraton?",
-  "answers": [
-   "42,195 km",
-   "40 km",
-   "45 km"
-  ],
-  "correct": 0,
-  "explanation": "Duljina je službeno utvrđena 1921."
- },
- {
-  "category": "sport",
   "type": "upis",
   "question": "U kojem sportu postoje pozicije libero i tehničar?",
   "answers": [
@@ -5984,25 +5919,25 @@
   "explanation": "U finalu je pobijedio Keija Nishikorija."
  },
  {
-  "category": "sport",
   "type": "upis",
-  "question": "Koje je godine Hrvatska osvojila broncu na svom prvom Svjetskom prvenstvu u nogometu?",
   "answers": [
    "1998",
    "1998."
   ],
-  "explanation": "Davor Šuker bio je najbolji strijelac prvenstva."
+  "question": "Koje je godine Hrvatska osvojila broncu na svom prvom Svjetskom prvenstvu u nogometu?",
+  "explanation": "U utakmici za treće mjesto pobijedila je Nizozemsku 2:1.",
+  "category": "sport"
  },
  {
-  "category": "sport",
-  "question": "U kojem je gradu odigrano finale Svjetskog prvenstva 2018.?",
   "answers": [
    "Moskvi",
    "Sankt Peterburgu",
    "Sočiju"
   ],
   "correct": 0,
-  "explanation": "Igralo se na stadionu Lužnjiki."
+  "question": "U kojem je gradu odigrano finale Svjetskog prvenstva u nogometu 2018.?",
+  "explanation": "Igralo se na stadionu Lužnjiki.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -6016,15 +5951,15 @@
   "explanation": "Ima najviše disciplina na Olimpijskim igrama."
  },
  {
-  "category": "sport",
-  "question": "Koliko krugova staze ima utrka na 400 m?",
   "answers": [
-   "1",
-   "2",
-   "4"
+   "25",
+   "20",
+   "40"
   ],
   "correct": 0,
-  "explanation": "Standardna atletska staza duga je 400 m."
+  "question": "Koliko krugova atletske staze ima utrka na 10 000 m?",
+  "explanation": "Standardna atletska staza duga je 400 m.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -6108,16 +6043,16 @@
   "label": "📜 Pitanje s pričom"
  },
  {
-  "category": "sport",
-  "question": "Prema legendi, glasnik je trčao 40-ak kilometara da javi vijest o grčkoj pobjedi nad Perzijancima, pa je po toj bitci nazvana utrka. Gdje se odigrala ta bitka?",
+  "label": "📜 Pitanje s pričom",
   "answers": [
    "Kod Maratona",
    "Kod Termopila",
    "Kod Salamine"
   ],
   "correct": 0,
-  "explanation": "Bitka se odigrala 490. pr. Kr.",
-  "label": "📜 Pitanje s pričom"
+  "question": "Gdje su Grci 490. pr. Kr. pobijedili Perzijance, nakon čega je, prema legendi, glasnik otrčao u Atenu s viješću o pobjedi?",
+  "explanation": "Po toj je bitki nazvana utrka na 42,195 km.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -6129,13 +6064,13 @@
   "explanation": "Igrač ima dva pokušaja."
  },
  {
-  "category": "sport",
   "type": "upis",
-  "question": "Kako se zove nadimak hrvatske nogometne reprezentacije?",
   "answers": [
    "Vatreni"
   ],
-  "explanation": "Nadimak je nastao devedesetih."
+  "question": "Koji je nadimak hrvatske nogometne reprezentacije?",
+  "explanation": "Nadimak je nastao devedesetih.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -6148,24 +6083,14 @@
   "explanation": "Bile su odgođene godinu dana zbog pandemije."
  },
  {
-  "category": "sport",
-  "type": "upis",
-  "question": "Kako se zove sport koji se igra palicama i pakom na ledu?",
-  "answers": [
-   "hokej",
-   "hokej na ledu"
-  ],
-  "explanation": "Najpopularniji je u Kanadi."
- },
- {
-  "category": "sport",
   "type": "upis",
   "answers": [
    "bacanje kugle",
    "kugla"
   ],
   "question": "U kojoj atletskoj disciplini rekvizit nije dopušteno baciti zamahom ruke, nego ga treba gurnuti od ramena?",
-  "explanation": "Muška kugla teška je 7,26 kg."
+  "explanation": "Kugla se izbacuje iz kruga promjera 2,135 m.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -6178,34 +6103,25 @@
   "explanation": "Olimpijski je sport od 1998."
  },
  {
-  "category": "sport",
   "type": "upis",
-  "question": "Kako se zove plivački stil koji se pliva na leđima?",
   "answers": [
    "leđno",
    "leđni"
   ],
-  "explanation": "To je jedini stil u kojem se starta iz vode."
+  "question": "Koji je plivački stil jedini u kojem se starta iz vode?",
+  "explanation": "Plivači se pri startu objema rukama drže za ručke na startnom bloku.",
+  "category": "sport"
  },
  {
-  "category": "sport",
   "type": "upis",
-  "question": "Kako se zove najjača košarkaška liga u SAD-u?",
-  "answers": [
-   "NBA"
-  ],
-  "explanation": "Osnovana je 1946."
- },
- {
-  "category": "sport",
-  "type": "upis",
-  "question": "Kako se zove pravilo o igraču koji je iza posljednjeg braniča u trenutku dodavanja?",
   "answers": [
    "zaleđe",
    "ofsajd",
    "offside"
   ],
-  "explanation": "Videosuci danas pomažu u provjeri zaleđa."
+  "question": "Kako se u nogometu zove prekršaj kad je napadač u trenutku dodavanja bliže protivničkom golu od lopte i pretposljednjeg protivnika?",
+  "explanation": "Videosuci danas pomažu u provjeri zaleđa.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -6232,18 +6148,11 @@
   "explanation": "Točno. Astronaut Alan Shepard udario je dvije loptice 1971."
  },
  {
-  "category": "sport",
   "type": "istina",
-  "question": "Usain Bolt drži svjetske rekorde na 100 i 200 metara.",
   "correct": true,
-  "explanation": "Točno. Oba je postavio 2009. u Berlinu."
- },
- {
-  "category": "sport",
-  "type": "istina",
   "question": "Tenis je bio izbačen s Olimpijskih igara pa ponovno vraćen.",
-  "correct": true,
-  "explanation": "Točno. Nije ga bilo od 1928. do 1988."
+  "explanation": "Točno. Izbačen je nakon Igara 1924., a vraćen 1988. u Seulu.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -6322,69 +6231,17 @@
   "explanation": "Pikado nikad nije bio na Olimpijskim igrama."
  },
  {
-  "category": "sport",
   "type": "uljez",
-  "question": "Koji se sport ne igra loptom?",
-  "answers": [
-   "Nogomet",
-   "Tenis",
-   "Rukomet",
-   "Hokej na ledu"
-  ],
-  "correct": 3,
-  "explanation": "Hokej na ledu igra se pakom."
- },
- {
-  "category": "sport",
-  "type": "uljez",
-  "question": "Tko nije hrvatski nogometaš?",
-  "answers": [
-   "Luka Modrić",
-   "Ivan Rakitić",
-   "Mario Mandžukić",
-   "Robert Lewandowski"
-  ],
-  "correct": 3,
-  "explanation": "Lewandowski je poljski nogometaš."
- },
- {
-  "category": "sport",
-  "type": "uljez",
-  "question": "Koji grad nikad nije bio domaćin Ljetnih olimpijskih igara?",
   "answers": [
    "Atena",
    "London",
    "Pariz",
-   "Zagreb"
+   "Madrid"
   ],
   "correct": 3,
-  "explanation": "Zagreb je bio domaćin Univerzijade 1987."
- },
- {
-  "category": "sport",
-  "type": "uljez",
-  "question": "Koji sport nije zimski?",
-  "answers": [
-   "Skijanje",
-   "Biatlon",
-   "Curling",
-   "Veslanje"
-  ],
-  "correct": 3,
-  "explanation": "Veslanje je ljetni olimpijski sport."
- },
- {
-  "category": "sport",
-  "type": "uljez",
-  "question": "Koja disciplina nije bacačka?",
-  "answers": [
-   "Kugla",
-   "Disk",
-   "Koplje",
-   "Skok u vis"
-  ],
-  "correct": 3,
-  "explanation": "Skok u vis je skakačka disciplina."
+  "question": "Koji grad nikad nije bio domaćin Ljetnih olimpijskih igara?",
+  "explanation": "Madrid se kandidirao za Igre 2012., 2016. i 2020., ali nije dobio nijedne.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -6413,14 +6270,12 @@
   "explanation": "Nizozemska je igrala tri finala, ali ih je sva izgubila."
  },
  {
-  "category": "sport",
   "type": "tragovi",
-  "question": "Tko sam ja?",
   "clues": [
    "Kao dijete sam zbog rata napustio dom kod Zatona Obrovačkog.",
    "Igrao sam za Zrinjski iz Mostara.",
    "Iz Dinama sam prešao u Tottenham.",
-   "Osvojio sam Zlatnu loptu 2018.",
+   "Bio sam kapetan Hrvatske u finalu SP-a 2018.",
    "Dugo sam nosio broj 10 u Real Madridu."
   ],
   "answers": [
@@ -6428,7 +6283,9 @@
    "Modrić",
    "Luka"
   ],
-  "explanation": "Najviše je puta nastupio za Hrvatsku."
+  "question": "Tko sam ja?",
+  "explanation": "Najviše je puta nastupio za Hrvatsku.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -6448,22 +6305,22 @@
   "explanation": "Smatra se jednim od najelegantnijih tenisača."
  },
  {
-  "category": "sport",
   "type": "tragovi",
-  "question": "Tko sam ja?",
   "clues": [
    "Rođena sam u Zagrebu.",
    "Trenirao me otac Ante.",
    "I brat mi je skijaš.",
    "Na Igrama 2002. osvojila sam tri zlata.",
-   "Imam četiri olimpijska zlata."
+   "Tri sam puta osvojila veliki kristalni globus."
   ],
   "answers": [
    "Janica Kostelić",
    "Janica",
    "Kostelić"
   ],
-  "explanation": "Osvojila je i šest olimpijskih medalja ukupno."
+  "question": "Tko sam ja?",
+  "explanation": "Ukupno ima šest olimpijskih medalja.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -6554,9 +6411,7 @@
   "explanation": "Plamen se pali sunčevim zrakama u Olimpiji."
  },
  {
-  "category": "sport",
   "type": "tragovi",
-  "question": "Tko sam ja?",
   "clues": [
    "Tenis sam igrala uz sestru.",
    "Rođena sam u Michiganu.",
@@ -6569,7 +6424,9 @@
    "Serena",
    "Williams"
   ],
-  "explanation": "Povukla se 2022."
+  "question": "Tko sam ja?",
+  "explanation": "Sa sestrom je osvojila i 14 Grand Slam naslova u parovima.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -6591,13 +6448,11 @@
   "explanation": "Zovu ga „Najvećim”."
  },
  {
-  "category": "sport",
   "type": "tragovi",
-  "question": "Što sam ja?",
   "clues": [
    "Prvi put sam održan 1903.",
    "Trajem oko tri tjedna.",
-   "Vodeći kod mene nosi žutu majicu.",
+   "Pokrenuo me sportski list L'Auto.",
    "Završavam na Elizejskim poljanama.",
    "Najpoznatija sam biciklistička utrka."
   ],
@@ -6605,17 +6460,17 @@
    "Tour de France",
    "Tur de Frans"
   ],
-  "explanation": "Utrku je pokrenuo sportski list L'Auto."
+  "question": "Što sam ja?",
+  "explanation": "Prvi je pobjednik bio Maurice Garin.",
+  "category": "sport"
  },
  {
-  "category": "sport",
   "type": "tragovi",
-  "question": "Što sam ja?",
   "clues": [
    "Osnovan sam 1945.",
    "Moji su navijači Bad Blue Boys.",
    "Osvojio sam Kup velesajamskih gradova 1967.",
-   "Igram na Maksimiru.",
+   "Igram u plavom dresu.",
    "Najtrofejniji sam hrvatski klub."
   ],
   "answers": [
@@ -6623,7 +6478,9 @@
    "Dinamo Zagreb",
    "GNK Dinamo"
   ],
-  "explanation": "Kup velesajamskih gradova preteča je Europske lige."
+  "question": "Što sam ja?",
+  "explanation": "Kup velesajamskih gradova preteča je Europske lige.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -7584,16 +7441,23 @@
   "explanation": "Srce je zapravo mišić."
  },
  {
-  "category": "hrvatska",
-  "question": "Što je škovacera?",
+  "label": "🗣️ Zavičajna riječ",
   "answers": [
-   "Kanta za smeće",
-   "Metla",
-   "Ribarska mreža"
+   "škovacera",
+   "škovacjera",
+   "škovacijera",
+   "škovaciera",
+   "mišafl",
+   "mišafel",
+   "mišafla",
+   "mišaufl",
+   "mistšafl",
+   "mistšaufl"
   ],
-  "correct": 0,
-  "explanation": "Dalmatinska riječ, od talijanskog spazzatura.",
-  "label": "🗣️ Zavičajna riječ"
+  "question": "Kojom se domaćom riječi u Dalmaciji ili u Zagrebu zove lopatica za smeće?",
+  "explanation": "U Dalmaciji je to škovacera, a tako se ondje zove i kanta za smeće. U Zagrebu i na sjeveru kaže se mišafl, od njemačkog Mistschaufel.",
+  "type": "upis",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -7818,15 +7682,15 @@
   "explanation": "Grčka podjela zemljišta sačuvana je 24 stoljeća."
  },
  {
-  "category": "hrvatska",
-  "question": "U kojem se gradu nalazi Kneževa palača?",
   "answers": [
-   "Dubrovniku",
-   "Zadru",
-   "Šibeniku"
+   "Mjesec dana",
+   "Godinu dana",
+   "Pet godina"
   ],
   "correct": 0,
-  "explanation": "U njoj je stolovao dubrovački knez."
+  "question": "Koliko je trajao mandat dubrovačkog kneza?",
+  "explanation": "Tijekom mandata živio je u Kneževu dvoru.",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -7935,15 +7799,15 @@
   "category": "hrvatska"
  },
  {
-  "category": "hrvatska",
-  "question": "Koja se autohtona sorta grožđa uzgaja na Pelješcu i daje vina Dingač i Postup?",
   "answers": [
    "Plavac mali",
    "Graševina",
    "Malvazija"
   ],
   "correct": 0,
-  "explanation": "Graševina je slavonska bijela sorta."
+  "question": "Koja se autohtona sorta grožđa uzgaja na Pelješcu i daje vina Dingač i Postup?",
+  "explanation": "Dingač je 1961. postao prvo zaštićeno hrvatsko vino.",
+  "category": "hrvatska"
  },
  {
   "question": "Kako se zove tradicijsko glazbalo s jednom žicom, poznato u Dinari i Lici?",
@@ -8012,28 +7876,6 @@
  },
  {
   "category": "hrvatska",
-  "question": "Koja je planina najviša u Hrvatskoj?",
-  "answers": [
-   "Dinara",
-   "Biokovo",
-   "Velebit"
-  ],
-  "correct": 0,
-  "explanation": "Vrh Sinjal visok je 1831 m."
- },
- {
-  "category": "hrvatska",
-  "question": "U kojem je gradu katedrala svetog Jakova, upisana na UNESCO-ov popis?",
-  "answers": [
-   "Šibeniku",
-   "Zadru",
-   "Splitu"
-  ],
-  "correct": 0,
-  "explanation": "Gradila se od 1431. do 1536."
- },
- {
-  "category": "hrvatska",
   "type": "upis",
   "question": "Koji se grad na otočiću između kopna i Čiova zove „grad muzej”?",
   "answers": [
@@ -8064,16 +7906,16 @@
   "explanation": "Dvorac je dugo pripadao obitelji Drašković."
  },
  {
-  "category": "hrvatska",
-  "question": "Godine 1288. u Novom Vinodolskom zapisan je glagoljicom jedan od najstarijih europskih zakonika na narodnom jeziku. Kako se zove?",
+  "label": "📜 Pitanje s pričom",
   "answers": [
    "Vinodolski zakonik",
    "Poljički statut",
    "Istarski razvod"
   ],
   "correct": 0,
-  "explanation": "Poljički statut nastao je u 15. stoljeću.",
-  "label": "📜 Pitanje s pričom"
+  "question": "Godine 1288. glagoljicom je zapisan jedan od najstarijih europskih zakonika na narodnom jeziku. Kako se zove?",
+  "explanation": "Zapisan je u Novom Vinodolskom.",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -8155,16 +7997,6 @@
  },
  {
   "category": "hrvatska",
-  "type": "upis",
-  "question": "Kako se zove najviši vrh Biokova?",
-  "answers": [
-   "Sveti Jure",
-   "sv. Jure"
-  ],
-  "explanation": "Na vrhu je kapelica."
- },
- {
-  "category": "hrvatska",
   "type": "istina",
   "question": "Zagreb je stariji od Splita.",
   "correct": false,
@@ -8218,13 +8050,6 @@
   "question": "Dubrovačka Republika imala je vlastiti novac.",
   "correct": true,
   "explanation": "Točno. Kovala je dinare i perpere."
- },
- {
-  "category": "hrvatska",
-  "type": "istina",
-  "question": "Hum u Istri smatra se najmanjim gradom na svijetu.",
-  "correct": true,
-  "explanation": "Točno. Ima tek dvadesetak stanovnika."
  },
  {
   "category": "hrvatska",
@@ -8287,17 +8112,17 @@
   "explanation": "Opatija pripada Primorsko-goranskoj županiji sa sjedištem u Rijeci."
  },
  {
-  "category": "hrvatska",
   "type": "uljez",
-  "question": "Koje glazbalo nije tradicijsko hrvatsko?",
   "answers": [
    "Tamburica",
    "Sopile",
    "Gusle",
-   "Bendžo"
+   "Buzuki"
   ],
   "correct": 3,
-  "explanation": "Bendžo je američko glazbalo."
+  "question": "Koje glazbalo nije tradicijsko hrvatsko?",
+  "explanation": "Buzuki je grčko glazbalo.",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -8313,30 +8138,30 @@
   "explanation": "Durmitor je u Crnoj Gori."
  },
  {
-  "category": "hrvatska",
   "type": "uljez",
-  "question": "Koji dvorac nije u Hrvatskom zagorju?",
   "answers": [
    "Trakošćan",
    "Veliki Tabor",
    "Miljana",
-   "Dvorac Pejačević u Virovitici"
+   "Dvorac Pejačević"
   ],
   "correct": 3,
-  "explanation": "Virovitica je u Podravini."
+  "question": "Koji dvorac nije u Hrvatskom zagorju?",
+  "explanation": "Dvorci obitelji Pejačević su u Slavoniji i Podravini, npr. u Našicama i Virovitici.",
+  "category": "hrvatska"
  },
  {
-  "category": "hrvatska",
   "type": "uljez",
-  "question": "Koji datum nije državni praznik u Hrvatskoj?",
   "answers": [
    "30. svibnja",
    "22. lipnja",
    "5. kolovoza",
-   "1. travnja"
+   "8. listopada"
   ],
   "correct": 3,
-  "explanation": "Prvi travnja je dan šala."
+  "question": "Koji datum nije državni praznik u Hrvatskoj?",
+  "explanation": "Dan neovisnosti od 2020. nije blagdan, a 8. listopada je Dan Hrvatskoga sabora.",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -8352,9 +8177,7 @@
   "explanation": "Senj je u Ličko-senjskoj županiji."
  },
  {
-  "category": "hrvatska",
   "type": "uljez",
-  "question": "Koja riječ nije dalmatinska?",
   "answers": [
    "Ponistra",
    "Škovacera",
@@ -8362,7 +8185,9 @@
    "Hiža"
   ],
   "correct": 3,
-  "explanation": "Hiža je kajkavska riječ za kuću."
+  "question": "Koja riječ nije dalmatinska?",
+  "explanation": "Hiža je kajkavska riječ.",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -8411,11 +8236,9 @@
   "explanation": "Splitsko ljeto održava se od 1954."
  },
  {
-  "category": "hrvatska",
   "type": "tragovi",
-  "question": "Što sam ja? (grad)",
   "clues": [
-   "Prvi put spominjem se 1094.",
+   "Prvi se put spominjem 1094.",
    "Nastao sam spajanjem Gradeca i Kaptola.",
    "Imam uspinjaču, jednu od najkraćih na svijetu.",
    "Na Gornjem gradu mi svakog podneva puca top.",
@@ -8424,23 +8247,25 @@
   "answers": [
    "Zagreb"
   ],
-  "explanation": "Gradec i Kaptol spojeni su 1850."
+  "question": "Što sam ja? (grad)",
+  "explanation": "Gradec i Kaptol spojeni su 1850.",
+  "category": "hrvatska"
  },
  {
-  "category": "hrvatska",
   "type": "tragovi",
-  "question": "Što sam ja?",
   "clues": [
    "Najveći sam hrvatski poluotok.",
    "Poznata sam po tartufima.",
    "Moji gradići leže na brežuljcima.",
    "Ovdje se govori i talijanski.",
-   "Glavni mi je grad Pazin, a najveći Pula."
+   "Kod mene su Rovinj, Poreč i Motovun."
   ],
   "answers": [
    "Istra"
   ],
-  "explanation": "Istra je dvojezična županija."
+  "question": "Što sam ja?",
+  "explanation": "Istra je dvojezična županija.",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -8542,28 +8367,26 @@
   "explanation": "Morske orgulje otvorene su 2005."
  },
  {
-  "category": "hrvatska",
   "type": "tragovi",
-  "question": "Što sam ja? (grad)",
   "clues": [
    "Imam toranj sa satom na Korzu.",
    "Bio sam Europska prijestolnica kulture.",
-   "Ovdje je razvijeno torpedo.",
+   "Ovdje je razvijen torpedo.",
    "Moj je karneval najveći u Hrvatskoj.",
    "Imam najveću hrvatsku luku."
   ],
   "answers": [
    "Rijeka"
   ],
-  "explanation": "Torpedo su razvili Ivan Luppis i Robert Whitehead."
+  "question": "Što sam ja? (grad)",
+  "explanation": "Torpedo su razvili Ivan Luppis i Robert Whitehead.",
+  "category": "hrvatska"
  },
  {
-  "category": "hrvatska",
   "type": "tragovi",
-  "question": "Što sam ja?",
   "clues": [
    "Otvoren sam 2022.",
-   "Dug sam oko 2,4 km.",
+   "Gradili su me od 2018.",
    "Izgradila me kineska tvrtka.",
    "Prelazim Malostonski zaljev.",
    "Povezujem jug Hrvatske s ostatkom zemlje bez prelaska granice."
@@ -8572,7 +8395,9 @@
    "Pelješki most",
    "most Pelješac"
   ],
-  "explanation": "Nekad se kod Neuma prelazila granica BiH."
+  "question": "Što sam ja?",
+  "explanation": "Nekad se kod Neuma prelazila granica BiH.",
+  "category": "hrvatska"
  },
  {
   "category": "s12",
@@ -20697,15 +20522,15 @@
   "explanation": "Hajduk su osnovali splitski studenti u praškoj pivnici U Fleků."
  },
  {
-  "category": "nogomet",
-  "question": "Kome je Hrvatska izgubila u četvrtfinalu Eura 1996.?",
   "answers": [
-   "Njemačkoj",
-   "Engleskoj",
-   "Francuskoj"
+   "Od Njemačke",
+   "Od Engleske",
+   "Od Francuske"
   ],
   "correct": 0,
-  "explanation": "Njemačka je pobijedila 2:1, a kasnije i osvojila prvenstvo."
+  "question": "Od koga je Hrvatska izgubila u četvrtfinalu Eura 1996.?",
+  "explanation": "Njemačka je pobijedila 2:1, a kasnije i osvojila prvenstvo.",
+  "category": "nogomet"
  },
  {
   "category": "nogomet",
@@ -34884,14 +34709,14 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "question": "Tko je 2019. prvi istrčao maraton ispod dva sata (neslužbeno)?",
+  "type": "upis",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Eliud Kipchoge",
    "Kipchoge"
   ],
-  "explanation": "Vrijeme 1:59:40 postigao je u Beču.",
-  "type": "upis",
-  "label": "🧠 Teže pitanje",
+  "question": "Tko je 2019. prvi istrčao maraton ispod dva sata (neslužbeno)?",
+  "explanation": "Vrijeme 1:59:40 postigao je u Beču, u posebno uređenim uvjetima. Na službenoj je utrci to prvi uspio Sabastian Sawe 2026. u Londonu.",
   "category": "sport"
  },
  {
@@ -34907,16 +34732,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "sport",
-  "question": "Koliki je rekordni broj pobjeda na Tour de Franceu?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "5",
    "7",
    "4"
   ],
   "correct": 0,
-  "explanation": "Pet pobjeda imaju Anquetil, Merckx, Hinault i Induráin. Armstrongu su naslovi oduzeti.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koliki je rekordni broj pobjeda na Tour de Franceu?",
+  "explanation": "Pet pobjeda imaju Anquetil, Merckx, Hinault, Induráin i, od 2026., Pogačar. Armstrongu su naslovi oduzeti.",
+  "category": "sport"
  },
  {
   "question": "Tko ima rekordnih 18 pobjeda na golf majorima?",
@@ -35059,15 +34884,15 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "question": "Kako se zvala tehnika skoka u vis koju je proslavio Dick Fosbury 1968.?",
+  "type": "upis",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Flop",
    "Fosbury flop",
    "Fosburyjev skok"
   ],
+  "question": "Kako se zove tehnika skoka u vis kojom je Dick Fosbury 1968. osvojio olimpijsko zlato?",
   "explanation": "Danas gotovo svi skakači skaču leđima preko letvice.",
-  "type": "upis",
-  "label": "🧠 Teže pitanje",
   "category": "sport"
  },
  {
@@ -35119,12 +34944,12 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "sport",
   "type": "istina",
-  "question": "Teniski izraz „love” znači nula bodova.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Prema jednoj teoriji, dolazi od francuske riječi l'œuf (jaje), koja podsjeća na nulu.",
-  "label": "🧠 Teže pitanje"
+  "question": "Teniski izraz „love” znači nula bodova.",
+  "explanation": "Točno. Prema jednoj teoriji, dolazi od francuske riječi l'œuf (jaje), koja podsjeća na nulu.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -35138,51 +34963,50 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "sport",
   "type": "upis",
-  "question": "Kako se zvao hrvatski MMA borac s nadimkom Cro Cop?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Mirko Filipović",
    "Filipović"
   ],
+  "question": "Kako se zove hrvatski MMA borac s nadimkom Cro Cop?",
   "explanation": "Bio je i saborski zastupnik.",
-  "label": "🧠 Teže pitanje"
+  "category": "sport"
  },
  {
-  "category": "sport",
   "type": "tragovi",
-  "question": "Tko sam ja?",
   "clues": [
    "Rođen sam u Šibeniku.",
    "Igrao sam za Cibonu.",
    "Zvali su me Mozart košarke.",
-   "Igrao sam za New Jersey Nets.",
+   "U NBA ligi počeo sam u Portlandu.",
    "Poginuo sam 1993. u prometnoj nesreći."
   ],
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Dražen Petrović",
    "Petrović"
   ],
-  "label": "🧠 Teže pitanje",
-  "explanation": "Poginuo je 1993. u prometnoj nesreći u Njemačkoj."
+  "question": "Tko sam ja?",
+  "explanation": "Po njemu se zove Cibonina dvorana u Zagrebu.",
+  "category": "sport"
  },
  {
-  "category": "sport",
   "type": "redom",
-  "question": "Poredaj Olimpijske igre kronološki.",
   "items": [
    "Atena (prve moderne)",
    "Berlin (Jesse Owens)",
-   "Montreal (Comăneci)",
+   "Montreal (prva desetka u gimnastici)",
    "Peking (Phelps 8 zlata)"
   ],
   "label": "🧠 Teže pitanje",
-  "explanation": "Atena 1896., Berlin 1936., Montreal 1976. i Peking 2008."
+  "question": "Poredaj Olimpijske igre kronološki.",
+  "explanation": "Atena 1896., Berlin 1936., Montreal 1976. i Peking 2008.",
+  "category": "sport"
  },
  {
-  "category": "sport",
   "type": "spoji",
-  "question": "Spoji sportaša i sport.",
+  "label": "🧠 Teže pitanje",
   "pairs": [
    [
     "Janica Kostelić",
@@ -35201,8 +35025,9 @@
     "košarka"
    ]
   ],
-  "label": "🧠 Teže pitanje",
-  "explanation": "Janica Kostelić osvojila je četiri olimpijska zlata."
+  "question": "Spoji sportaša i sport.",
+  "explanation": "Blanka Vlašić i Toni Kukoč rođeni su u Splitu.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -35664,13 +35489,14 @@
   "category": "hrvatska"
  },
  {
-  "question": "Kako se zvao književni prilog Gajevih Novina horvatskih, pokrenut 1835.?",
-  "answers": [
-   "Danica"
-  ],
-  "explanation": "Pokrenuo ga je Ljudevit Gaj uz Novine horvatske.",
   "type": "upis",
   "label": "🧠 Teže pitanje",
+  "answers": [
+   "Danica",
+   "Danica ilirska"
+  ],
+  "question": "Kako se zvao književni prilog Gajevih Novina horvatskih, pokrenut 1835.?",
+  "explanation": "Pokrenuo ga je Ljudevit Gaj uz Novine horvatske.",
   "category": "hrvatska"
  },
  {
@@ -35766,16 +35592,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "hrvatska",
-  "question": "Kojeg se datuma obilježava Dan kravate?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "18. listopada",
    "15. svibnja",
    "1. prosinca"
   ],
   "correct": 0,
-  "explanation": "Kravata potječe od marama hrvatskih vojnika u 17. stoljeću.",
-  "label": "🧠 Teže pitanje"
+  "question": "Kojeg se datuma obilježava Dan kravate?",
+  "explanation": "Dan kravate proglasio je Hrvatski sabor 2008.",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -35837,16 +35663,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "hrvatska",
-  "question": "Koja je hrvatska pjesnička tradicija 2010. upisana na UNESCO-ov popis za hitnu zaštitu?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Ojkanje",
    "Klapsko pjevanje",
    "Bećarac"
   ],
   "correct": 0,
+  "question": "Koja je hrvatska pjevačka tradicija 2010. upisana na UNESCO-ov popis za hitnu zaštitu?",
   "explanation": "Ojkanje je drevni način pjevanja s potresanjem glasa.",
-  "label": "🧠 Teže pitanje"
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -35873,16 +35699,16 @@
   "category": "hrvatska"
  },
  {
-  "category": "hrvatska",
-  "question": "Koja je pasmina konja autohtona u Posavini?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Posavski konj",
    "Lipicanac",
    "Međimurski konj"
   ],
   "correct": 0,
+  "question": "Koja je autohtona hrvatska pasmina konja poznata po ispaši na poplavnim pašnjacima uz Savu?",
   "explanation": "Posavac je otporan i miran radni konj.",
-  "label": "🧠 Teže pitanje"
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -35933,28 +35759,28 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "hrvatska",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": true,
   "question": "Prva hrvatska tiskana knjiga tiskana je glagoljicom.",
-  "correct": true,
-  "explanation": "Misal iz 1483. tiskan je glagoljicom.",
-  "label": "🧠 Teže pitanje"
+  "explanation": "Točno. Riječ je o Misalu iz 1483.",
+  "category": "hrvatska"
  },
  {
-  "category": "hrvatska",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": true,
   "question": "Ivana Brlić-Mažuranić bila je prva žena primljena u Jugoslavensku akademiju.",
-  "correct": true,
-  "explanation": "Primljena je 1937. kao dopisna članica.",
-  "label": "🧠 Teže pitanje"
+  "explanation": "Točno. Primljena je 1937. kao dopisna članica.",
+  "category": "hrvatska"
  },
  {
-  "category": "hrvatska",
   "type": "istina",
-  "question": "Hrvatski pozivni broj je +386.",
+  "label": "🧠 Teže pitanje",
   "correct": false,
-  "explanation": "Hrvatski pozivni broj je +385, a +386 je Slovenija.",
-  "label": "🧠 Teže pitanje"
+  "question": "Hrvatski pozivni broj je +386.",
+  "explanation": "Netočno. Hrvatski pozivni broj je +385, a +386 je slovenski.",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -38928,9 +38754,6 @@
   "explanation": "Picasso, kocka, Cézanne i Avignon vode do rješenja: kubizam."
  },
  {
-  "category": "sport",
-  "type": "asocijacija",
-  "question": "Riješi asocijaciju",
   "cols": [
    {
     "clues": [
@@ -38960,7 +38783,7 @@
      "Split",
      "pozivnica",
      "as",
-     "Goran"
+     "ljevak"
     ],
     "answers": [
      "Ivanišević",
@@ -38981,10 +38804,13 @@
     ]
    }
   ],
+  "type": "asocijacija",
   "answers": [
    "Wimbledon"
   ],
-  "explanation": "Trava, jagode, Ivanišević i bijelo vode do rješenja: Wimbledon."
+  "question": "Riješi asocijaciju",
+  "explanation": "Trava, jagode, Ivanišević i bijelo vode do rješenja: Wimbledon.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -39047,16 +38873,13 @@
   "explanation": "Prstenovi, baklja, Grčka i medalja vode do rješenja: olimpijske igre."
  },
  {
-  "category": "sport",
-  "type": "asocijacija",
-  "question": "Riješi asocijaciju",
   "cols": [
    {
     "clues": [
      "hula hoop",
      "metalni",
      "mreža",
-     "3,05 m"
+     "zakucavanje"
     ],
     "answers": [
      "obruč"
@@ -39075,18 +38898,20 @@
    },
    {
     "clues": [
-     "Petrović",
+     "Portland",
      "Šibenik",
      "Mozart",
      "Cibona"
     ],
     "answers": [
-     "Dražen"
+     "Dražen",
+     "Dražen Petrović",
+     "Petrović"
     ]
    },
    {
     "clues": [
-     "tri",
+     "6,75 m",
      "linija",
      "šut",
      "poeni"
@@ -39096,10 +38921,13 @@
     ]
    }
   ],
+  "type": "asocijacija",
   "answers": [
    "košarka"
   ],
-  "explanation": "Obruč, NBA, Dražen i trica vode do rješenja: košarka."
+  "question": "Riješi asocijaciju",
+  "explanation": "Obruč, NBA, Dražen i trica vode do rješenja: košarka.",
+  "category": "sport"
  },
  {
   "category": "znanost",
@@ -39385,9 +39213,6 @@
   "explanation": "Smiljan, struja, golub i Edison vode do rješenja: Tesla."
  },
  {
-  "category": "hrvatska",
-  "type": "asocijacija",
-  "question": "Riješi asocijaciju",
   "cols": [
    {
     "clues": [
@@ -39417,7 +39242,7 @@
     "clues": [
      "1483.",
      "knjiga",
-     "misa",
+     "svećenik",
      "Kosinj"
     ],
     "answers": [
@@ -39436,10 +39261,13 @@
     ]
    }
   ],
+  "type": "asocijacija",
   "answers": [
    "glagoljica"
   ],
-  "explanation": "Bašćanska ploča, Ćiril, misal i Hum vode do rješenja: glagoljica."
+  "question": "Riješi asocijaciju",
+  "explanation": "Bašćanska ploča, Ćiril, misal i Hum vode do rješenja: glagoljica.",
+  "category": "hrvatska"
  },
  {
   "category": "film",
@@ -62573,16 +62401,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "sport",
-  "question": "Koji je slovenski biciklist osvojio Tour de France 2020., 2021., 2024. i 2025.?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Tadej Pogačar",
    "Primož Roglič",
    "Matej Mohorič"
   ],
   "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Pogačar je 2020. postao najmlađi pobjednik Toura nakon Drugog svjetskog rata."
+  "question": "Koji je slovenski biciklist od 2020. do 2026. pet puta osvojio Tour de France?",
+  "explanation": "Pogačar je 2020. postao najmlađi pobjednik Toura nakon Drugog svjetskog rata.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -62704,17 +62532,17 @@
   "explanation": "Super Bowl je najgledaniji sportski događaj u SAD-u."
  },
  {
-  "category": "sport",
   "type": "upis",
-  "question": "Kako se zove borilački sport podrijetlom iz Tajlanda?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "muay thai",
    "tajlandski boks",
    "tajski boks",
    "muai thai"
   ],
-  "label": "🧠 Teže pitanje",
-  "explanation": "Muay thai zovu i umijećem osam udova."
+  "question": "Koji borilački sport zovu „umijećem osam udova”?",
+  "explanation": "Udara se šakama, laktovima, koljenima i nogama. Potječe iz Tajlanda.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -62746,20 +62574,20 @@
   "explanation": "Točno. Na Igrama u Riju 2016. golf se vratio nakon 112 godina."
  },
  {
-  "category": "sport",
   "type": "istina",
-  "question": "U badmintonu perjanica može prijeći brzinu od 400 km/h.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Rekordni udarac izmjeren je na više od 500 km/h.",
-  "label": "🧠 Teže pitanje"
+  "question": "U badmintonu perjanica može prijeći brzinu od 400 km/h.",
+  "explanation": "Točno. Rekordni udarac izmjeren je na više od 500 km/h.",
+  "category": "sport"
  },
  {
-  "category": "sport",
   "type": "istina",
-  "question": "Michael Jordan igrao je i profesionalni bejzbol.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Igrao je 1994. za Birmingham Barons, momčad niže lige.",
-  "label": "🧠 Teže pitanje"
+  "question": "Michael Jordan igrao je i profesionalni bejzbol.",
+  "explanation": "Točno. Igrao je 1994. za Birmingham Barons, momčad niže lige.",
+  "category": "sport"
  },
  {
   "category": "sport",
@@ -63141,16 +62969,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "hrvatska",
-  "question": "Koje je jezero najdublje u Hrvatskoj?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Crveno jezero kod Imotskog",
    "Prokljansko jezero",
    "Vransko jezero kod Biograda"
   ],
   "correct": 0,
-  "explanation": "Dubina mu je oko 280 m, s vodom ispod razine mora.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koje je jezero najdublje u Hrvatskoj?",
+  "explanation": "Dubina mu je oko 280 m, a dno leži ispod razine mora.",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -63226,18 +63054,6 @@
  },
  {
   "category": "hrvatska",
-  "question": "Koji je grad sjedište Krapinsko-zagorske županije?",
-  "answers": [
-   "Krapina",
-   "Zabok",
-   "Pregrada"
-  ],
-  "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Krapina je poznata po nalazištu neandertalaca."
- },
- {
-  "category": "hrvatska",
   "type": "upis",
   "question": "Koji je hrvatski otok najdulji?",
   "answers": [
@@ -63298,12 +63114,12 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "hrvatska",
   "type": "istina",
-  "question": "Pelješac je s kopnom spojen samo mostom.",
+  "label": "🧠 Teže pitanje",
   "correct": false,
-  "explanation": "Pelješac je poluotok, s kopnom je spojen kod Stona; most samo skraćuje put.",
-  "label": "🧠 Teže pitanje"
+  "question": "Pelješac je s kopnom spojen samo mostom.",
+  "explanation": "Netočno. Pelješac je poluotok, s kopnom spojen kod Stona. Most samo skraćuje put.",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -63314,12 +63130,12 @@
   "explanation": "Točno. Dunav dijeli Hrvatsku i Srbiju kod Vukovara i Iloka."
  },
  {
-  "category": "hrvatska",
   "type": "istina",
-  "question": "Hrvatski kralj Petar Krešimir IV. vladao je u 11. stoljeću.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Vladao je od oko 1058. do 1074.",
-  "label": "🧠 Teže pitanje"
+  "question": "Hrvatski kralj Petar Krešimir IV. vladao je u 11. stoljeću.",
+  "explanation": "Točno. Vladao je od oko 1058. do 1074.",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -63350,9 +63166,8 @@
   "explanation": "Drava je velika nizinska rijeka."
  },
  {
-  "category": "hrvatska",
   "type": "uljez",
-  "question": "Koji grad nije bio dio Dubrovačke Republike?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Ston",
    "Cavtat",
@@ -63360,8 +63175,9 @@
    "Split"
   ],
   "correct": 3,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Split je stoljećima bio pod Venecijom."
+  "question": "Koje mjesto nije bilo dio Dubrovačke Republike?",
+  "explanation": "Split je stoljećima bio pod Venecijom.",
+  "category": "hrvatska"
  },
  {
   "question": "Tko je režirao film „Taksist” (1976.)?",
@@ -81776,26 +81592,6 @@
  {
   "category": "sport",
   "type": "upis",
-  "question": "Koliko igrača jedne momčadi istodobno igra na nogometnom terenu?",
-  "answers": [
-   "11",
-   "jedanaest"
-  ],
-  "explanation": "Deset igrača u polju i vratar."
- },
- {
-  "category": "sport",
-  "type": "upis",
-  "question": "Koliko igrača jedne ekipe istodobno igra na košarkaškom terenu?",
-  "answers": [
-   "5",
-   "pet"
-  ],
-  "explanation": "Igrači se smiju neograničeno izmjenjivati tijekom utakmice."
- },
- {
-  "category": "sport",
-  "type": "upis",
   "question": "Kako se zove najstariji teniski turnir, koji se igra na travi u Londonu?",
   "answers": [
    "Wimbledon"
@@ -81811,15 +81607,6 @@
    "bowling"
   ],
   "explanation": "Kad igrač sruši sve čunjeve u dva bacanja, to se zove „spare”."
- },
- {
-  "category": "sport",
-  "type": "upis",
-  "question": "Koliko minuta traje jedno poluvrijeme nogometne utakmice?",
-  "answers": [
-   "45"
-  ],
-  "explanation": "Između poluvremena je stanka od 15 minuta."
  },
  {
   "category": "sport",
@@ -82019,27 +81806,6 @@
  {
   "category": "hrvatska",
   "type": "upis",
-  "question": "Kako se zove hrvatska himna?",
-  "answers": [
-   "Lijepa naša domovino",
-   "Lijepa naša"
-  ],
-  "explanation": "Kao himna je službeno prihvaćena 1972., a stihove je napisao Antun Mihanović."
- },
- {
-  "category": "hrvatska",
-  "type": "upis",
-  "question": "Kako se zove hrvatski izumitelj mehaničke olovke i nalivpera?",
-  "answers": [
-   "Slavoljub Penkala",
-   "Penkala",
-   "Slavoljub Eduard Penkala"
-  ],
-  "explanation": "Po njemu se olovka i danas zove penkala."
- },
- {
-  "category": "hrvatska",
-  "type": "upis",
   "question": "Kako se zove crveno-bijelo polje na hrvatskom grbu?",
   "answers": [
    "šahovnica"
@@ -82064,16 +81830,6 @@
    "Dubrovnik"
   ],
   "explanation": "George Bernard Shaw rekao je da tko traži raj na Zemlji, treba doći u Dubrovnik."
- },
- {
-  "category": "hrvatska",
-  "type": "upis",
-  "question": "Koja je službena valuta Hrvatske od 2023.?",
-  "answers": [
-   "euro",
-   "eura"
-  ],
-  "explanation": "Kuna je bila u upotrebi od 1994. do 2022."
  },
  {
   "category": "hrvatska",
@@ -82106,13 +81862,13 @@
   "explanation": "Odatle se brodom ide do Modre špilje na Biševu."
  },
  {
-  "category": "hrvatska",
   "type": "upis",
-  "question": "Koji se grad u sjevernoj Hrvatskoj naziva „gradom baroka”?",
   "answers": [
    "Varaždin"
   ],
-  "explanation": "Bio je i glavni grad Hrvatske od 1767. do 1776."
+  "question": "Koji se grad u sjevernoj Hrvatskoj naziva „gradom baroka”?",
+  "explanation": "Svake se jeseni ondje održavaju Varaždinske barokne večeri.",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
@@ -91489,14 +91245,14 @@
   "type": "upis"
  },
  {
-  "category": "hrvatska",
-  "question": "Koliko parkova prirode ima Hrvatska?",
+  "type": "upis",
   "answers": [
    "12",
    "dvanaest"
   ],
-  "explanation": "Najnoviji je Park prirode Dinara (2021.). Uz 12 parkova prirode Hrvatska ima i 8 nacionalnih parkova.",
-  "type": "upis"
+  "question": "Koliko parkova prirode ima Hrvatska?",
+  "explanation": "Najnoviji je Park prirode Dinara (2021.).",
+  "category": "hrvatska"
  },
  {
   "category": "hrvatska",
