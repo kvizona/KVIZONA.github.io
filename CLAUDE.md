@@ -2,7 +2,7 @@
 
 Hrvatski kviz znanja (PWA), https://kvizona.github.io. Vlasnik i jedini koji odobrava: Anton.
 S Antonom se uvijek piše na hrvatskom, kratko i jednostavno (nije programer).
-Glavna rekapitulacija: https://claude.ai/artifact/AcHwzxMuPmtcc9fkWcJN98
+Glavna rekapitulacija: https://claude.ai/artifact/B4unLRQaJycYAZbL2AcMBs
 
 ## Pravila (uvijek)
 - Ništa se ne mijenja, ne radi ni ne briše bez Antonova odobrenja. Ideje se samo zapisuju.
