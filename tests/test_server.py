@@ -512,8 +512,8 @@ def test_sql56_premjestanje_skolskih_pitanja(tmp_path):
     psql_file(sql56)
     psql_file(sql56)
     r = subprocess.run(["psql", "-d", DB, "-tAq", "-f", str(sql56)], capture_output=True, text=True)
-    # 17, ne 18: premješteno pitanje o gitari (glazba) SQL 67 je obrisao kao duplikat.
-    assert r.stdout.strip().splitlines()[-1] == "17|0|0", r.stdout
+    # 16, ne 18: od premještenih pitanja SQL 67 obrisao je ono o gitari (glazba), a SQL 78 izmijenio je ono o Twitteru (tech).
+    assert r.stdout.strip().splitlines()[-1] == "16|0|0", r.stdout
     razlika = ("select count(*) from ((select category, data from public.questions except all select category, data from public.t56)"
                " union all (select category, data from public.t56 except all select category, data from public.questions)) x")
     assert su(razlika) == "0"

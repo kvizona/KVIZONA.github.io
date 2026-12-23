@@ -13861,15 +13861,15 @@
   "tez": 2
  },
  {
-  "category": "tech",
-  "question": "Koja se društvena mreža nekad prepoznavala po plavoj ptici?",
   "answers": [
    "Twitter",
    "Facebook",
    "Snapchat"
   ],
   "correct": 0,
-  "explanation": "Danas se zove X."
+  "question": "Koja se društvena mreža nekad prepoznavala po plavoj ptici?",
+  "explanation": "Plava ptica bila je zaštitni znak do 2023.",
+  "category": "tech"
  },
  {
   "category": "mozgalice",
@@ -45114,17 +45114,6 @@
  },
  {
   "category": "zivotinje",
-  "question": "Koliko srca ima hobotnica?",
-  "answers": [
-   "tri",
-   "jedno",
-   "dva"
-  ],
-  "correct": 0,
-  "explanation": "Dva pumpaju krv kroz škrge, a jedno kroz tijelo."
- },
- {
-  "category": "zivotinje",
   "question": "Zašto su flamingi ružičasti?",
   "answers": [
    "zbog hrane bogate karotenoidima",
@@ -45133,17 +45122,6 @@
   ],
   "correct": 0,
   "explanation": "Mladi flamingi su sivi."
- },
- {
-  "category": "zivotinje",
-  "question": "Koji je jedini sisavac koji doista leti?",
-  "answers": [
-   "šišmiš",
-   "leteća vjeverica",
-   "kolugo"
-  ],
-  "correct": 0,
-  "explanation": "Leteća vjeverica samo jedri."
  },
  {
   "category": "zivotinje",
@@ -45191,15 +45169,15 @@
   "explanation": "Dnevno pojede i više od 12 kg bambusa."
  },
  {
-  "category": "zivotinje",
-  "question": "Na kojoj polutki u divljini žive gotovo svi pingvini?",
   "answers": [
    "južnoj",
    "sjevernoj",
    "na obje podjednako"
   ],
   "correct": 0,
-  "explanation": "Galapagoški pingvin živi oko samog ekvatora."
+  "question": "Na kojoj polutki u divljini žive gotovo svi pingvini?",
+  "explanation": "Najviše ih živi na Antarktici i otocima oko nje.",
+  "category": "zivotinje"
  },
  {
   "category": "zivotinje",
@@ -45233,25 +45211,25 @@
   "explanation": "Štenci se rađaju bijeli, a točke dobiju kasnije."
  },
  {
-  "category": "zivotinje",
-  "question": "Koja slijepa vodozemka živi u podzemnim vodama Dinarida, pa i u Hrvatskoj?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "čovječja ribica",
    "daždevnjak",
    "gatalinka"
   ],
   "correct": 0,
+  "question": "Koji slijepi vodozemac živi u podzemnim vodama Dinarida, pa i u Hrvatskoj?",
   "explanation": "Može živjeti i više od 100 godina.",
-  "label": "🧠 Teže pitanje"
+  "category": "zivotinje"
  },
  {
-  "question": "Na kojem otoku žive bjeloglavi supovi?",
+  "type": "upis",
   "answers": [
    "Cres",
    "Cresu"
   ],
+  "question": "Koji je hrvatski otok najpoznatiji po bjeloglavim supovima?",
   "explanation": "Raspon krila doseže gotovo 2,8 m.",
-  "type": "upis",
   "category": "zivotinje"
  },
  {
@@ -45288,12 +45266,12 @@
   "explanation": "Zelena anakonda je najteža."
  },
  {
-  "question": "Kako se zove mladunče klokana?",
+  "type": "upis",
   "answers": [
    "joey"
   ],
+  "question": "Kako se na engleskom zove mladunče klokana?",
   "explanation": "Pri rođenju je velik poput zrna graha.",
-  "type": "upis",
   "category": "zivotinje"
  },
  {
@@ -45387,13 +45365,13 @@
   "explanation": "Mladunče konja je ždrijebe, a kobila ga nosi oko 11 mjeseci."
  },
  {
-  "category": "zivotinje",
   "type": "upis",
-  "question": "Kako se zove ženka jelena?",
   "answers": [
    "košuta"
   ],
-  "explanation": "Ženka jelena je košuta, mužjak je jelen, a mladunče lane."
+  "question": "Kako se zove ženka jelena?",
+  "explanation": "Mladunče košute zove se tele ili jelenče, a lane je mladunče srne.",
+  "category": "zivotinje"
  },
  {
   "category": "zivotinje",
@@ -45646,17 +45624,6 @@
  },
  {
   "category": "svemir",
-  "question": "Koji je planet najveći u Sunčevu sustavu?",
-  "answers": [
-   "Jupiter",
-   "Saturn",
-   "Neptun"
-  ],
-  "correct": 0,
-  "explanation": "U njega bi stalo više od 1300 Zemalja."
- },
- {
-  "category": "svemir",
   "type": "upis",
   "question": "Koji je planet najtopliji u Sunčevu sustavu?",
   "answers": [
@@ -45688,15 +45655,15 @@
   "explanation": "Mliječna staza ima od 100 do 400 milijardi zvijezda."
  },
  {
-  "category": "svemir",
-  "question": "Koja je najsjajnija zvijezda noćnog neba?",
   "answers": [
    "Sirius",
    "Polaris",
    "Vega"
   ],
   "correct": 0,
-  "explanation": "Polaris (Sjevernjača) nije osobito sjajna, ali pokazuje sjever."
+  "question": "Koja je najsjajnija zvijezda noćnog neba?",
+  "explanation": "Sirius je u zviježđu Veliki pas.",
+  "category": "svemir"
  },
  {
   "category": "svemir",
@@ -45753,17 +45720,6 @@
  },
  {
   "category": "svemir",
-  "question": "Koja je letjelica najudaljenija od Zemlje?",
-  "answers": [
-   "Voyager 1",
-   "New Horizons",
-   "Pioneer 10"
-  ],
-  "correct": 0,
-  "explanation": "Lansirana je 1977."
- },
- {
-  "category": "svemir",
   "question": "Kako se zove svemirska postaja koja kruži oko Zemlje od 1998.?",
   "answers": [
    "Međunarodna svemirska postaja (ISS)",
@@ -45772,17 +45728,6 @@
   ],
   "correct": 0,
   "explanation": "Postaja obiđe Zemlju za oko 90 minuta."
- },
- {
-  "category": "svemir",
-  "question": "Što je crna rupa?",
-  "answers": [
-   "područje iz kojega ni svjetlost ne može pobjeći",
-   "ugasla planeta",
-   "praznina bez ičega"
-  ],
-  "correct": 0,
-  "explanation": "Crna rupa nastaje urušavanjem vrlo masivne zvijezde."
  },
  {
   "category": "svemir",
@@ -45816,17 +45761,6 @@
   ],
   "correct": 0,
   "explanation": "Potpuna pomrčina Sunca na istom se mjestu vidi vrlo rijetko."
- },
- {
-  "category": "svemir",
-  "question": "Koliko otprilike traje put svjetlosti od Sunca do Zemlje?",
-  "answers": [
-   "8 minuta",
-   "8 sekundi",
-   "8 sati"
-  ],
-  "correct": 0,
-  "explanation": "Sunce je od Zemlje udaljeno oko 150 milijuna km."
  },
  {
   "question": "Kako se zove patuljasti planet otkriven 1930.?",
@@ -45875,13 +45809,6 @@
  {
   "category": "svemir",
   "type": "istina",
-  "question": "Na Veneri je dan dulji od godine.",
-  "correct": true,
-  "explanation": "Točno. Okret oko osi traje dulje od obilaska oko Sunca."
- },
- {
-  "category": "svemir",
-  "type": "istina",
   "question": "U svemiru se čuje zvuk eksplozije.",
   "correct": false,
   "explanation": "Netočno. U vakuumu nema tvari kroz koju bi se zvuk širio."
@@ -45895,32 +45822,12 @@
  },
  {
   "category": "svemir",
-  "type": "istina",
-  "question": "Mjesec uvijek okreće istu stranu prema Zemlji.",
-  "correct": true,
-  "explanation": "Točno. Okret oko osi traje koliko i obilazak oko Zemlje."
- },
- {
-  "category": "svemir",
   "type": "upis",
   "question": "Kako se zove američka svemirska agencija?",
   "answers": [
    "NASA"
   ],
   "explanation": "NASA je osnovana 1958."
- },
- {
-  "category": "svemir",
-  "type": "uljez",
-  "question": "Što nije planet?",
-  "answers": [
-   "Mars",
-   "Saturn",
-   "Neptun",
-   "Pluton"
-  ],
-  "correct": 3,
-  "explanation": "Pluton je patuljasti planet."
  },
  {
   "category": "svemir",
@@ -47353,13 +47260,13 @@
   "explanation": "Staza, Monte Carlo, Grimaldi i Ayrton Senna vode do rješenja: Monako."
  },
  {
-  "question": "Tko je izumio World Wide Web?",
+  "type": "upis",
   "answers": [
    "Tim Berners-Lee",
    "Berners-Lee"
   ],
-  "explanation": "Izumio ga je 1989. u CERN-u.",
-  "type": "upis",
+  "question": "Tko je izumio World Wide Web?",
+  "explanation": "Izumio ga je 1989. da bi znanstvenici lakše dijelili podatke.",
   "category": "tech"
  },
  {
@@ -47393,17 +47300,6 @@
   "explanation": "Tvrtka je osnovana 1976.",
   "type": "upis",
   "category": "tech"
- },
- {
-  "category": "tech",
-  "question": "Tko su osnivači Microsofta?",
-  "answers": [
-   "Bill Gates i Paul Allen",
-   "Larry Page i Sergey Brin",
-   "Steve Jobs i Steve Wozniak"
-  ],
-  "correct": 0,
-  "explanation": "Osnovan je 1975."
  },
  {
   "question": "Koje je godine osnovan Google?",
@@ -47662,17 +47558,6 @@
  },
  {
   "category": "tech",
-  "question": "Što je phishing?",
-  "answers": [
-   "prijevara lažnim porukama radi krađe podataka",
-   "vrsta ribolova",
-   "brzi internet"
-  ],
-  "correct": 0,
-  "explanation": "Ime dolazi od engleske riječi fishing, pecanje."
- },
- {
-  "category": "tech",
   "question": "Što opisuje Mooreov zakon?",
   "answers": [
    "udvostručenje broja tranzistora na čipu otprilike svake dvije godine",
@@ -47718,9 +47603,7 @@
   "explanation": "Word je program za pisanje teksta."
  },
  {
-  "category": "tech",
   "type": "spoji",
-  "question": "Spoji tvrtku i osnivača.",
   "pairs": [
    [
     "Apple",
@@ -47739,7 +47622,9 @@
     "Jeff Bezos"
    ]
   ],
-  "explanation": "Jobs je Apple osnovao sa Steveom Wozniakom."
+  "question": "Spoji tvrtku i osnivača.",
+  "explanation": "Microsoft je osnovan 1975., a Amazon 1994.",
+  "category": "tech"
  },
  {
   "category": "tech",
@@ -47802,17 +47687,6 @@
   ],
   "correct": 0,
   "explanation": "Facebook ima više od tri milijarde korisnika."
- },
- {
-  "category": "tech",
-  "type": "procjena",
-  "question": "Koliko je bitova u jednom bajtu?",
-  "min": 2,
-  "max": 20,
-  "answer": 8,
-  "unit": "",
-  "step": 1,
-  "explanation": "Jedan bajt može zapisati 256 različitih vrijednosti."
  },
  {
   "category": "tech",
@@ -47930,37 +47804,15 @@
   "explanation": "Većina dinosaura izumrla je prije oko 66 milijuna godina nakon udara velikog asteroida."
  },
  {
-  "category": "dino",
-  "question": "Što je, prema prevladavajućoj teoriji, uzrokovalo izumiranje dinosaura?",
   "answers": [
    "udar asteroida",
    "ledeno doba",
    "bolest"
   ],
   "correct": 0,
-  "explanation": "Krater Chicxulub nalazi se na poluotoku Yucatánu u Meksiku."
- },
- {
-  "category": "dino",
-  "question": "Gdje se nalazi krater asteroida koji je uništio dinosaure?",
-  "answers": [
-   "u Meksiku",
-   "u Australiji",
-   "u Sibiru"
-  ],
-  "correct": 0,
-  "explanation": "Krater Chicxulub nalazi se na poluotoku Yucatán u Meksiku i širok je oko 180 km."
- },
- {
-  "category": "dino",
-  "question": "Kako se zovu tri razdoblja doba dinosaura?",
-  "answers": [
-   "trijas, jura i kreda",
-   "kambrij, ordovicij i silur",
-   "paleogen, neogen i kvartar"
-  ],
-  "correct": 0,
-  "explanation": "Zajedno čine mezozoik."
+  "question": "Što je, prema prevladavajućoj teoriji, uzrokovalo izumiranje dinosaura?",
+  "explanation": "Udar je podigao golemu količinu prašine koja je zaklonila Sunce.",
+  "category": "dino"
  },
  {
   "category": "dino",
@@ -48106,16 +47958,16 @@
   "explanation": "Otisci su i drugdje u Istri."
  },
  {
-  "category": "dino",
-  "question": "Kako se zove fosilizirani izmet?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "koprolit",
    "jantar",
    "gastrolit"
   ],
   "correct": 0,
-  "explanation": "Gastroliti su kamenčići koje su neki dinosauri gutali radi probave.",
-  "label": "🧠 Teže pitanje"
+  "question": "Kako se zove fosilizirani izmet?",
+  "explanation": "Iz njega se može doznati čime se životinja hranila.",
+  "category": "dino"
  },
  {
   "category": "dino",
@@ -48171,11 +48023,11 @@
   "explanation": "Točno. Pernati su bili i rođaci velociraptora."
  },
  {
-  "category": "dino",
   "type": "istina",
-  "question": "Svi dinosauri bili su golemi.",
-  "correct": false,
-  "explanation": "Netočno. Neki su bili veliki poput kokoši."
+  "correct": true,
+  "question": "Neki su dinosauri bili veliki poput kokoši.",
+  "explanation": "Točno. Nisu svi dinosauri bili golemi.",
+  "category": "dino"
  },
  {
   "category": "dino",
@@ -48288,21 +48140,6 @@
    "oko 2 m"
   ],
   "explanation": "Tiranosaur je bio dug oko 12 metara, a velociraptor samo oko 2, otprilike kao velik pas."
- },
- {
-  "category": "dino",
-  "type": "vise",
-  "question": "Tko je živio ranije: stegosaur ili tiranosaur?",
-  "answers": [
-   "stegosaur",
-   "tiranosaur"
-  ],
-  "correct": 0,
-  "vals": [
-   "prije oko 150 milijuna godina",
-   "prije oko 68 milijuna godina"
-  ],
-  "explanation": "Stegosaur je živio u juri. Od tiranosaura ga dijeli više vremena nego tiranosaura od nas."
  },
  {
   "category": "dino",
@@ -53600,17 +53437,6 @@
  },
  {
   "category": "zdravlje",
-  "question": "Koji organ luči inzulin?",
-  "answers": [
-   "gušterača",
-   "jetra",
-   "štitnjača"
-  ],
-  "correct": 0,
-  "explanation": "Inzulin snižava razinu šećera u krvi."
- },
- {
-  "category": "zdravlje",
   "question": "Koji je omjer pritisaka na prsni koš i udisaja pri oživljavanju odrasle osobe?",
   "answers": [
    "30 : 2",
@@ -53687,18 +53513,6 @@
  },
  {
   "category": "zdravlje",
-  "question": "Koji je hrvatski liječnik bio jedan od osnivača Svjetske zdravstvene organizacije?",
-  "answers": [
-   "Andrija Štampar",
-   "Ivan Vučetić",
-   "Lavoslav Ružička"
-  ],
-  "correct": 0,
-  "explanation": "Štampar je predsjedao prvoj Svjetskoj zdravstvenoj skupštini 1948.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "zdravlje",
   "question": "Kada se obilježava Svjetski dan zdravlja?",
   "answers": [
    "7. travnja",
@@ -53733,26 +53547,15 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "zdravlje",
-  "question": "Koliko zuba ima mliječna denticija djeteta?",
   "answers": [
    "20",
    "32",
    "28"
   ],
   "correct": 0,
-  "explanation": "Odrasli imaju 32 zuba, s umnjacima."
- },
- {
-  "category": "zdravlje",
-  "question": "Koja je krvna grupa univerzalni davatelj crvenih krvnih stanica?",
-  "answers": [
-   "0 negativna",
-   "AB pozitivna",
-   "A pozitivna"
-  ],
-  "correct": 0,
-  "explanation": "AB pozitivna je univerzalni primatelj."
+  "question": "Koliko zuba ima mliječna denticija djeteta?",
+  "explanation": "Prvi zubi obično niknu oko šestog mjeseca života.",
+  "category": "zdravlje"
  },
  {
   "category": "zdravlje",
@@ -53766,22 +53569,22 @@
   "explanation": "BMI je masa u kilogramima podijeljena kvadratom visine u metrima."
  },
  {
-  "category": "zdravlje",
-  "question": "Koji je najdulji živac u tijelu?",
   "answers": [
-   "ishijadični (bedreni) živac",
+   "ishijadični živac",
    "vidni živac",
    "facijalni živac"
   ],
   "correct": 0,
-  "explanation": "Proteže se od donjeg dijela leđa niz cijelu nogu."
+  "question": "Koji je najdulji živac u tijelu?",
+  "explanation": "Proteže se od donjeg dijela leđa niz cijelu nogu.",
+  "category": "zdravlje"
  },
  {
-  "category": "zdravlje",
   "type": "istina",
-  "question": "Srce kuca otprilike 100.000 puta na dan.",
   "correct": true,
-  "explanation": "Točno."
+  "question": "Srce kuca otprilike 100.000 puta na dan.",
+  "explanation": "Točno. To je oko 70 otkucaja u minuti.",
+  "category": "zdravlje"
  },
  {
   "category": "zdravlje",
@@ -53791,11 +53594,11 @@
   "explanation": "Točno. Beba ima oko 300 kostiju, a neke kasnije srastu."
  },
  {
-  "category": "zdravlje",
   "type": "istina",
-  "question": "Zubna caklina najtvrđe je tkivo u tijelu.",
-  "correct": true,
-  "explanation": "Točno."
+  "correct": false,
+  "question": "Kost je najtvrđe tkivo u ljudskom tijelu.",
+  "explanation": "Netočno. Najtvrđa je zubna caklina.",
+  "category": "zdravlje"
  },
  {
   "category": "zdravlje",
@@ -53803,16 +53606,6 @@
   "question": "Kod krvarenja iz nosa glavu treba zabaciti unatrag.",
   "correct": false,
   "explanation": "Netočno. Glavu treba nagnuti malo naprijed i stisnuti nosnice."
- },
- {
-  "category": "zdravlje",
-  "type": "upis",
-  "question": "Kako se zove najmanja kost u tijelu, u uhu?",
-  "answers": [
-   "stremen",
-   "stremenčić"
-  ],
-  "explanation": "Stremen je dug oko 3 milimetra."
  },
  {
   "category": "zdravlje",
@@ -53886,21 +53679,6 @@
    "započni oživljavanje"
   ],
   "explanation": "Nakon poziva na 112 počinje se s oživljavanjem."
- },
- {
-  "category": "zdravlje",
-  "type": "vise",
-  "question": "Čega ima više u tijelu odrasle osobe: kostiju ili mišića?",
-  "answers": [
-   "kostiju",
-   "mišića"
-  ],
-  "correct": 1,
-  "vals": [
-   "206",
-   "više od 600"
-  ],
-  "explanation": "Tijelo ima 206 kostiju i više od 600 mišića."
  },
  {
   "category": "zdravlje",
@@ -63429,16 +63207,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "svemir",
-  "question": "Koji Jupiterov mjesec ima najviše aktivnih vulkana?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Io",
    "Europa",
    "Kalisto"
   ],
   "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Vulkane na Iu pokreće Jupiterovo plimno djelovanje."
+  "question": "Koji Jupiterov mjesec ima najviše aktivnih vulkana?",
+  "explanation": "Vulkane pokreće Jupiterovo plimno djelovanje.",
+  "category": "svemir"
  },
  {
   "category": "svemir",
@@ -63465,12 +63243,12 @@
   "explanation": "Velika kola čini sedam najsjajnijih zvijezda Velikog medvjeda."
  },
  {
-  "category": "svemir",
   "type": "istina",
-  "question": "Na Marsu postoji vodeni led.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Ima ga na polarnim kapama i ispod površine.",
-  "label": "🧠 Teže pitanje"
+  "question": "Na Marsu postoji vodeni led.",
+  "explanation": "Točno. Ima ga na polarnim kapama i ispod površine.",
+  "category": "svemir"
  },
  {
   "category": "zivotinje",
@@ -63521,12 +63299,12 @@
   "explanation": "Mladunče medvjeda zove se medvjedić ili meče. Rađa se u zimskom brlogu, slijepo i sitno."
  },
  {
-  "category": "zivotinje",
   "type": "istina",
-  "question": "Neki pingvini žive gotovo na ekvatoru.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Galápagoski pingvin živi na otočju Galápagos.",
-  "label": "🧠 Teže pitanje"
+  "question": "Neki pingvini žive gotovo na ekvatoru.",
+  "explanation": "Točno. Galapagoški pingvin živi na otočju Galápagos.",
+  "category": "zivotinje"
  },
  {
   "category": "zivotinje",
@@ -63743,12 +63521,12 @@
   "explanation": "Napisala je prvi algoritam za Babbageov analitički stroj."
  },
  {
-  "category": "tech",
   "type": "istina",
-  "question": "Prva internetska domena .com registrirana je 1985.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Bila je to symbolics.com.",
-  "label": "🧠 Teže pitanje"
+  "question": "Prva internetska domena .com registrirana je 1985.",
+  "explanation": "Točno. Bila je to symbolics.com.",
+  "category": "tech"
  },
  {
   "category": "zdravlje",
@@ -79675,15 +79453,15 @@
   "explanation": "Gargamel je zli čarobnjak koji ih lovi."
  },
  {
-  "category": "tech",
-  "question": "Koja je tvrtka razvila operacijski sustav iOS?",
   "answers": [
    "Apple",
    "Google",
    "Microsoft"
   ],
   "correct": 0,
-  "explanation": "Android je razvio Google."
+  "question": "Koja je tvrtka razvila operacijski sustav iOS?",
+  "explanation": "Pokreće mobitele iPhone.",
+  "category": "tech"
  },
  {
   "category": "dino",
@@ -79696,17 +79474,6 @@
   "correct": 0,
   "explanation": "Od latinskih riječi velox (brz) i raptor (lopov).",
   "label": "🧠 Teže pitanje"
- },
- {
-  "category": "dino",
-  "question": "Na kojem je kontinentu pronađen argentinosaur?",
-  "answers": [
-   "u Južnoj Americi",
-   "u Africi",
-   "u Aziji"
-  ],
-  "correct": 0,
-  "explanation": "Ime je dobio po Argentini."
  },
  {
   "category": "dino",
@@ -79965,16 +79732,6 @@
  },
  {
   "category": "zdravlje",
-  "type": "upis",
-  "question": "Koji vitamin tijelo stvara na suncu?",
-  "answers": [
-   "vitamin D",
-   "D"
-  ],
-  "explanation": "Važan je za zdrave kosti."
- },
- {
-  "category": "zdravlje",
   "question": "Koliko kostiju ima lubanja odrasle osobe?",
   "answers": [
    "22",
@@ -79994,15 +79751,15 @@
   "explanation": "Jetra je najveći unutarnji organ."
  },
  {
-  "category": "zdravlje",
-  "question": "Od koje se vrijednosti krvni tlak smatra povišenim (hipertenzijom)?",
   "answers": [
    "od 140/90 mmHg",
    "od 110/70 mmHg",
    "od 120/80 mmHg"
   ],
   "correct": 0,
-  "explanation": "Vrijednost 120/80 smatra se optimalnom."
+  "question": "Od koje se vrijednosti krvni tlak smatra povišenim (hipertenzijom)?",
+  "explanation": "Dijagnoza se postavlja na temelju više mjerenja.",
+  "category": "zdravlje"
  },
  {
   "category": "zdravlje",
@@ -82693,13 +82450,13 @@
   "explanation": "Žirafa može biti visoka i više od pet metara."
  },
  {
-  "category": "zivotinje",
   "type": "upis",
-  "question": "Kako se zove mladunče ovce?",
   "answers": [
    "janje"
   ],
-  "explanation": "Ženka ovce zove se ovca, a mužjak ovan."
+  "question": "Kako se zove mladunče ovce?",
+  "explanation": "Ovca nosi mlado oko pet mjeseci.",
+  "category": "zivotinje"
  },
  {
   "category": "zivotinje",
@@ -82712,23 +82469,13 @@
   "explanation": "Zato pauci nisu kukci."
  },
  {
-  "category": "zivotinje",
   "type": "upis",
-  "question": "Koliko nogu ima kukac?",
-  "answers": [
-   "6",
-   "šest"
-  ],
-  "explanation": "Kukci imaju tri para nogu."
- },
- {
-  "category": "zivotinje",
-  "type": "upis",
-  "question": "Kako se zove ženka ovna?",
   "answers": [
    "ovca"
   ],
-  "explanation": "Mladunče ovce zove se janje."
+  "question": "Kako se zove ženka ovna?",
+  "explanation": "Ovce se drže zbog mlijeka, mesa i vune.",
+  "category": "zivotinje"
  },
  {
   "category": "zivotinje",
@@ -82750,22 +82497,13 @@
   "explanation": "Losos se nakon godina u moru vraća u rijeku u kojoj se izlegao."
  },
  {
-  "category": "svemir",
   "type": "upis",
-  "question": "Koji je planet najpoznatiji po prstenovima?",
   "answers": [
    "Saturn"
   ],
-  "explanation": "Saturnovi prstenovi uglavnom su od leda i stijenja."
- },
- {
-  "category": "svemir",
-  "type": "upis",
-  "question": "Kako se zove prirodni satelit Zemlje?",
-  "answers": [
-   "Mjesec"
-  ],
-  "explanation": "Mjesec je od Zemlje udaljen oko 384 000 km."
+  "question": "Koji je planet najpoznatiji po prstenovima?",
+  "explanation": "Kroz teleskop ih je prvi vidio Galileo Galilei 1610.",
+  "category": "svemir"
  },
  {
   "category": "svemir",
@@ -82775,15 +82513,6 @@
    "ESA"
   ],
   "explanation": "ESA ima sjedište u Parizu."
- },
- {
-  "category": "svemir",
-  "type": "upis",
-  "question": "Koje je nebesko tijelo do 2006. bilo deveti planet?",
-  "answers": [
-   "Pluton"
-  ],
-  "explanation": "Pluton je otkriven 1930., a 2006. svrstan je među patuljaste planete."
  },
  {
   "category": "svemir",
@@ -82815,22 +82544,13 @@
   "explanation": "Najpoznatiji je Halleyjev komet, koji se vraća svakih 75–76 godina."
  },
  {
-  "category": "tech",
   "type": "upis",
-  "question": "Što znači kratica „www”?",
-  "answers": [
-   "World Wide Web"
-  ],
-  "explanation": "Web je 1989. osmislio Tim Berners-Lee."
- },
- {
-  "category": "tech",
-  "type": "upis",
-  "question": "Koja tvrtka proizvodi iPhone?",
   "answers": [
    "Apple"
   ],
-  "explanation": "Prvi iPhone predstavljen je 2007."
+  "question": "Koja tvrtka proizvodi iPhone?",
+  "explanation": "Ista tvrtka proizvodi i računala Mac i tablete iPad.",
+  "category": "tech"
  },
  {
   "category": "tech",
@@ -82862,23 +82582,13 @@
   "explanation": "Jedan bajt može zapisati 256 različitih vrijednosti."
  },
  {
-  "category": "tech",
   "type": "upis",
-  "question": "Kako se zove najkorištenija internetska tražilica?",
   "answers": [
    "Google"
   ],
-  "explanation": "Google je osnovan 1998."
- },
- {
-  "category": "tech",
-  "type": "upis",
-  "question": "Kako se zove hrvatska tvrtka koja proizvodi električne superautomobile?",
-  "answers": [
-   "Rimac",
-   "Rimac Automobili"
-  ],
-  "explanation": "Tvrtku je osnovao Mate Rimac."
+  "question": "Kako se zove najkorištenija internetska tražilica?",
+  "explanation": "Ime dolazi od riječi googol, broja s jedinicom i sto nula.",
+  "category": "tech"
  },
  {
   "category": "tech",
@@ -82914,13 +82624,13 @@
   "explanation": "Banke i ozbiljne tvrtke nikad ne traže lozinku e-poštom ili porukom."
  },
  {
-  "category": "dino",
   "type": "upis",
-  "question": "Kako se zove geološka era u kojoj su živjeli dinosauri?",
   "answers": [
    "mezozoik"
   ],
-  "explanation": "Mezozoik se dijeli na trijas, juru i kredu."
+  "question": "Kako se zove geološka era u kojoj su živjeli dinosauri?",
+  "explanation": "Trajao je oko 186 milijuna godina.",
+  "category": "dino"
  },
  {
   "category": "dino",
@@ -82932,13 +82642,13 @@
   "explanation": "Kreda je završila prije oko 66 milijuna godina."
  },
  {
-  "category": "dino",
   "type": "upis",
-  "question": "Kako se zove okamenjeni ostatak ili otisak drevnog organizma?",
   "answers": [
    "fosil"
   ],
-  "explanation": "Znanstvenik koji proučava fosile zove se paleontolog."
+  "question": "Kako se zove okamenjeni ostatak ili otisak drevnog organizma?",
+  "explanation": "Fosili mogu biti kosti, zubi, otisci stopala ili listova.",
+  "category": "dino"
  },
  {
   "category": "dino",
@@ -82992,64 +82702,23 @@
   "explanation": "Prednje noge bile su mu dulje od stražnjih."
  },
  {
-  "category": "dino",
   "type": "upis",
-  "question": "Po kojem je geološkom razdoblju nazvan „Jurski park”?",
-  "answers": [
-   "jura"
-  ],
-  "explanation": "Jura je nazvana po gorju Jura između Francuske i Švicarske."
- },
- {
-  "category": "zdravlje",
-  "type": "upis",
-  "question": "Koliko zuba ima odrasli čovjek zajedno s umnjacima?",
   "answers": [
    "32"
   ],
-  "explanation": "Djeca imaju 20 mliječnih zuba."
+  "question": "Koliko zuba ima odrasli čovjek zajedno s umnjacima?",
+  "explanation": "Umnjaci obično niču između 17. i 25. godine.",
+  "category": "zdravlje"
  },
  {
-  "category": "zdravlje",
   "type": "upis",
-  "question": "Kako se zove najdulja kost u tijelu?",
-  "answers": [
-   "bedrena kost",
-   "bedrena",
-   "femur"
-  ],
-  "explanation": "Bedrena kost nosi gotovo cijelu težinu tijela."
- },
- {
-  "category": "zdravlje",
-  "type": "upis",
-  "question": "Koliko komora ima ljudsko srce?",
   "answers": [
    "4",
    "četiri"
   ],
-  "explanation": "Srce ima dvije pretklijetke i dvije klijetke."
- },
- {
-  "category": "zdravlje",
-  "type": "upis",
-  "question": "Kako se zovu krvne stanice koje prenose kisik?",
-  "answers": [
-   "eritrociti",
-   "crvena krvna zrnca",
-   "eritrocit"
-  ],
-  "explanation": "Eritrociti su crveni zbog hemoglobina."
- },
- {
-  "category": "zdravlje",
-  "type": "upis",
-  "question": "Kako se zove bolest kod koje tijelo nema dovoljno inzulina ili ga ne koristi dobro?",
-  "answers": [
-   "dijabetes",
-   "šećerna bolest"
-  ],
-  "explanation": "Inzulin luči gušterača."
+  "question": "Koliko šupljina ima ljudsko srce?",
+  "explanation": "Srce ima dvije pretklijetke i dvije klijetke.",
+  "category": "zdravlje"
  },
  {
   "category": "zdravlje",
@@ -83060,17 +82729,6 @@
    "dijafragma"
   ],
   "explanation": "Kad se ošit stegne, pluća se šire i udišemo zrak."
- },
- {
-  "category": "zdravlje",
-  "type": "upis",
-  "question": "Kako se zove krvna grupa koju mogu primiti sve druge krvne grupe?",
-  "answers": [
-   "0 negativna",
-   "nula negativna",
-   "0 Rh negativna"
-  ],
-  "explanation": "Zato se osobe s krvnom grupom 0 negativna zovu univerzalnim davateljima."
  },
  {
   "category": "novac",
@@ -101282,7 +100940,6 @@
   "explanation": "U jezgri Sunca fuzija oslobađa energiju koja se postupno prenosi prema površini."
  },
  {
-  "category": "svemir",
   "label": "🧠 Teže pitanje",
   "answers": [
    "meteorit",
@@ -101291,7 +100948,8 @@
   ],
   "correct": 0,
   "question": "Kako se zove komad svemirske stijene koji padne na Zemlju?",
-  "explanation": "Nazivi označavaju različite faze istog mogućeg događaja."
+  "explanation": "Dok leti svemirom, to je meteoroid, a svijetli trag u atmosferi je meteor.",
+  "category": "svemir"
  },
  {
   "category": "svemir",
@@ -101328,18 +100986,6 @@
   "correct": 0,
   "question": "Kakva je površina crvenog diva u usporedbi sa Sunčevom?",
   "explanation": "Nakon promjena u jezgri zvijezda se širi, a energija se raspoređuje na veću površinu."
- },
- {
-  "category": "svemir",
-  "label": "🧠 Teže pitanje",
-  "answers": [
-   "Mjesec",
-   "Venera",
-   "Merkur"
-  ],
-  "correct": 0,
-  "question": "Koje se tijelo za pomrčine Sunca nalazi između Sunca i Zemlje?",
-  "explanation": "Mjesečeva sjena pada na dio Zemljine površine."
  },
  {
   "category": "svemir",
@@ -101534,7 +101180,6 @@
   "explanation": "Udaljenost od zvijezde određuje primljenu energiju, ali atmosfera i drugi čimbenici također su važni."
  },
  {
-  "category": "svemir",
   "label": "🧠 Teže pitanje",
   "answers": [
    "tamna energija",
@@ -101543,7 +101188,8 @@
   ],
   "correct": 0,
   "question": "Što se smatra odgovornim za ubrzano širenje svemira?",
-  "explanation": "Njihovi učinci opažaju se kroz različite kozmološke pojave, iako im priroda nije potpuno razjašnjena."
+  "explanation": "Što je točno tamna energija, još se ne zna.",
+  "category": "svemir"
  },
  {
   "category": "svemir",
@@ -101832,18 +101478,6 @@
   "correct": 0,
   "question": "Kako se zove pojava kojom solarna ćelija pretvara svjetlost u struju?",
   "explanation": "Električno polje u ćeliji razdvaja elektrone i šupljine, stvarajući električnu struju."
- },
- {
-  "category": "tech",
-  "label": "🧠 Teže pitanje",
-  "answers": [
-   "prijava lozinkom i još jednim dokazom",
-   "prijava s dvije lozinke",
-   "prijava na dva uređaja"
-  ],
-  "correct": 0,
-  "question": "Što je dvofaktorska autentifikacija?",
-  "explanation": "Lozinka sama nije dovoljna ako je ukradena; dodatni faktor otežava neovlašten pristup."
  },
  {
   "category": "tech",
