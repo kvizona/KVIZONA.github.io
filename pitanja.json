@@ -43687,15 +43687,15 @@
   "explanation": "U SAD-u je 60 Hz."
  },
  {
-  "category": "majstori",
-  "question": "Za što služi FID sklopka?",
   "answers": [
    "isključuje struju kad dio struje odlazi u zemlju, npr. kroz čovjeka",
-   "mjeri potrošnju struje",
-   "pali svjetlo na senzor"
+   "mjeri ukupnu potrošnju struje u kućanstvu tijekom mjeseca",
+   "pali rasvjetu čim senzor zabilježi pokret u prostoriji"
   ],
   "correct": 0,
-  "explanation": "Za zaštitu ljudi obično se koristi FID sklopka od 30 mA."
+  "question": "Za što služi FID sklopka?",
+  "explanation": "Kod nas se zove i zaštitna strujna sklopka.",
+  "category": "majstori"
  },
  {
   "category": "majstori",
@@ -43743,15 +43743,15 @@
   "explanation": "Prije svakog rada na instalaciji provjeri da nema napona."
  },
  {
-  "category": "majstori",
-  "question": "Kolika je snaga uređaja koji na 230 V vuče 10 A?",
   "answers": [
-   "2300 W",
-   "230 W",
-   "23 W"
+   "60 W",
+   "17 W",
+   "2,4 W"
   ],
   "correct": 0,
-  "explanation": "Snaga je umnožak napona i struje: P = U · I."
+  "question": "Kolika je snaga uređaja koji na 12 V vuče 5 A?",
+  "explanation": "Snaga je umnožak napona i struje: P = U · I.",
+  "category": "majstori"
  },
  {
   "category": "majstori",
@@ -43801,26 +43801,15 @@
   "explanation": "LED troši oko šest puta manje energije za istu svjetlost."
  },
  {
-  "category": "majstori",
-  "type": "vise",
-  "question": "Što je deblje: kabel od 1,5 mm² ili od 2,5 mm²?",
-  "answers": [
-   "1,5 mm²",
-   "2,5 mm²"
-  ],
-  "correct": 1,
-  "explanation": "Veći presjek podnosi veću struju."
- },
- {
-  "category": "majstori",
-  "question": "Za što služi sifon ispod umivaonika?",
   "answers": [
    "zadržava vodu koja sprečava povrat smrada iz kanalizacije",
-   "povećava tlak vode",
-   "filtrira pitku vodu"
+   "povećava tlak vode koja istječe iz slavine",
+   "filtrira vodu da bude prikladna za piće"
   ],
   "correct": 0,
-  "explanation": "Voda u koljenu sifona djeluje kao čep za plinove."
+  "question": "Za što služi sifon ispod umivaonika?",
+  "explanation": "Voda u koljenu sifona djeluje kao čep za plinove.",
+  "category": "majstori"
  },
  {
   "category": "majstori",
@@ -43834,15 +43823,15 @@
   "explanation": "Danas se koristi i teflonska traka."
  },
  {
-  "category": "majstori",
-  "question": "Kako se spajaju PPR (polipropilenske) vodovodne cijevi?",
   "answers": [
    "zavarivanjem grijačem",
    "lemljenjem kositrom",
    "lijepljenjem silikonom"
   ],
   "correct": 0,
-  "explanation": "Cijev i spojnica zagriju se na oko 260 °C i spoje."
+  "question": "Kako se spajaju PPR (polipropilenske) vodovodne cijevi?",
+  "explanation": "Cijev i spojnica zagriju se nekoliko sekundi pa se odmah spoje.",
+  "category": "majstori"
  },
  {
   "question": "Kako se zove mrežica na izlazu slavine koja miješa vodu sa zrakom?",
@@ -43921,15 +43910,15 @@
   "explanation": "Tlak se očitava na manometru kotla."
  },
  {
-  "category": "majstori",
-  "question": "Čemu služi ekspanzijska posuda u sustavu grijanja?",
   "answers": [
    "prima višak vode kad se ona zagrijavanjem širi",
-   "hladi vodu",
-   "čisti vodu od kamenca"
+   "hladi vodu prije nego što se vrati u kotao",
+   "čisti vodu od kamenca i drugih naslaga"
   ],
   "correct": 0,
-  "explanation": "Bez nje bi tlak opasno rastao."
+  "question": "Čemu služi ekspanzijska posuda u sustavu grijanja?",
+  "explanation": "Bez nje bi tlak opasno rastao.",
+  "category": "majstori"
  },
  {
   "category": "majstori",
@@ -43939,14 +43928,13 @@
   "explanation": "Netočno. Koristi se sapunica ili detektor plina, nikad otvoreni plamen."
  },
  {
-  "category": "majstori",
   "type": "upis",
-  "question": "Kako se zove uređaj koji mjeri potrošnju vode?",
   "answers": [
-   "vodomjer",
-   "vodomer"
+   "vodomjer"
   ],
-  "explanation": "Obično se nalazi u šahtu ili ormariću ispred kuće."
+  "question": "Kako se zove uređaj koji mjeri potrošnju vode?",
+  "explanation": "Obično se nalazi u šahtu ili ormariću ispred kuće.",
+  "category": "majstori"
  },
  {
   "category": "majstori",
@@ -43965,26 +43953,26 @@
   "explanation": "Sve su to dio posla vodoinstalatera."
  },
  {
-  "category": "majstori",
-  "question": "Od čega se pravi beton?",
   "answers": [
    "cementa, agregata (šljunka i pijeska) i vode",
-   "vapna i gline",
-   "gipsa i vode"
+   "vapna, gline i usitnjene opeke",
+   "gipsa, pijeska i vode"
   ],
   "correct": 0,
-  "explanation": "Armirani beton ima i čeličnu armaturu."
+  "question": "Od čega se pravi beton?",
+  "explanation": "Armirani beton ima i čeličnu armaturu.",
+  "category": "majstori"
  },
  {
-  "category": "majstori",
-  "question": "Kojim se alatom provjerava je li površina vodoravna?",
   "answers": [
    "libelom",
    "viskom",
    "kutnikom"
   ],
   "correct": 0,
-  "explanation": "Visak pokazuje okomicu."
+  "question": "Kojim se alatom provjerava je li površina vodoravna?",
+  "explanation": "Površina je ravna kad mjehurić zraka stane točno u sredinu.",
+  "category": "majstori"
  },
  {
   "category": "majstori",
@@ -43998,12 +43986,15 @@
   "explanation": "Visak je uteg na niti koji gravitacija povlači prema dolje."
  },
  {
-  "question": "Kako se zove masa kojom se popunjavaju razmaci između pločica?",
-  "answers": [
-   "fuga"
-  ],
-  "explanation": "Razmak se drži plastičnim križićima.",
   "type": "upis",
+  "answers": [
+   "fug masa",
+   "masa za fugiranje",
+   "fuga",
+   "masa za fuge"
+  ],
+  "question": "Kako se zove masa kojom se popunjavaju razmaci između pločica?",
+  "explanation": "Razmak se drži plastičnim križićima.",
   "category": "majstori"
  },
  {
@@ -44070,15 +44061,15 @@
   "explanation": "Glet, brušenje, podloga pa dva sloja boje."
  },
  {
-  "category": "majstori",
-  "question": "Što je iverica?",
   "answers": [
-   "ploča od prešanih drvnih iverja i ljepila",
-   "masivno drvo",
-   "vrsta metala"
+   "ploča od prešanog drvnog iverja i ljepila",
+   "ploča od više slojeva tankog furnira",
+   "daska od jednog komada drva"
   ],
   "correct": 0,
-  "explanation": "Koristi se za jeftiniji namještaj."
+  "question": "Što je iverica?",
+  "explanation": "Koristi se za jeftiniji namještaj.",
+  "category": "majstori"
  },
  {
   "category": "majstori",
@@ -44103,16 +44094,16 @@
   "explanation": "Tipla se raširi kad se uvije vijak."
  },
  {
-  "category": "majstori",
-  "question": "Kojim se postupkom zavaruje elektrodom koja se troši?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "REL (ručno elektrolučno)",
    "lemljenje",
    "lijepljenje"
   ],
   "correct": 0,
+  "question": "Kojim se postupkom zavaruje obloženom elektrodom koja se troši?",
   "explanation": "Postoje i MIG/MAG i TIG postupci.",
-  "label": "🧠 Teže pitanje"
+  "category": "majstori"
  },
  {
   "category": "majstori",
@@ -44161,41 +44152,6 @@
    ]
   ],
   "explanation": "Električar ispitivačem provjerava ima li napona, vodoinstalater radi francuskim ključem, zidar mistrijom, a ličilac valjkom."
- },
- {
-  "category": "majstori",
-  "type": "spoji",
-  "question": "Spoji boju vodiča i njegovu ulogu.",
-  "pairs": [
-   [
-    "žuto-zelena",
-    "zaštitni"
-   ],
-   [
-    "plava",
-    "neutralni"
-   ],
-   [
-    "smeđa",
-    "fazni"
-   ]
-  ],
-  "explanation": "Žuto-zelena žica je uvijek zaštitna (uzemljenje), plava neutralna, a smeđa fazna, pod naponom."
- },
- {
-  "category": "majstori",
-  "type": "vise",
-  "question": "Što ima veći tlak: kućni vodovod ili sustav centralnog grijanja?",
-  "answers": [
-   "kućni vodovod",
-   "centralno grijanje"
-  ],
-  "correct": 0,
-  "vals": [
-   "oko 3 do 4 bara",
-   "oko 1,5 bara"
-  ],
-  "explanation": "Kućni vodovod obično ima 3 do 4 bara tlaka, a centralno grijanje radi na oko 1,5 bara."
  },
  {
   "category": "majstori",
@@ -44257,9 +44213,6 @@
   "explanation": "U razvodnom ormaru su osigurači i FID sklopka koja isključuje struju kad negdje curi. Kad nestane struje, prvo provjeri njih."
  },
  {
-  "category": "majstori",
-  "type": "asocijacija",
-  "question": "Riješi asocijaciju",
   "cols": [
    {
     "clues": [
@@ -44309,12 +44262,14 @@
     ]
    }
   ],
+  "type": "asocijacija",
   "answers": [
    "električar",
-   "elektricar",
    "električari"
   ],
-  "explanation": "Osigurač, kabel, utičnica i faza vode do rješenja: električar."
+  "question": "Riješi asocijaciju",
+  "explanation": "Osigurač, kabel, utičnica i faza vode do rješenja: električar.",
+  "category": "majstori"
  },
  {
   "category": "majstori",
@@ -45935,15 +45890,15 @@
   "explanation": "Astronaut, teleskop, galaksija i satelit vode do rješenja: svemir."
  },
  {
-  "category": "crtici",
-  "question": "Kako se na hrvatskom zove Daffy Duck?",
   "answers": [
-   "Patak Dača",
+   "Patak Dodo",
    "Pajo Patak",
    "Patak Šaćir"
   ],
   "correct": 0,
-  "explanation": "Pajo Patak je Donald Duck."
+  "question": "Kako se na hrvatskom zove Daffy Duck?",
+  "explanation": "Pajo Patak je Donald Duck.",
+  "category": "crtici"
  },
  {
   "question": "Kako se zove Mickeyjev prijatelj, visoki pas koji hoda na dvije noge?",
@@ -45956,15 +45911,15 @@
   "category": "crtici"
  },
  {
-  "category": "crtici",
-  "question": "Što jede Popaj da postane snažan?",
   "answers": [
    "špinat",
    "mrkvu",
    "brokulu"
   ],
   "correct": 0,
-  "explanation": "Mornar Popaj pojede konzervu špinata i odmah dobije golemu snagu."
+  "question": "Što jede Popaj da postane snažan?",
+  "explanation": "Lik se prvi put pojavio u stripu 1929.",
+  "category": "crtici"
  },
  {
   "category": "crtici",
@@ -46000,15 +45955,15 @@
   "explanation": "Nazvane su po renesansnim umjetnicima."
  },
  {
-  "category": "crtici",
-  "question": "Što nindža kornjače najviše vole jesti?",
   "answers": [
    "pizzu",
    "hamburgere",
    "sushi"
   ],
   "correct": 0,
-  "explanation": "Nindža kornjače obožavaju pizzu i jedu je u gotovo svakoj epizodi."
+  "question": "Što nindža kornjače najviše vole jesti?",
+  "explanation": "Žive u kanalizaciji ispod New Yorka.",
+  "category": "crtici"
  },
  {
   "question": "Kako se zove crno pile s ljuskom na glavi?",
@@ -46021,13 +45976,13 @@
   "category": "crtici"
  },
  {
-  "question": "Tko je brži od vlastite sjene?",
+  "type": "upis",
   "answers": [
    "Talični Tom",
    "Lucky Luke"
   ],
-  "explanation": "Lucky Luke je kod nas poznat kao Talični Tom.",
-  "type": "upis",
+  "question": "Tko je brži od vlastite sjene?",
+  "explanation": "Njegov vjerni konj zove se Jolly Jumper.",
   "category": "crtici"
  },
  {
@@ -46133,15 +46088,15 @@
   "explanation": "Proizvodila ju je japanska tvrtka Bandai."
  },
  {
-  "category": "crtici",
-  "question": "Koja je igra na Game Boyu bila najpoznatija?",
   "answers": [
    "Tetris",
-   "Minecraft",
-   "Fortnite"
+   "Super Mario Land",
+   "Pac-Man"
   ],
   "correct": 0,
-  "explanation": "Tetris je izmislio Rus Aleksej Pažitnov."
+  "question": "Koja se videoigra 1989. u SAD-u prodavala zajedno s prvim Game Boyem?",
+  "explanation": "U njoj se slažu likovi od po četiri kvadratića.",
+  "category": "crtici"
  },
  {
   "category": "crtici",
@@ -46155,15 +46110,15 @@
   "explanation": "Negdje se zove i „između dvije vatre”."
  },
  {
-  "category": "crtici",
-  "question": "Kako se zove igra u kojoj djeca skaču po poljima nacrtanim kredom?",
   "answers": [
    "školica",
    "graničar",
    "skrivača"
   ],
   "correct": 0,
-  "explanation": "Školica se igra skakanjem na jednoj nozi po kredom nacrtanim poljima, uz bacanje kamenčića."
+  "question": "Kako se zove igra u kojoj djeca skaču po poljima nacrtanim kredom?",
+  "explanation": "Kamenčić se baca na polje koje igrač mora preskočiti.",
+  "category": "crtici"
  },
  {
   "question": "Koje je godine predstavljena lutka Barbie?",
@@ -46187,22 +46142,22 @@
   "explanation": "Tinky Winky, Dipsy, Laa-Laa i Po."
  },
  {
-  "category": "crtici",
-  "question": "Koja je japanska crtana serija o djevojkama koje se pretvaraju u ratnice s mornarskim odorama?",
   "answers": [
    "Sailor Moon",
    "Pokémon",
    "Dragon Ball"
   ],
   "correct": 0,
-  "explanation": "Sailor Moon je japanski anime iz 1990-ih o djevojkama koje se bore protiv zla u mornarskim odorama."
+  "question": "Koja je japanska crtana serija o djevojkama koje se pretvaraju u ratnice s mornarskim odorama?",
+  "explanation": "Autorica mange po kojoj je serija nastala je Naoko Takeuchi.",
+  "category": "crtici"
  },
  {
-  "category": "crtici",
   "type": "istina",
-  "question": "Spužva Bob živi u ananasu na dnu mora.",
   "correct": true,
-  "explanation": "Točno. U Bikini Bottomu."
+  "question": "Spužva Bob živi u ananasu na dnu mora.",
+  "explanation": "Točno. Susjed mu je Kalamarko, koji svira klarinet.",
+  "category": "crtici"
  },
  {
   "category": "crtici",
@@ -46210,13 +46165,6 @@
   "question": "Pink Panter u crtićima stalno priča.",
   "correct": false,
   "explanation": "Netočno. Gotovo nikad ne progovori."
- },
- {
-  "category": "crtici",
-  "type": "istina",
-  "question": "Medo Winnie najviše voli med.",
-  "correct": true,
-  "explanation": "Točno."
  },
  {
   "category": "crtici",
@@ -46372,20 +46320,20 @@
   "explanation": "Tom i Jerry nastali su 1940., gotovo 60 godina prije Spužva Boba iz 1999."
  },
  {
-  "category": "crtici",
   "type": "vise",
-  "question": "Što je prvo izašlo: Pokémon ili Tamagotchi?",
-  "answers": [
-   "Pokémon",
-   "Tamagotchi"
-  ],
-  "correct": 1,
   "vals": [
    "1996. (veljača)",
    "1996. (studeni)"
   ],
+  "label": "🧠 Teže pitanje",
+  "answers": [
+   "Pokémon",
+   "Tamagotchi"
+  ],
+  "correct": 0,
+  "question": "Što je prvo izašlo: Pokémon ili Tamagotchi?",
   "explanation": "Pokémon igre izašle su u veljači 1996. u Japanu, a Tamagotchi u studenom iste godine.",
-  "label": "🧠 Teže pitanje"
+  "category": "crtici"
  },
  {
   "category": "crtici",
@@ -46416,19 +46364,18 @@
   "explanation": "Imena nindža kornjača, ali i renesansnih umjetnika."
  },
  {
-  "category": "crtici",
   "type": "veza",
-  "question": "Što povezuje ove tri riječi?",
   "clues": [
    "Gargamel",
    "Azrael",
    "Papa"
   ],
   "answers": [
-   "Štrumpfovi",
-   "Strumpfovi"
+   "Štrumpfovi"
   ],
-  "explanation": "Likovi iz Štrumpfova."
+  "question": "Što povezuje ove tri riječi?",
+  "explanation": "Likovi iz Štrumpfova.",
+  "category": "crtici"
  },
  {
   "category": "crtici",
@@ -52094,14 +52041,14 @@
   "explanation": "Crveni đon postao je zaštitni znak marke 1993."
  },
  {
-  "question": "Tko je dugogodišnja glavna urednica američkog Voguea?",
+  "type": "upis",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Anna Wintour",
    "Wintour"
   ],
-  "explanation": "Carrie Bradshaw je lik iz serije Seks i grad.",
-  "type": "upis",
-  "label": "🧠 Teže pitanje",
+  "question": "Tko je bila glavna urednica američkog Voguea od 1988. do 2025.?",
+  "explanation": "Prepoznatljiva je po tamnim naočalama i kratkoj bob-frizuri.",
   "category": "zenski"
  },
  {
@@ -52197,23 +52144,24 @@
   "explanation": "Pojam se proširio 1970-ih u Londonu."
  },
  {
-  "category": "zenski",
-  "question": "Što znači „haute couture”?",
   "answers": [
    "visoko krojaštvo, odjeća šivana po mjeri",
-   "konfekcija",
-   "rabljena odjeća"
+   "konfekcija, odjeća iz serijske proizvodnje",
+   "rabljena odjeća kupljena iz druge ruke"
   ],
   "correct": 0,
-  "explanation": "Naziv je zakonski zaštićen u Francuskoj."
+  "question": "Što znači „haute couture”?",
+  "explanation": "Naziv je zakonski zaštićen u Francuskoj.",
+  "category": "zenski"
  },
  {
-  "question": "Kako se zove štikla, dobila ime po talijanskom bodežu?",
-  "answers": [
-   "stiletto"
-  ],
-  "explanation": "Stiletto je tanki talijanski bodež.",
   "type": "upis",
+  "answers": [
+   "stiletto",
+   "stileto"
+  ],
+  "question": "Kako se zove visoka tanka potpetica koja je ime dobila po talijanskom bodežu?",
+  "explanation": "Stiletto je tanki talijanski bodež.",
   "category": "zenski"
  },
  {
@@ -52296,16 +52244,16 @@
   "explanation": "Zaštitu od UVA zraka pokazuje posebna oznaka."
  },
  {
-  "category": "zenski",
-  "question": "Koji je sastojak njege kože poznat po tome da veže vodu i vlaži kožu?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "hijaluronska kiselina",
    "salicilna kiselina",
    "alkohol"
   ],
   "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Jedan gram hijaluronske kiseline može vezati do šest litara vode."
+  "question": "Koji je sastojak njege kože poznat po tome da veže vodu i vlaži kožu?",
+  "explanation": "Prirodno je ima u koži, očima i zglobovima.",
+  "category": "zenski"
  },
  {
   "category": "zenski",
@@ -52398,16 +52346,16 @@
   "category": "zenski"
  },
  {
-  "category": "zenski",
-  "question": "Što ima veću koncentraciju mirisnih ulja?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "eau de parfum",
    "eau de toilette",
    "eau de cologne"
   ],
   "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Eau de toilette ima manju, a parfem (extrait) veću koncentraciju."
+  "question": "Što od navedenog ima najveću koncentraciju mirisnih ulja?",
+  "explanation": "Eau de toilette ima manju, a parfem (extrait) veću koncentraciju.",
+  "category": "zenski"
  },
  {
   "category": "zenski",
@@ -52483,26 +52431,6 @@
   ],
   "correct": 3,
   "explanation": "Poliester se proizvodi od nafte."
- },
- {
-  "category": "zenski",
-  "type": "spoji",
-  "question": "Spoji modni dodatak i osobu po kojoj je nazvan.",
-  "pairs": [
-   [
-    "Birkin",
-    "Jane Birkin"
-   ],
-   [
-    "Kelly",
-    "Grace Kelly"
-   ],
-   [
-    "Lady Dior",
-    "princeza Diana"
-   ]
-  ],
-  "explanation": "Torba Kelly dobila je ime po Grace Kelly, kneginji Monaka."
  },
  {
   "category": "zenski",
@@ -63316,23 +63244,23 @@
   "explanation": "Idefiks je mali bijeli pas koji putuje s Obelixom i plače kad netko siječe drvo."
  },
  {
-  "category": "crtici",
   "type": "upis",
-  "question": "Kako se zove djevojčica istraživačica čiji je prijatelj majmunčić Čizmica?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Dora",
    "Dora istraživačica"
   ],
-  "label": "🧠 Teže pitanje",
-  "explanation": "Dora istraživačica s majmunčićem Čizmicom putuje i uči djecu engleske i španjolske riječi."
+  "question": "Kako se zove djevojčica istraživačica čiji je prijatelj majmunčić Čizmica?",
+  "explanation": "Čizmica je ime dobio po crvenim čizmama koje nosi.",
+  "category": "crtici"
  },
  {
-  "category": "crtici",
   "type": "istina",
-  "question": "Miki Maus prvi je put progovorio 1929.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Prve su mu riječi bile „Hot dogs!”.",
-  "label": "🧠 Teže pitanje"
+  "question": "Miki Maus prvi je put progovorio 1929.",
+  "explanation": "Točno. Prve su mu riječi bile „Hot dogs!”.",
+  "category": "crtici"
  },
  {
   "category": "igre",
@@ -67456,16 +67384,16 @@
   "explanation": "IP oznaka ima dvije znamenke: prva govori o zaštiti od prašine, druga od vode."
  },
  {
-  "category": "majstori",
-  "question": "Što se stavlja ispod laminata ili parketa da priguši zvuk i izravna sitne neravnine?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "podloga od pjene ili pluta",
-   "estrih",
-   "glet masa"
+   "sloj estriha od nekoliko centimetara",
+   "glet masa za izravnavanje zidova"
   ],
   "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Podloga od pjene ili pluta prigušuje zvuk koraka i izravnava sitne neravnine."
+  "question": "Što se stavlja ispod laminata ili parketa da priguši zvuk i izravna sitne neravnine?",
+  "explanation": "Laminat bi bez nje pri hodanju glasno odzvanjao.",
+  "category": "majstori"
  },
  {
   "category": "majstori",
@@ -79589,28 +79517,6 @@
  {
   "category": "olimpijske",
   "type": "upis",
-  "question": "U kojem su gradu 1896. održane prve moderne Olimpijske igre?",
-  "answers": [
-   "Atena",
-   "Athens",
-   "Atina"
-  ],
-  "explanation": "Domaćin je izabran u čast antičkih igara."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
-  "question": "Kako se prezivao francuski barun koji je pokrenuo moderne Olimpijske igre?",
-  "answers": [
-   "Coubertin",
-   "de Coubertin",
-   "Pierre de Coubertin"
-  ],
-  "explanation": "Pierre de Coubertin osnovao je i Međunarodni olimpijski odbor 1894."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
   "question": "Koliko krugova ima olimpijska zastava?",
   "answers": [
    "5",
@@ -79619,14 +79525,14 @@
   "explanation": "Krugovi predstavljaju pet naseljenih kontinenata."
  },
  {
-  "category": "olimpijske",
   "type": "upis",
-  "question": "Krugovi na olimpijskoj zastavi su plave, žute, crne, zelene i koje boje?",
   "answers": [
    "crvene",
    "crvena"
   ],
-  "explanation": "Uz bijelu podlogu, te boje imaju zastave svih država svijeta."
+  "question": "Koje je boje gornji desni krug na olimpijskoj zastavi?",
+  "explanation": "U gornjem su redu još plavi i crni krug, a u donjem žuti i zeleni.",
+  "category": "olimpijske"
  },
  {
   "category": "olimpijske",
@@ -79653,73 +79559,6 @@
  {
   "category": "olimpijske",
   "type": "upis",
-  "question": "Dovrši olimpijsko geslo: „Citius, altius, …”",
-  "answers": [
-   "fortius"
-  ],
-  "explanation": "Znači „brže, više, jače”. Od 2021. dodana je riječ „communiter” (zajedno)."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
-  "question": "Koji je grad bio domaćin Ljetnih olimpijskih igara 2024.?",
-  "answers": [
-   "Pariz",
-   "Paris"
-  ],
-  "explanation": "Pariz je igre ugostio i 1900. i 1924."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
-  "question": "Koji će američki grad biti domaćin Ljetnih olimpijskih igara 2028.?",
-  "answers": [
-   "Los Angeles",
-   "LA"
-  ],
-  "explanation": "Bit će to treći put, nakon 1932. i 1984."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
-  "question": "Koji je australski grad izabran za domaćina Ljetnih olimpijskih igara 2032.?",
-  "answers": [
-   "Brisbane"
-  ],
-  "explanation": "Australija je prije toga bila domaćin u Melbourneu 1956. i Sydneyju 2000."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
-  "question": "Koji je talijanski grad, zajedno s Cortinom d'Ampezzo, bio domaćin Zimskih olimpijskih igara 2026.?",
-  "answers": [
-   "Milano",
-   "Milan"
-  ],
-  "explanation": "Bile su to treće Zimske igre u Italiji, nakon Cortine 1956. i Torina 2006."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
-  "question": "Koji je grad bivše Jugoslavije bio domaćin Zimskih olimpijskih igara 1984.?",
-  "answers": [
-   "Sarajevo"
-  ],
-  "explanation": "Natjecanja su se održavala i na Bjelašnici, Jahorini i Igmanu."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
-  "question": "U kojem su francuskom gradu 1924. održane prve Zimske olimpijske igre?",
-  "answers": [
-   "Chamonix",
-   "Šamoni"
-  ],
-  "explanation": "Grad leži podno Mont Blanca."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
   "question": "Koji je grad prvi bio domaćin i Ljetnih (2008.) i Zimskih (2022.) olimpijskih igara?",
   "answers": [
    "Peking",
@@ -79727,16 +79566,6 @@
    "Pekingu"
   ],
   "explanation": "Ljetne igre 2008. bile su prve olimpijske igre u Kini."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
-  "question": "Koliko je zlatnih olimpijskih medalja osvojila Janica Kostelić?",
-  "answers": [
-   "4",
-   "četiri"
-  ],
-  "explanation": "Tri zlata osvojila je 2002. u Salt Lake Cityju, a četvrto 2006. u Torinu."
  },
  {
   "category": "olimpijske",
@@ -79791,36 +79620,6 @@
  {
   "category": "olimpijske",
   "type": "upis",
-  "question": "U kojoj je disciplini Sara Kolak 2016. postala olimpijska pobjednica?",
-  "answers": [
-   "bacanje koplja",
-   "koplje"
-  ],
-  "explanation": "Imala je tada samo 21 godinu."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
-  "question": "U kojem sportu braća Martin i Valent Sinković osvajaju olimpijske medalje?",
-  "answers": [
-   "veslanje",
-   "veslanju"
-  ],
-  "explanation": "Zlata su osvojili 2016. i 2020."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
-  "question": "U kojem je sportu Matea Jelić osvojila olimpijsko zlato u Tokiju?",
-  "answers": [
-   "taekwondo",
-   "tekvondo"
-  ],
-  "explanation": "Bilo je to prvo hrvatsko olimpijsko zlato u tom sportu."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
   "question": "Koliko je zlatnih olimpijskih medalja osvojio američki plivač Michael Phelps?",
   "answers": [
    "23",
@@ -79829,26 +79628,14 @@
   "explanation": "Ukupno je osvojio 28 olimpijskih medalja."
  },
  {
-  "category": "olimpijske",
   "type": "upis",
-  "question": "Koja je rumunjska gimnastičarka 1976. dobila prvu ocjenu 10 u povijesti igara?",
-  "answers": [
-   "Nadia Comăneci",
-   "Comaneci",
-   "Comăneci",
-   "Nadia Comaneci"
-  ],
-  "explanation": "Semafor nije mogao prikazati 10.00, pa je pokazao 1.00."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
-  "question": "Po kojem je grčkom mjestu nazvana utrka duga 42,195 km?",
   "answers": [
    "Maraton",
    "Marathon"
   ],
-  "explanation": "Prema legendi glasnik je iz Maratona trčao u Atenu javiti vijest o pobjedi."
+  "question": "Po kojem je grčkom mjestu nazvana najdulja olimpijska trkačka utrka?",
+  "explanation": "Prema legendi glasnik je iz Maratona trčao u Atenu javiti vijest o pobjedi.",
+  "category": "olimpijske"
  },
  {
   "category": "olimpijske",
@@ -79858,16 +79645,6 @@
    "desetoboj"
   ],
   "explanation": "Ima deset disciplina; žene se natječu u sedmoboju."
- },
- {
-  "category": "olimpijske",
-  "type": "upis",
-  "question": "Koji zimski sport spaja skijaško trčanje i gađanje puškom?",
-  "answers": [
-   "biatlon",
-   "biathlon"
-  ],
-  "explanation": "Biatlon je dio Zimskih olimpijskih igara od 1960."
  },
  {
   "category": "olimpijske",
@@ -79913,13 +79690,13 @@
   "explanation": "Zakrivljeno zrcalo skuplja sunčeve zrake i zapali baklju."
  },
  {
-  "question": "Koje je godine održana prva Olimpijada na kojoj su nastupile žene?",
+  "type": "upis",
   "answers": [
    "1900.",
    "1900"
   ],
-  "explanation": "Na igrama u Parizu nastupilo je 22 žene.",
-  "type": "upis",
+  "question": "Koje su godine žene prvi put nastupile na Olimpijskim igrama?",
+  "explanation": "Igre su održane u Parizu, a nastupile su 22 žene.",
   "category": "olimpijske"
  },
  {
@@ -79956,15 +79733,15 @@
   "explanation": "Pobjeđivao je 2008., 2012. i 2016."
  },
  {
-  "category": "olimpijske",
-  "question": "Koji je američki atletičar osvojio četiri zlata na igrama u Berlinu 1936.?",
   "answers": [
    "Jesse Owens",
    "Carl Lewis",
    "Jim Thorpe"
   ],
   "correct": 0,
-  "explanation": "Pobjede je ostvario pred Hitlerom."
+  "question": "Koji je američki atletičar bio najveća zvijezda igara u Berlinu 1936.?",
+  "explanation": "Pobjede je ostvario pred Hitlerom.",
+  "category": "olimpijske"
  },
  {
   "category": "olimpijske",
@@ -79976,17 +79753,6 @@
   ],
   "correct": 0,
   "explanation": "U finalu su pobijedili Čilića i Dodiga, pa je Hrvatska osvojila i srebro."
- },
- {
-  "category": "olimpijske",
-  "question": "U kojem je sportu Josip Glasnović osvojio olimpijsko zlato 2016.?",
-  "answers": [
-   "streljaštvu (trap)",
-   "boksu",
-   "jedrenju"
-  ],
-  "correct": 0,
-  "explanation": "Četiri godine ranije u istoj je disciplini zlato osvojio Giovanni Cernogoraz."
  },
  {
   "category": "olimpijske",
@@ -80054,56 +79820,26 @@
   "explanation": "Draganja je osvojio srebro 2004., Stipanović dva srebra u jedrenju, a Hrgović broncu 2016."
  },
  {
-  "category": "olimpijske",
-  "type": "procjena",
-  "question": "Koliko je kilometara dug maraton? Procijeni na cijeli broj.",
-  "min": 30,
   "max": 50,
-  "answer": 42,
-  "unit": "km",
+  "min": 30,
   "step": 1,
-  "explanation": "Točno je 42,195 km, duljina utvrđena na igrama u Londonu 1908."
+  "type": "procjena",
+  "unit": "km",
+  "answer": 42,
+  "question": "Koliko je kilometara dug maraton? Procijeni na cijeli broj.",
+  "explanation": "Točna duljina je 42 195 metara.",
+  "category": "olimpijske"
  },
  {
-  "category": "olimpijske",
-  "type": "uljez",
-  "question": "Koji od ovih gradova NIJE bio domaćin Ljetnih olimpijskih igara?",
-  "answers": [
-   "Rim",
-   "Seul",
-   "Madrid",
-   "Montreal"
-  ],
-  "correct": 2,
-  "explanation": "Madrid se više puta kandidirao, ali nikad nije bio izabran."
- },
- {
-  "category": "olimpijske",
   "type": "vise",
-  "question": "Koja je zemlja osvojila više olimpijskih medalja ukupno?",
   "answers": [
    "SAD",
    "Velika Britanija"
   ],
   "correct": 0,
-  "explanation": "SAD su daleko najuspješnija zemlja u povijesti Ljetnih igara."
- },
- {
-  "category": "olimpijske",
-  "type": "tragovi",
-  "question": "Tko sam ja?",
-  "clues": [
-   "Rođen sam 1985. u Baltimoreu.",
-   "Nadimak mi je „baltimorski metak”.",
-   "Na igrama u Pekingu 2008. osvojio sam osam zlata.",
-   "Ukupno imam 28 olimpijskih medalja.",
-   "Najuspješniji sam plivač svih vremena."
-  ],
-  "answers": [
-   "Michael Phelps",
-   "Phelps"
-  ],
-  "explanation": "Phelps je osvojio 23 zlatne olimpijske medalje."
+  "question": "Tko je na Ljetnim olimpijskim igrama osvojio više medalja: SAD ili Velika Britanija?",
+  "explanation": "SAD su daleko najuspješnija zemlja u povijesti Ljetnih igara.",
+  "category": "olimpijske"
  },
  {
   "category": "povijest",
@@ -90026,15 +89762,15 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "zenski",
-  "question": "Kako se zove uska, ravna suknja do koljena?",
   "answers": [
    "olovka suknja",
    "A-kroj suknja",
    "plisirana suknja"
   ],
   "correct": 0,
-  "explanation": "Olovka (pencil) suknja usko prati liniju tijela kao olovka. A-kroj suknja širi se prema dolje, a plisirana ima glačane nabore."
+  "question": "Kako se zove uska, ravna suknja do koljena?",
+  "explanation": "Na engleskom se zove pencil skirt.",
+  "category": "zenski"
  },
  {
   "category": "zenski",
@@ -106363,5 +106099,284 @@
   ],
   "explanation": "Taj je plasman 1999. ponovila Doris Dragović.",
   "category": "domglazba"
+ },
+ {
+  "type": "upis",
+  "question": "Koju pticu u crtićima neprestano i bez uspjeha lovi kojot?",
+  "answers": [
+   "Ptica trkačica",
+   "trkačica",
+   "Pticu trkačicu",
+   "Road Runner"
+  ],
+  "explanation": "Najčešće se čuje samo njezino „bip-bip!”.",
+  "category": "crtici"
+ },
+ {
+  "question": "Koje je boje neutralni vodič u kućnoj električnoj instalaciji?",
+  "answers": [
+   "plave",
+   "smeđe",
+   "crvene"
+  ],
+  "correct": 0,
+  "explanation": "Fazni vodič najčešće je smeđ, crn ili siv.",
+  "category": "majstori"
+ },
+ {
+  "question": "Kojim se ključem odvija vijak sa šesterokutnim utorom u glavi?",
+  "answers": [
+   "imbus ključem",
+   "okastim ključem",
+   "cijevnim ključem"
+  ],
+  "correct": 0,
+  "explanation": "Najčešće se dobije uz namještaj koji sami sastavljamo.",
+  "category": "majstori"
+ },
+ {
+  "type": "istina",
+  "question": "Drvo treba brusiti u smjeru vlakana.",
+  "correct": true,
+  "explanation": "Točno. Brušenjem poprijeko na vlakna ostaju vidljive ogrebotine.",
+  "category": "majstori"
+ },
+ {
+  "question": "Koja reprezentacija prva ulazi na svečanosti otvaranja Olimpijskih igara?",
+  "answers": [
+   "grčka",
+   "francuska",
+   "domaćinova"
+  ],
+  "correct": 0,
+  "explanation": "Posljednji ulaze sportaši zemlje domaćina.",
+  "category": "olimpijske"
+ },
+ {
+  "question": "Tko je upalio olimpijski plamen na otvaranju igara u Atlanti 1996.?",
+  "answers": [
+   "Muhammad Ali",
+   "Carl Lewis",
+   "Mark Spitz"
+  ],
+  "correct": 0,
+  "explanation": "Na igrama u Rimu 1960. osvojio je zlato u boksu.",
+  "category": "olimpijske"
+ },
+ {
+  "question": "Koji je trkač 1952. osvojio zlato na 5000 m, na 10 000 m i u maratonu?",
+  "answers": [
+   "Emil Zátopek",
+   "Paavo Nurmi",
+   "Vladimir Kuc"
+  ],
+  "correct": 0,
+  "explanation": "Maraton je tada trčao prvi put u životu.",
+  "category": "olimpijske"
+ },
+ {
+  "type": "upis",
+  "question": "Koji je Etiopljanin 1960. u Rimu pobijedio u maratonu trčeći bos?",
+  "answers": [
+   "Abebe Bikila",
+   "Bikila"
+  ],
+  "explanation": "Pobijedio je i četiri godine poslije u Tokiju.",
+  "category": "olimpijske"
+ },
+ {
+  "question": "Koji je olimpijski pobjednik u plivanju poslije na filmu glumio Tarzana?",
+  "answers": [
+   "Johnny Weissmuller",
+   "Duke Kahanamoku",
+   "Mark Spitz"
+  ],
+  "correct": 0,
+  "explanation": "Zlata je osvajao 1924. u Parizu i 1928. u Amsterdamu.",
+  "category": "olimpijske"
+ },
+ {
+  "type": "spoji",
+  "question": "Spoji olimpijsku maskotu i igre.",
+  "explanation": "Miša je kao igračka letio i u svemir, na postaju Saljut 6.",
+  "pairs": [
+   [
+    "medvjedić Miša",
+    "Moskva 1980."
+   ],
+   [
+    "vuk Vučko",
+    "Sarajevo 1984."
+   ],
+   [
+    "orao Sam",
+    "Los Angeles 1984."
+   ],
+   [
+    "pas Cobi",
+    "Barcelona 1992."
+   ]
+  ],
+  "category": "olimpijske"
+ },
+ {
+  "type": "istina",
+  "question": "Potezanje užeta nekad je bilo olimpijski sport.",
+  "correct": true,
+  "explanation": "Točno. Na programu je bilo od 1900. do 1920.",
+  "category": "olimpijske"
+ },
+ {
+  "type": "istina",
+  "question": "Olimpijske igre održavale su se i tijekom Drugoga svjetskog rata.",
+  "correct": false,
+  "explanation": "Netočno. Igre 1940. i 1944. otkazane su.",
+  "category": "olimpijske"
+ },
+ {
+  "type": "istina",
+  "question": "Olimpijske igre nikad nisu održane u Južnoj Americi.",
+  "correct": false,
+  "explanation": "Netočno. Rio de Janeiro bio je domaćin 2016.",
+  "category": "olimpijske"
+ },
+ {
+  "question": "U kojem je gradu sjedište Međunarodnog olimpijskog odbora?",
+  "answers": [
+   "u Lausannei",
+   "u Ateni",
+   "u Parizu"
+  ],
+  "correct": 0,
+  "explanation": "U istom je gradu i Olimpijski muzej.",
+  "category": "olimpijske"
+ },
+ {
+  "question": "Koliko je puta London bio domaćin Ljetnih olimpijskih igara?",
+  "answers": [
+   "triput",
+   "jedanput",
+   "petput"
+  ],
+  "correct": 0,
+  "explanation": "Bilo je to 1908., 1948. i 2012.",
+  "category": "olimpijske"
+ },
+ {
+  "type": "redom",
+  "question": "Poredaj olimpijske utrke od najkraće do najdulje.",
+  "explanation": "Jedan krug na atletskoj stazi dug je 400 metara.",
+  "items": [
+   "110 m s preponama",
+   "jedan krug na stazi",
+   "3000 m sa zaprekama",
+   "maraton"
+  ],
+  "category": "olimpijske"
+ },
+ {
+  "type": "veza",
+  "question": "Što povezuje ove tri riječi?",
+  "explanation": "Greda je samo za žene, a karike samo za muškarce.",
+  "clues": [
+   "greda",
+   "karike",
+   "preskok"
+  ],
+  "answers": [
+   "gimnastika",
+   "sportska gimnastika"
+  ],
+  "category": "olimpijske"
+ },
+ {
+  "type": "uljez",
+  "question": "Koja disciplina nije dio desetoboja?",
+  "explanation": "Od skokova su u desetoboju skok u dalj, u vis i s motkom.",
+  "answers": [
+   "skok u vis",
+   "bacanje diska",
+   "trčanje na 1500 m",
+   "troskok"
+  ],
+  "correct": 3,
+  "category": "olimpijske"
+ },
+ {
+  "type": "upis",
+  "question": "Koji je hrvatski tenisač na igrama u Barceloni 1992. osvojio dvije bronce?",
+  "answers": [
+   "Goran Ivanišević",
+   "Ivanišević"
+  ],
+  "explanation": "Osvojio ih je pojedinačno i u igri parova s Goranom Prpićem.",
+  "category": "olimpijske"
+ },
+ {
+  "question": "Koju je medalju tenisačica Donna Vekić osvojila u Parizu 2024.?",
+  "answers": [
+   "srebrnu",
+   "zlatnu",
+   "brončanu"
+  ],
+  "correct": 0,
+  "explanation": "U finalu je igrala protiv Kineskinje Zheng Qinwen.",
+  "category": "olimpijske"
+ },
+ {
+  "type": "tragovi",
+  "question": "Što sam ja?",
+  "explanation": "Prva štafeta u kojoj su ga nosili trkači održana je uoči igara 1936.",
+  "clues": [
+   "Putujem tisućama kilometara.",
+   "Na putu me nosi mnogo ljudi.",
+   "Pale me u Olimpiji.",
+   "Gorim dok igre traju."
+  ],
+  "answers": [
+   "olimpijski plamen",
+   "plamen",
+   "olimpijska vatra",
+   "vatra",
+   "olimpijska baklja",
+   "baklja"
+  ],
+  "category": "olimpijske"
+ },
+ {
+  "type": "upis",
+  "question": "U kojem se zimskom sportu natječe u spustu, slalomu i veleslalomu?",
+  "answers": [
+   "alpsko skijanje",
+   "alpskom skijanju",
+   "skijanje",
+   "skijanju"
+  ],
+  "explanation": "Na programu Zimskih olimpijskih igara je od 1936.",
+  "category": "olimpijske"
+ },
+ {
+  "type": "spoji",
+  "question": "Spoji modnu marku i njezin znak.",
+  "explanation": "Francuski tenisač René Lacoste imao je nadimak „Krokodil”.",
+  "pairs": [
+   [
+    "Lacoste",
+    "krokodil"
+   ],
+   [
+    "Versace",
+    "glava Meduze"
+   ],
+   [
+    "Ralph Lauren",
+    "igrač pola"
+   ],
+   [
+    "Hermès",
+    "kočija s konjem"
+   ]
+  ],
+  "category": "zenski"
  }
 ]
