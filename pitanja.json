@@ -22347,27 +22347,16 @@
   "explanation": "Blagdan Sveta tri kralja (Bogojavljenje) slavi se 6. siječnja."
  },
  {
-  "question": "Tko je skladao melodiju pjesme „Tiha noć”?",
+  "type": "upis",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Franz Xaver Gruber",
    "Gruber",
    "Xaver Gruber"
   ],
-  "explanation": "Gruber ju je skladao, a Joseph Mohr napisao tekst. Prvi put je izvedena 1818.",
-  "type": "upis",
-  "label": "🧠 Teže pitanje",
+  "question": "Tko je skladao melodiju pjesme „Tiha noć”?",
+  "explanation": "Gruber je bio učitelj i orguljaš.",
   "category": "bozic"
- },
- {
-  "category": "bozic",
-  "question": "U kojoj je državi prvi put izvedena „Tiha noć”?",
-  "answers": [
-   "Austriji",
-   "Njemačkoj",
-   "Švicarskoj"
-  ],
-  "correct": 0,
-  "explanation": "Prvi put je izvedena u Oberndorfu kraj Salzburga, na Badnjak 1818."
  },
  {
   "category": "bozic",
@@ -22489,13 +22478,13 @@
   "explanation": "Otok je ime dobio jer je pronađen na Božić 1643."
  },
  {
-  "question": "Kako se zove ponoćna misa na Badnjak?",
+  "type": "upis",
   "answers": [
    "polnoćka",
    "ponoćka"
   ],
-  "explanation": "Zornice su rane jutarnje mise tijekom došašća.",
-  "type": "upis",
+  "question": "Kako se zove ponoćna misa na Badnjak?",
+  "explanation": "Slavi se u noći s 24. na 25. prosinca.",
   "category": "bozic"
  },
  {
@@ -22522,54 +22511,54 @@
   "explanation": "Naziv je preuzet od ruskog Deda Moroza."
  },
  {
-  "category": "bozic",
   "type": "istina",
+  "correct": false,
   "question": "Coca-Cola je izmislila crveno odijelo Djeda Božićnjaka.",
-  "correct": false,
-  "explanation": "Djed Božićnjak u crvenom crtao se i prije reklama iz 1930-ih, koje su taj izgled samo proslavile."
+  "explanation": "Netočno. Djed Božićnjak u crvenom crtao se i prije reklama iz 1930-ih, koje su taj izgled samo proslavile.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": true,
   "question": "Prva komercijalna božićna čestitka tiskana je u Engleskoj 1843.",
-  "correct": true,
-  "explanation": "Naručio ju je Henry Cole.",
-  "label": "🧠 Teže pitanje"
+  "explanation": "Točno. Naručio ju je Henry Cole.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
+  "correct": true,
   "question": "Dresdenski Striezelmarkt jedan je od najstarijih božićnih sajmova na svijetu.",
-  "correct": true,
-  "explanation": "Prvi put spominje se 1434."
+  "explanation": "Točno. Prvi se put spominje 1434.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
+  "correct": true,
   "question": "Licitarsko srce tradicionalno je napravljeno od medenog tijesta.",
-  "correct": true,
-  "explanation": "Licitari se rade od medenog tijesta i boje jestivim bojama."
+  "explanation": "Točno. Licitari se rade od medenog tijesta i boje jestivim bojama.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
+  "correct": false,
   "question": "„Tiha noć” prvotno je napisana za orgulje.",
-  "correct": false,
-  "explanation": "Prvi put je izvedena uz gitaru, jer su prema predaji orgulje bile pokvarene."
+  "explanation": "Netočno. Prvi put je izvedena uz gitaru, jer su prema predaji orgulje bile pokvarene.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
+  "correct": false,
   "question": "Advent uvijek traje točno četiri tjedna.",
-  "correct": false,
-  "explanation": "Traje četiri nedjelje, ali ukupno od 22 do 28 dana, ovisno o danu Božića."
+  "explanation": "Netočno. Traje četiri nedjelje, ali ukupno od 22 do 28 dana, ovisno o danu Božića.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
-  "question": "U pjesmi „Dvanaest dana Božića” dvanaest dana počinje na Božić.",
   "correct": true,
-  "explanation": "Traju od Božića do dana uoči Bogojavljenja (6. siječnja)."
+  "question": "U pjesmi „Dvanaest dana Božića” dvanaest dana počinje na Božić.",
+  "explanation": "Točno. Traju od Božića do dana uoči Bogojavljenja (6. siječnja).",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -22639,19 +22628,6 @@
   ],
   "correct": 3,
   "explanation": "Vila Velebita je domoljubna budnica."
- },
- {
-  "category": "bozic",
-  "type": "uljez",
-  "question": "Što ne pripada adventskom vijencu?",
-  "answers": [
-   "četiri svijeće",
-   "zelene grančice",
-   "mašne",
-   "pisanica"
-  ],
-  "correct": 3,
-  "explanation": "Pisanica je uskrsni običaj."
  },
  {
   "category": "bozic",
@@ -26746,16 +26722,16 @@
   "explanation": "Njemački doseljenici prenijeli su običaj u Ameriku."
  },
  {
-  "category": "uskrs",
-  "question": "Za koju su rusku dinastiju izrađivana slavna Fabergéova jaja?",
+  "label": "🧠 Teže pitanje",
   "answers": [
-   "Romanov",
+   "Romanove",
    "Rjurikoviče",
    "Habsburge"
   ],
   "correct": 0,
+  "question": "Za koju su rusku dinastiju izrađivana slavna Fabergéova jaja?",
   "explanation": "Prvo je naručio car Aleksandar III. 1885. za caricu.",
-  "label": "🧠 Teže pitanje"
+  "category": "uskrs"
  },
  {
   "category": "uskrs",
@@ -26837,11 +26813,11 @@
   "explanation": "Blagoslovljena hrana jede se na uskrsni doručak."
  },
  {
-  "category": "uskrs",
   "type": "istina",
-  "question": "Uskrs je najstariji i najvažniji kršćanski blagdan.",
   "correct": true,
-  "explanation": "Slavio se mnogo prije nego što se počeo slaviti Božić."
+  "question": "Uskrs je najstariji i najvažniji kršćanski blagdan.",
+  "explanation": "Točno. Slavio se mnogo prije nego što se počeo slaviti Božić.",
+  "category": "uskrs"
  },
  {
   "category": "uskrs",
@@ -26851,19 +26827,19 @@
   "explanation": "Netočno. Najkasniji mogući datum je 25. travnja. Pravoslavni Uskrs ipak može pasti u svibnju."
  },
  {
-  "category": "uskrs",
   "type": "istina",
-  "question": "U Australiji se ponegdje umjesto uskrsnog zeca pojavljuje bilbi, ugrožena tobolčarka.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Tako se upozorava na štetu koju zečevi čine australskoj prirodi.",
-  "label": "🧠 Teže pitanje"
+  "question": "U Australiji se ponegdje umjesto uskrsnog zeca pojavljuje bilbi, ugrožena tobolčarka.",
+  "explanation": "Točno. Tako se upozorava na štetu koju zečevi čine australskoj prirodi.",
+  "category": "uskrs"
  },
  {
-  "category": "uskrs",
   "type": "istina",
-  "question": "Uskrsni ponedjeljak u Hrvatskoj je neradni dan.",
-  "correct": true,
-  "explanation": "Uskrsni ponedjeljak je državni blagdan."
+  "correct": false,
+  "question": "Veliki petak u Hrvatskoj je neradni dan.",
+  "explanation": "Netočno. Neradni su Uskrs i Uskrsni ponedjeljak.",
+  "category": "uskrs"
  },
  {
   "category": "uskrs",
@@ -49956,26 +49932,15 @@
   "explanation": "Šibenik, Cibona, Mozart i Nets vode do rješenja: Dražen Petrović."
  },
  {
-  "category": "biljke",
-  "question": "Koji zeleni pigment biljkama omogućuje fotosintezu?",
-  "answers": [
-   "klorofil",
-   "karoten",
-   "melanin"
-  ],
-  "correct": 0,
-  "explanation": "Klorofil upija crvenu i plavu svjetlost, a zelenu odbija."
- },
- {
-  "category": "biljke",
-  "question": "Koje je drvo najviše na svijetu?",
   "answers": [
    "obalna sekvoja",
    "baobab",
    "eukaliptus"
   ],
   "correct": 0,
-  "explanation": "Najviša, nazvana Hyperion, visoka je oko 116 m."
+  "question": "Koje je drvo najviše na svijetu?",
+  "explanation": "Najviše poznato stablo zove se Hyperion, a raste u Kaliforniji.",
+  "category": "biljke"
  },
  {
   "category": "biljke",
@@ -50113,15 +50078,15 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "biljke",
-  "question": "Koja biljka sklapa listiće kad je dotakneš?",
   "answers": [
-   "mimoza (osjetljiva)",
+   "mimoza",
    "kopriva",
    "bršljan"
   ],
   "correct": 0,
-  "explanation": "Listići se sklope u nekoliko sekundi."
+  "question": "Koja biljka sklapa listiće kad je dotakneš?",
+  "explanation": "Listići se sklope u nekoliko sekundi.",
+  "category": "biljke"
  },
  {
   "category": "biljke",
@@ -50136,28 +50101,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "biljke",
-  "question": "Iz koje biljne porodice dolazi vanilija?",
+  "label": "🧠 Teže pitanje",
   "answers": [
-   "orhideja",
-   "ruža",
-   "trava"
-  ],
-  "correct": 0,
-  "explanation": "Vanilija je jedina orhideja koja se uzgaja za hranu.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "biljke",
-  "question": "Koje drvo daje pluto?",
-  "answers": [
-   "hrast plutnjak",
+   "hrast",
    "breza",
    "javor"
   ],
   "correct": 0,
-  "explanation": "Kora se skida bez rušenja stabla.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koje drvo daje pluto?",
+  "explanation": "To je hrast plutnjak, a kora mu se skida bez rušenja stabla.",
+  "category": "biljke"
  },
  {
   "category": "biljke",
@@ -50313,28 +50266,28 @@
   "explanation": "Krumpir je gomolj, podzemni dio stabljike."
  },
  {
-  "category": "biljke",
   "type": "spoji",
-  "question": "Spoji drvo i plod.",
   "pairs": [
    [
     "hrast",
     "žir"
    ],
    [
-    "kesten",
-    "kesten"
-   ],
-   [
     "bukva",
     "bukvica"
    ],
    [
-    "orah",
-    "orah"
+    "bor",
+    "češer"
+   ],
+   [
+    "pitomi kesten",
+    "ježica"
    ]
   ],
-  "explanation": "Žirom se hrane divlje svinje i vjeverice."
+  "question": "Spoji drvo i ono što s njega pada.",
+  "explanation": "Ježica je bodljikava ovojnica u kojoj je kesten.",
+  "category": "biljke"
  },
  {
   "category": "biljke",
@@ -50424,9 +50377,6 @@
   "explanation": "Bor, jela i smreka su četinjače, zimzelena stabla."
  },
  {
-  "category": "biljke",
-  "type": "asocijacija",
-  "question": "Riješi asocijaciju",
   "cols": [
    {
     "clues": [
@@ -50465,7 +50415,7 @@
    {
     "clues": [
      "lugar",
-     "Šumarija",
+     "šumarija",
      "drvosječa",
      "sjekira"
     ],
@@ -50475,10 +50425,13 @@
     ]
    }
   ],
+  "type": "asocijacija",
   "answers": [
    "šuma"
   ],
-  "explanation": "Hrast, gljiva, jelen i drvo vode do rješenja: šuma."
+  "question": "Riješi asocijaciju",
+  "explanation": "Hrast, gljiva, jelen i drvo vode do rješenja: šuma.",
+  "category": "biljke"
  },
  {
   "category": "igre",
@@ -56327,26 +56280,15 @@
   "category": "gastro"
  },
  {
-  "category": "gastro",
-  "question": "Iz kojeg je grada torta makarana?",
-  "answers": [
-   "Makarske",
-   "Splita",
-   "Trogira"
-  ],
-  "correct": 0,
-  "explanation": "Makarana se radi s bademima i dugo je bila slastica makarskih obitelji."
- },
- {
-  "category": "gastro",
-  "question": "Kako se zove slana pogača s otoka Visa, punjena srdelama?",
   "answers": [
    "viška (komiška) pogača",
    "soparnik",
    "zlevanka"
   ],
   "correct": 0,
-  "explanation": "Pogača se peče s lukom, rajčicom i slanim srdelama."
+  "question": "Kako se zove dalmatinska slana pogača punjena slanim srdelama i lukom?",
+  "explanation": "Peče se na otoku Visu, a u komiškoj inačici dodaje se i rajčica.",
+  "category": "gastro"
  },
  {
   "question": "Kako se zovu sinjske „sarme” od kiselog kupusa i mesa?",
@@ -56411,15 +56353,15 @@
   "explanation": "Bučino ulje dobiva se od prženih sjemenki bundeve."
  },
  {
-  "category": "gastro",
-  "question": "Koji je kupus zaštićen u EU kao proizvod iz okolice Ogulina?",
   "answers": [
-   "ogulinsko kiselo zelje",
-   "varaždinsko zelje",
-   "slavonski kupus"
+   "kiselo zelje",
+   "med",
+   "šljive"
   ],
   "correct": 0,
-  "explanation": "I varaždinsko zelje zaštićeno je u EU."
+  "question": "Koji je proizvod iz okolice Ogulina zaštićen u EU?",
+  "explanation": "I varaždinsko zelje zaštićeno je u EU.",
+  "category": "gastro"
  },
  {
   "category": "gastro",
@@ -56469,13 +56411,13 @@
   "explanation": "Netočno. Graševina je bijela sorta."
  },
  {
-  "category": "gastro",
   "type": "upis",
-  "question": "Kako se zove dalmatinsko jelo od govedine marinirane u octu i kuhane u umaku?",
   "answers": [
    "pašticada"
   ],
-  "explanation": "Pašticada se tradicionalno poslužuje s njokima."
+  "question": "Kako se zove dalmatinsko jelo od govedine marinirane u octu i kuhane u umaku?",
+  "explanation": "U umak često idu prošek i suhe šljive.",
+  "category": "gastro"
  },
  {
   "category": "gastro",
@@ -63660,12 +63602,12 @@
   "explanation": "Pelud prenose kukci i vjetar."
  },
  {
-  "category": "biljke",
   "type": "istina",
-  "question": "Bambus je trava.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Bambusi pripadaju porodici trava.",
-  "label": "🧠 Teže pitanje"
+  "question": "Bambus je trava.",
+  "explanation": "Točno. Bambusi pripadaju porodici trava.",
+  "category": "biljke"
  },
  {
   "category": "dino",
@@ -67275,12 +67217,12 @@
   "explanation": "Bukaleta je keramički vrč iz kojeg se supa pije u krug."
  },
  {
-  "category": "gastro",
   "type": "istina",
-  "question": "Maraschino se u Zadru proizvodi još od 16. stoljeća.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Prvi su ga radili dominikanci.",
-  "label": "🧠 Teže pitanje"
+  "question": "Maraschino se u Zadru proizvodi još od 16. stoljeća.",
+  "explanation": "Točno. Prvi su ga radili dominikanci.",
+  "category": "gastro"
  },
  {
   "category": "jezik",
@@ -67954,18 +67896,6 @@
  },
  {
   "category": "bozic",
-  "question": "Koji je sastav otpjevao „Last Christmas”?",
-  "answers": [
-   "Wham!",
-   "Queen",
-   "ABBA"
-  ],
-  "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Wham! je bio duo Georgea Michaela i Andrewa Ridgeleyja. „Last Christmas” objavili su 1984."
- },
- {
-  "category": "bozic",
   "question": "Koji se blagdan slavi 28. prosinca?",
   "answers": [
    "Nevina dječica (Mladenci)",
@@ -67989,24 +67919,12 @@
   "explanation": "Silvestrovo nosi ime po papi Silvestru I, čiji je spomendan 31. prosinca."
  },
  {
-  "category": "bozic",
   "type": "istina",
-  "question": "„Tiha noć” prevedena je na više od 300 jezika.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Točno. „Tiha noć” nastala je 1818. u Austriji i jedna je od najpoznatijih pjesama na svijetu."
- },
- {
-  "category": "uskrs",
-  "question": "Koliko dana traje korizma, ne računajući nedjelje?",
-  "answers": [
-   "40",
-   "30",
-   "50"
-  ],
-  "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Korizma traje 40 dana, od Čiste srijede do Uskrsa, ne računajući nedjelje."
+  "question": "„Tiha noć” prevedena je na više od 300 jezika.",
+  "explanation": "Točno. Jedna je od najpoznatijih pjesama na svijetu.",
+  "category": "bozic"
  },
  {
   "category": "uskrs",
@@ -68033,12 +67951,12 @@
   "explanation": "Duhovi se slave pedeseti dan nakon Uskrsa. Ime „Pedesetnica” dolazi upravo od toga."
  },
  {
-  "category": "uskrs",
   "type": "istina",
-  "question": "Tijelovo se uvijek slavi u četvrtak.",
-  "correct": true,
   "label": "🧠 Teže pitanje",
-  "explanation": "Točno. U Hrvatskoj se Tijelovo uvijek slavi u četvrtak, 60 dana nakon Uskrsa."
+  "correct": false,
+  "question": "U Hrvatskoj se Tijelovo uvijek slavi u nedjelju.",
+  "explanation": "Netočno. Slavi se u četvrtak, 60 dana nakon Uskrsa.",
+  "category": "uskrs"
  },
  {
   "question": "Tko je bio kreativni direktor Chanela od 1983. do 2019.?",
@@ -79564,15 +79482,15 @@
   "explanation": "Veliki petak je dan posta i nemrsa."
  },
  {
-  "category": "uskrs",
-  "question": "Kako se na kajkavskom kaže Uskrs?",
   "answers": [
    "Vuzem",
    "Vazam",
    "Pasha"
   ],
   "correct": 0,
-  "explanation": "Od toga dolazi i riječ vuzmenka."
+  "question": "Kako se na kajkavskom kaže Uskrs?",
+  "explanation": "Srodan je starom hrvatskom nazivu Vazam.",
+  "category": "uskrs"
  },
  {
   "question": "Kako se zovu uskrsni krijesovi koji se pale u noći Velike subote u sjevernoj Hrvatskoj?",
@@ -79607,15 +79525,15 @@
   "explanation": "Razapet je izvan gradskih zidina."
  },
  {
-  "category": "uskrs",
-  "question": "Kako se zove brdo na kojem je Isus razapet?",
   "answers": [
-   "Golgota (Kalvarija)",
+   "Golgota",
    "Sinaj",
    "Tabor"
   ],
   "correct": 0,
-  "explanation": "Golgota na aramejskom znači mjesto lubanje."
+  "question": "Kako se zove brdo na kojem je Isus razapet?",
+  "explanation": "Golgota na aramejskom znači mjesto lubanje.",
+  "category": "uskrs"
  },
  {
   "category": "uskrs",
@@ -79674,15 +79592,15 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "uskrs",
-  "question": "Kojom se biljkom tradicionalno dobiva zelena boja pisanica?",
   "answers": [
    "koprivom",
    "lukovinom",
    "ciklom"
   ],
   "correct": 0,
-  "explanation": "Lukovina daje smeđe-crvenu, a cikla ružičastu boju."
+  "question": "Kojom se biljkom tradicionalno dobiva zelena boja pisanica?",
+  "explanation": "Cikla daje ružičastu boju.",
+  "category": "uskrs"
  },
  {
   "category": "uskrs",
@@ -79701,15 +79619,15 @@
   "explanation": "Počinje Pepelnicom."
  },
  {
-  "category": "uskrs",
-  "question": "Što se slavi na Duhove?",
   "answers": [
    "silazak Duha Svetoga na apostole",
    "Isusovo uzašašće",
    "rođenje Marije"
   ],
   "correct": 0,
-  "explanation": "Duhovi se slave pedeseti dan nakon Uskrsa."
+  "question": "Što se slavi na Duhove?",
+  "explanation": "Duhove nazivaju i rođendanom Crkve.",
+  "category": "uskrs"
  },
  {
   "category": "uskrs",
@@ -80317,17 +80235,6 @@
   ],
   "correct": 0,
   "explanation": "Iz grčkog alfabeta razvili su se latinica i ćirilica."
- },
- {
-  "category": "gastro",
-  "question": "Kako se zove dalmatinski suhi svinjski but koji se suši na buri?",
-  "answers": [
-   "pršut",
-   "kulen",
-   "čajna"
-  ],
-  "correct": 0,
-  "explanation": "Dalmatinski pršut zaštićen je u Europskoj uniji."
  },
  {
   "category": "gastro",
@@ -83794,12 +83701,13 @@
   "explanation": "Holland glumi lovca na blago Nathana Drakea."
  },
  {
-  "category": "gastro",
   "type": "upis",
-  "question": "Kako se zove kolač od kora od bjelanjaka i šećera, kreme od žumanjaka i šlaga, najčešće s bananama, kivijem i jagodama?",
   "answers": [
    "Ledeni vjetar"
-  ]
+  ],
+  "question": "Kako se zove kolač od kora od bjelanjaka i šećera, kreme od žumanjaka i šlaga, najčešće s bananama, kivijem i jagodama?",
+  "explanation": "Ime mu pristaje jer se poslužuje dobro ohlađen.",
+  "category": "gastro"
  },
  {
   "category": "cinjenice",
@@ -97581,12 +97489,12 @@
   "explanation": "Drvce se tamo postavlja od 1930-ih i ukrašeno je s desecima tisuća žaruljica."
  },
  {
-  "category": "bozic",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
   "correct": true,
   "question": "Prvo božićno drvce s električnim žaruljicama ukrasio je 1882. suradnik Thomasa Edisona.",
-  "explanation": "Edward H. Johnson ukrasio je drvce s 80 crvenih, bijelih i plavih žaruljica.",
-  "label": "🧠 Teže pitanje"
+  "explanation": "Točno. Edward H. Johnson ukrasio je drvce s 80 crvenih, bijelih i plavih žaruljica.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -97770,15 +97678,14 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "bozic",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "question": "„Jingle Bells” je prva pjesma izvedena u svemiru.",
-  "explanation": "Posada Geminija 6 odsvirala ju je u prosincu 1965. na usnoj harmonici i praporcima.",
-  "label": "🧠 Teže pitanje"
+  "question": "„Jingle Bells” prva je pjesma odsvirana na glazbalima u svemiru.",
+  "explanation": "Točno. Posada Geminija 6 odsvirala ju je u prosincu 1965. na usnoj harmonici i praporcima.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "answers": [
    "Irving Berlin",
    "Frank Sinatra",
@@ -97786,7 +97693,8 @@
   ],
   "correct": 0,
   "question": "Tko je napisao pjesmu „White Christmas”?",
-  "explanation": "Najpoznatiju izvedbu snimio je Bing Crosby 1942."
+  "explanation": "Berlin je napisao i pjesmu „God Bless America”.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -97844,19 +97752,19 @@
   "explanation": "Bambi je mladi jelen iz Disneyjeva filma."
  },
  {
-  "category": "bozic",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
   "correct": false,
   "question": "Biljka božićna zvijezda smrtonosno je otrovna.",
-  "explanation": "Može nadražiti kožu ili želudac, ali nije smrtonosna.",
-  "label": "🧠 Teže pitanje"
+  "explanation": "Netočno. Može nadražiti kožu ili želudac, ali nije smrtonosna.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
   "correct": true,
   "question": "U Australiji je Božić usred ljeta.",
-  "explanation": "Na južnoj polutki prosinac je ljetni mjesec."
+  "explanation": "Točno. Na južnoj polutki prosinac je ljetni mjesec.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -98033,7 +97941,6 @@
   "explanation": "Andersen ju je objavio 1844."
  },
  {
-  "category": "bozic",
   "type": "spoji",
   "pairs": [
    [
@@ -98045,16 +97952,17 @@
     "pak"
    ],
    [
-    "klizanje",
-    "klizaljke"
+    "curling",
+    "metla"
    ],
    [
-    "sanjkanje",
-    "sanjke"
+    "biatlon",
+    "puška"
    ]
   ],
   "question": "Spoji zimski sport i opremu.",
-  "explanation": "Pak je gumena pločica koju hokejaši udaraju palicom."
+  "explanation": "Pak je gumena pločica koju hokejaši udaraju palicom.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -98079,12 +97987,12 @@
   "explanation": "U slalomu su vrata najbliže jedna drugima, a spust je najbrža disciplina."
  },
  {
-  "category": "bozic",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
   "correct": true,
   "question": "Za zime na sjevernoj polutki Zemlja je bliže Suncu nego ljeti.",
-  "explanation": "Najbliža je početkom siječnja. Godišnja doba uzrokuje nagib Zemljine osi, a ne udaljenost.",
-  "label": "🧠 Teže pitanje"
+  "explanation": "Točno. Najbliža je početkom siječnja. Godišnja doba uzrokuje nagib Zemljine osi, a ne udaljenost.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -98131,7 +98039,6 @@
   "explanation": "Ako mrmot vidi svoju sjenu, zima navodno traje još šest tjedana."
  },
  {
-  "category": "bozic",
   "answers": [
    "Auckland",
    "Tokio",
@@ -98139,7 +98046,8 @@
   ],
   "correct": 0,
   "question": "Koji veliki grad među prvima na svijetu dočekuje Novu godinu?",
-  "explanation": "Novi Zeland je blizu datumske granice, pa Sydney Novu godinu dočeka dva sata kasnije."
+  "explanation": "Novi Zeland je blizu datumske granice, pa Novu godinu dočeka dva sata prije Sydneyja.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -98212,11 +98120,11 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "bozic",
   "type": "istina",
   "correct": false,
   "question": "Kineska Nova godina uvijek pada 1. siječnja.",
-  "explanation": "Ravna se prema Mjesecu i pada između 21. siječnja i 20. veljače."
+  "explanation": "Netočno. Ravna se prema Mjesecu i pada između 21. siječnja i 20. veljače.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -103132,16 +103040,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "bozic",
   "type": "upis",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Joseph Mohr",
    "Mohr",
    "Josef Mohr"
   ],
   "question": "Tko je napisao tekst pjesme „Tiha noć”?",
-  "explanation": "Svećenik Joseph Mohr napisao je tekst 1816., a Franz Xaver Gruber skladao je melodiju.",
-  "label": "🧠 Teže pitanje"
+  "explanation": "Mohr je bio svećenik, a tekst ima šest kitica.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -103335,16 +103243,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "bozic",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Chris Columbus",
    "John Hughes",
    "Steven Spielberg"
   ],
   "correct": 0,
-  "question": "Tko je režirao film „Sam u kući” (1990.)?",
+  "question": "Tko je režirao film „Sam u kući”?",
   "explanation": "Režirao ga je Chris Columbus, a scenarij je napisao John Hughes.",
-  "label": "🧠 Teže pitanje"
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -103399,7 +103307,6 @@
   "explanation": "Orašar je balet Petra Iljiča Čajkovskog."
  },
  {
-  "category": "bozic",
   "type": "tragovi",
   "clues": [
    "Često nosim šešir i šal.",
@@ -103410,11 +103317,11 @@
   ],
   "answers": [
    "snjegović",
-   "Snješko",
-   "snjegovic"
+   "Snješko"
   ],
   "question": "Što sam ja?",
-  "explanation": "Snjegovića djeca grade od kotrljanih snježnih kugli."
+  "explanation": "Snjegovića djeca grade od kotrljanih snježnih kugli.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -103433,14 +103340,13 @@
   "explanation": "Jaslice prikazuju štalicu u kojoj se rodio Isus."
  },
  {
-  "category": "bozic",
   "type": "tragovi",
   "clues": [
    "Nastajem kad čestice sa Sunca udare u atmosferu.",
    "Najčešće sam zelena.",
    "Na južnoj polutki zovu me južnom.",
    "Najbolje me se vidi zimi u Laponiji i Norveškoj.",
-   "Zovu me i aurora."
+   "Na nebu izgledam poput zavjese."
   ],
   "answers": [
    "polarna svjetlost",
@@ -103449,24 +103355,25 @@
    "sjeverna svjetlost"
   ],
   "question": "Što sam ja?",
-  "explanation": "Polarna svjetlost svijetli kad nabijene čestice sa Sunca udare u plinove visoko u atmosferi."
+  "explanation": "Polarna svjetlost svijetli kad nabijene čestice sa Sunca udare u plinove visoko u atmosferi.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "tragovi",
   "clues": [
    "Umjesto kotača imam dvije uske skije.",
    "Mogu me vući psi ili konji.",
    "Djed Božićnjak na meni nosi darove.",
    "Djeca me vuku uzbrdo pa se spuštaju.",
-   "Zovu me i saonice."
+   "Na meni sjediš dok juriš niz snijeg."
   ],
   "answers": [
    "sanjke",
    "saonice"
   ],
   "question": "Što sam ja?",
-  "explanation": "Na sanjkama se spušta niz snijeg."
+  "explanation": "Na sanjkama se spušta niz snijeg.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -103537,11 +103444,10 @@
   "explanation": "Makovnjača se uz orahnjaču tradicionalno peče za Božić."
  },
  {
-  "category": "bozic",
   "type": "tragovi",
   "clues": [
    "Mogu biti pravo ili umjetno.",
-   "Jela mi manje gubi iglice od smreke.",
+   "Kao jela manje gubim iglice nego kao smreka.",
    "Na vrhu mi je zvijezda.",
    "Kitimo me kuglicama i lampicama.",
    "Stojim u kući od Badnjaka."
@@ -103554,7 +103460,8 @@
    "drvce"
   ],
   "question": "Što sam ja?",
-  "explanation": "Običaj kićenja božićnog drvca proširio se iz Njemačke."
+  "explanation": "Običaj kićenja božićnog drvca proširio se iz Njemačke.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -103697,8 +103604,6 @@
   "explanation": "Na Sljemenu se od 2005. vozi slalom Svjetskog kupa Snježna kraljica."
  },
  {
-  "category": "bozic",
-  "type": "asocijacija",
   "cols": [
    {
     "clues": [
@@ -103714,8 +103619,8 @@
    {
     "clues": [
      "klizalište",
-     "poledica",
-     "ledenica",
+     "kocke",
+     "santa",
      "hokej"
     ],
     "answers": [
@@ -103746,11 +103651,13 @@
     ]
    }
   ],
+  "type": "asocijacija",
   "answers": [
    "zima"
   ],
   "question": "Riješi asocijaciju",
-  "explanation": "Snijeg, led, prosinac i zimski san vode do rješenja: zima."
+  "explanation": "Snijeg, led, prosinac i zimski san vode do rješenja: zima.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -103871,8 +103778,6 @@
   "explanation": "Ponoć, vatromet, šampanjac i doček vode do rješenja: Nova godina."
  },
  {
-  "category": "bozic",
-  "type": "asocijacija",
   "cols": [
    {
     "clues": [
@@ -103912,7 +103817,7 @@
     "clues": [
      "bomboni",
      "čokolada",
-     "poklon",
+     "vrpca",
      "slatkiši"
     ],
     "answers": [
@@ -103922,6 +103827,7 @@
     ]
    }
   ],
+  "type": "asocijacija",
   "answers": [
    "Sveti Nikola",
    "Nikola",
@@ -103929,11 +103835,10 @@
    "Sv. Nikola"
   ],
   "question": "Riješi asocijaciju",
-  "explanation": "Čizma, Krampus, biskup i darovi vode do rješenja: Sveti Nikola."
+  "explanation": "Čizma, Krampus, biskup i darovi vode do rješenja: Sveti Nikola.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
-  "type": "asocijacija",
   "cols": [
    {
     "clues": [
@@ -103948,7 +103853,7 @@
    },
    {
     "clues": [
-     "stijenj",
+     "dinamit",
      "uže",
      "paljenje",
      "pamuk"
@@ -103982,12 +103887,14 @@
     ]
    }
   ],
+  "type": "asocijacija",
   "answers": [
    "svijeća",
    "svijeće"
   ],
   "question": "Riješi asocijaciju",
-  "explanation": "Vosak, fitilj, plamen i adventski vijenac vode do rješenja: svijeća."
+  "explanation": "Vosak, fitilj, plamen i adventski vijenac vode do rješenja: svijeća.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -104133,81 +104040,81 @@
   "explanation": "Kanada je na sjevernoj polutki, pa je ondje Božić zimi."
  },
  {
-  "category": "bozic",
   "type": "istina",
   "correct": false,
   "question": "Između 1. godine prije Krista i 1. godine poslije Krista postoji godina 0.",
-  "explanation": "Godine 0 nema: nakon 1. godine pr. Kr. odmah dolazi 1. godina po Kr."
+  "explanation": "Netočno. Godine 0 nema: nakon 1. godine pr. Kr. odmah dolazi 1. godina po Kr.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
   "correct": false,
   "question": "Polarni medvjedi i pingvini u prirodi žive na istom polu.",
-  "explanation": "Polarni medvjedi žive na Arktiku, a pingvini na južnoj polutki."
+  "explanation": "Netočno. Polarni medvjedi žive na Arktiku, a pingvini na južnoj polutki.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
   "correct": true,
   "question": "Snijeg može padati i kad je temperatura zraka malo iznad 0 °C.",
-  "explanation": "Pahulje se ne stignu otopiti ako padaju kroz tanak topliji sloj zraka."
+  "explanation": "Točno. Pahulje se ne stignu otopiti ako padaju kroz tanak topliji sloj zraka.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
   "correct": true,
   "question": "Bachov „Božićni oratorij” sastoji se od šest kantata.",
-  "explanation": "Šest dijelova izvodilo se na šest blagdana od Božića do Bogojavljenja."
+  "explanation": "Točno. Šest dijelova izvodilo se na šest blagdana od Božića do Bogojavljenja.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
   "correct": true,
   "question": "Na Božićnom otoku u Indijskom oceanu milijuni crvenih rakova svake godine sele se prema moru.",
-  "explanation": "Seobom crveni rakovi odlaze polagati jaja u more."
+  "explanation": "Točno. Seobom crveni rakovi odlaze polagati jaja u more.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
   "correct": false,
   "question": "Rudolf, sob s crvenim nosom, jedan je od osam sobova iz pjesme iz 1823.",
-  "explanation": "Rudolfa je 1939. izmislio Robert L. May, više od stotinu godina kasnije."
+  "explanation": "Netočno. Rudolfa je 1939. izmislio Robert L. May, više od stotinu godina kasnije.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
   "correct": false,
   "question": "Božić je u Japanu državni praznik.",
-  "explanation": "U Japanu je Božić radni dan, iako se slavi kao zabavan blagdan."
+  "explanation": "Netočno. U Japanu je Božić radni dan, iako se slavi kao zabavan blagdan.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
   "correct": false,
   "question": "Zimski solsticij uvijek pada 25. prosinca.",
-  "explanation": "Pada 21. ili 22. prosinca."
+  "explanation": "Netočno. Pada 21. ili 22. prosinca.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
   "correct": true,
   "question": "Curling se igra kamenim utezima koji klize po ledu.",
-  "explanation": "Kamenovi su od granita i teže oko 20 kilograma."
+  "explanation": "Točno. Kamenovi su od granita i teže oko 20 kilograma.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
   "correct": true,
   "question": "Biljka božićna zvijezda na engleskom se zove poinsettia po američkom diplomatu Joelu Poinsettu.",
-  "explanation": "Poinsett ju je iz Meksika donio u SAD u 19. stoljeću."
+  "explanation": "Točno. Poinsett ju je iz Meksika donio u SAD u 19. stoljeću.",
+  "category": "bozic"
  },
  {
-  "category": "bozic",
   "type": "istina",
   "correct": false,
   "question": "Sveti Nikola i Djed Božićnjak potpuno su nepovezani likovi.",
-  "explanation": "Djed Božićnjak razvio se iz nizozemskog Sinterklaasa, odnosno Svetog Nikole."
+  "explanation": "Netočno. Djed Božićnjak razvio se iz nizozemskog Sinterklaasa, odnosno Svetog Nikole.",
+  "category": "bozic"
  },
  {
   "category": "bozic",
@@ -104355,7 +104262,6 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "bozic",
   "type": "redom",
   "items": [
    "puh",
@@ -104364,19 +104270,8 @@
    "sob"
   ],
   "question": "Poredaj životinje od najmanje do najveće.",
-  "explanation": "Puh je velik poput miša, a sob je velik kao mali konj."
- },
- {
-  "category": "bozic",
-  "type": "redom",
-  "items": [
-   "Sveta Lucija",
-   "Badnjak",
-   "Sveti Stjepan",
-   "Bogojavljenje"
-  ],
-  "question": "Poredaj blagdane kako dolaze, počevši od prosinca.",
-  "explanation": "13. prosinca, 24. prosinca, 26. prosinca i 6. siječnja."
+  "explanation": "Puh je manji od ježa, a sob je velik kao mali konj.",
+  "category": "bozic"
  },
  {
   "category": "s34",
