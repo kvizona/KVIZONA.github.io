@@ -49026,14 +49026,13 @@
   "explanation": "Tvoje ime pripada tebi, ali ga drugi izgovaraju puno češće."
  },
  {
-  "category": "mozgalice",
   "type": "upis",
-  "question": "Što je puno rupa, a ipak drži vodu?",
   "answers": [
-   "spužva",
-   "spuzva"
+   "spužva"
   ],
-  "explanation": "Spužva je puna rupica, a upravo u njima zadržava vodu."
+  "question": "Što je puno rupa, a ipak drži vodu?",
+  "explanation": "Spužva je puna rupica, a upravo u njima zadržava vodu.",
+  "category": "mozgalice"
  },
  {
   "category": "mozgalice",
@@ -50271,15 +50270,15 @@
   "category": "biljke"
  },
  {
-  "category": "igre",
-  "question": "U kojoj se igri Mario prvi put pojavio 1981.?",
   "answers": [
    "Donkey Kong",
    "Super Mario Bros.",
    "Mario Kart"
   ],
   "correct": 0,
-  "explanation": "Tada se zvao Jumpman."
+  "question": "U kojoj se igri Mario prvi put pojavio 1981.?",
+  "explanation": "Morao je spasiti djevojku po imenu Pauline.",
+  "category": "igre"
  },
  {
   "category": "igre",
@@ -50528,11 +50527,11 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "igre",
   "type": "istina",
-  "question": "Mario je u prvoj igri nosio ime Jumpman.",
   "correct": true,
-  "explanation": "Točno."
+  "question": "Mario je u prvoj igri nosio ime Jumpman.",
+  "explanation": "Točno. Ime Mario dobio je poslije, po Mariju Segaleu, vlasniku Nintendova skladišta.",
+  "category": "igre"
  },
  {
   "category": "igre",
@@ -50542,11 +50541,11 @@
   "explanation": "Netočno. Izašao je 2018., a popularan je postao 2020."
  },
  {
-  "category": "igre",
   "type": "istina",
-  "question": "Pac-Manov oblik inspirirala je pizza bez jedne kriške.",
   "correct": true,
-  "explanation": "Točno, prema riječima tvorca Toruu Iwatanija."
+  "question": "Pac-Manov oblik inspirirala je pizza bez jedne kriške.",
+  "explanation": "Točno. Tako je govorio tvorac igre Toru Iwatani.",
+  "category": "igre"
  },
  {
   "category": "igre",
@@ -50664,17 +50663,6 @@
  {
   "category": "igre",
   "type": "procjena",
-  "question": "Koliko je otprilike milijuna primjeraka Minecrafta prodano?",
-  "min": 50,
-  "max": 500,
-  "answer": 300,
-  "unit": "milijuna",
-  "step": 10,
-  "explanation": "Najprodavanija je igra svih vremena."
- },
- {
-  "category": "igre",
-  "type": "procjena",
   "question": "Koje je godine izašao Fortnite?",
   "min": 2005,
   "max": 2025,
@@ -50778,30 +50766,23 @@
  {
   "category": "cinjenice",
   "type": "istina",
-  "question": "Kanada ima više jezera od ostatka svijeta zajedno.",
-  "correct": true,
-  "explanation": "Točno. Ima oko 60 % svih jezera na svijetu."
- },
- {
-  "category": "cinjenice",
-  "type": "istina",
   "question": "Bika razljuti crvena boja.",
   "correct": false,
   "explanation": "Netočno. Bikovi ne razlikuju crvenu boju, a razljuti ih pokret plašta."
  },
  {
-  "category": "cinjenice",
   "type": "istina",
-  "question": "Mačka u svakom uhu ima tridesetak mišića.",
-  "correct": true,
-  "explanation": "Točno. Zato uši može okretati gotovo neovisno."
+  "correct": false,
+  "question": "Mačka u svakom uhu ima samo tri mišića.",
+  "explanation": "Netočno. Ima ih tridesetak, pa uši može okretati gotovo neovisno.",
+  "category": "cinjenice"
  },
  {
-  "category": "cinjenice",
   "type": "istina",
-  "question": "Slon ne može skočiti.",
-  "correct": true,
-  "explanation": "Točno. Odrasli slonovi ne mogu odvojiti sve četiri noge od tla."
+  "correct": false,
+  "question": "Slon može skočiti uvis s mjesta.",
+  "explanation": "Netočno. Odrasli slonovi ne mogu odvojiti sve četiri noge od tla.",
+  "category": "cinjenice"
  },
  {
   "category": "cinjenice",
@@ -50833,13 +50814,6 @@
  },
  {
   "category": "cinjenice",
-  "type": "istina",
-  "question": "Med u egipatskim grobnicama bio je jestiv i nakon tisuća godina.",
-  "correct": true,
-  "explanation": "Točno. Med se ne kvari."
- },
- {
-  "category": "cinjenice",
   "question": "Koliko je otprilike trajao Anglo-zanzibarski rat, najkraći u povijesti?",
   "answers": [
    "oko 40 minuta",
@@ -50848,17 +50822,6 @@
   ],
   "correct": 0,
   "explanation": "Anglo-zanzibarski rat 1896. trajao je između 38 i 45 minuta i najkraći je rat u povijesti."
- },
- {
-  "category": "cinjenice",
-  "question": "Koja životinja ima otiske prstiju gotovo jednake ljudskima?",
-  "answers": [
-   "koala",
-   "čimpanza",
-   "rakun"
-  ],
-  "correct": 0,
-  "explanation": "Otiske prstiju koala je teško razlikovati od ljudskih, čak i pod mikroskopom."
  },
  {
   "category": "cinjenice",
@@ -52896,15 +52859,15 @@
   "explanation": "Europska središnja banka osnovana je 1998."
  },
  {
-  "category": "novac",
-  "question": "Koja je najveća euronovčanica koja se još izdaje?",
   "answers": [
    "200 €",
    "500 €",
    "100 €"
   ],
   "correct": 0,
-  "explanation": "Novčanica od 500 € više se ne izdaje, ali vrijedi kao zakonsko sredstvo plaćanja."
+  "question": "Koja je najveća euronovčanica koja se još izdaje?",
+  "explanation": "Žute je boje.",
+  "category": "novac"
  },
  {
   "category": "novac",
@@ -52940,15 +52903,15 @@
   "explanation": "Indeks prati cijene košarice proizvoda i usluga."
  },
  {
-  "category": "novac",
-  "question": "Što je recesija?",
   "answers": [
-   "pad gospodarske aktivnosti, obično dva tromjesečja zaredom",
+   "dulji pad gospodarske aktivnosti",
    "nagli rast cijena dionica",
    "razdoblje bez poreza"
   ],
   "correct": 0,
-  "explanation": "Dulja i dublja recesija zove se depresija."
+  "question": "Što je recesija?",
+  "explanation": "Dulja i dublja recesija zove se depresija.",
+  "category": "novac"
  },
  {
   "category": "novac",
@@ -52973,26 +52936,15 @@
   "category": "novac"
  },
  {
-  "category": "novac",
-  "question": "Na kojoj se ulici nalazi njujorška burza?",
   "answers": [
    "Wall Street",
    "Fifth Avenue",
    "Broadway"
   ],
   "correct": 0,
-  "explanation": "Ime ulice dolazi od zida koji su nizozemski doseljenici podigli u 17. stoljeću."
- },
- {
-  "category": "novac",
-  "question": "Kako se zove britanska valuta?",
-  "answers": [
-   "funta sterling",
-   "euro",
-   "šiling"
-  ],
-  "correct": 0,
-  "explanation": "Funta sterling smatra se najstarijom valutom koja se i danas koristi."
+  "question": "U kojoj je ulici njujorška burza?",
+  "explanation": "Ime ulice dolazi od zida koji su nizozemski doseljenici podigli u 17. stoljeću.",
+  "category": "novac"
  },
  {
   "category": "novac",
@@ -53006,28 +52958,28 @@
   "explanation": "Jen je japanska, a von korejska valuta."
  },
  {
-  "category": "novac",
-  "question": "Koju je knjigu 1776. napisao Adam Smith?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Bogatstvo naroda",
    "Kapital",
    "Opća teorija"
   ],
   "correct": 0,
-  "explanation": "Kapital je napisao Karl Marx, a Opću teoriju John Maynard Keynes.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koju je knjigu 1776. napisao Adam Smith?",
+  "explanation": "Smith je bio škotski filozof i ekonomist.",
+  "category": "novac"
  },
  {
-  "category": "novac",
-  "question": "Kako se zove Smithova slika tržišta koje se samo uravnotežuje?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "nevidljiva ruka",
    "zlatna sredina",
    "slobodni pad"
   ],
   "correct": 0,
-  "explanation": "Smith je taj izraz upotrijebio u djelu „Bogatstvo naroda”.",
-  "label": "🧠 Teže pitanje"
+  "question": "Kako se zove Smithova slika tržišta koje se samo uravnotežuje?",
+  "explanation": "Prema toj ideji cijene same usklađuju ponudu i potražnju.",
+  "category": "novac"
  },
  {
   "category": "novac",
@@ -53116,11 +53068,11 @@
   "explanation": "Netočno. Deflacija je opći pad cijena."
  },
  {
-  "category": "novac",
   "type": "istina",
-  "question": "Novčanica od 500 € i dalje je zakonsko sredstvo plaćanja.",
   "correct": true,
-  "explanation": "Točno, iako se više ne tiska."
+  "question": "Novčanica od 500 € i dalje je zakonsko sredstvo plaćanja.",
+  "explanation": "Točno. Više se ne izdaje, ali i dalje vrijedi.",
+  "category": "novac"
  },
  {
   "category": "novac",
@@ -53131,15 +53083,6 @@
    "Hrvatska narodna banka"
   ],
   "explanation": "HNB je dio Eurosustava od uvođenja eura."
- },
- {
-  "category": "novac",
-  "type": "upis",
-  "question": "Kako se zove porez na dodanu vrijednost (kratica)?",
-  "answers": [
-   "PDV"
-  ],
-  "explanation": "Osnovna stopa PDV-a u Hrvatskoj je 25 %."
  },
  {
   "category": "novac",
@@ -63722,12 +63665,12 @@
   "explanation": "Peach je princeza Kraljevstva gljiva."
  },
  {
-  "category": "igre",
   "type": "istina",
-  "question": "Tetris je nastao u Sovjetskom Savezu.",
-  "correct": true,
-  "explanation": "Izmislio ga je Aleksej Pažitnov 1984. u Moskvi.",
-  "label": "🧠 Teže pitanje"
+  "label": "🧠 Teže pitanje",
+  "correct": false,
+  "question": "Tetris je nastao u Japanu.",
+  "explanation": "Netočno. Nastao je 1984. u Sovjetskom Savezu.",
+  "category": "igre"
  },
  {
   "category": "domglazba",
@@ -63845,20 +63788,12 @@
   "explanation": "Na Antarktici je prehladno za zmije jer su hladnokrvne, pa tamo ne mogu živjeti."
  },
  {
-  "category": "cinjenice",
   "type": "istina",
-  "question": "Otisci stopala astronauta na Mjesecu mogli bi ostati milijunima godina.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Na Mjesecu nema vjetra ni vode koji bi ih izbrisali.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "cinjenice",
-  "type": "istina",
   "question": "Pčele mogu naučiti prepoznavati ljudska lica.",
-  "correct": true,
-  "explanation": "To su pokazali pokusi s medonosnim pčelama.",
-  "label": "🧠 Teže pitanje"
+  "explanation": "Točno. To su pokazali pokusi s medonosnim pčelama.",
+  "category": "cinjenice"
  },
  {
   "category": "mozgalice",
@@ -63918,63 +63853,63 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "mozgalice",
-  "question": "U podrumu su tri žarulje, a gore tri prekidača. U podrum smiješ sići samo jednom. Kako ćeš znati koji prekidač pali koju žarulju?",
   "answers": [
    "upališ jedan prekidač na nekoliko minuta, ugasiš ga, upališ drugi i siđeš opipati žarulje",
-   "upališ sva tri pa brojiš",
-   "nije moguće"
+   "upališ sva tri prekidača, siđeš i prebrojiš koliko žarulja svijetli",
+   "nije moguće jer su žarulje tri, a u podrum smiješ sići samo jednom"
   ],
   "correct": 0,
-  "explanation": "Upaljena je od drugog prekidača, topla ugašena od prvog, a hladna od trećeg."
+  "question": "U podrumu su tri žarulje, a gore tri prekidača. U podrum smiješ sići samo jednom. Kako ćeš znati koji prekidač pali koju žarulju?",
+  "explanation": "Upaljena je od drugog prekidača, topla ugašena od prvog, a hladna od trećeg.",
+  "category": "mozgalice"
  },
  {
-  "category": "cinjenice",
   "type": "istina",
-  "question": "Flamingi jedu s glavom okrenutom naopako.",
-  "correct": true,
-  "explanation": "Kljunom filtriraju vodu dok im je glava naglavce.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "cinjenice",
-  "type": "istina",
-  "question": "Metal galij može se rastopiti na dlanu.",
-  "correct": true,
-  "explanation": "Tali se na oko 30 °C.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "cinjenice",
-  "type": "istina",
-  "question": "Sveti Nikola bio je stvarna osoba, biskup u Miri.",
-  "correct": true,
-  "explanation": "Živio je u 4. stoljeću na području današnje Turske.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "cinjenice",
-  "type": "istina",
-  "question": "Većina Islanđana nema obiteljsko prezime, nego ime po ocu ili majci.",
-  "correct": true,
-  "explanation": "Npr. Jónsson (Jónov sin) ili Jónsdóttir (Jónova kći).",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "cinjenice",
-  "type": "istina",
-  "question": "U Japanu ima više od četiri milijuna prodajnih automata.",
-  "correct": true,
   "label": "🧠 Teže pitanje",
-  "explanation": "Točno. Japan ima jedan prodajni automat na otprilike 30 stanovnika."
+  "correct": true,
+  "question": "Flamingi jedu s glavom okrenutom naopako.",
+  "explanation": "Točno. Kljunom filtriraju vodu dok im je glava naglavce.",
+  "category": "cinjenice"
  },
  {
-  "category": "cinjenice",
   "type": "istina",
-  "question": "Lijenivci se kreću toliko sporo da im u krznu rastu alge.",
+  "label": "🧠 Teže pitanje",
+  "correct": false,
+  "question": "Metal galij tali se tek na oko 300 °C.",
+  "explanation": "Netočno. Tali se na oko 30 °C, pa se može rastopiti i na dlanu.",
+  "category": "cinjenice"
+ },
+ {
+  "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": false,
+  "question": "Sveti Nikola bio je biskup u Rimu.",
+  "explanation": "Netočno. Bio je biskup u Miri, u današnjoj Turskoj, u 4. stoljeću.",
+  "category": "cinjenice"
+ },
+ {
+  "type": "istina",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Zato im krzno često ima zelenkastu boju.",
-  "label": "🧠 Teže pitanje"
+  "question": "Većina Islanđana nema obiteljsko prezime, nego ime po ocu ili majci.",
+  "explanation": "Točno. Npr. Jónsson (Jónov sin) ili Jónsdóttir (Jónova kći).",
+  "category": "cinjenice"
+ },
+ {
+  "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": false,
+  "question": "U Japanu su prodajni automati rijetkost.",
+  "explanation": "Netočno. Ondje je otprilike jedan prodajni automat na tridesetak stanovnika.",
+  "category": "cinjenice"
+ },
+ {
+  "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": true,
+  "question": "Lijenivci se kreću toliko sporo da im u krznu rastu alge.",
+  "explanation": "Točno. Zato im krzno često ima zelenkastu boju.",
+  "category": "cinjenice"
  },
  {
   "category": "cinjenice",
@@ -77413,17 +77348,6 @@
  },
  {
   "category": "automoto",
-  "question": "Kako se pali smjesa u dizelskom motoru?",
-  "answers": [
-   "samozapaljenjem zbog visoke kompresije",
-   "iskrom svjećice",
-   "plamenom iz žarnice"
-  ],
-  "correct": 0,
-  "explanation": "Žarnice služe samo za lakše paljenje hladnog motora."
- },
- {
-  "category": "automoto",
   "question": "Koji je najčešći redoslijed paljenja rednog četverocilindričnog motora?",
   "answers": [
    "1-3-4-2",
@@ -77514,15 +77438,15 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "automoto",
-  "question": "Čemu služi EGR ventil?",
   "answers": [
    "vraća dio ispušnih plinova u usis radi smanjenja dušikovih oksida",
-   "povećava tlak turbopunjača",
-   "ispušta paru iz hladnjaka"
+   "povećava tlak turbopunjača radi veće snage motora",
+   "ispušta paru iz hladnjaka radi nižeg tlaka u sustavu"
   ],
   "correct": 0,
-  "explanation": "Niža temperatura izgaranja znači manje NOx-a."
+  "question": "Čemu služi EGR ventil?",
+  "explanation": "Niža temperatura izgaranja znači manje NOx-a.",
+  "category": "automoto"
  },
  {
   "category": "automoto",
@@ -77672,26 +77596,26 @@
   "explanation": "Na njemu je i vijenac za elektropokretač."
  },
  {
-  "category": "automoto",
-  "question": "Koja je zadaća diferencijala?",
   "answers": [
    "omogućuje da se kotači iste osovine u zavoju okreću različitom brzinom",
-   "mijenja prijenosni omjer",
-   "spaja motor i mjenjač"
+   "mijenja prijenosni omjer ovisno o brzini vožnje i opterećenju",
+   "spaja motor i mjenjač te ublažava trzaje pri promjeni brzine"
   ],
   "correct": 0,
-  "explanation": "Vanjski kotač u zavoju prelazi dulji put."
+  "question": "Koja je zadaća diferencijala?",
+  "explanation": "Vanjski kotač u zavoju prelazi dulji put.",
+  "category": "automoto"
  },
  {
-  "category": "automoto",
-  "question": "Što radi samoblokirajući diferencijal?",
   "answers": [
    "ograničava razliku u okretanju kotača i šalje više momenta kotaču s boljim prianjanjem",
-   "blokira kotače pri kočenju",
-   "isključuje pogon na stražnje kotače"
+   "blokira sva četiri kotača pri naglom kočenju da skrati zaustavni put",
+   "isključuje pogon na stražnje kotače pri stalnoj brzini radi uštede"
   ],
   "correct": 0,
-  "explanation": "Koristan je na skliskoj podlozi i na stazi."
+  "question": "Što radi samoblokirajući diferencijal?",
+  "explanation": "Koristan je na skliskoj podlozi i na stazi.",
+  "category": "automoto"
  },
  {
   "category": "automoto",
@@ -77738,15 +77662,15 @@
   "explanation": "Imaju ga vozila sa stražnjim ili pogonom na sve kotače."
  },
  {
-  "category": "automoto",
-  "question": "Što je „common rail”?",
   "answers": [
    "zajednička visokotlačna cijev za ubrizgavanje goriva",
-   "vrsta ovjesa",
-   "sustav za podmazivanje"
+   "vrsta ovjesa s dva poprečna ramena po kotaču",
+   "sustav za podmazivanje s odvojenim spremnikom ulja"
   ],
   "correct": 0,
-  "explanation": "Svi brizgaljci dobivaju gorivo iz iste cijevi pod vrlo visokim tlakom."
+  "question": "Što je „common rail”?",
+  "explanation": "Svi brizgaljci dobivaju gorivo iz iste cijevi pod vrlo visokim tlakom.",
+  "category": "automoto"
  },
  {
   "category": "automoto",
@@ -77815,15 +77739,15 @@
   "explanation": "kW je snaga, a kWh količina energije."
  },
  {
-  "category": "automoto",
-  "question": "Što je regenerativno kočenje?",
   "answers": [
    "pretvaranje kinetičke energije u električnu pri usporavanju",
-   "kočenje motorom u nižem stupnju",
-   "automatsko kočenje pred preprekom"
+   "kočenje motorom u nižem stupnju prijenosa na nizbrdici",
+   "automatsko kočenje pred preprekom uz pomoć radara"
   ],
   "correct": 0,
-  "explanation": "Elektromotor tada radi kao generator."
+  "question": "Što je regenerativno kočenje?",
+  "explanation": "Elektromotor tada radi kao generator.",
+  "category": "automoto"
  },
  {
   "category": "automoto",
@@ -77853,26 +77777,26 @@
   "explanation": "Klipnjača je dio motora."
  },
  {
-  "category": "automoto",
-  "question": "Što je podupravljanje?",
   "answers": [
    "auto u zavoju ide šire jer prednji kotači gube prianjanje",
-   "stražnji dio auta izlazi iz zavoja",
-   "auto se previše naginje"
+   "stražnji dio auta izlazi iz zavoja jer gubi prianjanje",
+   "auto se u zavoju previše naginje prema van"
   ],
   "correct": 0,
-  "explanation": "Tipično je za automobile s prednjim pogonom."
+  "question": "Što je podupravljanje?",
+  "explanation": "Tipično je za automobile s prednjim pogonom.",
+  "category": "automoto"
  },
  {
-  "category": "automoto",
-  "question": "Što je preupravljanje?",
   "answers": [
    "stražnji kotači gube prianjanje i stražnji dio izlazi iz zavoja",
-   "prednji kotači gube prianjanje",
-   "auto ne reagira na upravljač"
+   "prednji kotači gube prianjanje i auto u zavoju ide šire",
+   "auto kasni s reakcijom na zakretanje upravljača"
   ],
   "correct": 0,
-  "explanation": "Driftanje je namjerno preupravljanje."
+  "question": "Što je preupravljanje?",
+  "explanation": "Driftanje je namjerno preupravljanje.",
+  "category": "automoto"
  },
  {
   "category": "automoto",
@@ -77919,16 +77843,16 @@
   "explanation": "Negativan bočni nagib poboljšava prianjanje u zavoju."
  },
  {
-  "category": "automoto",
-  "question": "Što znači da su kotači postavljeni „toe-in”?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "prednji dijelovi kotača usmjereni su malo prema unutra",
-   "kotači su nagnuti prema van",
-   "kotači su pomaknuti unatrag"
+   "kotači su pri vrhu nagnuti prema van više nego pri dnu",
+   "kotači su pomaknuti malo unatrag u odnosu na osovinu"
   ],
   "correct": 0,
+  "question": "Što znači da su kotači postavljeni „toe-in”?",
   "explanation": "To pridonosi stabilnosti pri pravocrtnoj vožnji.",
-  "label": "🧠 Teže pitanje"
+  "category": "automoto"
  },
  {
   "category": "automoto",
@@ -77974,15 +77898,15 @@
   "category": "automoto"
  },
  {
-  "category": "automoto",
-  "question": "Kako se zove tehnika kojom vozač pri kočenju petom dodaje gas radi usklađivanja okretaja?",
   "answers": [
    "peta-prst (heel-and-toe)",
    "lijevom nogom kočenje",
    "skandinavski zaokret"
   ],
   "correct": 0,
-  "explanation": "Tako se izbjegava trzaj pri spuštanju u niži stupanj."
+  "question": "Kako se zove tehnika kojom vozač istodobno koči i dodaje gas radi usklađivanja okretaja?",
+  "explanation": "Tako se izbjegava trzaj pri spuštanju u niži stupanj.",
+  "category": "automoto"
  },
  {
   "category": "automoto",
@@ -78235,24 +78159,24 @@
   "explanation": "Bilješke opisuju zavoje, skokove i opasnosti."
  },
  {
-  "question": "Kako se zove stara, oko 20,8 km duga petlja Nürburgringa?",
+  "type": "upis",
   "answers": [
    "Nordschleife"
   ],
+  "question": "Kako se zove stara, duga petlja staze Nürburgring?",
   "explanation": "Jackie Stewart nazvao ju je Zelenim paklom.",
-  "type": "upis",
   "category": "automoto"
  },
  {
-  "category": "automoto",
-  "type": "procjena",
-  "question": "Koliko je otprilike kilometara duga Nordschleife na Nürburgringu?",
-  "min": 10,
   "max": 30,
-  "answer": 20.8,
-  "unit": "km",
+  "min": 10,
   "step": 0.1,
-  "explanation": "Petlja ima desetke zavoja i velike visinske razlike."
+  "type": "procjena",
+  "unit": "km",
+  "answer": 20.8,
+  "question": "Koliko je otprilike kilometara duga stara petlja Nürburgringa?",
+  "explanation": "Petlja ima desetke zavoja i velike visinske razlike.",
+  "category": "automoto"
  },
  {
   "category": "automoto",
@@ -78387,13 +78311,13 @@
   "explanation": "Naslov u Formuli 1 osvojio je 1964. s Ferrarijem."
  },
  {
-  "question": "Tko ima najviše naslova u najjačoj klasi motociklističkog prvenstva?",
+  "type": "upis",
   "answers": [
    "Giacomo Agostini",
    "Agostini"
   ],
-  "explanation": "Osam naslova u klasi 500 cm³, a ukupno 15.",
-  "type": "upis",
+  "question": "Tko ima najviše naslova svjetskog prvaka u motociklizmu, u svim klasama zajedno?",
+  "explanation": "Osvojio ih je 15. U najjačoj klasi ima ih osam, kao i Marc Márquez.",
   "category": "automoto"
  },
  {
@@ -78571,15 +78495,15 @@
   "explanation": "Udružile su se 1932."
  },
  {
-  "category": "automoto",
-  "question": "Što prikazuje Subaruov znak?",
   "answers": [
-   "zviježđe Plejade (Vlašići)",
+   "zvjezdani skup Plejade",
    "japansku zastavu",
    "šest planina"
   ],
   "correct": 0,
-  "explanation": "Subaru je japanski naziv za Plejade."
+  "question": "Što prikazuje Subaruov znak?",
+  "explanation": "Subaru je japanski naziv za Plejade.",
+  "category": "automoto"
  },
  {
   "category": "automoto",
@@ -78913,15 +78837,15 @@
   "explanation": "Bugatti Chiron ima motor W16 sa 16 cilindara, a Lamborghini Aventador V12."
  },
  {
-  "category": "automoto",
-  "type": "procjena",
-  "question": "Kolika je bila najveća brzina Bugattija Veyrona 16.4 prema tvorničkim podacima (km/h)?",
-  "min": 300,
   "max": 500,
-  "answer": 407,
-  "unit": "km/h",
+  "min": 300,
   "step": 1,
-  "explanation": "Bio je prvi serijski automobil brži od 400 km/h."
+  "type": "procjena",
+  "unit": "km/h",
+  "answer": 407,
+  "question": "Kolika je bila najveća brzina Bugattija Veyrona 16.4 prema tvorničkim podacima (km/h)?",
+  "explanation": "Rekord je postavljen 2005. na stazi Ehra-Lessien.",
+  "category": "automoto"
  },
  {
   "category": "automoto",
@@ -78940,23 +78864,16 @@
  {
   "category": "automoto",
   "type": "istina",
-  "question": "Grupa B ukinuta je nakon niza teških nesreća 1986.",
-  "correct": true,
-  "explanation": "Točno. Među njima je i pogibija Henrija Toivonena na Korzici."
- },
- {
-  "category": "automoto",
-  "type": "istina",
   "question": "Porsche 911 ima motor ispred prednje osovine.",
   "correct": false,
   "explanation": "Netočno. Motor je iza stražnje osovine."
  },
  {
-  "category": "automoto",
   "type": "istina",
-  "question": "Električni automobili nemaju mjenjač s više stupnjeva prijenosa (uz rijetke iznimke).",
-  "correct": true,
-  "explanation": "Točno. Elektromotor daje pun moment od nule okretaja. Iznimke su npr. Porsche Taycan i Audi e-tron GT s dvobrzinskim mjenjačem."
+  "correct": false,
+  "question": "Većina električnih automobila ima mjenjač s više stupnjeva prijenosa.",
+  "explanation": "Netočno. Elektromotor daje pun moment od nule okretaja, pa je dovoljan jedan stupanj. Iznimke su npr. Porsche Taycan i Audi e-tron GT.",
+  "category": "automoto"
  },
  {
   "category": "automoto",
@@ -79709,15 +79626,15 @@
   "explanation": "Washington je na novčanici od jednog dolara."
  },
  {
-  "category": "novac",
-  "question": "Što je kriptovaluta?",
   "answers": [
    "digitalna valuta zaštićena kriptografijom",
    "kovanica od plemenitog metala",
    "virtualna kreditna kartica"
   ],
   "correct": 0,
-  "explanation": "Najpoznatija je Bitcoin."
+  "question": "Što je kriptovaluta?",
+  "explanation": "Transakcije se bilježe u zajedničkoj digitalnoj knjizi.",
+  "category": "novac"
  },
  {
   "category": "novac",
@@ -79817,15 +79734,15 @@
   "explanation": "Ruža se uzgaja tisućama godina."
  },
  {
-  "category": "igre",
-  "question": "U kojoj igri igrač istražuje kraljevstvo Hyrule?",
   "answers": [
    "The Legend of Zelda",
    "Final Fantasy",
    "Dark Souls"
   ],
   "correct": 0,
-  "explanation": "Glavni junak serijala je Link."
+  "question": "U kojoj igri igrač istražuje kraljevstvo Hyrule?",
+  "explanation": "Prva igra serijala izašla je 1986.",
+  "category": "igre"
  },
  {
   "category": "igre",
@@ -79915,17 +79832,6 @@
   ],
   "correct": 0,
   "explanation": "Granica od 8 milijardi prijeđena je 2022."
- },
- {
-  "category": "cinjenice",
-  "question": "Koji je metal tekuć pri sobnoj temperaturi?",
-  "answers": [
-   "živa",
-   "olovo",
-   "aluminij"
-  ],
-  "correct": 0,
-  "explanation": "Živa se nekad koristila u toplomjerima."
  },
  {
   "category": "disney",
@@ -82821,13 +82727,13 @@
   "explanation": "Plaća se obično isplaćuje jednom mjesečno."
  },
  {
-  "category": "novac",
   "type": "upis",
-  "question": "Kako se zove mjesto na kojem se trguje dionicama?",
   "answers": [
    "burza"
   ],
-  "explanation": "Najpoznatija je njujorška burza na Wall Streetu."
+  "question": "Kako se zove mjesto na kojem se trguje dionicama?",
+  "explanation": "Riječ se povezuje s obitelji Van der Beurze iz Brugesa.",
+  "category": "novac"
  },
  {
   "category": "jezik",
@@ -82956,15 +82862,6 @@
    "Sabor"
   ],
   "explanation": "Hrvatski sabor ima između 100 i 160 zastupnika."
- },
- {
-  "category": "mozgalice",
-  "type": "upis",
-  "question": "Što ima zube, a ne grize?",
-  "answers": [
-   "češalj"
-  ],
-  "explanation": "Češalj ima „zube”, ali njima samo češlja kosu."
  },
  {
   "category": "mozgalice",
@@ -83379,24 +83276,26 @@
   "explanation": "Let je trajao 2 sata, 52 minute i 59 sekundi."
  },
  {
-  "category": "cinjenice",
-  "type": "procjena",
-  "question": "Prema popisu iz 2021., kolika je prosječna starost stanovnika Hrvatske?",
-  "min": 30,
   "max": 60,
-  "answer": 44.3,
+  "min": 30,
+  "step": 0.1,
+  "type": "procjena",
   "unit": "godina",
-  "step": 0.1
+  "answer": 44.3,
+  "question": "Prema popisu iz 2021., kolika je prosječna starost stanovnika Hrvatske?",
+  "explanation": "Godine 2001. prosjek je bio 39,3 godine.",
+  "category": "cinjenice"
  },
  {
-  "category": "cinjenice",
-  "type": "procjena",
-  "question": "Koliko je gradova bilo u Hrvatskoj prema popisu 2021.?",
-  "min": 50,
   "max": 300,
-  "answer": 128,
+  "min": 50,
+  "step": 1,
+  "type": "procjena",
   "unit": "",
-  "step": 1
+  "answer": 128,
+  "question": "Koliko je gradova bilo u Hrvatskoj prema popisu 2021.?",
+  "explanation": "Uz 128 gradova Hrvatska ima i 428 općina.",
+  "category": "cinjenice"
  },
  {
   "category": "cinjenice",
