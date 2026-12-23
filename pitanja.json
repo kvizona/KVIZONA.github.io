@@ -26377,28 +26377,6 @@
  },
  {
   "category": "domovina",
-  "question": "Kojeg je datuma 1991. Hrvatska raskinula sve državnopravne veze s Jugoslavijom?",
-  "answers": [
-   "8. listopada",
-   "25. lipnja",
-   "22. prosinca"
-  ],
-  "correct": 0,
-  "explanation": "Tada je istekao tromjesečni moratorij na odluku o samostalnosti."
- },
- {
-  "category": "domovina",
-  "question": "Kada su zemlje Europske zajednice priznale Hrvatsku?",
-  "answers": [
-   "15. siječnja 1992.",
-   "1. srpnja 2013.",
-   "22. svibnja 1992."
-  ],
-  "correct": 0,
-  "explanation": "Hrvatska je 22. svibnja 1992. primljena u UN."
- },
- {
-  "category": "domovina",
   "question": "Koliko je otprilike dana trajala bitka za Vukovar?",
   "answers": [
    "87",
@@ -26430,28 +26408,6 @@
   ],
   "correct": 0,
   "explanation": "Svibanj 1995. bio je Bljesak, a siječanj 1993. Maslenica."
- },
- {
-  "category": "domovina",
-  "question": "Kojim je sporazumom dogovorena mirna reintegracija hrvatskog Podunavlja?",
-  "answers": [
-   "Erdutskim sporazumom",
-   "Daytonskim sporazumom",
-   "Sarajevskim primirjem"
-  ],
-  "correct": 0,
-  "explanation": "Reintegracija je dovršena 15. siječnja 1998."
- },
- {
-  "category": "domovina",
-  "type": "upis",
-  "question": "Tko je skladao glazbu hrvatske himne?",
-  "answers": [
-   "Josip Runjanin",
-   "Runjanin",
-   "Josif Runjanin"
-  ],
-  "explanation": "Runjanin je bio časnik, rodom iz Vinkovaca."
  },
  {
   "category": "domovina",
@@ -26487,34 +26443,12 @@
   "explanation": "Za samostalnost je glasovalo 93 posto birača."
  },
  {
-  "category": "domovina",
-  "question": "Kada je Hrvatska postala članica Europske unije?",
-  "answers": [
-   "1. srpnja 2013.",
-   "1. siječnja 2023.",
-   "1. travnja 2009."
-  ],
-  "correct": 0,
-  "explanation": "U NATO je primljena 2009., a euro je uvela 2023."
- },
- {
-  "category": "domovina",
-  "question": "Kada je u Hrvatskoj uvedena kuna?",
-  "answers": [
-   "30. svibnja 1994.",
-   "15. siječnja 1992.",
-   "1. siječnja 2000."
-  ],
-  "correct": 0,
-  "explanation": "Kuna je zamijenila hrvatski dinar, a 2023. ju je zamijenio euro."
- },
- {
-  "question": "Koji grad s krune hrvatskog grba predstavljaju dvije crvene grede na plavom polju?",
+  "type": "upis",
   "answers": [
    "Dubrovnik"
   ],
-  "explanation": "Kruna ima pet grbova: najstariji hrvatski grb, Dubrovnik, Dalmaciju, Istru i Slavoniju.",
-  "type": "upis",
+  "question": "Koji grad s krune hrvatskog grba predstavljaju dvije crvene grede na plavom polju?",
+  "explanation": "Riječ je o grbu Dubrovačke Republike.",
   "category": "domovina"
  },
  {
@@ -26529,25 +26463,25 @@
   "explanation": "Na Kninskoj tvrđavi tog je dana podignuta hrvatska zastava."
  },
  {
-  "category": "domovina",
   "type": "istina",
+  "correct": true,
   "question": "Hrvatska je u schengenski prostor ušla iste godine kad je uvela euro.",
-  "correct": true,
-  "explanation": "Oboje se dogodilo 1. siječnja 2023."
+  "explanation": "Točno. Oboje se dogodilo 1. siječnja 2023.",
+  "category": "domovina"
  },
  {
-  "category": "domovina",
   "type": "istina",
-  "question": "Hrvatski sabor smješten je na Trgu bana Jelačića.",
   "correct": false,
-  "explanation": "Sabor je na Markovu trgu na Gornjem gradu."
+  "question": "Hrvatski sabor smješten je na Trgu bana Jelačića.",
+  "explanation": "Netočno. Sabor je na Markovu trgu na Gornjem gradu.",
+  "category": "domovina"
  },
  {
-  "category": "domovina",
   "type": "istina",
-  "question": "Operacija Bljesak oslobodila je zapadnu Slavoniju.",
   "correct": true,
-  "explanation": "Provedena je od 1. do 3. svibnja 1995."
+  "question": "Operacija Bljesak oslobodila je zapadnu Slavoniju.",
+  "explanation": "Točno. Provedena je od 1. do 3. svibnja 1995.",
+  "category": "domovina"
  },
  {
   "category": "domovina",
@@ -26580,17 +26514,6 @@
    "međunarodno priznanje"
   ],
   "explanation": "Sabor je konstituiran 30. svibnja 1990., referendum je bio 19. svibnja 1991., veze su raskinute 8. listopada 1991., a priznanje je stiglo 15. siječnja 1992."
- },
- {
-  "category": "domovina",
-  "type": "redom",
-  "question": "Poredaj operacije Domovinskog rata kronološki.",
-  "items": [
-   "Maslenica",
-   "Bljesak",
-   "Oluja"
-  ],
-  "explanation": "Maslenica je izvedena 1993., Bljesak u svibnju 1995., a Oluja u kolovozu 1995."
  },
  {
   "category": "domovina",
@@ -26641,9 +26564,7 @@
   "explanation": "Hrvatska je u UN ušla 1992., u NATO 2009., u EU 2013., a euro je uvela 2023."
  },
  {
-  "category": "domovina",
   "type": "uljez",
-  "question": "Koji datum nije državni blagdan ni spomendan vezan uz samostalnost?",
   "answers": [
    "30. svibnja",
    "25. lipnja",
@@ -26651,7 +26572,9 @@
    "1. svibnja"
   ],
   "correct": 3,
-  "explanation": "1. svibnja je Praznik rada."
+  "question": "Koji datum nije vezan uz hrvatsku samostalnost?",
+  "explanation": "1. svibnja je Praznik rada.",
+  "category": "domovina"
  },
  {
   "category": "uskrs",
@@ -44518,15 +44441,15 @@
   "explanation": "Dugi jat piše se kao ije."
  },
  {
-  "category": "jezik",
-  "question": "Kako se pravilno piše?",
   "answers": [
    "vrijeme",
    "vreme",
    "vrjeme"
   ],
   "correct": 0,
-  "explanation": "Dugi jat: vrijeme. U genitivu množine: vremena."
+  "question": "Kako se pravilno piše?",
+  "explanation": "Dugi jat piše se kao ije. Množina glasi „vremena”.",
+  "category": "jezik"
  },
  {
   "category": "jezik",
@@ -44646,19 +44569,19 @@
   "explanation": "Netočno. Piše se odvojeno: ne bi."
  },
  {
-  "category": "jezik",
   "type": "istina",
-  "question": "„Također” se piše zajedno.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Točno.",
-  "label": "🧠 Teže pitanje"
+  "question": "„Također” se piše zajedno.",
+  "explanation": "Točno. Piše se zajedno i sa slovom đ.",
+  "category": "jezik"
  },
  {
-  "category": "jezik",
   "type": "istina",
-  "question": "„Iako” se piše zajedno.",
   "correct": true,
-  "explanation": "Točno. Također: ako, ali, jer."
+  "question": "„Iako” se piše zajedno.",
+  "explanation": "Točno. Zajedno se pišu i veznici „premda” i „makar”.",
+  "category": "jezik"
  },
  {
   "category": "jezik",
@@ -44706,16 +44629,16 @@
   "explanation": "Zdenac je i u imenu Meštrovićeva Zdenca života."
  },
  {
-  "category": "jezik",
-  "question": "Što znači riječ „ubrus”?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "salveta",
-   "ručnik",
-   "stolnjak"
+   "pregača",
+   "jastučnica"
   ],
   "correct": 0,
+  "question": "Što znači riječ „ubrus”?",
   "explanation": "U nekim krajevima ubrus znači i ručnik.",
-  "label": "🧠 Teže pitanje"
+  "category": "jezik"
  },
  {
   "category": "jezik",
@@ -44729,58 +44652,26 @@
   "explanation": "Najpoznatiji pjenušac je francuski šampanjac."
  },
  {
-  "category": "jezik",
-  "question": "Koji je mjesec dobio ime po požutjelom lišću koje lista?",
   "answers": [
    "listopad",
    "studeni",
    "rujan"
   ],
   "correct": 0,
-  "explanation": "Listopad je deseti mjesec u godini."
+  "question": "Koji je mjesec dobio ime po opadanju lišća?",
+  "explanation": "Listopad je deseti mjesec u godini.",
+  "category": "jezik"
  },
  {
-  "category": "jezik",
-  "question": "Koji mjesec ima ime po cvjetanju lipe?",
   "answers": [
    "lipanj",
    "svibanj",
    "srpanj"
   ],
   "correct": 0,
-  "explanation": "Svibanj je dobio ime po biljci svib."
- },
- {
-  "category": "jezik",
-  "type": "upis",
-  "question": "Koliko padeža ima hrvatski jezik?",
-  "answers": [
-   "7",
-   "sedam"
-  ],
-  "explanation": "Nominativ, genitiv, dativ, akuzativ, vokativ, lokativ i instrumental."
- },
- {
-  "category": "jezik",
-  "question": "Koji padež služi za dozivanje?",
-  "answers": [
-   "vokativ",
-   "dativ",
-   "lokativ"
-  ],
-  "correct": 0,
-  "explanation": "Npr. „Ivane, dođi!”"
- },
- {
-  "category": "jezik",
-  "question": "Koja je množina riječi „čovjek”?",
-  "answers": [
-   "ljudi",
-   "čovjeci",
-   "čovjeki"
-  ],
-  "correct": 0,
-  "explanation": "Množina ljudi tvori se od drugog korijena, kao i dijete – djeca."
+  "question": "Koji je mjesec dobio ime po drvu od čijeg se cvijeta kuha čaj?",
+  "explanation": "Svibanj je dobio ime po biljci svib.",
+  "category": "jezik"
  },
  {
   "category": "jezik",
@@ -44792,27 +44683,6 @@
   ],
   "correct": 0,
   "explanation": "Množina je zbirna: djeca."
- },
- {
-  "category": "jezik",
-  "question": "Kako glasi komparativ pridjeva „dobar”?",
-  "answers": [
-   "bolji",
-   "dobriji",
-   "dobrlji"
-  ],
-  "correct": 0,
-  "explanation": "Superlativ je „najbolji”."
- },
- {
-  "category": "jezik",
-  "type": "upis",
-  "question": "Kako se zove riječ suprotnog značenja, npr. dobar i loš?",
-  "answers": [
-   "antonim",
-   "antonimi"
-  ],
-  "explanation": "Sinonimi su riječi istog ili sličnog značenja."
  },
  {
   "category": "jezik",
@@ -44840,14 +44710,13 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "jezik",
   "type": "upis",
-  "question": "Dovrši poslovicu: „Tko rano rani, …”",
   "answers": [
-   "dvije sreće grabi",
-   "dvije srece grabi"
+   "dvije sreće grabi"
   ],
-  "explanation": "Poslovica hvali one koji rano ustaju i rade."
+  "question": "Dovrši poslovicu: „Tko rano rani, …”",
+  "explanation": "Poslovica hvali one koji rano ustaju i rade.",
+  "category": "jezik"
  },
  {
   "category": "jezik",
@@ -45022,17 +44891,6 @@
    "hrvatska narječja"
   ],
   "explanation": "Narječja su dobila ime po upitnoj zamjenici: ča, kaj i što."
- },
- {
-  "category": "jezik",
-  "type": "procjena",
-  "question": "Koliko slova ima hrvatska abeceda?",
-  "min": 20,
-  "max": 40,
-  "answer": 30,
-  "unit": "",
-  "step": 1,
-  "explanation": "Među njima su i dvoslovi dž, lj i nj."
  },
  {
   "category": "jezik",
@@ -48278,16 +48136,16 @@
   "explanation": "Gibonni je kasnije postao jedan od najuspješnijih hrvatskih kantautora."
  },
  {
-  "category": "domglazba",
-  "question": "Koji je sastav izveo pjesmu „Don't Ever Cry”, prvi samostalni hrvatski nastup na Euroviziji 1993.?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Put",
    "Magazin",
    "Novi fosili"
   ],
   "correct": 0,
-  "explanation": "Bio je to prvi samostalni nastup Hrvatske na Euroviziji.",
-  "label": "🧠 Teže pitanje"
+  "question": "Koji je sastav izveo pjesmu „Don't Ever Cry”, prvi samostalni hrvatski nastup na Euroviziji 1993.?",
+  "explanation": "Zauzeli su 15. mjesto.",
+  "category": "domglazba"
  },
  {
   "question": "Tko je pjevač sastava Psihomodo pop?",
@@ -48377,25 +48235,25 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "question": "Tko je bio suprug Josipe Lisac i autor njezinih najpoznatijih albuma?",
+  "type": "upis",
   "answers": [
    "Karlo Metikoš",
    "Metikoš"
   ],
+  "question": "Tko je bio životni partner Josipe Lisac i autor njezinih najpoznatijih albuma?",
   "explanation": "Kao pjevač nastupao je pod imenom Matt Collins.",
-  "type": "upis",
   "category": "domglazba"
  },
  {
-  "category": "domglazba",
-  "question": "Iz kojeg je grada sastav Magazin?",
   "answers": [
    "Splita",
    "Zagreba",
    "Osijeka"
   ],
   "correct": 0,
-  "explanation": "Autor većine pjesama je Tonči Huljić."
+  "question": "Iz kojeg je grada sastav Magazin?",
+  "explanation": "Osnovan je 1979. pod imenom Mladi batali.",
+  "category": "domglazba"
  },
  {
   "category": "domglazba",
@@ -48482,24 +48340,6 @@
   "explanation": "Bio je to drugi samostalni nastup Hrvatske na Euroviziji."
  },
  {
-  "question": "Tko je otpjevao „Morgen”, veliki hit u Njemačkoj 1959.?",
-  "answers": [
-   "Ivo Robić",
-   "Robić"
-  ],
-  "explanation": "Pjesma se probila i na američku ljestvicu Billboard.",
-  "type": "upis",
-  "label": "🧠 Teže pitanje",
-  "category": "domglazba"
- },
- {
-  "category": "domglazba",
-  "type": "istina",
-  "question": "Baby Lasagna osvojio je drugo mjesto na Euroviziji 2024.",
-  "correct": true,
-  "explanation": "Točno. S pjesmom „Rim Tim Tagi Dim”."
- },
- {
   "category": "domglazba",
   "type": "istina",
   "question": "Hrvatska je kao samostalna država pobijedila na Euroviziji.",
@@ -48507,11 +48347,11 @@
   "explanation": "Netočno. Riva je pobijedila 1989., ali za Jugoslaviju."
  },
  {
-  "category": "domglazba",
   "type": "istina",
-  "question": "Oliver Dragojević otpjevao je „Cesaricu”.",
   "correct": true,
-  "explanation": "Točno."
+  "question": "Oliver Dragojević otpjevao je „Cesaricu”.",
+  "explanation": "Točno. Pjesmu iz 1993. napisao je Gibonni.",
+  "category": "domglazba"
  },
  {
   "category": "domglazba",
@@ -48519,15 +48359,6 @@
   "question": "Parni valjak je splitski sastav.",
   "correct": false,
   "explanation": "Netočno. Osnovan je u Zagrebu."
- },
- {
-  "category": "domglazba",
-  "type": "upis",
-  "question": "Kako se zove zadarski sastav koji je 1989. pobijedio na Euroviziji?",
-  "answers": [
-   "Riva"
-  ],
-  "explanation": "Riva je pobijedila s pjesmom „Rock Me”."
  },
  {
   "category": "domglazba",
@@ -53737,15 +53568,15 @@
   "explanation": "Liječnik, sport, prehrana i san vode do rješenja: zdravlje."
  },
  {
-  "category": "jezici",
-  "question": "Kako se na njemačkom kaže „hvala”?",
   "answers": [
    "Danke",
    "Bitte",
    "Grazie"
   ],
   "correct": 0,
-  "explanation": "„Bitte” znači „molim”."
+  "question": "Kako se na njemačkom kaže „hvala”?",
+  "explanation": "„Vielen Dank” znači „hvala lijepa”.",
+  "category": "jezici"
  },
  {
   "category": "jezici",
@@ -53759,15 +53590,15 @@
   "explanation": "Prego na talijanskom znači molim."
  },
  {
-  "category": "jezici",
-  "question": "Kako se na španjolskom kaže „hvala”?",
   "answers": [
    "Gracias",
    "Grazie",
    "Obrigado"
   ],
   "correct": 0,
-  "explanation": "„Obrigado” je portugalski."
+  "question": "Kako se na španjolskom kaže „hvala”?",
+  "explanation": "„Muchas gracias” znači „hvala lijepa”.",
+  "category": "jezici"
  },
  {
   "category": "jezici",
@@ -53904,16 +53735,16 @@
   "explanation": "Znači „lučki val”."
  },
  {
-  "category": "jezici",
-  "question": "Iz kojeg je jezika riječ „safari”?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "iz svahilija",
-   "iz arapskog",
+   "iz hindskog",
    "iz engleskog"
   ],
   "correct": 0,
-  "explanation": "Znači „putovanje”.",
-  "label": "🧠 Teže pitanje"
+  "question": "Iz kojeg je jezika riječ „safari”?",
+  "explanation": "Znači „putovanje”, a u svahili je stigla iz arapskog.",
+  "category": "jezici"
  },
  {
   "category": "jezici",
@@ -53958,17 +53789,6 @@
   ],
   "correct": 0,
   "explanation": "Uno, due, tre: jedan, dva, tri."
- },
- {
-  "category": "jezici",
-  "question": "Što znači latinska izreka „carpe diem”?",
-  "answers": [
-   "iskoristi dan",
-   "znanje je moć",
-   "tako prolazi slava"
-  ],
-  "correct": 0,
-  "explanation": "Izreka potječe od rimskog pjesnika Horacija."
  },
  {
   "category": "jezici",
@@ -54064,9 +53884,7 @@
   "explanation": "Njemački je germanski jezik."
  },
  {
-  "category": "jezici",
   "type": "uljez",
-  "question": "Koji jezik nije slavenski?",
   "answers": [
    "slovenski",
    "poljski",
@@ -54074,7 +53892,9 @@
    "mađarski"
   ],
   "correct": 3,
-  "explanation": "Mađarski je ugrofinski jezik."
+  "question": "Koji jezik nije slavenski?",
+  "explanation": "Poljski i češki su zapadnoslavenski, a slovenski južnoslavenski jezik.",
+  "category": "jezici"
  },
  {
   "category": "jezici",
@@ -54101,28 +53921,28 @@
   "explanation": "Sva četiri pozdrava znače dobar dan."
  },
  {
-  "category": "jezici",
   "type": "spoji",
-  "question": "Spoji lažnog prijatelja i pravo značenje.",
   "pairs": [
    [
-    "eventually (engl.)",
-    "na kraju"
+    "fabric (engl.)",
+    "tkanina"
    ],
    [
     "Gift (njem.)",
     "otrov"
    ],
    [
-    "burro (tal.)",
-    "maslac"
+    "caldo (tal.)",
+    "vruć"
    ],
    [
     "sensible (engl.)",
     "razuman"
    ]
   ],
-  "explanation": "Lažni prijatelji su riječi koje zvuče poznato, a znače nešto drugo."
+  "question": "Spoji lažnog prijatelja i pravo značenje.",
+  "explanation": "Lažni prijatelji su riječi koje zvuče poznato, a znače nešto drugo.",
+  "category": "jezici"
  },
  {
   "category": "jezici",
@@ -54266,26 +54086,26 @@
   "explanation": "Knjižara je „bookshop” ili „bookstore”."
  },
  {
-  "category": "engleski",
-  "question": "Što znači engleska riječ „chicken”?",
   "answers": [
    "piletina, kokoš",
    "kuhinja",
    "brada"
   ],
   "correct": 0,
-  "explanation": "Kuhinja je „kitchen”."
+  "question": "Što znači engleska riječ „chicken”?",
+  "explanation": "Pile je „chick”.",
+  "category": "engleski"
  },
  {
-  "category": "engleski",
-  "question": "Što znači „kitchen”?",
   "answers": [
    "kuhinja",
    "piletina",
    "dijete"
   ],
   "correct": 0,
-  "explanation": "Chicken je piletina, a kitchen kuhinja."
+  "question": "Što znači „kitchen”?",
+  "explanation": "Kuhinjski stol je „kitchen table”.",
+  "category": "engleski"
  },
  {
   "category": "engleski",
@@ -54343,26 +54163,26 @@
   "explanation": "Kaže se grateful for something."
  },
  {
-  "category": "engleski",
-  "question": "Što znači „borrow”?",
   "answers": [
    "posuditi (od nekoga)",
    "posuditi (nekome)",
    "kupiti"
   ],
   "correct": 0,
-  "explanation": "Posuditi nekome je „lend”."
+  "question": "Što znači „borrow”?",
+  "explanation": "„Can I borrow your pen?” znači „Mogu li posuditi tvoju olovku?”",
+  "category": "engleski"
  },
  {
-  "category": "engleski",
-  "question": "Što znači „lend”?",
   "answers": [
    "posuditi nekome",
    "posuditi od nekoga",
    "izgubiti"
   ],
   "correct": 0,
-  "explanation": "Posuditi od nekoga je borrow."
+  "question": "Što znači „lend”?",
+  "explanation": "„Can you lend me your pen?” znači „Možeš li mi posuditi olovku?”",
+  "category": "engleski"
  },
  {
   "category": "engleski",
@@ -54407,17 +54227,6 @@
   ],
   "correct": 0,
   "explanation": "Kabanica je raincoat."
- },
- {
-  "category": "engleski",
-  "question": "Kako se na engleskom kaže „rođendan”?",
-  "answers": [
-   "birthday",
-   "holiday",
-   "weekday"
-  ],
-  "correct": 0,
-  "explanation": "Čestitka glasi Happy birthday!"
  },
  {
   "category": "engleski",
@@ -54531,17 +54340,6 @@
  },
  {
   "category": "engleski",
-  "question": "Koji je oblik prošlog vremena glagola „think”?",
-  "answers": [
-   "thought",
-   "thinked",
-   "taught"
-  ],
-  "correct": 0,
-  "explanation": "„Taught” je od glagola „teach”."
- },
- {
-  "category": "engleski",
   "question": "Koji je particip glagola „eat”?",
   "answers": [
    "eaten",
@@ -54561,39 +54359,6 @@
   ],
   "correct": 0,
   "explanation": "swim – swam – swum."
- },
- {
-  "category": "engleski",
-  "question": "Koja je množina riječi „child”?",
-  "answers": [
-   "children",
-   "childs",
-   "childrens"
-  ],
-  "correct": 0,
-  "explanation": "Child – children je nepravilna množina."
- },
- {
-  "category": "engleski",
-  "question": "Koja je množina riječi „mouse”?",
-  "answers": [
-   "mice",
-   "mouses",
-   "meese"
-  ],
-  "correct": 0,
-  "explanation": "Mouse – mice je nepravilna množina."
- },
- {
-  "category": "engleski",
-  "question": "Koja je množina riječi „tooth”?",
-  "answers": [
-   "teeth",
-   "tooths",
-   "teeths"
-  ],
-  "correct": 0,
-  "explanation": "Jednako se mijenja foot – feet."
  },
  {
   "category": "engleski",
@@ -54638,17 +54403,6 @@
   ],
   "correct": 0,
   "explanation": "Izgovara se „ju-”, dakle suglasnikom: a university."
- },
- {
-  "category": "engleski",
-  "question": "Koji je komparativ pridjeva „good”?",
-  "answers": [
-   "better",
-   "gooder",
-   "best"
-  ],
-  "correct": 0,
-  "explanation": "good – better – the best."
  },
  {
   "category": "engleski",
@@ -54704,17 +54458,6 @@
   ],
   "correct": 0,
   "explanation": "Interested in something znači zainteresiran za nešto."
- },
- {
-  "category": "engleski",
-  "question": "Dovrši: „She is good ___ maths.”",
-  "answers": [
-   "at",
-   "in",
-   "on"
-  ],
-  "correct": 0,
-  "explanation": "Good at something znači dobar u nečemu."
  },
  {
   "category": "engleski",
@@ -54918,18 +54661,18 @@
   "explanation": "Netočno. „Information” je nebrojiva imenica."
  },
  {
-  "category": "engleski",
   "type": "istina",
-  "question": "U engleskom se dani u tjednu pišu velikim početnim slovom.",
-  "correct": true,
-  "explanation": "Točno. Monday, Tuesday…"
+  "correct": false,
+  "question": "U engleskom se dani u tjednu pišu malim početnim slovom.",
+  "explanation": "Netočno. Pišu se velikim: Monday, Tuesday…",
+  "category": "engleski"
  },
  {
-  "category": "engleski",
   "type": "istina",
-  "question": "„I” (ja) se u engleskom uvijek piše velikim slovom.",
   "correct": true,
-  "explanation": "Točno, gdje god stajalo u rečenici."
+  "question": "„I” (ja) se u engleskom uvijek piše velikim slovom.",
+  "explanation": "Točno. Piše se tako gdje god stajalo u rečenici.",
+  "category": "engleski"
  },
  {
   "category": "engleski",
@@ -54972,19 +54715,6 @@
  {
   "category": "engleski",
   "type": "uljez",
-  "question": "Koja riječ nije dan u tjednu?",
-  "answers": [
-   "Monday",
-   "Friday",
-   "Sunday",
-   "January"
-  ],
-  "correct": 3,
-  "explanation": "January je mjesec siječanj."
- },
- {
-  "category": "engleski",
-  "type": "uljez",
   "question": "Koja riječ nije boja?",
   "answers": [
    "blue",
@@ -55020,9 +54750,7 @@
   "explanation": "To su nepravilni glagoli, pa se oblici moraju naučiti napamet."
  },
  {
-  "category": "engleski",
   "type": "spoji",
-  "question": "Spoji britansku i američku riječ.",
   "pairs": [
    [
     "lift",
@@ -55033,24 +54761,24 @@
     "apartment"
    ],
    [
-    "autumn",
-    "fall"
+    "holiday",
+    "vacation"
    ],
    [
-    "biscuit",
-    "cookie"
+    "pavement",
+    "sidewalk"
    ]
   ],
-  "explanation": "Britanski i američki engleski razlikuju se u brojnim svakodnevnim riječima."
+  "question": "Spoji britansku i američku riječ.",
+  "explanation": "Britanski i američki engleski razlikuju se u brojnim svakodnevnim riječima.",
+  "category": "engleski"
  },
  {
-  "category": "engleski",
   "type": "spoji",
-  "question": "Spoji idiom i značenje.",
   "pairs": [
    [
-    "a piece of cake",
-    "vrlo lako"
+    "the last straw",
+    "kap koja je prelila čašu"
    ],
    [
     "break a leg",
@@ -55061,11 +54789,13 @@
     "malo bolestan"
    ],
    [
-    "cost an arm and a leg",
-    "jako skupo"
+    "hit the road",
+    "krenuti na put"
    ]
   ],
-  "explanation": "Break a leg glumcima se kaže prije nastupa."
+  "question": "Spoji idiom i značenje.",
+  "explanation": "Break a leg glumcima se kaže prije nastupa.",
+  "category": "engleski"
  },
  {
   "category": "engleski",
@@ -55106,15 +54836,15 @@
   "explanation": "Wednesday ima devet, a Thursday osam slova."
  },
  {
-  "category": "engleski",
-  "type": "procjena",
-  "question": "Koliko slova ima engleska abeceda?",
-  "min": 20,
   "max": 35,
-  "answer": 26,
-  "unit": "",
+  "min": 20,
   "step": 1,
-  "explanation": "Hrvatska abeceda ima 30 slova."
+  "type": "procjena",
+  "unit": "",
+  "answer": 26,
+  "question": "Koliko slova ima engleska abeceda?",
+  "explanation": "Rečenica „The quick brown fox jumps over the lazy dog” sadrži ih sva.",
+  "category": "engleski"
  },
  {
   "category": "engleski",
@@ -55150,15 +54880,12 @@
   "explanation": "To su prošli oblici glagola go, see i take."
  },
  {
-  "category": "engleski",
-  "type": "asocijacija",
-  "question": "Riješi asocijaciju",
   "cols": [
    {
     "clues": [
      "London",
      "Big Ben",
-     "kraljica",
+     "Buckinghamska palača",
      "čaj u pet"
     ],
     "answers": [
@@ -55203,12 +54930,15 @@
     ]
    }
   ],
+  "type": "asocijacija",
   "answers": [
    "engleski",
    "engleski jezik",
    "English"
   ],
-  "explanation": "Engleska, Shakespeare, glagoli i rječnik vode do rješenja: engleski."
+  "question": "Riješi asocijaciju",
+  "explanation": "Engleska, Shakespeare, glagoli i rječnik vode do rješenja: engleski.",
+  "category": "engleski"
  },
  {
   "category": "got",
@@ -63685,16 +63415,16 @@
   "explanation": "Prljavo kazalište osnovano je u zagrebačkoj Dubravi 1977."
  },
  {
-  "category": "domglazba",
-  "question": "Tko je osnivač i glavni autor pjesama sastava Magazin?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Tonči Huljić",
    "Zrinko Tutić",
    "Rajko Dujmić"
   ],
   "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Huljić je napisao i brojne hitove za druge izvođače."
+  "question": "Tko je dugogodišnji vođa i glavni autor pjesama sastava Magazin?",
+  "explanation": "Huljić je napisao i brojne hitove za druge izvođače.",
+  "category": "domglazba"
  },
  {
   "category": "domglazba",
@@ -63709,23 +63439,23 @@
   "explanation": "Pjesma je izvedena na Euroviziji u Beogradu."
  },
  {
-  "category": "domglazba",
   "type": "upis",
-  "question": "Kako je umjetničko ime Marka Purišića, drugoplasiranog na Euroviziji 2024.?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Baby Lasagna",
    "Baby Lazanja"
   ],
-  "label": "🧠 Teže pitanje",
-  "explanation": "Pjesma „Rim Tim Tagi Dim” zauzela je drugo mjesto."
+  "question": "Kako je umjetničko ime Marka Purišića, autora pjesme „Rim Tim Tagi Dim”?",
+  "explanation": "S tom je pjesmom 2024. nastupio na Euroviziji u Malmöu.",
+  "category": "domglazba"
  },
  {
-  "category": "domglazba",
   "type": "istina",
-  "question": "Josipa Lisac rođena je u Zagrebu.",
-  "correct": true,
   "label": "🧠 Teže pitanje",
-  "explanation": "Točno. Josipa Lisac rođena je 1950. u Zagrebu."
+  "correct": false,
+  "question": "Josipa Lisac rođena je u Splitu.",
+  "explanation": "Netočno. Rođena je 1950. u Zagrebu.",
+  "category": "domglazba"
  },
  {
   "category": "domglazba",
@@ -66865,14 +66595,6 @@
   "explanation": "Jean-Michel Nicolier bio je mladi francuski dragovoljac ranjen u obrani Vukovara. Ubijen je na Ovčari."
  },
  {
-  "category": "domovina",
-  "type": "istina",
-  "question": "Hrvatska je postala članica Ujedinjenih naroda 22. svibnja 1992.",
-  "correct": true,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Točno. Hrvatska je primljena u UN 22. svibnja 1992., zajedno sa Slovenijom i Bosnom i Hercegovinom."
- },
- {
   "category": "gastro",
   "question": "Koja je autohtona bijela sorta s Hvara?",
   "answers": [
@@ -66962,16 +66684,16 @@
   "explanation": "Bez veze piše se odvojeno, kao i bez obzira."
  },
  {
-  "category": "jezik",
-  "question": "Što znači riječ „hrđa”?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "korozija željeza",
-   "vrsta gljive",
+   "vrsta mahovine",
    "nemir"
   ],
   "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Hrđa nastaje kad željezo reagira s kisikom i vlagom."
+  "question": "Što znači riječ „hrđa”?",
+  "explanation": "Hrđa nastaje kad željezo reagira s kisikom i vlagom.",
+  "category": "jezik"
  },
  {
   "category": "jezik",
@@ -66994,18 +66716,6 @@
   "correct": 0,
   "label": "🧠 Teže pitanje",
   "explanation": "Choose – chose – chosen."
- },
- {
-  "category": "engleski",
-  "question": "Koji je oblik prošlog vremena glagola „catch”?",
-  "answers": [
-   "caught",
-   "catched",
-   "cought"
-  ],
-  "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Catch – caught – caught."
  },
  {
   "category": "engleski",
@@ -67045,18 +66755,6 @@
  },
  {
   "category": "engleski",
-  "question": "Dovrši: „I've been waiting ___ two hours.”",
-  "answers": [
-   "for",
-   "since",
-   "during"
-  ],
-  "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "For ide uz razdoblje (for two hours), a since uz početnu točku (since 9 o'clock)."
- },
- {
-  "category": "engleski",
   "question": "Koja je rečenica točna?",
   "answers": [
    "There are fewer people here.",
@@ -67068,16 +66766,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "engleski",
-  "question": "Što znači „embarrassed”?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "posramljen",
    "trudna",
    "umoran"
   ],
   "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "Embarazada na španjolskom znači trudna, što je čest „lažni prijatelj”."
+  "question": "Što znači „embarrassed”?",
+  "explanation": "Imenica je „embarrassment”.",
+  "category": "engleski"
  },
  {
   "category": "engleski",
@@ -67090,12 +66788,12 @@
   "explanation": "Riječi na -fe u množini dobivaju -ves: wife – wives."
  },
  {
-  "category": "engleski",
   "type": "istina",
-  "question": "Riječ „news” u engleskom se slaže s glagolom u jednini.",
+  "label": "🧠 Teže pitanje",
   "correct": true,
-  "explanation": "Kaže se „The news is good.”",
-  "label": "🧠 Teže pitanje"
+  "question": "Riječ „news” u engleskom se slaže s glagolom u jednini.",
+  "explanation": "Točno. Kaže se „The news is good.”",
+  "category": "engleski"
  },
  {
   "category": "jezici",
@@ -67134,35 +66832,34 @@
   "explanation": "Njemački govori mala zajednica na istoku zemlje."
  },
  {
-  "category": "jezici",
-  "question": "Iz kojeg je jezika k nama stigla riječ „kiosk”?",
+  "label": "🧠 Teže pitanje",
   "answers": [
-   "iz turskog",
-   "iz francuskog",
-   "iz njemačkog"
+   "preko turskog",
+   "preko arapskog",
+   "preko grčkog"
   ],
   "correct": 0,
-  "label": "🧠 Teže pitanje",
-  "explanation": "U turski je riječ došla iz perzijskog."
+  "question": "Preko kojeg je jezika perzijska riječ „kiosk” stigla u Europu?",
+  "explanation": "Turski „köşk” bio je vrtni paviljon.",
+  "category": "jezici"
  },
  {
-  "category": "jezici",
   "type": "upis",
-  "question": "Kako se na njemačkom kaže „molim”?",
-  "answers": [
-   "Bitte",
-   "bitte"
-  ],
   "label": "🧠 Teže pitanje",
-  "explanation": "Danke znači hvala."
+  "answers": [
+   "Bitte"
+  ],
+  "question": "Kako se na njemačkom kaže „molim”?",
+  "explanation": "Kaže se i kao odgovor na „hvala”.",
+  "category": "jezici"
  },
  {
-  "category": "jezici",
   "type": "istina",
-  "question": "Baskijski jezik nije srodan nijednom drugom poznatom jeziku.",
-  "correct": true,
   "label": "🧠 Teže pitanje",
-  "explanation": "Točno. Baskijski je jezični izolat."
+  "correct": false,
+  "question": "Baskijski jezik srodan je španjolskom.",
+  "explanation": "Netočno. Baskijski nije srodan nijednom poznatom živom jeziku, pa ga zovemo jezičnim izolatom.",
+  "category": "jezici"
  },
  {
   "category": "zagreb",
@@ -79006,16 +78703,16 @@
   "explanation": "Tri zlatne leopardove glave na plavom polju."
  },
  {
-  "category": "domovina",
-  "question": "Što prikazuje grb Slavonije u kruni hrvatskog grba?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "kunu između dviju rijeka i šestokraku zvijezdu",
-   "tri leopardove glave",
-   "kozu na plavom polju"
+   "tri zlatne okrunjene leopardove glave",
+   "zlatnu kozu s crvenim rogovima i papcima"
   ],
   "correct": 0,
+  "question": "Što prikazuje grb Slavonije u kruni hrvatskog grba?",
   "explanation": "Rijeke su Sava i Drava.",
-  "label": "🧠 Teže pitanje"
+  "category": "domovina"
  },
  {
   "question": "Tko je oblikovao današnji hrvatski grb?",
@@ -79028,16 +78725,16 @@
   "category": "domovina"
  },
  {
-  "category": "domovina",
-  "question": "Kojeg je datuma 1990. donesen zakon o hrvatskom grbu, zastavi i himni?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "21. prosinca",
    "22. prosinca",
    "30. svibnja"
   ],
   "correct": 0,
-  "explanation": "Dan poslije donesen je Ustav Republike Hrvatske.",
-  "label": "🧠 Teže pitanje"
+  "question": "Kojeg je datuma 1990. donesen zakon o hrvatskom grbu, zastavi i himni?",
+  "explanation": "Sve troje uređeno je istim zakonom.",
+  "category": "domovina"
  },
  {
   "category": "domovina",
@@ -79051,25 +78748,15 @@
   "explanation": "Najteži napad na stari grad bio je 6. prosinca 1991."
  },
  {
-  "category": "domovina",
-  "question": "Kojeg je datuma 1991. raketirana zgrada Banskih dvora u Zagrebu?",
   "answers": [
    "7. listopada",
    "8. listopada",
    "5. kolovoza"
   ],
   "correct": 0,
-  "explanation": "Dan poslije Sabor je donio odluku o raskidu svih veza s Jugoslavijom."
- },
- {
-  "category": "domovina",
-  "type": "upis",
-  "question": "Tko je bio prvi predsjednik Republike Hrvatske?",
-  "answers": [
-   "Franjo Tuđman",
-   "Tuđman"
-  ],
-  "explanation": "Predsjednik je bio od 1990. do smrti 1999."
+  "question": "Kojeg je datuma 1991. raketirana zgrada Banskih dvora u Zagrebu?",
+  "explanation": "U zgradi su bili Franjo Tuđman, Stjepan Mesić i Ante Marković.",
+  "category": "domovina"
  },
  {
   "question": "Tko je bio prvi predsjednik Vlade Republike Hrvatske, 1990.?",
@@ -79404,37 +79091,26 @@
   "explanation": "Tiranosaur i triceratops živjeli su u kredi."
  },
  {
-  "category": "domglazba",
-  "question": "Koja je grupa izvela pjesmu „Lipe cvatu”?",
   "answers": [
    "Novi fosili",
    "Magazin",
    "Parni valjak"
   ],
   "correct": 0,
-  "explanation": "Pjesma je hit iz 1987."
+  "question": "Koja je grupa 1987. nastupila na Euroviziji s pjesmom „Ja sam za ples”?",
+  "explanation": "Predstavljali su Jugoslaviju i zauzeli četvrto mjesto.",
+  "category": "domglazba"
  },
  {
-  "category": "domglazba",
-  "question": "Koja je grupa poznata po pjesmi „Sve još miriše na nju”?",
   "answers": [
    "Parni valjak",
    "Prljavo kazalište",
    "Daleka obala"
   ],
   "correct": 0,
-  "explanation": "Pjesmu pjeva Aki Rahimovski."
- },
- {
-  "category": "domglazba",
-  "question": "Koja je grupa snimila pjesmu „Mojoj majci”?",
-  "answers": [
-   "Prljavo kazalište",
-   "Film",
-   "Hladno pivo"
-  ],
-  "correct": 0,
-  "explanation": "Pjeva je Mladen Bodalec."
+  "question": "Koja je grupa poznata po pjesmi „Sve još miriše na nju”?",
+  "explanation": "Pjesmu je otpjevao Aki Rahimovski.",
+  "category": "domglazba"
  },
  {
   "category": "domglazba",
@@ -79887,17 +79563,6 @@
   ],
   "correct": 0,
   "explanation": "Beaucoup znači mnogo."
- },
- {
-  "category": "jezici",
-  "question": "Kojim se pismom piše grčki jezik?",
-  "answers": [
-   "grčkim alfabetom",
-   "ćirilicom",
-   "latinicom"
-  ],
-  "correct": 0,
-  "explanation": "Iz grčkog alfabeta razvili su se latinica i ćirilica."
  },
  {
   "category": "gastro",
@@ -82747,16 +82412,6 @@
  {
   "category": "jezik",
   "type": "upis",
-  "question": "Kako se zove riječ istog ili sličnog značenja, npr. kuća i dom?",
-  "answers": [
-   "sinonim",
-   "sinonimi"
-  ],
-  "explanation": "Riječi suprotnog značenja zovu se antonimi."
- },
- {
-  "category": "jezik",
-  "type": "upis",
   "question": "Kako se zove najstarije hrvatsko pismo?",
   "answers": [
    "glagoljica"
@@ -82771,15 +82426,6 @@
    "upitnik"
   ],
   "explanation": "Na kraju usklične rečenice stoji uskličnik."
- },
- {
-  "category": "jezik",
-  "type": "upis",
-  "question": "Kako glasi množina imenice „čovjek”?",
-  "answers": [
-   "ljudi"
-  ],
-  "explanation": "Riječ „ljudi” drukčija je od jednine, kao i „djeca” od „dijete”."
  },
  {
   "category": "jezik",
@@ -82805,27 +82451,6 @@
  {
   "category": "domovina",
   "type": "upis",
-  "question": "Kojeg se datuma slavi Dan državnosti?",
-  "answers": [
-   "30. svibnja",
-   "30 svibnja",
-   "30.5."
-  ],
-  "explanation": "Toga je dana 1990. konstituiran prvi višestranački Hrvatski sabor."
- },
- {
-  "category": "domovina",
-  "type": "upis",
-  "question": "Kako se zove vojno-redarstvena operacija iz kolovoza 1995.?",
-  "answers": [
-   "Oluja",
-   "VRO Oluja"
-  ],
-  "explanation": "Operacija je počela 4. kolovoza 1995."
- },
- {
-  "category": "domovina",
-  "type": "upis",
   "question": "Kojeg se datuma slavi Dan pobjede i domovinske zahvalnosti?",
   "answers": [
    "5. kolovoza",
@@ -82833,15 +82458,6 @@
    "5.8."
   ],
   "explanation": "Toga je dana 1995. oslobođen Knin."
- },
- {
-  "category": "domovina",
-  "type": "upis",
-  "question": "Koji je grad na Dunavu postao simbol Domovinskog rata?",
-  "answers": [
-   "Vukovar"
-  ],
-  "explanation": "Vukovar je tijekom opsade 1991. branjen 87 dana."
  },
  {
   "category": "domovina",
@@ -83140,15 +82756,15 @@
   "explanation": "Thorin predvodi patuljke u „Hobitu”."
  },
  {
-  "category": "domovina",
   "type": "upis",
-  "question": "Kojeg se datuma Dan državnosti slavio od 2001. do 2019.?",
   "answers": [
    "25. lipnja",
    "25 lipnja",
    "25.6."
   ],
-  "explanation": "Od 2020. slavi se 30. svibnja, a 25. lipnja je Dan neovisnosti."
+  "question": "Kojeg se datuma Dan državnosti slavio od 2001. do 2019.?",
+  "explanation": "Od 2020. taj se dan obilježava kao Dan neovisnosti.",
+  "category": "domovina"
  },
  {
   "category": "film",
@@ -83201,20 +82817,22 @@
   "explanation": "Uliks, Stranac, Sto godina samoće i Braća Karamazovi."
  },
  {
-  "category": "domglazba",
   "type": "upis",
-  "question": "Kako se zove djevojka iz pjesme „nečiste kulturne ustanove” (Prljavog kazališta) koja ima oči boje najpoznatije europske rijeke?",
   "answers": [
    "Marina"
-  ]
+  ],
+  "question": "Kako se zove djevojka iz pjesme „nečiste kulturne ustanove” (Prljavog kazališta) koja ima oči boje najpoznatije europske rijeke?",
+  "explanation": "Rijeka iz pitanja je Dunav.",
+  "category": "domglazba"
  },
  {
-  "category": "domglazba",
   "type": "upis",
-  "question": "Kako se zove splitska hip-hop grupa koja je 2013. objavila album poznat kao „Folder”? Članovi su bili Krešo Bengalka, Kid Rađa i Vojko V.",
   "answers": [
    "Kiša metaka"
-  ]
+  ],
+  "question": "Kako se zove splitska hip-hop grupa koja je 2013. objavila album poznat kao „Folder”? Članovi su bili Krešo Bengalka, Kid Rađa i Vojko V.",
+  "explanation": "Album službeno nosi ime grupe, a objavili su ga sami na internetu.",
+  "category": "domglazba"
  },
  {
   "category": "zdravlje",
@@ -90339,15 +89957,15 @@
   "type": "upis"
  },
  {
-  "category": "domovina",
-  "question": "Čiji je lik bio na novčanicama hrvatskog dinara (1991.–1994.)?",
+  "type": "upis",
   "answers": [
    "Ruđer Bošković",
    "Bošković",
    "Ruđera Boškovića"
   ],
-  "explanation": "Dinar je bio prijelazna valuta, a na svim novčanicama bio je dubrovački znanstvenik Ruđer Bošković. Kuna ga je zamijenila 30. svibnja 1994.",
-  "type": "upis"
+  "question": "Čiji je lik bio na novčanicama hrvatskog dinara (1991.–1994.)?",
+  "explanation": "Dinar je bio prijelazna valuta, a znanstvenik iz Dubrovnika bio je na svim novčanicama.",
+  "category": "domovina"
  },
  {
   "category": "ww2",
@@ -106384,5 +106002,366 @@
    "Nightingale"
   ],
   "explanation": "Smatra se utemeljiteljicom modernog sestrinstva i pionirkom vizualizacije podataka."
+ },
+ {
+  "question": "Što znači frazem „prodavati rog za svijeću”?",
+  "answers": [
+   "predstavljati lažno kao pravo",
+   "prodavati robu bez računa",
+   "slaviti prije vremena"
+  ],
+  "correct": 0,
+  "explanation": "Kaže se za onoga tko bezvrijedno nudi kao vrijedno.",
+  "category": "jezik"
+ },
+ {
+  "type": "upis",
+  "question": "Kako glasi vokativ imenice „vuk”?",
+  "answers": [
+   "vuče"
+  ],
+  "explanation": "Glas k ispred nastavka -e prelazi u č, kao i u „junače”.",
+  "category": "jezik"
+ },
+ {
+  "type": "istina",
+  "question": "Imenica „vrata” nema jedninu.",
+  "correct": true,
+  "explanation": "Točno. Takve su i imenice „škare”, „naočale” i „hlače”.",
+  "category": "jezik"
+ },
+ {
+  "type": "istina",
+  "question": "Pravilno je napisati „idem s sestrom”.",
+  "correct": false,
+  "explanation": "Netočno. Ispred s, š, z i ž prijedlog glasi „sa”: idem sa sestrom.",
+  "category": "jezik"
+ },
+ {
+  "question": "Kako se zove stanovnik Siska?",
+  "answers": [
+   "Siščanin",
+   "Siskanin",
+   "Sisačanin"
+  ],
+  "correct": 0,
+  "explanation": "Stanovnica je Siščanka.",
+  "category": "jezik"
+ },
+ {
+  "question": "Koji je izraz pravilan?",
+  "answers": [
+   "s obzirom na to da",
+   "obzirom na to da",
+   "s obzirom da"
+  ],
+  "correct": 0,
+  "explanation": "Ispred „obzirom” uvijek stoji prijedlog „s”, a iza njega „na”.",
+  "category": "jezik"
+ },
+ {
+  "type": "upis",
+  "question": "Dovrši poslovicu: „Ispeci pa …”",
+  "answers": [
+   "reci"
+  ],
+  "explanation": "Poslovica savjetuje da dobro razmislimo prije nego što nešto kažemo.",
+  "category": "jezik"
+ },
+ {
+  "type": "tragovi",
+  "question": "Što sam ja?",
+  "clues": [
+   "Mogu promijeniti smisao rečenice.",
+   "U decimalnom broju stojim iza cijelih.",
+   "Često stojim ispred riječi „ali”.",
+   "Nalikujem točki s repićem."
+  ],
+  "answers": [
+   "zarez"
+  ],
+  "explanation": "Zarez odvaja dijelove rečenice i decimale u broju.",
+  "category": "jezik"
+ },
+ {
+  "question": "Iz kojeg je jezika riječ „ombudsman”?",
+  "answers": [
+   "iz švedskog",
+   "iz nizozemskog",
+   "iz engleskog"
+  ],
+  "correct": 0,
+  "explanation": "Švedska je tu službu uvela 1809.",
+  "category": "jezici"
+ },
+ {
+  "type": "istina",
+  "question": "Službeni jezik Austrije zove se austrijski.",
+  "correct": false,
+  "explanation": "Netočno. Službeni je njemački, koji ondje ima svoje posebnosti.",
+  "category": "jezici"
+ },
+ {
+  "question": "Što na engleskom znači „chef”?",
+  "answers": [
+   "glavni kuhar",
+   "šef u uredu",
+   "konobar"
+  ],
+  "correct": 0,
+  "explanation": "Šef u uredu je „boss”.",
+  "category": "engleski"
+ },
+ {
+  "type": "upis",
+  "question": "Koje se slovo ne izgovara u engleskoj riječi „knee”?",
+  "answers": [
+   "k",
+   "slovo k"
+  ],
+  "explanation": "Isto vrijedi za „knife” i „know”.",
+  "category": "engleski"
+ },
+ {
+  "question": "Kako se na engleskom piše „peti”?",
+  "answers": [
+   "fifth",
+   "fiveth",
+   "fivth"
+  ],
+  "correct": 0,
+  "explanation": "Slično se mijenja i „twelve”: „twelfth”.",
+  "category": "engleski"
+ },
+ {
+  "question": "Što znači idiom „to call it a day”?",
+  "answers": [
+   "završiti s poslom za danas",
+   "dogovoriti datum sastanka",
+   "nazvati nekoga tijekom dana"
+  ],
+  "correct": 0,
+  "explanation": "„Let's call it a day!” znači „Dosta je za danas!”",
+  "category": "engleski"
+ },
+ {
+  "question": "Što Amerikanci zovu „soccer”?",
+  "answers": [
+   "nogomet",
+   "američki nogomet",
+   "ragbi"
+  ],
+  "correct": 0,
+  "explanation": "Riječ „football” u SAD-u znači američki nogomet.",
+  "category": "engleski"
+ },
+ {
+  "type": "upis",
+  "question": "Kako se na engleskom kaže „leptir”?",
+  "answers": [
+   "butterfly",
+   "a butterfly"
+  ],
+  "explanation": "Riječ je složena od „butter” (maslac) i „fly” (muha).",
+  "category": "engleski"
+ },
+ {
+  "type": "istina",
+  "question": "Engleske riječi „flower” i „flour” izgovaraju se jednako.",
+  "correct": true,
+  "explanation": "Točno. „Flower” je cvijet, a „flour” brašno.",
+  "category": "engleski"
+ },
+ {
+  "type": "istina",
+  "question": "Engleska riječ „cousin” označava samo mušku osobu.",
+  "correct": false,
+  "explanation": "Netočno. Znači i rođak i rođakinja.",
+  "category": "engleski"
+ },
+ {
+  "type": "spoji",
+  "question": "Spoji englesku riječ i zanimanje.",
+  "pairs": [
+   [
+    "plumber",
+    "vodoinstalater"
+   ],
+   [
+    "carpenter",
+    "stolar"
+   ],
+   [
+    "baker",
+    "pekar"
+   ],
+   [
+    "tailor",
+    "krojač"
+   ]
+  ],
+  "explanation": "Slovo b u riječi „plumber” ne izgovara se.",
+  "category": "engleski"
+ },
+ {
+  "type": "upis",
+  "question": "Koja je cesta u Vukovaru 1991. prozvana „grobljem tenkova”?",
+  "answers": [
+   "Trpinjska cesta",
+   "Trpinjska"
+  ],
+  "explanation": "Branitelji su ondje uništili desetke tenkova i oklopnih vozila.",
+  "category": "domovina"
+ },
+ {
+  "question": "Kojom je operacijom u jesen 1991. oslobođeno područje Bilogore?",
+  "answers": [
+   "Otkos-10",
+   "Orkan-91",
+   "Papuk-91"
+  ],
+  "correct": 0,
+  "explanation": "Počela je 31. listopada 1991. i smatra se prvom uspješnom oslobodilačkom operacijom u ratu.",
+  "category": "domovina"
+ },
+ {
+  "type": "upis",
+  "question": "Kako se zove brana na Cetini koja je minirana u siječnju 1993.?",
+  "answers": [
+   "Peruća",
+   "Peruča",
+   "brana Peruća"
+  ],
+  "explanation": "Brana je teško oštećena, ali nije popustila, pa je dolina Cetine spašena od poplave.",
+  "category": "domovina"
+ },
+ {
+  "question": "Koje je godine Hrvatska primljena u Vijeće Europe?",
+  "answers": [
+   "1996.",
+   "1992.",
+   "2000."
+  ],
+  "correct": 0,
+  "explanation": "Sjedište Vijeća Europe je u Strasbourgu.",
+  "category": "domovina"
+ },
+ {
+  "type": "istina",
+  "question": "Kuna je bila prva valuta samostalne Hrvatske.",
+  "correct": false,
+  "explanation": "Netočno. Prije nje plaćalo se hrvatskim dinarom.",
+  "category": "domovina"
+ },
+ {
+  "type": "redom",
+  "question": "Poredaj hrvatske predsjednike od prvog prema posljednjem.",
+  "items": [
+   "Franjo Tuđman",
+   "Stjepan Mesić",
+   "Ivo Josipović",
+   "Kolinda Grabar-Kitarović",
+   "Zoran Milanović"
+  ],
+  "explanation": "Mandat predsjednika traje pet godina, a ista osoba može biti izabrana najviše dvaput.",
+  "category": "domovina"
+ },
+ {
+  "question": "Koja je misija UN-a upravljala hrvatskim Podunavljem tijekom mirne reintegracije?",
+  "answers": [
+   "UNTAES",
+   "UNPROFOR",
+   "UNICEF"
+  ],
+  "correct": 0,
+  "explanation": "Na čelu joj je bio američki general Jacques Klein.",
+  "category": "domovina"
+ },
+ {
+  "type": "upis",
+  "question": "Kako se zvao konvoj brodova koji je u listopadu 1991. uplovio u opkoljeni Dubrovnik?",
+  "answers": [
+   "Libertas",
+   "konvoj Libertas"
+  ],
+  "explanation": "Predvodio ga je Jadrolinijin trajekt „Slavija”.",
+  "category": "domovina"
+ },
+ {
+  "type": "spoji",
+  "question": "Spoji gardijsku brigadu i njezin nadimak.",
+  "pairs": [
+   [
+    "1. brigada",
+    "Tigrovi"
+   ],
+   [
+    "2. brigada",
+    "Gromovi"
+   ],
+   [
+    "3. brigada",
+    "Kune"
+   ],
+   [
+    "4. brigada",
+    "Pauci"
+   ]
+  ],
+  "explanation": "Sokolovi su nadimak 5., Pume 7., a Vukovi 9. gardijske brigade.",
+  "category": "domovina"
+ },
+ {
+  "question": "Što se u Hrvatskoj obilježava 15. siječnja?",
+  "answers": [
+   "Dan međunarodnog priznanja",
+   "Dan Hrvatskoga sabora",
+   "Dan neovisnosti"
+  ],
+  "correct": 0,
+  "explanation": "Na isti se datum obilježava i mirna reintegracija hrvatskog Podunavlja.",
+  "category": "domovina"
+ },
+ {
+  "type": "upis",
+  "question": "Tko je uz Luku Šulića svirao u sastavu 2Cellos?",
+  "answers": [
+   "Stjepan Hauser",
+   "Hauser"
+  ],
+  "explanation": "Proslavili su se 2011. obradom pjesme „Smooth Criminal”.",
+  "category": "domglazba"
+ },
+ {
+  "question": "Koji se glazbeni festival održava na zagrebačkom Jarunu?",
+  "answers": [
+   "INmusic",
+   "Ultra Europe",
+   "Terraneo"
+  ],
+  "correct": 0,
+  "explanation": "Prvo izdanje 2006. održano je na Šalati.",
+  "category": "domglazba"
+ },
+ {
+  "question": "Iz kojeg je grada sastav Colonia?",
+  "answers": [
+   "Vinkovaca",
+   "Osijeka",
+   "Karlovca"
+  ],
+  "correct": 0,
+  "explanation": "Ime je dobio po latinskom nazivu svojega grada, Colonia Aurelia Cibalae.",
+  "category": "domglazba"
+ },
+ {
+  "type": "upis",
+  "question": "Tko je pjesmom „Sveta ljubav” 1996. osvojio četvrto mjesto na Euroviziji?",
+  "answers": [
+   "Maja Blagdan",
+   "Blagdan"
+  ],
+  "explanation": "Taj je plasman 1999. ponovila Doris Dragović.",
+  "category": "domglazba"
  }
 ]
