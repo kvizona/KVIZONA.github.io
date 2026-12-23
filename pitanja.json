@@ -22741,15 +22741,15 @@
   "show": "🎄 🎁 🎄 🎁 🎄 ❓"
  },
  {
-  "category": "zagreb",
-  "question": "Koliko su približno visoki tornjevi zagrebačke katedrale?",
   "answers": [
    "108 metara",
    "78 metara",
    "135 metara"
   ],
   "correct": 0,
-  "explanation": "Tornjevi su visoki 108 i 105 metara."
+  "question": "Koliko su približno bili visoki tornjevi zagrebačke katedrale prije potresa 2020.?",
+  "explanation": "Vrh južnog tornja srušio se u potresu, a vrh sjevernog potom je uklonjen.",
+  "category": "zagreb"
  },
  {
   "category": "zagreb",
@@ -22809,15 +22809,15 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "zagreb",
-  "question": "Po kome je nazvana „Zelena potkova”, niz zagrebačkih trgova i parkova?",
   "answers": [
-   "Lenucijeva potkova, po Milanu Lenuciju",
+   "po Milanu Lenuciju",
    "po banu Jelačiću",
    "po Augustu Šenoi"
   ],
   "correct": 0,
-  "explanation": "Urbanist Milan Lenuci osmislio je potkovu krajem 19. stoljeća."
+  "question": "Po kome je nazvana „Zelena potkova”, niz zagrebačkih trgova i parkova?",
+  "explanation": "Urbanist Milan Lenuci osmislio je potkovu krajem 19. stoljeća.",
+  "category": "zagreb"
  },
  {
   "category": "zagreb",
@@ -22864,27 +22864,18 @@
   "explanation": "Kip je postavljen 1866."
  },
  {
-  "category": "zagreb",
   "type": "istina",
+  "correct": true,
   "question": "Na Gornjem gradu i danas postoje plinske svjetiljke koje ručno pale nažigači.",
-  "correct": true,
-  "explanation": "Nažigači svake večeri pale više od 200 svjetiljki."
+  "explanation": "Točno. Nažigači svake večeri pale više od 200 svjetiljki.",
+  "category": "zagreb"
  },
  {
-  "category": "zagreb",
   "type": "istina",
-  "question": "Hrvatsko narodno kazalište u Zagrebu otvorio je car Franjo Josip 1895.",
-  "correct": true,
-  "explanation": "Zgradu su projektirali Fellner i Helmer."
- },
- {
-  "category": "zagreb",
-  "type": "upis",
-  "question": "Kako se zove planina iznad Zagreba?",
-  "answers": [
-   "Medvednica"
-  ],
-  "explanation": "Na njoj su Sljeme i Medvedgrad."
+  "correct": false,
+  "question": "Zgradu Hrvatskog narodnog kazališta u Zagrebu otvorio je ban Josip Jelačić.",
+  "explanation": "Netočno. Otvorio ju je car Franjo Josip 1895., a Jelačić je umro 1859.",
+  "category": "zagreb"
  },
  {
   "category": "zagreb",
@@ -22963,15 +22954,15 @@
   "explanation": "Alka slavi obranu Sinja od Osmanlija 1715."
  },
  {
-  "category": "dalmacija",
-  "question": "Koja je dalmatinska tradicija 2012. upisana na UNESCO-ov popis?",
   "answers": [
    "klapsko pjevanje",
-   "ojkanje na brodu",
-   "fritule"
+   "linđo",
+   "bećarac"
   ],
   "correct": 0,
-  "explanation": "Klapa je višeglasno pjevanje a cappella."
+  "question": "Koja je dalmatinska tradicija 2012. upisana na UNESCO-ov popis?",
+  "explanation": "Klapa je višeglasno pjevanje a cappella.",
+  "category": "dalmacija"
  },
  {
   "category": "dalmacija",
@@ -23017,15 +23008,15 @@
   "category": "dalmacija"
  },
  {
-  "category": "dalmacija",
-  "question": "Po čemu su poznati Ston i Mali Ston?",
   "answers": [
    "zidinama, solani i kamenicama",
-   "maslinama i rakiji",
-   "tartufima"
+   "maslinama, čipki i rakiji",
+   "tartufima, pršutu i teranu"
   ],
   "correct": 0,
-  "explanation": "Stonske zidine duge su oko 5,5 km."
+  "question": "Po čemu su poznati Ston i Mali Ston?",
+  "explanation": "Stonske zidine duge su oko 5,5 km.",
+  "category": "dalmacija"
  },
  {
   "question": "Tko je osmislio zadarske Morske orgulje?",
@@ -23060,23 +23051,21 @@
   "category": "dalmacija"
  },
  {
-  "category": "dalmacija",
   "type": "istina",
+  "correct": true,
   "question": "Prema lokalnoj predaji, Marko Polo rođen je na Korčuli.",
-  "correct": true,
-  "explanation": "Rodno mjesto nije potvrđeno, ali Korčulani čuvaju tu predaju."
+  "explanation": "Točno. Rodno mjesto nije potvrđeno, ali Korčulani čuvaju tu predaju.",
+  "category": "dalmacija"
  },
  {
-  "category": "dalmacija",
   "type": "istina",
-  "question": "Stari Grad na Hvaru osnovali su starogrčki doseljenici.",
-  "correct": true,
-  "explanation": "Grci s otoka Parosa osnovali su ga 384. pr. Kr. pod imenom Pharos."
+  "correct": false,
+  "question": "Stari Grad na Hvaru osnovali su Rimljani.",
+  "explanation": "Netočno. Osnovali su ga Grci s otoka Parosa 384. pr. Kr. pod imenom Pharos.",
+  "category": "dalmacija"
  },
  {
-  "category": "dalmacija",
   "type": "spoji",
-  "question": "Spoji grad i njegova zaštitnika.",
   "pairs": [
    [
     "Split",
@@ -23088,14 +23077,16 @@
    ],
    [
     "Zadar",
-    "sv. Stošija"
+    "sv. Krševan"
    ],
    [
     "Šibenik",
     "sv. Mihovil"
    ]
   ],
-  "explanation": "Sv. Duje zaštitnik je Splita, sv. Vlaho Dubrovnika, sv. Stošija Zadra, a sv. Mihovil Šibenika."
+  "question": "Spoji grad i njegova zaštitnika.",
+  "explanation": "Sv. Duje zaštitnik je Splita, sv. Vlaho Dubrovnika, sv. Krševan Zadra, a sv. Mihovil Šibenika.",
+  "category": "dalmacija"
  },
  {
   "category": "dalmacija",
@@ -23186,16 +23177,16 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "slavonija",
-  "question": "Kako se latinskim imenom naziva kraj oko Požege?",
+  "label": "🧠 Teže pitanje",
   "answers": [
-   "Vallis Aurea (Zlatna dolina)",
+   "Vallis Aurea",
    "Vallis Viridis",
    "Terra Nova"
   ],
   "correct": 0,
+  "question": "Kako se latinskim imenom naziva kraj oko Požege?",
   "explanation": "Požeška kotlina zove se Zlatna dolina.",
-  "label": "🧠 Teže pitanje"
+  "category": "slavonija"
  },
  {
   "category": "slavonija",
@@ -23251,34 +23242,21 @@
   "category": "slavonija"
  },
  {
-  "category": "slavonija",
   "type": "istina",
-  "question": "Traminac iz Iloka posluživan je na krunidbi kraljice Elizabete II. 1953.",
-  "correct": true,
-  "explanation": "Iločki podrumi to i danas ponosno ističu."
+  "correct": false,
+  "question": "Na krunidbi kraljice Elizabete II. 1953. posluživana je graševina iz Kutjeva.",
+  "explanation": "Netočno. Posluživan je traminac iz Iloka, čime se iločki podrumi i danas ponose.",
+  "category": "slavonija"
  },
  {
-  "category": "slavonija",
   "type": "istina",
+  "correct": true,
   "question": "Vinkovci se smatraju jednim od najstarijih neprekidno naseljenih gradova u Europi.",
-  "correct": true,
-  "explanation": "Naselje na tom mjestu postoji oko 8000 godina."
+  "explanation": "Točno. Naselje na tom mjestu postoji oko 8000 godina.",
+  "category": "slavonija"
  },
  {
-  "category": "slavonija",
-  "type": "upis",
-  "question": "Kako se zove riječno jelo od šarana, soma i štuke koje se kuha u kotliću na otvorenoj vatri?",
-  "answers": [
-   "fiš paprikaš",
-   "fiš",
-   "riblji paprikaš"
-  ],
-  "explanation": "Fiš paprikaš začinjen je slatkom i ljutom paprikom."
- },
- {
-  "category": "slavonija",
   "type": "spoji",
-  "question": "Spoji grad i rijeku na kojoj leži.",
   "pairs": [
    [
     "Osijek",
@@ -23291,9 +23269,15 @@
    [
     "Slavonski Brod",
     "Sava"
+   ],
+   [
+    "Valpovo",
+    "Karašica"
    ]
   ],
-  "explanation": "Osijek leži na Dravi, Vukovar na ušću Vuke u Dunav, a Slavonski Brod na Savi."
+  "question": "Spoji grad i rijeku na kojoj leži.",
+  "explanation": "Osijek leži na Dravi, Vukovar na Dunavu, Slavonski Brod na Savi, a Valpovo na Karašici.",
+  "category": "slavonija"
  },
  {
   "category": "slavonija",
@@ -23318,17 +23302,6 @@
   ],
   "correct": 0,
   "explanation": "Arena je jedan od šest najvećih sačuvanih amfiteatara."
- },
- {
-  "category": "istra",
-  "question": "Koji se istarski grad naziva najmanjim gradom na svijetu?",
-  "answers": [
-   "Hum",
-   "Motovun",
-   "Grožnjan"
-  ],
-  "correct": 0,
-  "explanation": "Hum ima tridesetak stanovnika."
  },
  {
   "category": "istra",
@@ -23408,51 +23381,41 @@
   "explanation": "Oporavilište za supove je u Belom."
  },
  {
-  "category": "istra",
-  "question": "Koji je kip izvađen iz mora kod Lošinja 1996.?",
   "answers": [
    "Apoksiomen",
    "Venera Milska",
    "Diskobol"
   ],
   "correct": 0,
-  "explanation": "Izložen je u Malom Lošinju."
- },
- {
-  "question": "Kako se zove najviši vrh Učke?",
-  "answers": [
-   "Vojak"
-  ],
-  "explanation": "Vojak je visok 1401 metar.",
-  "type": "upis",
-  "label": "🧠 Teže pitanje",
+  "question": "Koji je antički kip pronađen u moru kod Lošinja 1996.?",
+  "explanation": "Iz mora je izvađen 1999., a izložen je u Malom Lošinju.",
   "category": "istra"
  },
  {
-  "question": "Kako se zovu stube koje vode do svetišta na Trsatu?",
+  "type": "upis",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Stube Petra Kružića",
    "Kružićeve stube",
-   "stube Petra Kružića"
+   "Trsatske stube"
   ],
+  "question": "Kako se zovu stube koje vode do svetišta na Trsatu?",
   "explanation": "Stube imaju više od 500 stepenica.",
-  "type": "upis",
-  "label": "🧠 Teže pitanje",
   "category": "istra"
  },
  {
-  "category": "istra",
   "type": "istina",
-  "question": "Istarsko dvoglasje upisano je na UNESCO-ov popis nematerijalne baštine.",
   "correct": true,
-  "explanation": "Upisano je 2009."
+  "question": "Istarsko dvoglasje upisano je na UNESCO-ov popis nematerijalne baštine.",
+  "explanation": "Točno. Upisano je 2009.",
+  "category": "istra"
  },
  {
-  "category": "istra",
   "type": "istina",
-  "question": "Rapska torta tradicionalno se peče od bademova tijesta.",
-  "correct": true,
-  "explanation": "Prema predaji, prvi put je pripremljena za posjet pape."
+  "correct": false,
+  "question": "Rapska torta tradicionalno se radi od oraha.",
+  "explanation": "Netočno. Radi se od badema, a prema predaji prvi je put pripremljena za posjet pape.",
+  "category": "istra"
  },
  {
   "category": "istra",
@@ -23509,17 +23472,6 @@
   "explanation": "Spomenik Seljačkoj buni u Gornjoj Stubici djelo je Antuna Augustinčića.",
   "type": "upis",
   "category": "zagorje"
- },
- {
-  "category": "zagorje",
-  "question": "Koji je grad od 1767. do 1776. bio glavni grad Hrvatske?",
-  "answers": [
-   "Varaždin",
-   "Karlovac",
-   "Krapina"
-  ],
-  "correct": 0,
-  "explanation": "Nakon velikog požara 1776. središte se vratilo u Zagreb."
  },
  {
   "question": "Kako se zove ulični festival u Varaždinu?",
@@ -23597,29 +23549,29 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "zagorje",
-  "question": "Uz koje je mjesto u Zagorju Antun Mihanović napisao stihove „Lijepe naše”?",
   "answers": [
    "Zelenjak kraj Klanjca",
    "Trakošćan",
    "Krapinske Toplice"
   ],
   "correct": 0,
-  "explanation": "Na Zelenjaku je spomenik himni."
+  "question": "Uz koje se mjesto u Zagorju veže nastanak stihova „Lijepe naše”?",
+  "explanation": "Na Zelenjaku je spomenik himni.",
+  "category": "zagorje"
  },
  {
-  "category": "zagorje",
   "type": "istina",
-  "question": "Muzej krapinskih neandertalaca otvoren je 2010.",
   "correct": true,
-  "explanation": "Muzej je smješten uz samo nalazište."
+  "question": "Muzej krapinskih neandertalaca otvoren je 2010.",
+  "explanation": "Točno. Muzej je smješten uz samo nalazište.",
+  "category": "zagorje"
  },
  {
-  "category": "zagorje",
   "type": "istina",
-  "question": "U Zagorju se tradicionalno govori štokavskim narječjem.",
   "correct": false,
-  "explanation": "U Zagorju se govori kajkavskim narječjem."
+  "question": "U Zagorju se tradicionalno govori štokavskim narječjem.",
+  "explanation": "Netočno. U Zagorju se govori kajkavskim narječjem.",
+  "category": "zagorje"
  },
  {
   "category": "zagorje",
@@ -23669,15 +23621,15 @@
   "explanation": "Gospić je središte Like."
  },
  {
-  "category": "lika",
-  "question": "Koliko je velikih jezera na Plitvicama?",
   "answers": [
    "16",
    "8",
    "24"
   ],
   "correct": 0,
-  "explanation": "Plitvice su 1979. upisane na UNESCO-ov popis, među prvima na svijetu."
+  "question": "Koliko je velikih jezera na Plitvicama?",
+  "explanation": "Dijele se na Gornja i Donja jezera.",
+  "category": "lika"
  },
  {
   "category": "lika",
@@ -23714,25 +23666,25 @@
   "explanation": "Delnice su i najviši grad u Hrvatskoj."
  },
  {
-  "question": "Kako se zove umjetno jezero kraj Lokava?",
+  "type": "upis",
   "answers": [
    "Lokvarsko jezero",
    "Lokvarsko"
   ],
-  "explanation": "Bajer je u Fužinama, a Sabljaci kraj Ogulina.",
-  "type": "upis",
+  "question": "Kako se zove umjetno jezero kraj Lokava?",
+  "explanation": "Nastalo je pregrađivanjem rječice Lokvarke za potrebe hidroelektrane.",
   "category": "lika"
  },
  {
-  "category": "lika",
-  "question": "Gdje se nalazi utočište za mlade medvjede?",
   "answers": [
-   "u Kutarevu",
+   "u Kuterevu",
    "u Fužinama",
    "u Senju"
   ],
   "correct": 0,
-  "explanation": "Utočište vode volonteri i mještani."
+  "question": "Gdje se nalazi utočište za mlade medvjede?",
+  "explanation": "Utočište vode volonteri i mještani.",
+  "category": "lika"
  },
  {
   "category": "lika",
@@ -23769,18 +23721,18 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "lika",
   "type": "istina",
-  "question": "Plitvička jezera najstariji su nacionalni park u Hrvatskoj.",
   "correct": true,
-  "explanation": "Proglašena su 1949."
+  "question": "Plitvička jezera najstariji su nacionalni park u Hrvatskoj.",
+  "explanation": "Točno. Proglašena su 1949.",
+  "category": "lika"
  },
  {
-  "category": "lika",
   "type": "istina",
-  "question": "Lička kapa tradicionalno je plave boje.",
   "correct": false,
-  "explanation": "Lička kapa je crvena, s crnim resama."
+  "question": "Lička kapa tradicionalno je plave boje.",
+  "explanation": "Netočno. Lička kapa je crvena, s crnim resama.",
+  "category": "lika"
  },
  {
   "category": "lika",
@@ -27764,15 +27716,15 @@
   "explanation": "Zagreb je daleko najveći hrvatski grad."
  },
  {
-  "category": "zagreb",
-  "question": "Koji kip stoji uz Kamenita vrata?",
   "answers": [
-   "sv. Juraj koji ubija zmaja",
+   "sv. Juraj",
    "Grgur Ninski",
    "ban Jelačić"
   ],
   "correct": 0,
-  "explanation": "Sveti Juraj je i zaštitnik vitezova."
+  "question": "Koji kip stoji uz Kamenita vrata?",
+  "explanation": "Prikazan je na konju nakon borbe, nad mrtvim zmajem.",
+  "category": "zagreb"
  },
  {
   "category": "zagreb",
@@ -27797,43 +27749,36 @@
   "category": "zagreb"
  },
  {
-  "category": "zagreb",
-  "question": "Koje dvije ulice povezuje zagrebačka uspinjača?",
   "answers": [
-   "Tomićevu (uz Ilicu) i Strossmayerovo šetalište",
+   "Tomićevu i Strossmayerovo šetalište",
    "Ilicu i Vlašku",
    "Tkalčićevu i Kaptol"
   ],
   "correct": 0,
-  "explanation": "Gornja stanica je kraj kule Lotrščak."
+  "question": "Koje dvije ulice povezuje zagrebačka uspinjača?",
+  "explanation": "Gornja stanica je kraj kule Lotrščak.",
+  "category": "zagreb"
  },
  {
-  "category": "zagreb",
   "type": "istina",
-  "question": "Zagrebačka uspinjača vozi od 1890.",
-  "correct": true,
-  "explanation": "Isprva je radila na parni pogon, a elektrificirana je 1934."
- },
- {
-  "category": "zagreb",
-  "type": "istina",
-  "question": "Zagrebački potres 2020. oštetio je i vrh jednog tornja katedrale.",
-  "correct": true,
-  "explanation": "Vrh južnog tornja pao je na zgradu Nadbiskupije."
- },
- {
-  "category": "zagreb",
-  "type": "istina",
-  "question": "Zrinjevac je dio Lenucijeve potkove.",
-  "correct": true,
-  "explanation": "Potkovu čini niz od sedam trgova i Botanički vrt."
- },
- {
-  "category": "zagreb",
-  "type": "istina",
-  "question": "Medvedgrad je sagrađen u 18. stoljeću.",
   "correct": false,
-  "explanation": "Sagrađen je u 13. stoljeću, nakon provale Tatara."
+  "question": "Zagrebačka uspinjača od prvog dana vozi na struju.",
+  "explanation": "Netočno. Isprva je radila na parni pogon, a elektrificirana je 1934.",
+  "category": "zagreb"
+ },
+ {
+  "type": "istina",
+  "correct": true,
+  "question": "Zagrebački potres 2020. oštetio je i vrh jednog tornja katedrale.",
+  "explanation": "Točno. Vrh južnog tornja pao je na zgradu Nadbiskupije.",
+  "category": "zagreb"
+ },
+ {
+  "type": "istina",
+  "correct": false,
+  "question": "Medvedgrad je sagrađen u 18. stoljeću.",
+  "explanation": "Netočno. Sagrađen je u 13. stoljeću, nakon provale Tatara.",
+  "category": "zagreb"
  },
  {
   "category": "zagreb",
@@ -27906,25 +27851,16 @@
   "explanation": "Muzej Apoksiomena je u Malom Lošinju."
  },
  {
-  "category": "zagreb",
   "type": "slike",
-  "question": "Što je simbol Zagreba?",
   "answers": [
    "🚋",
    "🚢",
    "🚠"
   ],
   "correct": 0,
-  "explanation": "Plavi zagrebački tramvaj vozi od 1891."
- },
- {
-  "question": "Kako se zove brdo i park-šuma na zapadnom dijelu splitskog poluotoka?",
-  "answers": [
-   "Marjan"
-  ],
-  "explanation": "Marjan zovu i plućima Splita.",
-  "type": "upis",
-  "category": "dalmacija"
+  "question": "Što je simbol Zagreba?",
+  "explanation": "Plavi tramvaji prepoznatljiv su znak grada.",
+  "category": "zagreb"
  },
  {
   "category": "dalmacija",
@@ -27936,17 +27872,6 @@
   ],
   "correct": 0,
   "explanation": "Klis je u seriji glumio grad Meereen."
- },
- {
-  "category": "dalmacija",
-  "question": "Koji je antički grad kraj Splita bio glavni grad rimske provincije Dalmacije?",
-  "answers": [
-   "Salona",
-   "Narona",
-   "Iader"
-  ],
-  "correct": 0,
-  "explanation": "Ostaci Salone su u današnjem Solinu."
  },
  {
   "category": "dalmacija",
@@ -28050,18 +27975,6 @@
  },
  {
   "category": "dalmacija",
-  "question": "Koje je javno kazalište na Hvaru otvoreno 1612.?",
-  "answers": [
-   "Hvarsko kazalište",
-   "Marulićevo kazalište",
-   "Teatar Marina Držića"
-  ],
-  "correct": 0,
-  "explanation": "Jedno je od najstarijih javnih kazališta u Europi.",
-  "label": "🧠 Teže pitanje"
- },
- {
-  "category": "dalmacija",
   "question": "Koji je najviši vrh Biokova?",
   "answers": [
    "Sveti Jure",
@@ -28106,17 +28019,6 @@
  },
  {
   "category": "dalmacija",
-  "question": "Kojoj se Gospi zahvaljuje za obranu Sinja 1715.?",
-  "answers": [
-   "Gospi Sinjskoj",
-   "Gospi od Kamenitih vrata",
-   "Gospi Trsatskoj"
-  ],
-  "correct": 0,
-  "explanation": "Svetište Gospe Sinjske veliko je hodočasničko mjesto."
- },
- {
-  "category": "dalmacija",
   "question": "Koje je crno vino s Pelješca 1961. prvo zaštićeno vino u Hrvatskoj?",
   "answers": [
    "Dingač",
@@ -28128,35 +28030,26 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "dalmacija",
   "type": "istina",
+  "label": "🧠 Teže pitanje",
+  "correct": true,
   "question": "U Šibeniku je 1895. pokrenut jedan od prvih sustava izmjenične struje na svijetu.",
-  "correct": true,
-  "explanation": "Struja je dolazila iz hidroelektrane Jaruga na Krki.",
-  "label": "🧠 Teže pitanje"
+  "explanation": "Točno. Struja je dolazila iz hidroelektrane Jaruga na Krki.",
+  "category": "dalmacija"
  },
  {
-  "category": "dalmacija",
   "type": "istina",
-  "question": "Dubrovnik je u seriji Igra prijestolja glumio grad Kraljevu Luku.",
   "correct": true,
-  "explanation": "Snimanja su privukla mnoštvo turista."
+  "question": "Dubrovnik je u seriji Igra prijestolja glumio Kraljev Grudobran.",
+  "explanation": "Točno. Snimanja su privukla mnoštvo turista.",
+  "category": "dalmacija"
  },
  {
-  "category": "dalmacija",
   "type": "istina",
-  "question": "Pašticada je tradicionalno jelo od ribe.",
   "correct": false,
-  "explanation": "Pašticada je dinstana govedina u umaku od vina i suhih šljiva."
- },
- {
-  "category": "dalmacija",
-  "type": "upis",
-  "question": "Kako se zove dalmatinsko slatko desertno vino od prosušenog grožđa?",
-  "answers": [
-   "prošek"
-  ],
-  "explanation": "Prošek se ne smije miješati s talijanskim proseccom."
+  "question": "Pašticada je tradicionalno jelo od ribe.",
+  "explanation": "Netočno. Pašticada je dinstana govedina u umaku od vina i suhih šljiva.",
+  "category": "dalmacija"
  },
  {
   "category": "dalmacija",
@@ -28182,9 +28075,7 @@
   "explanation": "Duž obale od sjevera prema jugu: Zadar, Šibenik, Split, Makarska i Dubrovnik na krajnjem jugu."
  },
  {
-  "category": "dalmacija",
   "type": "spoji",
-  "question": "Spoji otok i ono po čemu je poznat.",
   "pairs": [
    [
     "Pag",
@@ -28203,7 +28094,9 @@
     "lavanda"
    ]
   ],
-  "explanation": "Paški sir i čipka poznati su u svijetu, Korčula čuva viteški ples moreške, a na Biševu je Modra špilja."
+  "question": "Spoji otok i ono po čemu je poznat.",
+  "explanation": "Pag je poznat po siru i čipki, Korčula po moreški, Biševo po Modroj špilji, a Hvar po lavandi.",
+  "category": "dalmacija"
  },
  {
   "category": "dalmacija",
@@ -28219,15 +28112,15 @@
   "explanation": "Sinj je u Dalmatinskoj zagori."
  },
  {
-  "category": "slavonija",
-  "question": "Koliko je otprilike visok toranj osječke konkatedrale sv. Petra i Pavla?",
   "answers": [
    "90 metara",
    "50 metara",
    "130 metara"
   ],
   "correct": 0,
-  "explanation": "Toranj je jedan od najviših u Hrvatskoj, odmah iza zagrebačke katedrale."
+  "question": "Koliko je otprilike visok toranj osječke konkatedrale sv. Petra i Pavla?",
+  "explanation": "Toranj je jedan od najviših u Hrvatskoj.",
+  "category": "slavonija"
  },
  {
   "category": "slavonija",
@@ -28275,16 +28168,16 @@
   "explanation": "Festival se održava od 1969."
  },
  {
-  "category": "slavonija",
-  "question": "Kako se zove keramička posuda s najstarijim indoeuropskim kalendarom, pronađena u Vinkovcima?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Vučedolski Orion",
    "Vučedolska golubica",
    "Kalendar iz Cibala"
   ],
   "correct": 0,
-  "explanation": "Kalendar je star oko 5000 godina.",
-  "label": "🧠 Teže pitanje"
+  "question": "Kako se zove keramička posuda s najstarijim indoeuropskim kalendarom, pronađena u Vinkovcima?",
+  "explanation": "Posuda je iz vremena oko 2600. pr. Kr., a pronađena je 1978.",
+  "category": "slavonija"
  },
  {
   "question": "Kako se zove velika hrastova šuma kraj Vinkovaca?",
@@ -28296,15 +28189,15 @@
   "category": "slavonija"
  },
  {
-  "category": "slavonija",
-  "question": "Koja se važna bitka 1944. vodila kod Batine u Baranji?",
   "answers": [
-   "Batinska bitka",
-   "bitka na Sutjesci",
-   "bitka kod Kurska"
+   "Batina",
+   "Bilje",
+   "Darda"
   ],
   "correct": 0,
-  "explanation": "U Batini je velik spomenik toj bitci."
+  "question": "Kod kojeg se baranjskog mjesta u studenome 1944. vodila velika bitka za prijelaz preko Dunava?",
+  "explanation": "Ondje je velik spomenik toj bitki.",
+  "category": "slavonija"
  },
  {
   "category": "slavonija",
@@ -28340,15 +28233,15 @@
   "explanation": "Poznat je po pjesmi „Oblak”."
  },
  {
-  "question": "Tko je napisao djelo „Satir iliti divji čovik” (1762.)?",
+  "type": "upis",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "Matija Antun Reljković",
    "Reljković",
    "Antun Reljković"
   ],
-  "explanation": "Reljković je bio iz Slavonskog Broda.",
-  "type": "upis",
-  "label": "🧠 Teže pitanje",
+  "question": "Tko je napisao djelo „Satir iliti divji čovik” (1762.)?",
+  "explanation": "Reljković je rođen u Svinjaru, današnjem Davoru.",
   "category": "slavonija"
  },
  {
@@ -28407,11 +28300,11 @@
   "explanation": "Hrvatski dio Srijema je oko Iloka i Vinkovaca."
  },
  {
-  "category": "slavonija",
   "type": "istina",
-  "question": "Osijek je četvrti grad po veličini u Hrvatskoj.",
-  "correct": true,
-  "explanation": "Veći su samo Zagreb, Split i Rijeka."
+  "correct": false,
+  "question": "Osijek je treći grad po veličini u Hrvatskoj.",
+  "explanation": "Netočno. Četvrti je, iza Zagreba, Splita i Rijeke.",
+  "category": "slavonija"
  },
  {
   "category": "slavonija",
@@ -28424,9 +28317,7 @@
   "explanation": "Održava se svakog rujna."
  },
  {
-  "category": "slavonija",
   "type": "redom",
-  "question": "Poredaj gradove od zapada prema istoku.",
   "items": [
    "Požega",
    "Slavonski Brod",
@@ -28434,7 +28325,9 @@
    "Vukovar",
    "Ilok"
   ],
-  "explanation": "Požega je najzapadnije, a Ilok je najistočniji grad Hrvatske."
+  "question": "Poredaj gradove od zapada prema istoku.",
+  "explanation": "Od ovih je gradova Požega najzapadnija.",
+  "category": "slavonija"
  },
  {
   "category": "slavonija",
@@ -28520,14 +28413,14 @@
   "explanation": "Joyce je u Puli predavao engleski."
  },
  {
-  "question": "Koje je godine osnovano pulsko brodogradilište Uljanik?",
+  "type": "upis",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "1856.",
    "1856"
   ],
-  "explanation": "Uljanik je jedno od najstarijih brodogradilišta na svijetu.",
-  "type": "upis",
-  "label": "🧠 Teže pitanje",
+  "question": "Koje je godine osnovano pulsko brodogradilište Uljanik?",
+  "explanation": "Temeljni je kamen položila carica Elizabeta.",
   "category": "istra"
  },
  {
@@ -28586,26 +28479,26 @@
   "explanation": "Poznat je po uzgoju kamenica i dagnji."
  },
  {
-  "category": "istra",
-  "question": "Kako se zove autohtona istarska pasmina goveda?",
   "answers": [
    "boškarin",
    "buša",
-   "podolac"
+   "simentalac"
   ],
   "correct": 0,
-  "explanation": "Boškarin ima velike rogove i sivu dlaku."
+  "question": "Kako se zove autohtona istarska pasmina goveda?",
+  "explanation": "Boškarin ima velike rogove i sivu dlaku.",
+  "category": "istra"
  },
  {
-  "category": "istra",
-  "question": "Koji su tragovi pronađeni na Brijunima?",
   "answers": [
-   "tragovi dinosaura",
-   "rimski brodovi",
-   "mamutske kosti"
+   "dinosaura",
+   "mamuta",
+   "špiljskih medvjeda"
   ],
   "correct": 0,
-  "explanation": "Na Brijunima je pronađeno više od 200 otisaka dinosaura."
+  "question": "Čiji su okamenjeni otisci stopala pronađeni na Brijunima?",
+  "explanation": "Pronađeno ih je više od 200.",
+  "category": "istra"
  },
  {
   "question": "Kako se zove obalna šetnica od Voloskog do Lovrana?",
@@ -28617,16 +28510,16 @@
   "category": "istra"
  },
  {
-  "category": "istra",
-  "question": "Koji su karnevalski likovi s Kastavštine upisani na UNESCO-ov popis 2009.?",
+  "label": "🧠 Teže pitanje",
   "answers": [
-   "halubajski zvončari",
+   "zvončari",
    "kukeri",
    "buše"
   ],
   "correct": 0,
+  "question": "Koji su karnevalski likovi s Kastavštine upisani na UNESCO-ov popis 2009.?",
   "explanation": "Zvončari nose ovčje kože i zvona.",
-  "label": "🧠 Teže pitanje"
+  "category": "istra"
  },
  {
   "category": "istra",
@@ -28640,15 +28533,15 @@
   "explanation": "Vrbnička žlahtina zaštićeno je ime."
  },
  {
-  "category": "istra",
-  "question": "Koji je slatkovodni izvor pitke vode na Cresu?",
   "answers": [
    "Vransko jezero",
    "Bajer",
    "Prošćansko jezero"
   ],
   "correct": 0,
-  "explanation": "Dno jezera nalazi se ispod razine mora."
+  "question": "Koje jezero opskrbljuje Cres i Lošinj pitkom vodom?",
+  "explanation": "Dno jezera nalazi se ispod razine mora.",
+  "category": "istra"
  },
  {
   "category": "istra",
@@ -28673,45 +28566,27 @@
   "explanation": "Susak je jedinstven po pješčanim tlima."
  },
  {
-  "category": "istra",
-  "question": "Koji je zakonik iz 1288. jedan od najstarijih slavenskih zakonika?",
-  "answers": [
-   "Vinodolski zakonik",
-   "Krčki statut",
-   "Istarski razvod"
-  ],
-  "correct": 0,
-  "explanation": "Napisan je glagoljicom u Novom Vinodolskom."
- },
- {
-  "question": "Kako se zove riječka rijeka?",
+  "type": "upis",
   "answers": [
    "Rječina"
   ],
-  "explanation": "Mirna je najveća istarska rijeka.",
-  "type": "upis",
+  "question": "Koja se rijeka u Rijeci ulijeva u more?",
+  "explanation": "Između dva svjetska rata bila je granica Italije i Kraljevine Jugoslavije.",
   "category": "istra"
  },
  {
-  "category": "istra",
   "type": "istina",
+  "correct": true,
   "question": "Pulska Arena i danas se koristi za koncerte i festivale.",
-  "correct": true,
-  "explanation": "U njoj se održava Pulski filmski festival."
+  "explanation": "Točno. U njoj se održava Pulski filmski festival.",
+  "category": "istra"
  },
  {
-  "category": "istra",
   "type": "istina",
-  "question": "Brijuni su nacionalni park.",
-  "correct": true,
-  "explanation": "Nacionalni park proglašen je 1983."
- },
- {
-  "category": "istra",
-  "type": "istina",
-  "question": "Krk je najveći hrvatski otok.",
-  "correct": true,
-  "explanation": "Cres je gotovo jednako velik, ali je Krk malo veći."
+  "correct": false,
+  "question": "Brijuni su park prirode.",
+  "explanation": "Netočno. Brijuni su nacionalni park od 1983.",
+  "category": "istra"
  },
  {
   "category": "istra",
@@ -28818,15 +28693,15 @@
   "explanation": "Prema predaji, pod lipom su se okupljali buntovnici."
  },
  {
-  "category": "zagorje",
-  "question": "Po kojoj je čipki poznata Lepoglava?",
   "answers": [
-   "lepoglavskoj čipki od konca",
-   "paškoj čipki",
-   "hvarskoj čipki"
+   "na batiće",
+   "iglom",
+   "kukičanjem"
   ],
   "correct": 0,
-  "explanation": "Lepoglavska čipka radi se na batiće."
+  "question": "Kako se izrađuje lepoglavska čipka?",
+  "explanation": "Paška se čipka šije iglom, a hvarska se radi od niti agave.",
+  "category": "zagorje"
  },
  {
   "category": "zagorje",
@@ -28908,15 +28783,15 @@
   "label": "🧠 Teže pitanje"
  },
  {
-  "category": "zagorje",
-  "question": "U kojem se gradu održavaju Festival kajkavske popevke i Tjedan kajkavske kulture?",
   "answers": [
    "Krapini",
    "Varaždinu",
    "Zaboku"
   ],
   "correct": 0,
-  "explanation": "Krapina je središte kajkavske kulture."
+  "question": "U kojem se gradu održavaju Festival kajkavskih popevki i Tjedan kajkavske kulture?",
+  "explanation": "Krapina je središte kajkavske kulture.",
+  "category": "zagorje"
  },
  {
   "category": "zagorje",
@@ -28951,47 +28826,36 @@
   "explanation": "Kalnik je poznat i po penjalištima."
  },
  {
-  "category": "zagorje",
-  "question": "Kako se zove varaždinski stari grad?",
-  "answers": [
-   "Stari grad (tvrđava)",
-   "Tvrđa",
-   "Kaštel"
-  ],
-  "correct": 0,
-  "explanation": "Danas je u njemu Gradski muzej."
- },
- {
-  "category": "zagorje",
-  "question": "Koji pisac iz Hrvatskog zagorja ima spomenik u Klanjcu?",
   "answers": [
    "Antun Mihanović",
    "Miroslav Krleža",
    "Ksaver Šandor Gjalski"
   ],
   "correct": 0,
-  "explanation": "Mihanović je autor himne."
+  "question": "Koji je pjesnik posljednje dane proveo u Klanjcu, gdje ima i spomenik?",
+  "explanation": "Mihanović je autor himne.",
+  "category": "zagorje"
  },
  {
-  "category": "zagorje",
   "type": "istina",
-  "question": "Lepoglavska čipka upisana je na UNESCO-ov popis zajedno s paškom i hvarskom.",
+  "correct": false,
+  "question": "Od hrvatskih čipki na UNESCO-ovu je popisu samo paška.",
+  "explanation": "Netočno. Čipkarstvo je upisano 2009., a obuhvaća pašku, lepoglavsku i hvarsku čipku.",
+  "category": "zagorje"
+ },
+ {
+  "type": "istina",
   "correct": true,
-  "explanation": "Upisane su 2009. kao čipkarstvo u Hrvatskoj."
- },
- {
-  "category": "zagorje",
-  "type": "istina",
   "question": "Vegetu je osmislila Zlata Bartl.",
-  "correct": true,
-  "explanation": "Vegeta se prodaje u više od 60 zemalja."
+  "explanation": "Točno. Vegeta se prodaje u više od 60 zemalja.",
+  "category": "zagorje"
  },
  {
-  "category": "zagorje",
   "type": "istina",
-  "question": "U Međimurju se govori kajkavskim narječjem.",
   "correct": true,
-  "explanation": "Međimurski govor ima i svoje posebnosti."
+  "question": "U Međimurju se govori kajkavskim narječjem.",
+  "explanation": "Točno. Međimurski govor ima i svoje posebnosti.",
+  "category": "zagorje"
  },
  {
   "category": "zagorje",
@@ -29004,14 +28868,14 @@
   "explanation": "Klet je mjesto okupljanja i druženja."
  },
  {
-  "category": "zagorje",
   "type": "upis",
-  "question": "Kako se zove čuveni kip (ikona) u svetištu Marije Bistrice?",
   "answers": [
    "Crna Gospa",
    "Majka Božja Bistrička"
   ],
-  "explanation": "Kip je drven i taman."
+  "question": "Kako se zove čuveni Gospin kip u svetištu u Mariji Bistrici?",
+  "explanation": "Kip je drven i taman.",
+  "category": "zagorje"
  },
  {
   "category": "zagorje",
@@ -29026,9 +28890,7 @@
   "explanation": "Seljačka buna izbila je 1573., Zrinski i Frankopan pogubljeni su 1671., Varaždin je bio glavni grad od 1767., a Podravka je osnovana 1934."
  },
  {
-  "category": "zagorje",
   "type": "spoji",
-  "question": "Spoji grad i ono po čemu je poznat.",
   "pairs": [
    [
     "Koprivnica",
@@ -29047,20 +28909,22 @@
     "neandertalci"
    ]
   ],
-  "explanation": "Lepoglavska čipka na UNESCO-ovom je popisu, a Hlebine su središte hrvatskog naivnog slikarstva."
+  "question": "Spoji mjesto i pojam koji se uz njega veže.",
+  "explanation": "Lepoglavska čipka na UNESCO-ovom je popisu, a Hlebine su središte hrvatskog naivnog slikarstva.",
+  "category": "zagorje"
  },
  {
-  "category": "zagorje",
   "type": "uljez",
-  "question": "Tko nije iz Hrvatskog zagorja?",
   "answers": [
    "Ljudevit Gaj",
-   "Antun Mihanović",
+   "Ksaver Šandor Gjalski",
    "Matija Gubec",
    "Ivan Gundulić"
   ],
   "correct": 3,
-  "explanation": "Gundulić je dubrovački pjesnik."
+  "question": "Tko nije iz Hrvatskog zagorja?",
+  "explanation": "Gundulić je dubrovački pjesnik.",
+  "category": "zagorje"
  },
  {
   "category": "zagorje",
@@ -29097,14 +28961,16 @@
   "explanation": "Sedra i danas raste, pa se jezera stalno mijenjaju."
  },
  {
-  "question": "Koje je godine Velebit uvršten u UNESCO-ovu mrežu rezervata biosfere?",
-  "answers": [
-   "1978.",
-   "1978"
-  ],
-  "explanation": "Velebit je bio prvi takav rezervat u Hrvatskoj.",
   "type": "upis",
   "label": "🧠 Teže pitanje",
+  "answers": [
+   "1978.",
+   "1978",
+   "1977.",
+   "1977"
+  ],
+  "question": "Koje je godine Velebit uvršten u UNESCO-ovu mrežu rezervata biosfere?",
+  "explanation": "Hrvatski izvori navode 1978., a UNESCO 1977.",
   "category": "lika"
  },
  {
@@ -29270,17 +29136,6 @@
  },
  {
   "category": "lika",
-  "question": "Koje se jelo od janjetine u Lici peče na ražnju?",
-  "answers": [
-   "lička janjetina",
-   "pašticada",
-   "čobanac"
-  ],
-  "correct": 0,
-  "explanation": "Lička janjetina poznata je diljem Hrvatske."
- },
- {
-  "category": "lika",
   "question": "Kako se zove namaz od mladog sira i vrhnja, tipičan za Liku?",
   "answers": [
    "basa",
@@ -29291,25 +29146,25 @@
   "explanation": "Basa se jede uz kruh i krumpir."
  },
  {
-  "category": "lika",
   "type": "istina",
+  "correct": true,
   "question": "Prošćansko jezero najviše je od plitvičkih jezera.",
-  "correct": true,
-  "explanation": "Leži na oko 636 metara nadmorske visine."
+  "explanation": "Točno. Leži na oko 636 metara nadmorske visine.",
+  "category": "lika"
  },
  {
-  "category": "lika",
   "type": "istina",
+  "correct": true,
   "question": "Nikola Tesla bio je sin pravoslavnog svećenika.",
-  "correct": true,
-  "explanation": "Otac Milutin bio je paroh u Smiljanu."
+  "explanation": "Točno. Otac Milutin bio je paroh u Smiljanu.",
+  "category": "lika"
  },
  {
-  "category": "lika",
   "type": "istina",
-  "question": "Senj je u Gorskom kotaru.",
   "correct": false,
-  "explanation": "Senj je na obali, u Ličko-senjskoj županiji."
+  "question": "Senj je u Gorskom kotaru.",
+  "explanation": "Netočno. Senj je na obali, u Ličko-senjskoj županiji.",
+  "category": "lika"
  },
  {
   "category": "lika",
@@ -41831,9 +41686,6 @@
   "explanation": "Lotrščak, sveti Marko, uspinjača i Kamenita vrata vode do rješenja: Gornji grad."
  },
  {
-  "category": "zagreb",
-  "type": "asocijacija",
-  "question": "Riješi asocijaciju",
   "cols": [
    {
     "clues": [
@@ -41844,8 +41696,7 @@
     ],
     "answers": [
      "zoo",
-     "zoološki vrt",
-     "zološki vrt"
+     "zoološki vrt"
     ]
    },
    {
@@ -41883,10 +41734,13 @@
     ]
    }
   ],
+  "type": "asocijacija",
   "answers": [
    "Maksimir"
   ],
-  "explanation": "Zoo, Dinamo, jezera i park vode do rješenja: Maksimir."
+  "question": "Riješi asocijaciju",
+  "explanation": "Zoo, Dinamo, jezera i park vode do rješenja: Maksimir.",
+  "category": "zagreb"
  },
  {
   "category": "zagreb",
@@ -67979,16 +67833,16 @@
   "explanation": "Varaždin leži blizu Drave i bio je glavni grad Hrvatske od 1767. do 1776."
  },
  {
-  "category": "zagorje",
   "type": "upis",
-  "question": "Kako se zove međimurski slojeviti kolač s makom, orasima, jabukama i sirom?",
+  "label": "🧠 Teže pitanje",
   "answers": [
    "međimurska gibanica",
    "gibanica",
    "Međimurska gibanica"
   ],
-  "label": "🧠 Teže pitanje",
-  "explanation": "Međimurska gibanica ima slojeve maka, oraha, jabuka i sira, a zaštićena je na razini EU-a."
+  "question": "Kako se zove međimurski slojeviti kolač s makom, orasima, jabukama i sirom?",
+  "explanation": "Slična joj je prekmurska gibanica iz susjedne Slovenije.",
+  "category": "zagorje"
  },
  {
   "category": "zagorje",
@@ -68067,12 +67921,12 @@
   "explanation": "Gospić je sjedište Ličko-senjske županije i najveći grad u Lici."
  },
  {
-  "category": "lika",
   "type": "istina",
-  "question": "Mala Kapela najdulji je cestovni tunel u Hrvatskoj.",
-  "correct": true,
-  "explanation": "Dug je oko 5,8 km.",
-  "label": "🧠 Teže pitanje"
+  "label": "🧠 Teže pitanje",
+  "correct": false,
+  "question": "Učka je najdulji cestovni tunel u Hrvatskoj.",
+  "explanation": "Netočno. Najdulja je Mala Kapela, oko 5,8 km.",
+  "category": "lika"
  },
  {
   "category": "bozic",
@@ -83640,13 +83494,13 @@
   "explanation": "Grenland je autonomno područje unutar Kraljevine Danske."
  },
  {
-  "category": "dalmacija",
   "type": "upis",
-  "question": "Koji se krševiti vapnenački kraj u sjevernoj Dalmaciji nalazi unutar trokuta Benkovac – Obrovac – Knin? Omeđen je Zrmanjom, Krkom te Karinskim i Novigradskim morem, a najviši mu je vrh Jurišinka (674 m).",
   "answers": [
    "Bukovica"
   ],
-  "explanation": "Istoimeni gorski greben dominira središtem kraja."
+  "question": "Kako se zove krševiti kraj u sjevernoj Dalmaciji između Benkovca, Obrovca i Knina?",
+  "explanation": "Omeđuju ga Zrmanja i Krka, a najviši mu je vrh Jurišinka (674 m).",
+  "category": "dalmacija"
  },
  {
   "category": "glazba",
@@ -93674,14 +93528,14 @@
   "type": "upis"
  },
  {
-  "category": "zagreb",
-  "question": "Koje je godine otvoren zagrebački Zoološki vrt u Maksimiru?",
+  "type": "upis",
   "answers": [
    "1925",
    "1925."
   ],
-  "explanation": "Otvoren je 27. lipnja 1925. Prvi stanovnici bili su tri lisice i dvije sove.",
-  "type": "upis"
+  "question": "Koje je godine otvoren zagrebački Zoološki vrt u Maksimiru?",
+  "explanation": "Otvoren je 27. lipnja 1925. Prvi stanovnici bili su tri lisice i tri sove.",
+  "category": "zagreb"
  },
  {
   "category": "zagreb",
@@ -93814,14 +93668,14 @@
   "type": "upis"
  },
  {
-  "category": "slavonija",
-  "question": "Kako se zove glavni trg u Osijeku?",
+  "type": "upis",
   "answers": [
    "Trg Ante Starčevića",
    "Starčevićev trg"
   ],
-  "explanation": "Na trgu se nalazi konkatedrala sv. Petra i Pavla.",
-  "type": "upis"
+  "question": "Kako se zove glavni trg u Osijeku?",
+  "explanation": "U blizini trga je konkatedrala sv. Petra i Pavla.",
+  "category": "slavonija"
  },
  {
   "category": "slavonija",
@@ -93844,13 +93698,13 @@
   "type": "upis"
  },
  {
-  "category": "slavonija",
-  "question": "Koji je najviši vrh Papuka?",
+  "type": "upis",
   "answers": [
    "Ivačka glava"
   ],
-  "explanation": "Ivačka glava visoka je 953 m.",
-  "type": "upis"
+  "question": "Kako se zove drugi najviši vrh Papuka, visok 913 m?",
+  "explanation": "Viši je samo istoimeni vrh Papuk (953 m).",
+  "category": "slavonija"
  },
  {
   "category": "slavonija",
@@ -93897,14 +93751,14 @@
   "type": "upis"
  },
  {
-  "category": "istra",
-  "question": "U kojem se istarskom gradiću od 1999. održava filmski festival?",
+  "type": "upis",
   "answers": [
    "Motovun",
    "Motovunu"
   ],
+  "question": "U kojem je istarskom gradiću 1999. pokrenut međunarodni filmski festival?",
   "explanation": "Motovun Film Festival poznat je po filmovima pod zvijezdama na trgu.",
-  "type": "upis"
+  "category": "istra"
  },
  {
   "category": "istra",
@@ -94013,15 +93867,15 @@
   "type": "upis"
  },
  {
-  "category": "zagorje",
-  "question": "Kako se zove legenda iz Đurđevca o pijetlu kojeg su branitelji topom ispalili Turcima?",
+  "type": "upis",
   "answers": [
-   "Picokijada",
+   "Legenda o picokima",
    "Picoki",
-   "Legenda o Picokima"
+   "Picokijada"
   ],
+  "question": "Kako se zove legenda iz Đurđevca o pijetlu kojeg su branitelji topom ispalili Turcima?",
   "explanation": "Đurđevčane po legendi zovu Picoki, a o tome se svake godine izvodi igrokaz Picokijada.",
-  "type": "upis"
+  "category": "zagorje"
  },
  {
   "category": "zagorje",
